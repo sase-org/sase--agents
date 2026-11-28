@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `06w` · Members: 2
 ```mermaid
 flowchart TD
   n0["06w--mon [failed]"]
-  n1["06w--plan [active]"]
+  n1["06w--plan [dismissed]"]
   n0 --> n1
 ```
 
@@ -18,11 +18,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | 06w--mon | failed | opus / claude | 2026-08-18T22:14:30.965803+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.06w--mon/chat.md) |
-| <a id="member-plan"></a>plan | 06w--plan | active | opus / claude | 2026-08-18T21:53:39.323777+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.06w--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.06w--plan/chat.md) |
+| <a id="member-plan"></a>plan | 06w--plan | dismissed | opus / claude | 2026-08-18T17:53:27 | 0 | [Prompt](../agents/bbugyi200.athena.06w--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.06w--plan/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| — | sase | [`b1af1bb`](https://github.com/sase-org/sase/commit/b1af1bbc39674d47b9e571555b47755b31665a23) | chore: Add SDD prompt and plan for jinja\_completion\_panel\_teardown\_guard | 2026-06-26 08:18:51 EDT |
-| — | sase | [`ae1c2d1`](https://github.com/sase-org/sase/commit/ae1c2d1a64eec3d2570218ebb2b7f669f4b5a74f) | fix(tui): guard completion panel teardown | 2026-06-26 08:27:22 EDT |
+| — | — | `b1af1bb` | chore: Add SDD prompt and plan for jinja\_completion\_panel\_teardown\_guard | 2026-06-26 08:18:51 EDT |
+| — | — | `ae1c2d1` | fix(tui): guard completion panel teardown | 2026-06-26 08:27:22 EDT |
