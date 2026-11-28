@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `06k` · Members: 11
 
 ```mermaid
 flowchart TD
-  n0["06k--0 [active]"]
+  n0["06k--0 [dismissed]"]
   n1["06k--4 [completed]"]
   n0 --> n1
   n2["06k--3 [completed]"]
@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-0"></a>0 | 06k--0 | active | gpt-6-astra / codex | 2026-09-07T22:18:46.117414+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.06k--0/prompt.md) | [Chat](../agents/bbugyi200.athena.06k--0/chat.md) |
+| <a id="member-0"></a>0 | 06k--0 | dismissed | gpt-6-astra / codex | 2026-09-07T18:18:46.117414 → 2026-09-07T18:23:38.149039 | 0 | [Prompt](../agents/bbugyi200.athena.06k--0/prompt.md) | [Chat](../agents/bbugyi200.athena.06k--0/chat.md) |
 | <a id="member-4"></a>4 | 06k--4 | completed | gpt-6-astra / codex | 2026-09-08T00:25:51.106681+00:00 → 2026-09-08T00:34:00.326952+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.06k--4/prompt.md) | [Chat](../agents/bbugyi200.athena.06k--4/chat.md) |
 | <a id="member-3"></a>3 | 06k--3 | completed | gpt-6-astra / codex | 2026-09-07T23:22:47.636004+00:00 → 2026-09-07T23:27:26.567527+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.06k--3/prompt.md) | [Chat](../agents/bbugyi200.athena.06k--3/chat.md) |
 | <a id="member-mon"></a>mon | 06k--mon | failed | gpt-6-astra / codex | 2026-09-07T22:22:49.882500+00:00 → 2026-09-07T22:39:17.355455+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.06k--mon/chat.md) |
@@ -51,5 +51,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| — | sase | [`eb726b1`](https://github.com/sase-org/sase/commit/eb726b14cda60f1edec33d2028197f934f12dbab) | chore: Add SDD prompt and plan for plugin\_catalog | 2026-06-25 18:35:43 EDT |
-| — | sase | [`2dbf284`](https://github.com/sase-org/sase/commit/2dbf2848cd6077250e48991ffd2def6b3487df21) | chore(beads): create plugin catalog epic beads | 2026-06-25 18:45:26 EDT |
+| — | — | `eb726b1` | chore: Add SDD prompt and plan for plugin\_catalog | 2026-06-25 18:35:43 EDT |
+| — | — | `2dbf284` | chore(beads): create plugin catalog epic beads | 2026-06-25 18:45:26 EDT |

@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / 06k
 
-**Global hood:** `bbugyi200.athena.06k` · **Runs:** 12 · **Sessions:** 1 · **States:** active 1, completed 5, failed 6
+**Global hood:** `bbugyi200.athena.06k` · **Runs:** 12 · **Sessions:** 1 · **States:** completed 5, dismissed 1, failed 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [06k--0](../../../../../../sessions/bbugyi200.athena.06k.md#member-0) | active | gpt-6-astra / codex | 2026-09-07T22:18:46.117414+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.06k--0/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.06k--0/prompt.md) |
+| [06k--0](../../../../../../sessions/bbugyi200.athena.06k.md#member-0) | dismissed | gpt-6-astra / codex | 2026-09-07T18:18:46.117414 → 2026-09-07T18:23:38.149039 | 0 | [chat](../../../../../../agents/bbugyi200.athena.06k--0/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.06k--0/prompt.md) |
 | [06k--4](../../../../../../sessions/bbugyi200.athena.06k.md#member-4) | completed | gpt-6-astra / codex | 2026-09-08T00:25:51.106681+00:00 → 2026-09-08T00:34:00.326952+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.06k--4/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.06k--4/prompt.md) |
 | [06k--3](../../../../../../sessions/bbugyi200.athena.06k.md#member-3) | completed | gpt-6-astra / codex | 2026-09-07T23:22:47.636004+00:00 → 2026-09-07T23:27:26.567527+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.06k--3/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.06k--3/prompt.md) |
 | [06k--mon](../../../../../../sessions/bbugyi200.athena.06k.md#member-mon) | failed | gpt-6-astra / codex | 2026-09-07T22:22:49.882500+00:00 → 2026-09-07T22:39:17.355455+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.06k--mon/chat.md) |
