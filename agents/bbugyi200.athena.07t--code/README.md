@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`738dbb3`](https://github.com/sase-org/sase/commit/738dbb38d4a83b5ffaf0a251f9cc5c518d82949c) | fix(ace): dismiss clan family members and monitor shells in one press | 2026-08-19 11:29:32 EDT |
+| — | `738dbb3` | fix(ace): dismiss clan family members and monitor shells in one press | 2026-08-19 11:29:32 EDT |

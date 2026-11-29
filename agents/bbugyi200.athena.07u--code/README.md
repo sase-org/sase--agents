@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`c624ce5`](https://github.com/sase-org/sase/commit/c624ce55fac6dab777dc5868e50680f0bc06dd0d) | fix(task-types): match use: prefixes to the original provider | 2026-08-19 11:55:21 EDT |
+| — | `c624ce5` | fix(task-types): match use: prefixes to the original provider | 2026-08-19 11:55:21 EDT |
