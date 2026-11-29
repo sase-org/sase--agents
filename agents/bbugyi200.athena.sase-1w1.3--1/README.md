@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) / sase-1w1.3--1
 
-**Global name:** `bbugyi200.athena.sase-1w1.3--1` · **State:** active · **Source run:** `run-3471a10b2b33d01380b4d2a2c4b77f07`
+**Global name:** `bbugyi200.athena.sase-1w1.3--1` · **State:** completed · **Source run:** `run-3471a10b2b33d01380b4d2a2c4b77f07`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
 
@@ -11,12 +11,18 @@
 - Bead: [sase-1w1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/sase-1w1.3.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-29T20:29:53.083556+00:00
-- Commits: 0
+- Timing: 2026-11-29T20:29:53.083556+00:00 → 2026-11-29T22:42:15.571650+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`3d2ea76`](https://github.com/sase-org/sase/commit/3d2ea76228c342df6d3a8c05fc85d9010098776c) | fix(publication): honor grace period in pending alert counts | 2026-11-29 17:41:09 EST |
 
 ## Neighbors
 

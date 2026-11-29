@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-3471a10b2b33d01380b4d2a2c4b77f07"}
+{"commits":[{"committed_at":1795992069,"sha":"3d2ea76228c342df6d3a8c05fc85d9010098776c","subject":"fix(publication): honor grace period in pending alert counts"}],"schema_version":2,"source_run_id":"run-3471a10b2b33d01380b4d2a2c4b77f07"}
