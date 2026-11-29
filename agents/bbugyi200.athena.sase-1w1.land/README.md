@@ -1,0 +1,32 @@
+# Agent: sase-1w1.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / sase-1w1.land
+
+**Global name:** `bbugyi200.athena.sase-1w1.land` · **State:** waiting · **Source run:** `run-3c907fa795bdda0ce07cc514051e7382`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
+
+## Summary
+
+- Bead: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261129143433
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1w1.1](../bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
+| [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | active |
+| [sase-1w1.3](../bbugyi200.athena.sase-1w1.3/README.md) | sase-1w1 hood | active |
+| [sase-1w1.4](../bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | active |
+| [sase-1w1.5](../bbugyi200.athena.sase-1w1.5/README.md) | sase-1w1 hood | active |
+| [sase-1w1.6](../bbugyi200.athena.sase-1w1.6/README.md) | sase-1w1 hood | active |
+| [sase-1w1.7](../bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.8](../bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | waiting |
