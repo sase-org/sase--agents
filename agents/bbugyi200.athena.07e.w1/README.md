@@ -17,11 +17,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6761730`](https://github.com/sase-org/sase/commit/67617301dde19c60c254ca0cbf9c3e14517910fa) | chore: Add SDD prompt and plan for remove\_admin\_center\_title\_icon | 2026-06-27 07:47:24 EDT |
-| sase | [`b541a0c`](https://github.com/sase-org/sase/commit/b541a0cb6f86306fe68987cfb01c79f80590c77a) | feat(tui): remove icon from Admin Center title | 2026-06-27 08:05:38 EDT |
+| — | `6761730` | chore: Add SDD prompt and plan for remove\_admin\_center\_title\_icon | 2026-06-27 07:47:24 EDT |
+| — | `b541a0c` | feat(tui): remove icon from Admin Center title | 2026-06-27 08:05:38 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [07e](../bbugyi200.athena.07e/README.md) | ancestor | active |
+| [07e](../bbugyi200.athena.07e/README.md) | ancestor | dismissed |
