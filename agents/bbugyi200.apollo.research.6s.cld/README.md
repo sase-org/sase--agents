@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6s.cld
 
-**Global name:** `bbugyi200.apollo.research.6s.cld` · **State:** active · **Source run:** `run-c2e3cc2f357ae619c116507bd51c1f34`
+**Global name:** `bbugyi200.apollo.research.6s.cld` · **State:** completed · **Source run:** `run-c2e3cc2f357ae619c116507bd51c1f34`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-29T12:23:17.414956+00:00
+- Timing: 2026-11-29T12:23:17.414956+00:00 → 2026-11-29T12:39:24.904604+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/athena\_overnight\_notifications\_roost\_sidecar\_gap\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261129072223/athena\_overnight\_notificat… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/athena_overnight_notifications_roost_sidecar_gap__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261129072223/athena_overnight_notifications_roost_sidecar_gap__cld-743990209718.md
+  ref: file:explicit:b776abe2092d4d2adc68e2f7
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13/sase/repos/research/202611/athena_overnight_notifications_roost_sidecar_gap__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
