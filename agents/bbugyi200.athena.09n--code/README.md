@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`41f9a5a`](https://github.com/sase-org/sase/commit/41f9a5a29b4844579ab6fe2713f73732fd98e527) | feat(flags): add compact statistics footer to sase flag list | 2026-08-21 11:55:28 EDT |
+| — | `41f9a5a` | feat(flags): add compact statistics footer to sase flag list | 2026-08-21 11:55:28 EDT |

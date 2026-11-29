@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`a37e1fb`](https://github.com/sase-org/sase/commit/a37e1fbaa0814875571e1bae01aadb27d958cde5) | fix(gate-shell): preserve follow-up workspace claims | 2026-09-08 15:20:31 EDT |
+| — | `a37e1fb` | fix(gate-shell): preserve follow-up workspace claims | 2026-09-08 15:20:31 EDT |
