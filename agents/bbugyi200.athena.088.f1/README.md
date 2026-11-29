@@ -17,12 +17,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`079e975`](https://github.com/sase-org/sase/commit/079e9753ef23bec00e3a50d5e41757ed54231c17) | chore: Add SDD prompt and plan for prompt\_history\_five\_word\_minimum | 2026-06-27 14:30:09 EDT |
-| sase | [`f1f8677`](https://github.com/sase-org/sase/commit/f1f86778359e09a27feef96b9ef35caa31e0401a) | fix(history): require five-word prompt entries | 2026-06-27 14:36:55 EDT |
+| — | `079e975` | chore: Add SDD prompt and plan for prompt\_history\_five\_word\_minimum | 2026-06-27 14:30:09 EDT |
+| — | `f1f8677` | fix(history): require five-word prompt entries | 2026-06-27 14:36:55 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [088](../bbugyi200.athena.088/README.md) | ancestor | active |
-| [088.f0](../bbugyi200.athena.088.f0/README.md) | 088 hood | active |
+| [088](../bbugyi200.athena.088/README.md) | ancestor | dismissed |
+| [088.f0](../bbugyi200.athena.088.f0/README.md) | 088 hood | dismissed |
