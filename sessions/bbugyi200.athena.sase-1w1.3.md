@@ -1,0 +1,40 @@
+# Session: sase-1w1.3
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / sase-1w1.3
+
+Owner: `bbugyi200.athena` · Hood: `sase-1w1` · Members: 2 · Bead: [sase-1w1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/sase-1w1.3.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["sase-1w1.3--mon [active]"]
+  n1["sase-1w1.3--plan [completed]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | sase-1w1.3--mon | active | gpt-6-luna / codex | 2026-11-29T20:00:28.169655+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1w1.3--plan | completed | gpt-6-luna / codex | 2026-11-29T19:36:15.178160+00:00 → 2026-11-29T20:08:00.648697+00:00 | [1](../agents/bbugyi200.athena.sase-1w1.3--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1w1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1w1.3--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| plan | sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | 2026-11-29 15:06:52 EST |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1w1.1](../agents/bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
+| [sase-1w1.2](../agents/bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | active |
+| [sase-1w1.4](../agents/bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | active |
+| [sase-1w1.5](bbugyi200.athena.sase-1w1.5.md) (session · 2) | sase-1w1 hood | active 2 |
+| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 2, completed 1 |
+| [sase-1w1.7](../agents/bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.8](../agents/bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.land](../agents/bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |

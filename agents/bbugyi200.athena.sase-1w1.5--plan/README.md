@@ -1,0 +1,33 @@
+# Agent: sase-1w1.5--plan
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) / sase-1w1.5--plan
+
+**Global name:** `bbugyi200.athena.sase-1w1.5--plan` · **State:** active · **Source run:** `run-11e5f29580259995d81217891c25b70e`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
+
+## Summary
+
+- Bead: [sase-1w1.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/sase-1w1.5.md)
+- Epic: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-11-29T19:37:55.264067+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1w1.1](../bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
+| [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | active |
+| [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
+| [sase-1w1.4](../bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | active |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 2, completed 1 |
+| [sase-1w1.7](../bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.8](../bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.land](../bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |
