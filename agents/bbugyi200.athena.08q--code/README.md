@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b7bdd31`](https://github.com/sase-org/sase/commit/b7bdd3185a072a216f113331a31d1a053e836675) | feat(ace): add capital-letter auto-approve shortcuts on the Update panel | 2026-08-20 13:55:37 EDT |
+| — | `b7bdd31` | feat(ace): add capital-letter auto-approve shortcuts on the Update panel | 2026-08-20 13:55:37 EDT |
