@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `09q` · Members: 2
 
 ```mermaid
 flowchart TD
-  n0["09q--plan [active]"]
+  n0["09q--plan [dismissed]"]
   n1["09q--code [active]"]
   n0 --> n1
 ```
@@ -17,5 +17,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | 09q--plan | active | gpt-5.6-sol / codex | 2026-08-21T15:50:23.282203+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.09q--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.09q--plan/chat.md) |
+| <a id="member-plan"></a>plan | 09q--plan | dismissed | gpt-5.6-sol / codex | 2026-08-21T11:50:01 | 0 | [Prompt](../agents/bbugyi200.athena.09q--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.09q--plan/chat.md) |
 | <a id="member-code"></a>code | 09q--code | active | grok-4.6 / grok | 2026-08-21T16:00:43.547865+00:00 | 0 | — | — |
