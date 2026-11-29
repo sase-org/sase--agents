@@ -17,10 +17,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`28267a7`](https://github.com/sase-org/sase/commit/28267a799deb01978bd723c31b74c01b9771501d) | chore: Mark SDD plan done | 2026-06-28 13:03:57 EDT |
+| — | `28267a7` | chore: Mark SDD plan done | 2026-06-28 13:03:57 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [090](../bbugyi200.athena.090/README.md) | ancestor | active |
+| [090](../bbugyi200.athena.090/README.md) | ancestor | dismissed |

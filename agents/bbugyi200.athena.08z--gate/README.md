@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [08z.f0](../bbugyi200.athena.08z.f0/README.md) | descendant | waiting |
+| [08z.f0](../bbugyi200.athena.08z.f0/README.md) | descendant | dismissed |

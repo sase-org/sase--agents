@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`952ef34`](https://github.com/sase-org/sase/commit/952ef34f5a8b5fbb58389f42c8df0e38d86882a0) | test(pager): expect live bead missing-store diagnostic | 2026-09-08 13:58:29 EDT |
+| — | `952ef34` | test(pager): expect live bead missing-store diagnostic | 2026-09-08 13:58:29 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [08z.f0](../bbugyi200.athena.08z.f0/README.md) | descendant | waiting |
+| [08z.f0](../bbugyi200.athena.08z.f0/README.md) | descendant | dismissed |
