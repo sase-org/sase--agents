@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`fded7a5`](https://github.com/sase-org/sase/commit/fded7a5d15eb31b208d586487c29cc63b3baece2) | feat(artifact-refs): expand citations as portable prose | 2026-08-21 14:24:42 EDT |
+| — | `fded7a5` | feat(artifact-refs): expand citations as portable prose | 2026-08-21 14:24:42 EDT |
