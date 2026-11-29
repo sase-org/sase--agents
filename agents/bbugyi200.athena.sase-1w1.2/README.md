@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / sase-1w1.2
 
-**Global name:** `bbugyi200.athena.sase-1w1.2` · **State:** active · **Source run:** `run-687fa8957faf3b7cd711fa8ae384d7cf`
+**Global name:** `bbugyi200.athena.sase-1w1.2` · **State:** completed · **Source run:** `run-687fa8957faf3b7cd711fa8ae384d7cf`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-29T19:35:43.981882+00:00
-- Commits: 0
+- Timing: 2026-11-29T19:35:43.981882+00:00 → 2026-11-29T22:34:21.747583+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`c579bd3`](https://github.com/sase-org/sase/commit/c579bd3c570e2a411def82dd268160a530c843cf) | feat(axe): route error digest notifications through standing memory | 2026-11-29 17:32:26 EST |
 
 ## Neighbors
 
