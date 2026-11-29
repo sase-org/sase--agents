@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["07h--2 [completed]"]
   n0 --> n2
-  n3["07h--plan [active]"]
+  n3["07h--plan [dismissed]"]
   n0 --> n3
   n4["07h--mon-0 [failed]"]
   n0 --> n4
@@ -32,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-code"></a>code | 07h--code | completed | grok-4.6 / grok | 2026-08-19T11:46:41.823906+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.07h--code/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | 07h--mon-1 | failed | grok-4.6 / grok | 2026-08-19T12:53:59.630226+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.07h--mon-1/chat.md) |
 | <a id="member-2"></a>2 | 07h--2 | completed | grok-4.6 / grok | 2026-08-19T12:47:48.607064+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.07h--2/prompt.md) | [Chat](../agents/bbugyi200.athena.07h--2/chat.md) |
-| <a id="member-plan"></a>plan | 07h--plan | active | opus / claude | 2026-08-19T11:31:18.339829+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.07h--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.07h--plan/chat.md) |
+| <a id="member-plan"></a>plan | 07h--plan | dismissed | opus / claude | 2026-08-19T07:31:02 | 0 | [Prompt](../agents/bbugyi200.athena.07h--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.07h--plan/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | 07h--mon-0 | failed | grok-4.6 / grok | 2026-08-19T12:46:16.852164+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.07h--mon-0/chat.md) |
 | <a id="member-3"></a>3 | 07h--3 | completed | grok-4.6 / grok | 2026-08-19T12:55:23.196640+00:00 | [1](../agents/bbugyi200.athena.07h--3/README.md#commits) | [Prompt](../agents/bbugyi200.athena.07h--3/prompt.md) | [Chat](../agents/bbugyi200.athena.07h--3/chat.md) |
 | <a id="member-mon"></a>mon | 07h--mon | failed | grok-4.6 / grok | 2026-08-19T12:22:06.869954+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.07h--mon/chat.md) |
@@ -42,4 +42,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 3 | sase | [`fee21a8`](https://github.com/sase-org/sase/commit/fee21a898e6349adad0fafebffa17f277d4ccbd6) | feat(memory): generate glossary.md as a short Tier 1 note | 2026-08-19 09:07:18 EDT |
+| 3 | — | `fee21a8` | feat(memory): generate glossary.md as a short Tier 1 note | 2026-08-19 09:07:18 EDT |

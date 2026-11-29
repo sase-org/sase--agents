@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [07l](../../users/bbugyi200/machines/athena/hoods/07l/README.md) / [07l](../../sessions/bbugyi200.athena.07l.md) / 07l--plan
 
-**Global name:** `bbugyi200.athena.07l--plan` · **State:** active · **Source run:** `run-83cb46371c292ebb636c620c5ac1540f`
+**Global name:** `bbugyi200.athena.07l--plan` · **State:** dismissed · **Source run:** `run-83cb46371c292ebb636c620c5ac1540f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** 07l
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-08-19T13:04:15.992999+00:00
+- Timing: 2026-08-19T09:04:03
 - Commits: 0
 
 ## Files
