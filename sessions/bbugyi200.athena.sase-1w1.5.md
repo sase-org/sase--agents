@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1w1` · Members: 2 · Bead: [sase-1w1.5
 ```mermaid
 flowchart TD
   n0["sase-1w1.5--mon [active]"]
-  n1["sase-1w1.5--plan [active]"]
+  n1["sase-1w1.5--plan [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | sase-1w1.5--mon | active | muse-spark-1.3-contributor / muse | 2026-11-29T20:07:55.778168+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-1w1.5--plan | active | muse-spark-1.3-contributor / muse | 2026-11-29T19:37:55.264067+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1w1.5--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | sase-1w1.5--plan | completed | muse-spark-1.3-contributor / muse | 2026-11-29T19:37:55.264067+00:00 → 2026-11-29T20:16:19.621900+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1w1.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1w1.5--plan/chat.md) |
 
 ## Neighbors
 
@@ -26,9 +26,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-1w1.1](../agents/bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.2](../agents/bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | active |
-| [sase-1w1.3](bbugyi200.athena.sase-1w1.3.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
+| [sase-1w1.3](bbugyi200.athena.sase-1w1.3.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
 | [sase-1w1.4](../agents/bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | active |
-| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 2, completed 1 |
-| [sase-1w1.7](../agents/bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6.1.1](../agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | active |
+| [sase-1w1.6.1.2](../agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.6.1.3](../agents/bbugyi200.athena.sase-1w1.6.1.3/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.6.1.4](../agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.6.1.5](../agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.6.1.land](../agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.7](../agents/bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.8](../agents/bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | waiting |
 | [sase-1w1.land](../agents/bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |

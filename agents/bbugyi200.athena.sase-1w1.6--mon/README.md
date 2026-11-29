@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) / sase-1w1.6--mon
 
-**Global name:** `bbugyi200.athena.sase-1w1.6--mon` · **State:** active · **Source run:** `run-23e9173552d35a5f76cbae0ee591108b`
+**Global name:** `bbugyi200.athena.sase-1w1.6--mon` · **State:** completed · **Source run:** `run-23e9173552d35a5f76cbae0ee591108b`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
 
@@ -12,18 +12,28 @@
 - Epic: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-29T20:04:19.419264+00:00
+- Timing: 2026-11-29T20:04:19.419264+00:00 → 2026-11-29T20:10:37.498056+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | descendant | active |
+| [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | descendant | waiting |
+| [sase-1w1.6.1.3](../bbugyi200.athena.sase-1w1.6.1.3/README.md) | descendant | waiting |
+| [sase-1w1.6.1.4](../bbugyi200.athena.sase-1w1.6.1.4/README.md) | descendant | waiting |
+| [sase-1w1.6.1.5](../bbugyi200.athena.sase-1w1.6.1.5/README.md) | descendant | waiting |
+| [sase-1w1.6.1.land](../bbugyi200.athena.sase-1w1.6.1.land/README.md) | descendant | waiting |
 | [sase-1w1.1](../bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | active |
-| [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
+| [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
 | [sase-1w1.4](../bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | active |
-| [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 2) | sase-1w1 hood | active 2 |
-| [sase-1w1.7](../bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
+| [sase-1w1.7](../bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.8](../bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | waiting |
 | [sase-1w1.land](../bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |
