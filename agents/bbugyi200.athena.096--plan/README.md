@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [096](../../users/bbugyi200/machines/athena/hoods/096/README.md) / [096](../../sessions/bbugyi200.athena.096.md) / 096--plan
 
-**Global name:** `bbugyi200.athena.096--plan` · **State:** active · **Source run:** `run-ee94fc5cf948134359aadd1bde53a8b1`
+**Global name:** `bbugyi200.athena.096--plan` · **State:** dismissed · **Source run:** `run-ee94fc5cf948134359aadd1bde53a8b1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** 096
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-5.6-sol
 - Provider: codex
-- Timing: 2026-08-21T12:40:32.274463+00:00
+- Timing: 2026-08-21T08:40:20
 - Commits: 0
 
 ## Files

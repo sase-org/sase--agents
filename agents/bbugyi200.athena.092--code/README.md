@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`3fd2b5e`](https://github.com/sase-org/sase/commit/3fd2b5e2ff70e3062809a4a42f7c2482c5bf5c70) | feat(ace): add update everything leader shortcut | 2026-09-08 16:27:08 EDT |
+| — | `3fd2b5e` | feat(ace): add update everything leader shortcut | 2026-09-08 16:27:08 EDT |
