@@ -17,8 +17,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`130280d`](https://github.com/sase-org/sase/commit/130280d5632703ee96e2c43ba6c08b13f5b65d60) | chore: Add SDD prompt and plan for updates\_tab | 2026-06-26 19:01:52 EDT |
-| sase | [`46bf6e7`](https://github.com/sase-org/sase/commit/46bf6e7bcae2f8d08d3b73e430f47418fc5770ea) | feat(tui): add Updates tab core updater | 2026-06-26 19:27:32 EDT |
+| — | `130280d` | chore: Add SDD prompt and plan for updates\_tab | 2026-06-26 19:01:52 EDT |
+| — | `46bf6e7` | feat(tui): add Updates tab core updater | 2026-06-26 19:27:32 EDT |
 
 ## Neighbors
 
@@ -26,5 +26,5 @@
 |---|---|---|
 | [077.w1.w2](../bbugyi200.athena.077.w1.w2/README.md) | ancestor | completed |
 | [077.w1](../bbugyi200.athena.077.w1/README.md) | ancestor | completed |
-| [077](../bbugyi200.athena.077/README.md) | ancestor | active |
+| [077](../bbugyi200.athena.077/README.md) | ancestor | dismissed |
 | [077.w1.w1.f1.w2](../bbugyi200.athena.077.w1.w1.f1.w2/README.md) | 077.w1 hood | completed |

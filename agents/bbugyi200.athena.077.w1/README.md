@@ -17,14 +17,14 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`4cd243a`](https://github.com/sase-org/sase/commit/4cd243a5d0fbd9dc5caf85cb223e54ea3e0d8e7e) | chore: Add SDD prompt and plan for tasks\_admin\_center\_tab | 2026-06-26 17:32:31 EDT |
-| sase | [`f14944c`](https://github.com/sase-org/sase/commit/f14944cf58337f740d8cfa85411fdb30a63c6957) | feat(ace)!: move task queue into admin center | 2026-06-26 18:05:51 EDT |
+| — | `4cd243a` | chore: Add SDD prompt and plan for tasks\_admin\_center\_tab | 2026-06-26 17:32:31 EDT |
+| — | `f14944c` | feat(ace)!: move task queue into admin center | 2026-06-26 18:05:51 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [077](../bbugyi200.athena.077/README.md) | ancestor | active |
+| [077](../bbugyi200.athena.077/README.md) | ancestor | dismissed |
 | [077.w1.w1.f1.w2](../bbugyi200.athena.077.w1.w1.f1.w2/README.md) | descendant | completed |
 | [077.w1.w2](../bbugyi200.athena.077.w1.w2/README.md) | descendant | completed |
 | [077.w1.w2.f1](../bbugyi200.athena.077.w1.w2.f1/README.md) | descendant | completed |

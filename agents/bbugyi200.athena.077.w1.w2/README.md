@@ -17,14 +17,14 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1661bc4`](https://github.com/sase-org/sase/commit/1661bc4105e903afdc6488b07ea18a7ce58afeb0) | chore: Add SDD prompt and plan for admin\_center\_tabs | 2026-06-26 18:17:01 EDT |
-| sase | [`d4be96a`](https://github.com/sase-org/sase/commit/d4be96a4cd50990414fdbdee699e43f79b1a9002) | feat: add numbered Admin Center tab navigation | 2026-06-26 18:33:38 EDT |
+| — | `1661bc4` | chore: Add SDD prompt and plan for admin\_center\_tabs | 2026-06-26 18:17:01 EDT |
+| — | `d4be96a` | feat: add numbered Admin Center tab navigation | 2026-06-26 18:33:38 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [077.w1](../bbugyi200.athena.077.w1/README.md) | ancestor | completed |
-| [077](../bbugyi200.athena.077/README.md) | ancestor | active |
+| [077](../bbugyi200.athena.077/README.md) | ancestor | dismissed |
 | [077.w1.w2.f1](../bbugyi200.athena.077.w1.w2.f1/README.md) | descendant | completed |
 | [077.w1.w1.f1.w2](../bbugyi200.athena.077.w1.w1.f1.w2/README.md) | 077.w1 hood | completed |

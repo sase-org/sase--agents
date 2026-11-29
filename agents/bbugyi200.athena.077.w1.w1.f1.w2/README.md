@@ -17,13 +17,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8c3a285`](https://github.com/sase-org/sase/commit/8c3a285492ab2f7b7e951cf76d9e8ef506824ced) | feat(tui): redesign Admin Center header with gradient title and helm icon | 2026-06-26 19:41:17 EDT |
+| — | `8c3a285` | feat(tui): redesign Admin Center header with gradient title and helm icon | 2026-06-26 19:41:17 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [077.w1](../bbugyi200.athena.077.w1/README.md) | ancestor | completed |
-| [077](../bbugyi200.athena.077/README.md) | ancestor | active |
+| [077](../bbugyi200.athena.077/README.md) | ancestor | dismissed |
 | [077.w1.w2](../bbugyi200.athena.077.w1.w2/README.md) | 077.w1 hood | completed |
 | [077.w1.w2.f1](../bbugyi200.athena.077.w1.w2.f1/README.md) | 077.w1 hood | completed |

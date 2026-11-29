@@ -17,10 +17,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f4c1acf`](https://github.com/sase-org/sase/commit/f4c1acf36ae74b9bea7594daafd11284b7a08870) | feat(tui): show waiting dependency status badges | 2026-06-26 18:27:17 EDT |
+| — | `f4c1acf` | feat(tui): show waiting dependency status badges | 2026-06-26 18:27:17 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [07b](../bbugyi200.athena.07b/README.md) | ancestor | active |
+| [07b](../bbugyi200.athena.07b/README.md) | ancestor | dismissed |
