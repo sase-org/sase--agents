@@ -17,12 +17,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f1a2d0f`](https://github.com/sase-org/sase/commit/f1a2d0f560a63312059df874c6b27db296dd73b9) | chore: Add SDD prompt and plan for project\_display\_name\_everywhere | 2026-06-29 10:13:25 EDT |
-| sase | [`91d6a4f`](https://github.com/sase-org/sase/commit/91d6a4f18f3fbd37e6a3d524cced33b2752d1df1) | fix(tui): show project display names consistently | 2026-06-29 10:40:45 EDT |
+| — | `f1a2d0f` | chore: Add SDD prompt and plan for project\_display\_name\_everywhere | 2026-06-29 10:13:25 EDT |
+| — | `91d6a4f` | fix(tui): show project display names consistently | 2026-06-29 10:40:45 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [09j.f1](../bbugyi200.athena.09j.f1/README.md) | ancestor | completed |
-| [09j](../bbugyi200.athena.09j/README.md) | ancestor | waiting |
+| [09j](../bbugyi200.athena.09j/README.md) | ancestor | dismissed |

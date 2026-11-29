@@ -17,8 +17,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`923f1a3`](https://github.com/sase-org/sase/commit/923f1a32574601b035d63b6963681b0353f3bb9d) | chore: Add SDD prompt and plan for autostash\_prompts\_on\_restart | 2026-06-29 06:59:15 EDT |
-| sase | [`b54e0d8`](https://github.com/sase-org/sase/commit/b54e0d877c9f3ec42f746b72ad3ffaa18f9208e9) | feat(tui): stash prompt drafts on restart | 2026-06-29 07:14:39 EDT |
+| — | `923f1a3` | chore: Add SDD prompt and plan for autostash\_prompts\_on\_restart | 2026-06-29 06:59:15 EDT |
+| — | `b54e0d8` | feat(tui): stash prompt drafts on restart | 2026-06-29 07:14:39 EDT |
 
 ## Neighbors
 

@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `09g` · Members: 2
 
 ```mermaid
 flowchart TD
-  n0["09g--plan [active]"]
+  n0["09g--plan [dismissed]"]
   n1["09g--mon [failed]"]
   n0 --> n1
 ```
@@ -17,15 +17,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | 09g--plan | active | gpt-5.6-sol / codex | 2026-08-21T13:46:45.272755+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.09g--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.09g--plan/chat.md) |
+| <a id="member-plan"></a>plan | 09g--plan | dismissed | gpt-5.6-sol / codex | 2026-08-21T09:46:33 | 0 | [Prompt](../agents/bbugyi200.athena.09g--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.09g--plan/chat.md) |
 | <a id="member-mon"></a>mon | 09g--mon | failed | gpt-5.6-sol / codex | 2026-08-21T13:58:36.644092+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.09g--mon/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| — | sase | [`923f1a3`](https://github.com/sase-org/sase/commit/923f1a32574601b035d63b6963681b0353f3bb9d) | chore: Add SDD prompt and plan for autostash\_prompts\_on\_restart | 2026-06-29 06:59:15 EDT |
-| — | sase | [`b54e0d8`](https://github.com/sase-org/sase/commit/b54e0d877c9f3ec42f746b72ad3ffaa18f9208e9) | feat(tui): stash prompt drafts on restart | 2026-06-29 07:14:39 EDT |
+| — | — | `923f1a3` | chore: Add SDD prompt and plan for autostash\_prompts\_on\_restart | 2026-06-29 06:59:15 EDT |
+| — | — | `b54e0d8` | feat(tui): stash prompt drafts on restart | 2026-06-29 07:14:39 EDT |
 
 ## Neighbors
 

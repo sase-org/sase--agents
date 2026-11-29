@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [09d](../bbugyi200.athena.09d/README.md) | ancestor | active |
+| [09d](../bbugyi200.athena.09d/README.md) | ancestor | dismissed |
