@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `08k` · Members: 8
 
 ```mermaid
 flowchart TD
-  n0["08k--plan [active]"]
+  n0["08k--plan [dismissed]"]
   n1["08k--code [completed]"]
   n0 --> n1
   n2["08k--2 [completed]"]
@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | 08k--plan | active | gpt-5.6-sol / codex | 2026-08-20T14:39:57.989564+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.08k--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.08k--plan/chat.md) |
+| <a id="member-plan"></a>plan | 08k--plan | dismissed | gpt-5.6-sol / codex | 2026-08-20T10:39:46 | 0 | [Prompt](../agents/bbugyi200.athena.08k--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.08k--plan/chat.md) |
 | <a id="member-code"></a>code | 08k--code | completed | grok-4.6 / grok | 2026-08-20T14:48:47.305162+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.08k--code/chat.md) |
 | <a id="member-2"></a>2 | 08k--2 | completed | grok-4.6 / grok | 2026-08-20T15:53:37.623536+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.08k--2/prompt.md) | [Chat](../agents/bbugyi200.athena.08k--2/chat.md) |
 | <a id="member-3"></a>3 | 08k--3 | completed | grok-4.6 / grok | 2026-08-20T16:18:10.235807+00:00 | [1](../agents/bbugyi200.athena.08k--3/README.md#commits) | [Prompt](../agents/bbugyi200.athena.08k--3/prompt.md) | [Chat](../agents/bbugyi200.athena.08k--3/chat.md) |
@@ -42,4 +42,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 3 | sase | [`e455e87`](https://github.com/sase-org/sase/commit/e455e8723885999541d3351304e8f6f372c5e49a) | feat(ace): highlight glossary terms and repos in agent prompts | 2026-08-20 12:23:51 EDT |
+| 3 | — | `e455e87` | feat(ace): highlight glossary terms and repos in agent prompts | 2026-08-20 12:23:51 EDT |
