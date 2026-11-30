@@ -33,4 +33,4 @@
 | [sase-1w1.6.1.land](../bbugyi200.athena.sase-1w1.6.1.land/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.7](../bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.8](../bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | completed |
-| [sase-1w1.land](../bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.land](../bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | completed |

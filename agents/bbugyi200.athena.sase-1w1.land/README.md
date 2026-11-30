@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / sase-1w1.land
 
-**Global name:** `bbugyi200.athena.sase-1w1.land` · **State:** waiting · **Source run:** `run-3c907fa795bdda0ce07cc514051e7382`
+**Global name:** `bbugyi200.athena.sase-1w1.land` · **State:** completed · **Source run:** `run-3c907fa795bdda0ce07cc514051e7382`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
 
@@ -11,12 +11,18 @@
 - Bead: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261129143433
-- Commits: 0
+- Timing: 2026-11-30T13:23:22.735559+00:00 → 2026-11-30T14:03:00.607842+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`0977469`](https://github.com/sase-org/sase/commit/09774696f2622021255a7d79b8bfe021be43e538) | test: align sase-1w1 landing tests with prune no\_op and split remote attention notices | 2026-11-30 09:01:15 EST |
 
 ## Neighbors
 

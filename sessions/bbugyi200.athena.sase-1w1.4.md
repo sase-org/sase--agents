@@ -44,4 +44,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1w1.6.1.land](../agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.7](../agents/bbugyi200.athena.sase-1w1.7/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.8](../agents/bbugyi200.athena.sase-1w1.8/README.md) | sase-1w1 hood | completed |
-| [sase-1w1.land](../agents/bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | waiting |
+| [sase-1w1.land](../agents/bbugyi200.athena.sase-1w1.land/README.md) | sase-1w1 hood | completed |
