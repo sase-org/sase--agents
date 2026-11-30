@@ -29,7 +29,7 @@
 | [sase-1w1.6.1.4](../../sessions/bbugyi200.athena.sase-1w1.6.1.4.md) (session · 3) | descendant | completed 2, failed 1 |
 | [sase-1w1.6.1.4](../bbugyi200.athena.sase-1w1.6.1.4/README.md) | descendant | completed |
 | [sase-1w1.6.1.5](../../sessions/bbugyi200.athena.sase-1w1.6.1.5.md) (session · 3) | descendant | completed 2, failed 1 |
-| [sase-1w1.6.1.land](../bbugyi200.athena.sase-1w1.6.1.land/README.md) | descendant | waiting |
+| [sase-1w1.6.1.land](../bbugyi200.athena.sase-1w1.6.1.land/README.md) | descendant | completed |
 | [sase-1w1.1](../bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 5) | sase-1w1 hood | completed 5 |
