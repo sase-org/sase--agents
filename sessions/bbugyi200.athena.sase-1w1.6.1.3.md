@@ -48,7 +48,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-1w1.6.1.1](../agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.2](../agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1.6.1 hood | completed |
-| [sase-1w1.6.1.4](../agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | sase-1w1.6.1 hood | waiting |
+| [sase-1w1.6.1.4](bbugyi200.athena.sase-1w1.6.1.4.md) (session · 3) | sase-1w1.6.1 hood | completed 2, failed 1 |
 | [sase-1w1.6.1.5](../agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | sase-1w1.6.1 hood | waiting |
 | [sase-1w1.6.1.land](../agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | sase-1w1.6.1 hood | waiting |
 | [sase-1w1.1](../agents/bbugyi200.athena.sase-1w1.1/README.md) | sase-1w1 hood | completed |
