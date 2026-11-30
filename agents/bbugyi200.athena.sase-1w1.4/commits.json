@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7f5037833d2edf68c7c920e10b9d3d60"}
+{"commits":[{"committed_at":1796004797,"sha":"b2d84f855d8de7c46d153391c502b77bff9ea607","subject":"feat(sidecar): raise standing alerts for missing and skipped sidecars"}],"schema_version":2,"source_run_id":"run-8b4bd4af2d08fc7e1bd681b5a896022a"}
