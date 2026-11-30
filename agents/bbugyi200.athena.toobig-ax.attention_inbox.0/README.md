@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-ax](../../users/bbugyi200/machines/athena/hoods/toobig-ax/README.md) / toobig-ax.attention\_inbox.0
 
-**Global name:** `bbugyi200.athena.toobig-ax.attention_inbox.0` · **State:** active · **Source run:** `run-bb8a3cf5e0ddcb9eb52e74bceb1c9c51`
+**Global name:** `bbugyi200.athena.toobig-ax.attention_inbox.0` · **State:** completed · **Source run:** `run-bb8a3cf5e0ddcb9eb52e74bceb1c9c51`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-ax
 
@@ -10,12 +10,18 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-11-30T13:13:08.745721+00:00
-- Commits: 0
+- Timing: 2026-11-30T13:13:08.745721+00:00 → 2026-11-30T13:33:35.660303+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`6a13ffe`](https://github.com/sase-org/sase/commit/6a13ffec9630a1eb00ce296d632d1d52621bc890) | refactor(dispatch): split attention\_inbox into focused modules | 2026-11-30 08:33:20 EST |
 
 ## Neighbors
 

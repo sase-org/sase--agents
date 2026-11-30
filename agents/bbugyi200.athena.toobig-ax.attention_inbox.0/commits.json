@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-bb8a3cf5e0ddcb9eb52e74bceb1c9c51"}
+{"commits":[{"committed_at":1796045600,"sha":"6a13ffec9630a1eb00ce296d632d1d52621bc890","subject":"refactor(dispatch): split attention_inbox into focused modules"}],"schema_version":2,"source_run_id":"run-bb8a3cf5e0ddcb9eb52e74bceb1c9c51"}

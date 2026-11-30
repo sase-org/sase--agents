@@ -21,6 +21,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [toobig-ax.attention\_inbox.0](../bbugyi200.athena.toobig-ax.attention_inbox.0/README.md) | toobig-ax hood | active |
+| [toobig-ax.attention\_inbox.0](../bbugyi200.athena.toobig-ax.attention_inbox.0/README.md) | toobig-ax hood | completed |
 | [toobig-ax.remote\_attention.0](../bbugyi200.athena.toobig-ax.remote_attention.0/README.md) | toobig-ax hood | completed |
 | [toobig-ax.test\_mobile\_notifications\_bridge.0](../bbugyi200.athena.toobig-ax.test_mobile_notifications_bridge.0/README.md) | toobig-ax hood | waiting |

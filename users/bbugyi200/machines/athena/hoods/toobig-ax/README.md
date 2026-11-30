@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / toobig-ax
 
-**Global hood:** `bbugyi200.athena.toobig-ax` · **Runs:** 4 · **Sessions:** 0 · **States:** active 1, completed 1, waiting 2
+**Global hood:** `bbugyi200.athena.toobig-ax` · **Runs:** 4 · **Sessions:** 0 · **States:** completed 2, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [toobig-ax.remote\_attention.0](../../../../../../agents/bbugyi200.athena.toobig-ax.remote_attention.0/README.md) | completed | gpt-6-luna / codex | 2026-11-30T12:15:54.677612+00:00 → 2026-11-30T13:12:43.368771+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-ax.remote_attention.0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-ax.remote_attention.0/chat.md) |
 | [toobig-ax.test\_publication\_standing.0](../../../../../../agents/bbugyi200.athena.toobig-ax.test_publication_standing.0/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261130071602 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-ax.test_publication_standing.0/prompt.md) |
-| [toobig-ax.attention\_inbox.0](../../../../../../agents/bbugyi200.athena.toobig-ax.attention_inbox.0/README.md) | active | grok-4.6 / grok | 2026-11-30T13:13:08.745721+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-ax.attention_inbox.0/prompt.md) |
+| [toobig-ax.attention\_inbox.0](../../../../../../agents/bbugyi200.athena.toobig-ax.attention_inbox.0/README.md) | completed | grok-4.6 / grok | 2026-11-30T13:13:08.745721+00:00 → 2026-11-30T13:33:35.660303+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-ax.attention_inbox.0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-ax.attention_inbox.0/chat.md) |
 | [toobig-ax.test\_mobile\_notifications\_bridge.0](../../../../../../agents/bbugyi200.athena.toobig-ax.test_mobile_notifications_bridge.0/README.md) | waiting | gpt-6-luna / codex | 20261130071638 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-ax.test_mobile_notifications_bridge.0/prompt.md) |

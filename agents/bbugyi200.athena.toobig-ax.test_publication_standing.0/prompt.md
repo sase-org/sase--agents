@@ -1,6 +1,6 @@
+%auto
 %id(test_publication_standing.0, clan=toobig-ax)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `tests/agents_sync/test_publication_standing.py` file into multiple files? Use your best
 %wait:toobig-ax.attention_inbox.0
