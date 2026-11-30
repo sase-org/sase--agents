@@ -23,4 +23,4 @@
 |---|---|---|
 | [toobig-ax.attention\_inbox.0](../bbugyi200.athena.toobig-ax.attention_inbox.0/README.md) | toobig-ax hood | completed |
 | [toobig-ax.remote\_attention.0](../bbugyi200.athena.toobig-ax.remote_attention.0/README.md) | toobig-ax hood | completed |
-| [toobig-ax.test\_publication\_standing.0](../bbugyi200.athena.toobig-ax.test_publication_standing.0/README.md) | toobig-ax hood | waiting |
+| [toobig-ax.test\_publication\_standing.0](../bbugyi200.athena.toobig-ax.test_publication_standing.0/README.md) | toobig-ax hood | completed |

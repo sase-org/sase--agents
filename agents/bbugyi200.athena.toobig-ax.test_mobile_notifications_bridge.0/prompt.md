@@ -1,6 +1,6 @@
+%auto
 %id(test_mobile_notifications_bridge.0, clan=toobig-ax)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `tests/test_mobile_notifications_bridge.py` file into multiple files? Use your best
 %wait:toobig-ax.test_publication_standing.0
