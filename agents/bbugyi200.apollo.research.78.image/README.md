@@ -24,7 +24,7 @@
 | [research.78.cdx](../bbugyi200.apollo.research.78.cdx/README.md) | research.78 hood | completed |
 | [research.78.cld](../bbugyi200.apollo.research.78.cld/README.md) | research.78 hood | completed |
 | [research.78.final](../bbugyi200.apollo.research.78.final/README.md) | research.78 hood | waiting |
-| [research.78.gem](../bbugyi200.apollo.research.78.gem/README.md) | research.78 hood | active |
+| [research.78.gem](../bbugyi200.apollo.research.78.gem/README.md) | research.78 hood | completed |
 | [research.78.grk](../bbugyi200.apollo.research.78.grk/README.md) | research.78 hood | completed |
 | [research.78.linker](../bbugyi200.apollo.research.78.linker/README.md) | research.78 hood | waiting |
 | [research.78.mus](../bbugyi200.apollo.research.78.mus/README.md) | research.78 hood | completed |
