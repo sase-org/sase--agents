@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `sase-1w3` · Members: 3 · Bead: [sase-1w3](
 
 ```mermaid
 flowchart TD
-  n0["sase-1w3.land--plan [active]"]
+  n0["sase-1w3.land--plan [completed]"]
   n1["sase-1w3.land--gate [completed]"]
   n0 --> n1
-  n2["sase-1w3.land--code [active]"]
+  n2["sase-1w3.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1w3.land--plan | active | gpt-6-astra / codex | 2026-12-01T21:51:16.044938+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1w3.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1w3.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1w3.land--plan | completed | gpt-6-astra / codex | 2026-12-01T21:51:16.044938+00:00 → 2026-12-01T22:44:43.607751+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1w3.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1w3.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1w3.land--gate | completed | gpt-6-astra / codex | 2026-12-01T22:04:03.386261+00:00 → 2026-12-01T22:04:13.008198+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1w3.land--gate/chat.md) |
-| <a id="member-code"></a>code | sase-1w3.land--code | active | grok-4.6 / grok | 2026-12-01T22:04:54.576184+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | sase-1w3.land--code | completed | grok-4.6 / grok | 2026-12-01T22:04:54.576184+00:00 → 2026-12-01T22:44:43.607751+00:00 | [1](../agents/bbugyi200.athena.sase-1w3.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1w3.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`650adbf`](https://github.com/sase-org/sase/commit/650adbf3db8f2b7887a7fda2aa770d2cbb2f3984) | fix(agy): preserve salvage, usage, and decoder state through teardown | 2026-12-01 17:42:31 EST |
 
 ## Variables
 

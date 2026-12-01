@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6-astra
 - **AGENT:** sase-1w3.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1w3_land__plan-261201_150538.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1w3_land__code-261201_150538.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/agy_streaming_landing_repairs.md
 
 
