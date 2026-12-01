@@ -32,5 +32,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-1w3.1](../agents/bbugyi200.athena.sase-1w3.1/README.md) | sase-1w3 hood | completed |
 | [sase-1w3.2](../agents/bbugyi200.athena.sase-1w3.2/README.md) | sase-1w3 hood | completed |
-| [sase-1w3.4](../agents/bbugyi200.athena.sase-1w3.4/README.md) | sase-1w3 hood | waiting |
+| [sase-1w3.4](../agents/bbugyi200.athena.sase-1w3.4/README.md) | sase-1w3 hood | completed |
 | [sase-1w3.land](../agents/bbugyi200.athena.sase-1w3.land/README.md) | sase-1w3 hood | waiting |
