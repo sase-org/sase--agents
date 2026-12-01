@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.74.cld
 
-**Global name:** `bbugyi200.apollo.research.74.cld` · **State:** active · **Source run:** `run-f921047f302b488e33bf46c37ffceab1`
+**Global name:** `bbugyi200.apollo.research.74.cld` · **State:** completed · **Source run:** `run-f921047f302b488e33bf46c37ffceab1`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-01T18:57:50.163505+00:00
+- Timing: 2026-12-01T18:57:50.163505+00:00 → 2026-12-01T19:14:20.966013+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/agy\_live\_reply\_streaming\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261201135604/agy\_live\_reply\_streaming\_\_cld-1d67df253b88.md, ref… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/agy_live_reply_streaming__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261201135604/agy_live_reply_streaming__cld-1d67df253b88.md
+  ref: file:explicit:86aaddcf549099279ca9a4c2
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13/sase/repos/research/202612/agy_live_reply_streaming__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -24,7 +43,7 @@
 | [research.74.cdx](../bbugyi200.apollo.research.74.cdx/README.md) | research.74 hood | completed |
 | [research.74.final](../bbugyi200.apollo.research.74.final/README.md) | research.74 hood | waiting |
 | [research.74.gem](../bbugyi200.apollo.research.74.gem/README.md) | research.74 hood | active |
-| [research.74.grk](../bbugyi200.apollo.research.74.grk/README.md) | research.74 hood | active |
+| [research.74.grk](../bbugyi200.apollo.research.74.grk/README.md) | research.74 hood | completed |
 | [research.74.image](../bbugyi200.apollo.research.74.image/README.md) | research.74 hood | waiting |
 | [research.74.linker](../bbugyi200.apollo.research.74.linker/README.md) | research.74 hood | waiting |
 | [research.74.mus](../bbugyi200.apollo.research.74.mus/README.md) | research.74 hood | completed |
