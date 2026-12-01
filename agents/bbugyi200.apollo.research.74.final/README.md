@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.74.cdx](../bbugyi200.apollo.research.74.cdx/README.md) | research.74 hood | active |
+| [research.74.cdx](../bbugyi200.apollo.research.74.cdx/README.md) | research.74 hood | completed |
 | [research.74.cld](../bbugyi200.apollo.research.74.cld/README.md) | research.74 hood | active |
 | [research.74.gem](../bbugyi200.apollo.research.74.gem/README.md) | research.74 hood | active |
 | [research.74.grk](../bbugyi200.apollo.research.74.grk/README.md) | research.74 hood | active |
