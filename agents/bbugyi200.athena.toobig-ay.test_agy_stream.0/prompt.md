@@ -1,6 +1,6 @@
+%auto
 %id(test_agy_stream.0, clan=toobig-ay)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `tests/llm_provider/test_agy_stream.py` file into multiple files? Use your best
 %wait:toobig-ay.agy.0

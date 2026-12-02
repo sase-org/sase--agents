@@ -27,6 +27,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [toobig-ay.agy.0](../bbugyi200.athena.toobig-ay.agy.0/README.md) | toobig-ay hood | waiting |
+| [toobig-ay.agy.0](../bbugyi200.athena.toobig-ay.agy.0/README.md) | toobig-ay hood | completed |
 | [toobig-ay.subprocess\_agy\_stream.0](../bbugyi200.athena.toobig-ay.subprocess_agy_stream.0/README.md) | toobig-ay hood | completed |
 | [toobig-ay.test\_agy\_stream.0](../bbugyi200.athena.toobig-ay.test_agy_stream.0/README.md) | toobig-ay hood | waiting |
