@@ -1,7 +1,7 @@
 - **AGENTS:**
   - [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md)
 
-%queue(weight=1) #fork:sase-1wd.land--code %model:gpt-6-luna@xhigh
+%queue(weight=1) #fork:sase-1wd.land--1 %model:gpt-6-luna@xhigh
 
 %macros_enabled:false
 
@@ -10,7 +10,7 @@
 **Command:**
 
 ```text
-just fix-tui-screenshots -- tests/ace/tui/visual/test_ace_png_snapshots_capacity_inspector.py
+sase tool run check
 ```
 
 **Directory:**
@@ -22,18 +22,25 @@ just fix-tui-screenshots -- tests/ace/tui/visual/test_ace_png_snapshots_capacity
 |              |                                                                                                                                                                                                               |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Outcome**  | COMPLETED — exit 0                                                                                                                                                                                            |
-| **Started**  | 2026-12-02T15:58:44.426344+00:00                                                                                                                                                                              |
-| **Finished** | 2026-12-02T16:12:06.236153Z                                                                                                                                                                                   |
-| **Elapsed**  | 11m 7s of a 45m 0s budget                                                                                                                                                                                     |
-| **Output**   | 13 KiB · evidence refs: `file:monitor-diagnostic-manifest:6t4650rhg0dn`, `file:monitor-retained-log:6t4650rhg0dn` · raw output omitted: `facts_only` · full log: `sase monitor show 6t4650rhg0dn --all-lines` |
-| **Tool run** | sase tool show daed26c14996836ead1f1be10387e2a0                                                                                                                                                               |
+| **Started**  | 2026-12-02T17:13:05.747563+00:00                                                                                                                                                                              |
+| **Finished** | 2026-12-02T17:24:51.457259Z                                                                                                                                                                                   |
+| **Elapsed**  | 9m 9s of a 1h 30m 0s budget                                                                                                                                                                                   |
+| **Output**   | 23 KiB · evidence refs: `file:monitor-diagnostic-manifest:gcg8zg0a9vqg`, `file:monitor-retained-log:gcg8zg0a9vqg` · raw output omitted: `facts_only` · full log: `sase monitor show gcg8zg0a9vqg --all-lines` |
+| **Tool run** | sase tool show bbf6beab79453b32f541215be3c574c0                                                                                                                                                               |
 
-**Why this was monitored:** Refresh capacity inspector snapshots for the detail-role
-changes
+**Why this was monitored:** Run the post-fix landing gate for the capacity model epic
+
+## Failure triage
+
+verdict: pass
+
+KNOWN 0; FLAKY 0
+
+sase tool show bbf6beab79453b32f541215be3c574c0 -j
 
 ## Continuation checkpoint
 
-- **Ref:** `local:continuation/checkpoints/monitor_start-f9482937b40cb08a.json`
+- **Ref:** `local:continuation/checkpoints/monitor_start-a8c724688abb6068.json`
 
 **Checkpoint (JSON):**
 
@@ -41,36 +48,37 @@ changes
 {
   "kind": "monitor_start",
   "payload": {
-    "command": "just fix-tui-screenshots -- tests/ace/tui/visual/test_ace_png_snapshots_capacity_inspector.py",
+    "command": "sase tool run check",
     "cwd": "/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10",
-    "member_agent_name": "sase-1wd.land--mon",
-    "monitor_id": "6t4650rhg0dn",
+    "member_agent_name": "sase-1wd.land--mon-0",
+    "monitor_id": "gcg8zg0a9vqg",
     "next_output": "auto",
     "parent_node_ids": [
-      "agent-delta:20261202071029:d0c8f94fb3fb708a"
+      "agent-delta:20261202111234:ad7de4a6ee6a9407"
     ],
     "project_name": "gh_sase-org__sase",
-    "request_fingerprint": "sha256:1171da9b6d236e036dddf9f58d1d73df7c14ae81bd576f3d8fbfc3def1a7152f",
-    "starter_agent": "sase-1wd.land--code",
-    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/02/20261202104028"
+    "request_fingerprint": "sha256:3838dea7c92adcdf0a325ac05e62b9fad04045325a8c01c94213f150eee062dc",
+    "starter_agent": "sase-1wd.land--1",
+    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/02/20261202111234"
   },
-  "recorded_at_epoch": 1796227259.034299,
+  "recorded_at_epoch": 1796231742.4789543,
   "schema_version": 1
 }
 ```
 
 ## Your next action
 
-Inspect the visual report and every created or updated golden; treat partial or unstable
-captures as incomplete. Confirm the Agents-tab capacity goldens do not drift with a
-targeted check of tests/ace/tui/visual/test_ace_png_snapshots_agents.py. Run the
-capacity-inspector snapshot check in the local timezone and again with TZ=UTC. Then
-rerun focused tests if needed, run just fix, and run sase tool run check; if it
-escalates, join that same ToolRun through sase monitor. Re-read sase-1wd and all
-descendants and notes plus its linked plan with audited commands. Run sase bead
-epic-symbols sase-1wd. Close sase-1wd normally with an evidence note only after every
-check passes, run just symvision, set status: done in 202612/capacity_row_models.md in
-the plans repo opened through sase repo, read sase-1wd again for the parent link, then
-finish with /sase_final declaring commit for each modified repository. If any check or
-closeout condition fails, fix it before proceeding and report the actual evidence.
-%macros_enabled:true
+Inspect the completed ToolRun. If any check fails, diagnose and fix it before closeout,
+and do not mark the epic done while failures remain. Once the full gate passes, run just
+symvision and sase bead epic-symbols sase-1wd; close sase-1wd normally with an evidence
+note covering the gate and snapshot results; set status: done in the already-opened
+plans repository file 202612/capacity_row_models.md; re-read sase-1wd for its parent
+link; then submit /sase_final with commit decisions for all modified repositories. Do
+not rerun this gate unless a fix requires it. The previous gate completed 64,223 tests
+with one failing provider palette test, which was fixed by updating
+tests/test_provider_text_palette.py to mock the memory accessor and making
+_plugin_primary_color fail open when that accessor raises. The entire palette test file
+now passes (12 passed). Previous snapshot evidence: capacity inspector update clean with
+five unchanged; Agents-tab check clean with 14 passed and 16 unchanged (including all
+three capacity goldens); capacity-inspector checks passed in EST and TZ=UTC, five
+unchanged each. `just fix` passed after the patch. %macros_enabled:true
