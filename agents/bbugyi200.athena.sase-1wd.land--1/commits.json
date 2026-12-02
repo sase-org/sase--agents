@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796231695,"sha":"2e04d8775a060e286ad53ba2cc7c66fcf1296db8","subject":"fix(capacity): fail open on provider palette lookup errors"}],"schema_version":2,"source_run_id":"run-3dccc580dcaa1efba597aa5e6922309a"}
