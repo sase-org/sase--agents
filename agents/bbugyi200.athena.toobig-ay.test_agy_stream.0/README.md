@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-ay](../../users/bbugyi200/machines/athena/hoods/toobig-ay/README.md) / toobig-ay.test\_agy\_stream.0
 
-**Global name:** `bbugyi200.athena.toobig-ay.test_agy_stream.0` · **State:** waiting · **Source run:** `run-ae880a0c967bf4e3cda4f45396a67cde`
+**Global name:** `bbugyi200.athena.toobig-ay.test_agy_stream.0` · **State:** completed · **Source run:** `run-ae880a0c967bf4e3cda4f45396a67cde`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-ay
 
@@ -10,12 +10,18 @@
 
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261201181500
-- Commits: 0
+- Timing: 2026-12-02T03:52:45.535415+00:00 → 2026-12-02T04:07:22.594722+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9bf0ae9`](https://github.com/sase-org/sase/commit/9bf0ae94c2708b2923eaa1e29db17dcf90302855) | test(llm\_provider): split test\_agy\_stream into focused modules | 2026-12-01 23:07:09 EST |
 
 ## Neighbors
 
