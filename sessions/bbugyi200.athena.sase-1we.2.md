@@ -34,4 +34,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1we.1](../agents/bbugyi200.athena.sase-1we.1/README.md) | sase-1we hood | completed |
-| [sase-1we.land](../agents/bbugyi200.athena.sase-1we.land/README.md) | sase-1we hood | waiting |
+| [sase-1we.land](bbugyi200.athena.sase-1we.land.md) (session · 3) | sase-1we hood | active 2, completed 1 |
