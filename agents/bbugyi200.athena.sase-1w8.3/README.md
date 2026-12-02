@@ -31,6 +31,6 @@
 |---|---|---|
 | [sase-1w8.1](../../sessions/bbugyi200.athena.sase-1w8.1.md) (session · 5) | sase-1w8 hood | completed 3, failed 2 |
 | [sase-1w8.2](../../sessions/bbugyi200.athena.sase-1w8.2.md) (session · 3) | sase-1w8 hood | completed 3 |
-| [sase-1w8.4](../bbugyi200.athena.sase-1w8.4/README.md) | sase-1w8 hood | waiting |
+| [sase-1w8.4](../bbugyi200.athena.sase-1w8.4/README.md) | sase-1w8 hood | completed |
 | [sase-1w8.5](../bbugyi200.athena.sase-1w8.5/README.md) | sase-1w8 hood | waiting |
 | [sase-1w8.land](../bbugyi200.athena.sase-1w8.land/README.md) | sase-1w8 hood | waiting |
