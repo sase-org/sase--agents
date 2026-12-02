@@ -29,4 +29,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1we.1](../bbugyi200.athena.sase-1we.1/README.md) | sase-1we hood | completed |
-| [sase-1we.land](../../sessions/bbugyi200.athena.sase-1we.land.md) (session · 3) | sase-1we hood | active 2, completed 1 |
+| [sase-1we.land](../../sessions/bbugyi200.athena.sase-1we.land.md) (session · 5) | sase-1we hood | active 1, completed 4 |
