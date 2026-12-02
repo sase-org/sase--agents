@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b38c46e158f0cc9adec8fbfcb0fcb31f"}
+{"commits":[{"committed_at":1796224644,"sha":"7e1664dd682432726e5d5369978d1a29efb902c1","subject":"feat(agents): show recorded model in sase agent load and cap-chip tooltip"}],"schema_version":2,"source_run_id":"run-b38c46e158f0cc9adec8fbfcb0fcb31f"}
