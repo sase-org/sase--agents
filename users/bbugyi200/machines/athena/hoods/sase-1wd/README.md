@@ -1,0 +1,13 @@
+# Hood: sase-1wd
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1wd
+
+**Global hood:** `bbugyi200.athena.sase-1wd` · **Runs:** 5 · **Sessions:** 0 · **States:** active 1, completed 1, waiting 3
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [sase-1wd.land](../../../../../../agents/bbugyi200.athena.sase-1wd.land/README.md) | waiting | gpt-6-astra / codex | 20261202071029 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wd.land/prompt.md) |
+| [sase-1wd.2](../../../../../../agents/bbugyi200.athena.sase-1wd.2/README.md) | active | muse-spark-1.3-contributor / muse | 2026-12-02T13:52:02.048409+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wd.2/prompt.md) |
+| [sase-1wd.3](../../../../../../agents/bbugyi200.athena.sase-1wd.3/README.md) | waiting | gpt-6-luna / codex | 20261202071027 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wd.3/prompt.md) |
+| [sase-1wd.4](../../../../../../agents/bbugyi200.athena.sase-1wd.4/README.md) | waiting | grok-4.6 / grok | 20261202071028 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wd.4/prompt.md) |
+| [sase-1wd.1](../../../../../../agents/bbugyi200.athena.sase-1wd.1/README.md) | completed | gpt-6-luna / codex | 2026-12-02T12:11:10.191322+00:00 → 2026-12-02T13:51:39.689236+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wd.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wd.1/chat.md) |
