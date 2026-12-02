@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-de1d8c7429fd27ba9fdeb9af80f2a293"}
+{"commits":[{"committed_at":1796227200,"sha":"ff65ce0fbc233a215c4de023b1e2a02397a72c80","subject":"fix(capacity): preserve role and provider identity"}],"schema_version":2,"source_run_id":"run-de1d8c7429fd27ba9fdeb9af80f2a293"}
