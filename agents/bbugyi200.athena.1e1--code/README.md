@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1ccd5c0`](https://github.com/sase-org/sase/commit/1ccd5c0579ab8f9e3520040076be1ac8558e15fa) | feat(tui): queue dev updates behind in-flight epic launch instead of refusing | 2026-11-18 12:44:27 EST |
+| — | `1ccd5c0` | feat(tui): queue dev updates behind in-flight epic launch instead of refusing | 2026-11-18 12:44:27 EST |
