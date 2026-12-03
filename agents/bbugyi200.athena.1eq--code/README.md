@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`92dc627`](https://github.com/sase-org/sase/commit/92dc6274e51931cf546c9551b7cd855eac37773c) | perf(housekeeping): speed up artifact retention scans and add phase progress | 2026-11-20 18:44:32 EST |
+| — | `92dc627` | perf(housekeeping): speed up artifact retention scans and add phase progress | 2026-11-20 18:44:32 EST |
