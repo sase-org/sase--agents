@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.7h.cld](../bbugyi200.apollo.research.7h.cld/README.md) | research.7h hood | completed |
-| [research.7h.final](../bbugyi200.apollo.research.7h.final/README.md) | research.7h hood | waiting |
+| [research.7h.final](../bbugyi200.apollo.research.7h.final/README.md) | research.7h hood | completed |
 | [research.7h.gem](../bbugyi200.apollo.research.7h.gem/README.md) | research.7h hood | completed |
 | [research.7h.grk](../bbugyi200.apollo.research.7h.grk/README.md) | research.7h hood | completed |
 | [research.7h.image](../bbugyi200.apollo.research.7h.image/README.md) | research.7h hood | waiting |
