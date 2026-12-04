@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261204130249
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_zettel\_album\_last\_call/sase\_blog\_zettel\_album\_last\_call\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204130249/sase\_bl… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_zettel_album_last_call/sase_blog_zettel_album_last_call__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204130249/sase_blog_zettel_album_last_call__final-40653f4282f2.md
+  ref: file:explicit:3acaf52e79ebb8c79243ec06
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13/sase/repos/research/202612/sase_blog_zettel_album_last_call/sase_blog_zettel_album_last_call__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
