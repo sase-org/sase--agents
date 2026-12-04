@@ -12,10 +12,45 @@
 - Provider: codex
 - Timing: 20261204095107
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/the\_wait\_directive\_record/the\_wait\_directive\_record.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204095107/the\_wait\_directive\_… |
+| `diagrams` | {considered: 9, count: 1, manifest: 202612/the\_wait\_directive\_record/the\_wait\_directive\_record.diagrams.md, source\_ref: file:explicit:04a2d14919e77811a9e3b56a, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/the_wait_directive_record/the_wait_directive_record.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204095107/the_wait_directive_record.diagrams-7e52f97a55c3.md
+  ref: file:explicit:bfd699fb83133515f0727b6f
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/the_wait_directive_record/the_wait_directive_record.diagrams.md
+- kind: image
+  label: infographic:202612/the_wait_directive_record/the_wait_directive_record_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204095107/the_wait_directive_record_infographic-f324118bd1f8.png
+  ref: file:explicit:1240b46d749b2094afc7e9e2
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/the_wait_directive_record/the_wait_directive_record_infographic.png
+```
+
+#### diagrams
+
+```yaml
+considered: 9
+count: 1
+manifest: 202612/the_wait_directive_record/the_wait_directive_record.diagrams.md
+source_ref: file:explicit:04a2d14919e77811a9e3b56a
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
