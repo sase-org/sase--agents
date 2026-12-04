@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research
 
-**Global hood:** `bbugyi200.apollo.research` · **Runs:** 873 · **Sessions:** 9 · **States:** active 21, completed 301, dismissed 528, failed 17, waiting 6
+**Global hood:** `bbugyi200.apollo.research` · **Runs:** 873 · **Sessions:** 9 · **States:** active 20, completed 302, dismissed 528, failed 17, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -97,7 +97,7 @@
 | [research.7i.cld](../../../../../../agents/bbugyi200.apollo.research.7i.cld/README.md) | completed | opus / claude | 2026-12-04T10:04:22.043471+00:00 → 2026-12-04T10:17:21.355966+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7i.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.7i.cld/chat.md) |
 | [research.6s.final](../../../../../../agents/bbugyi200.apollo.research.6s.final/README.md) | completed | claude-fable-5 / claude | 2026-11-29T12:44:19.030533+00:00 → 2026-11-29T12:55:04.464979+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.6s.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.6s.final/chat.md) |
 | [research.final-13](../../../../../../agents/bbugyi200.apollo.research.final-13/README.md) | completed | — | 2026-06-07T10:19:29+00:00 → 2026-06-07T10:19:29+00:00 | 1 | — |
-| [research.7l.gem](../../../../../../agents/bbugyi200.apollo.research.7l.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-04T14:58:10.954016+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7l.gem/prompt.md) |
+| [research.7l.gem](../../../../../../agents/bbugyi200.apollo.research.7l.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-04T14:58:10.954016+00:00 → 2026-12-04T15:07:35.081640+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7l.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.7l.gem/chat.md) |
 | [research.0e.cld](../../../../../../agents/bbugyi200.apollo.research.0e.cld/README.md) | completed | — | 2026-06-25T10:40:27+00:00 → 2026-06-25T10:40:27+00:00 | 1 | — |
 | [research.0f.final](../../../../../../agents/bbugyi200.apollo.research.0f.final/README.md) | dismissed | opus / claude | 2026-10-07T15:33:24.207888 → 2026-10-07T15:48:26.375083 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.0f.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.0f.final/chat.md) |
 | [research.m.final](../../../../../../agents/bbugyi200.apollo.research.m.final/README.md) | dismissed | opus / claude | 2026-09-28T19:01:38.998127 → 2026-09-28T19:23:34.302559 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.research.m.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.m.final/chat.md) |
