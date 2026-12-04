@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7q.cdx
 
-**Global name:** `bbugyi200.apollo.research.7q.cdx` · **State:** active · **Source run:** `run-658ba94e1bca64ff99767382caaeeaa0`
+**Global name:** `bbugyi200.apollo.research.7q.cdx` · **State:** completed · **Source run:** `run-658ba94e1bca64ff99767382caaeeaa0`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-04T21:29:39.570154+00:00
+- Timing: 2026-12-04T21:29:39.570154+00:00 → 2026-12-04T21:39:25.426450+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_sh\_launch\_publishing\_readiness\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204162847/sase\_sh\_launch\_publishing\_readiness\_\_cd… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_sh_launch_publishing_readiness__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204162847/sase_sh_launch_publishing_readiness__cdx-b8d0a463627b.md
+  ref: file:explicit:ed7e4886df3b05d72ee7bb3c
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_sh_launch_publishing_readiness__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
