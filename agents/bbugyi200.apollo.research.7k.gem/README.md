@@ -12,10 +12,29 @@
 - Provider: agy
 - Timing: 2026-12-04T14:53:47.211714+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/wait\_directive\_zettel\_claim\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204095105/wait\_directive\_zettel\_claim\_\_gem-8face01979d4.m… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/wait_directive_zettel_claim__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204095105/wait_directive_zettel_claim__gem-8face01979d4.md
+  ref: file:explicit:dbae5f33b878c9554e148b1d
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_16/sase/repos/research/202612/wait_directive_zettel_claim__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
