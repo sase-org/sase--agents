@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.66.final
 
-**Global name:** `bbugyi200.athena.research.66.final` · **State:** waiting · **Source run:** `run-1fe4d97a8df39f68d63edc8e48b7152c`
+**Global name:** `bbugyi200.athena.research.66.final` · **State:** completed · **Source run:** `run-1fe4d97a8df39f68d63edc8e48b7152c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261204095154
+- Timing: 2026-12-04T15:12:16.357912+00:00 → 2026-12-04T15:21:23.435619+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 

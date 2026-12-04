@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.66.cdx](../bbugyi200.athena.research.66.cdx/README.md) | research.66 hood | completed |
 | [research.66.cld](../bbugyi200.athena.research.66.cld/README.md) | research.66 hood | completed |
-| [research.66.final](../bbugyi200.athena.research.66.final/README.md) | research.66 hood | waiting |
+| [research.66.final](../bbugyi200.athena.research.66.final/README.md) | research.66 hood | completed |
 | [research.66.gem](../bbugyi200.athena.research.66.gem/README.md) | research.66 hood | completed |
 | [research.66.image](../bbugyi200.athena.research.66.image/README.md) | research.66 hood | waiting |
 | [research.66.linker](../bbugyi200.athena.research.66.linker/README.md) | research.66 hood | waiting |
