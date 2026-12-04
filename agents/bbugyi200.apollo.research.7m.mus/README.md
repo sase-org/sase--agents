@@ -41,10 +41,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.7m.cdx](../bbugyi200.apollo.research.7m.cdx/README.md) | research.7m hood | completed |
-| [research.7m.cld](../bbugyi200.apollo.research.7m.cld/README.md) | research.7m hood | active |
+| [research.7m.cld](../bbugyi200.apollo.research.7m.cld/README.md) | research.7m hood | completed |
 | [research.7m.final](../bbugyi200.apollo.research.7m.final/README.md) | research.7m hood | waiting |
-| [research.7m.gem](../bbugyi200.apollo.research.7m.gem/README.md) | research.7m hood | active |
-| [research.7m.grk](../bbugyi200.apollo.research.7m.grk/README.md) | research.7m hood | active |
+| [research.7m.gem](../bbugyi200.apollo.research.7m.gem/README.md) | research.7m hood | completed |
+| [research.7m.grk](../bbugyi200.apollo.research.7m.grk/README.md) | research.7m hood | completed |
 | [research.7m.image](../bbugyi200.apollo.research.7m.image/README.md) | research.7m hood | waiting |
 | [research.7m.linker](../bbugyi200.apollo.research.7m.linker/README.md) | research.7m hood | waiting |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
