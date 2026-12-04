@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261204130251
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_zettel\_album\_last\_call/sase\_blog\_zettel\_album\_last\_call.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204130251/sase\_blog\_zett… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_zettel_album_last_call/sase_blog_zettel_album_last_call.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204130251/sase_blog_zettel_album_last_call-788598b7d6cc.md
+  ref: file:explicit:dd87f003e0ba71e265207dc6
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_zettel_album_last_call/sase_blog_zettel_album_last_call.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -26,7 +45,7 @@
 | [research.7n.final](../bbugyi200.apollo.research.7n.final/README.md) | research.7n hood | completed |
 | [research.7n.gem](../bbugyi200.apollo.research.7n.gem/README.md) | research.7n hood | completed |
 | [research.7n.grk](../bbugyi200.apollo.research.7n.grk/README.md) | research.7n hood | completed |
-| [research.7n.image](../bbugyi200.apollo.research.7n.image/README.md) | research.7n hood | waiting |
+| [research.7n.image](../bbugyi200.apollo.research.7n.image/README.md) | research.7n hood | completed |
 | [research.7n.mus](../bbugyi200.apollo.research.7n.mus/README.md) | research.7n hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |

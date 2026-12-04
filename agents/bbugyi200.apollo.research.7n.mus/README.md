@@ -45,7 +45,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.7n.final](../bbugyi200.apollo.research.7n.final/README.md) | research.7n hood | completed |
 | [research.7n.gem](../bbugyi200.apollo.research.7n.gem/README.md) | research.7n hood | completed |
 | [research.7n.grk](../bbugyi200.apollo.research.7n.grk/README.md) | research.7n hood | completed |
-| [research.7n.image](../bbugyi200.apollo.research.7n.image/README.md) | research.7n hood | waiting |
+| [research.7n.image](../bbugyi200.apollo.research.7n.image/README.md) | research.7n hood | completed |
 | [research.7n.linker](../bbugyi200.apollo.research.7n.linker/README.md) | research.7n hood | waiting |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
