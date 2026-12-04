@@ -25,4 +25,4 @@
 |---|---|---|
 | [sase-1wi.2](../bbugyi200.athena.sase-1wi.2/README.md) | sase-1wi hood | completed |
 | [sase-1wi.3](../bbugyi200.athena.sase-1wi.3/README.md) | sase-1wi hood | completed |
-| [sase-1wi.land](../../sessions/bbugyi200.athena.sase-1wi.land.md) (session · 3) | sase-1wi hood | active 2, completed 1 |
+| [sase-1wi.land](../../sessions/bbugyi200.athena.sase-1wi.land.md) (session · 4) | sase-1wi hood | active 1, completed 3 |
