@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research
 
-**Global hood:** `bbugyi200.apollo.research` · **Runs:** 889 · **Sessions:** 9 · **States:** active 23, completed 316, dismissed 528, failed 17, waiting 5
+**Global hood:** `bbugyi200.apollo.research` · **Runs:** 889 · **Sessions:** 9 · **States:** active 22, completed 317, dismissed 528, failed 17, waiting 5
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -285,7 +285,7 @@
 | [research.e.grk](../../../../../../agents/bbugyi200.apollo.research.e.grk/README.md) | dismissed | grok-4.6 / grok | 2026-09-25T20:36:51.992549 → 2026-09-25T20:48:53.898853 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.e.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.e.grk/chat.md) |
 | [research.y.mus](../../../../../../agents/bbugyi200.apollo.research.y.mus/README.md) | dismissed | muse-spark-1.3-contributor / muse | 2026-10-01T00:54:01.350243 → 2026-10-01T01:01:45.519596 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.y.mus/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.y.mus/chat.md) |
 | [research.2i.linker.w0--gate](../../../../../../sessions/bbugyi200.apollo.research.2i.linker.w0.md#member-gate) | failed | opus / claude | 2026-10-26T19:05:16.506881+00:00 → 2026-10-26T19:05:34.802130+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.2i.linker.w0--gate/chat.md) |
-| [research.7n.cdx](../../../../../../agents/bbugyi200.apollo.research.7n.cdx/README.md) | active | gpt-6-astra / codex | 2026-12-04T18:03:46.396921+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7n.cdx/prompt.md) |
+| [research.7n.cdx](../../../../../../agents/bbugyi200.apollo.research.7n.cdx/README.md) | completed | gpt-6-astra / codex | 2026-12-04T18:03:46.396921+00:00 → 2026-12-04T18:13:55.317401+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7n.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.7n.cdx/chat.md) |
 | [research.1x.cld](../../../../../../agents/bbugyi200.apollo.research.1x.cld/README.md) | dismissed | opus / claude | 2026-10-16T23:53:05.320671 → 2026-10-17T00:33:12.546601 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.1x.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.1x.cld/chat.md) |
 | [research.a.cld](../../../../../../agents/bbugyi200.apollo.research.a.cld/README.md) | dismissed | opus / claude | 2026-09-25T16:27:06.048249 → 2026-09-25T16:54:20.644281 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a.cld/chat.md) |
 | [research.0n.linker.w0--mon](../../../../../../sessions/bbugyi200.apollo.research.0n.linker.w0.md#member-mon) | failed | opus / claude | 2026-10-08T19:26:04.861975+00:00 → 2026-10-08T19:28:05.439269+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.0n.linker.w0--mon/chat.md) |
