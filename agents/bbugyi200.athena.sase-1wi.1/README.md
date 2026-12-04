@@ -23,6 +23,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1wi.2](../bbugyi200.athena.sase-1wi.2/README.md) | sase-1wi hood | active |
+| [sase-1wi.2](../bbugyi200.athena.sase-1wi.2/README.md) | sase-1wi hood | completed |
 | [sase-1wi.3](../bbugyi200.athena.sase-1wi.3/README.md) | sase-1wi hood | active |
 | [sase-1wi.land](../bbugyi200.athena.sase-1wi.land/README.md) | sase-1wi hood | waiting |
