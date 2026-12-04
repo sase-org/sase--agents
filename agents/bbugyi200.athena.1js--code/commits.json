@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796383711,"sha":"68077930a6b5836629bcce342db5cc476460bd7f","subject":"feat(sudo): make executable guard ownership- and directory-aware"}],"schema_version":2,"source_run_id":"run-711099fc3d790e90caf08ed1cd846a9f"}
