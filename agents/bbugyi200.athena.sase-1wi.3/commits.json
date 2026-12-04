@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-836705a913867dd2edf4601fbc863271"}
+{"commits":[{"committed_at":1796389527,"sha":"a897cb00f06a781cd375b29247a52c54af8ca100","subject":"fix(tui): keep refused monitors from failing session lanes"}],"schema_version":2,"source_run_id":"run-836705a913867dd2edf4601fbc863271"}
