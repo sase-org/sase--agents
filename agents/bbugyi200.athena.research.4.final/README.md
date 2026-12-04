@@ -17,7 +17,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `8c8c08e` | chore: consolidate direct master PyPI release research | 2026-06-09 16:29:16 EDT |
+| sase | [`8c8c08e`](https://github.com/sase-org/sase/commit/8c8c08ebc238e8c508b73b8717ed966bdd222b3f) | chore: consolidate direct master PyPI release research | 2026-06-09 16:29:16 EDT |
 
 ## Neighbors
 
@@ -76,4 +76,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1142 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

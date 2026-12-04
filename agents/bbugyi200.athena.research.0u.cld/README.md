@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `5ad8673` | docs: add blog-launch audit of xprompts, agents tab, and TUI | 2026-07-02 15:23:18 EDT |
+| sase | [`5ad8673`](https://github.com/sase-org/sase/commit/5ad86738c375645de32abd05d41a08d11f69e2c7) | docs: add blog-launch audit of xprompts, agents tab, and TUI | 2026-07-02 15:23:18 EDT |
 
 ## Neighbors
 
@@ -80,4 +80,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1142 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

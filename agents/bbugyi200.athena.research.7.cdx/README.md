@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `b814527` | chore: add TUI media research | 2026-06-11 18:12:12 EDT |
+| sase | [`b814527`](https://github.com/sase-org/sase/commit/b8145272f0c31d51d30db3a7512d14898169b36a) | chore: add TUI media research | 2026-06-11 18:12:12 EDT |
 
 ## Variables
 
@@ -91,4 +91,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1142 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

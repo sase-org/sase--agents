@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `7e320fe` | docs(research): root-cause TUI startup freeze from synchronous terminalization | 2026-06-23 14:16:39 EDT |
+| sase | [`7e320fe`](https://github.com/sase-org/sase/commit/7e320feb975eb4f84260acfccb4f1e4392a0f835) | docs(research): root-cause TUI startup freeze from synchronous terminalization | 2026-06-23 14:16:39 EDT |
 
 ## Neighbors
 
@@ -81,4 +81,4 @@
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
 | [research.0c.cdx](../bbugyi200.athena.research.0c.cdx/README.md) | research hood | active |
-| … and 1141 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1157 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

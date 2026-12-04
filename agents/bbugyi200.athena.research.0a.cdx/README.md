@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `f6e2134` | docs: research TUI agents tab startup freeze | 2026-06-23 14:15:32 EDT |
+| sase | [`f6e2134`](https://github.com/sase-org/sase/commit/f6e2134680c94dcdc30511a7c21b00e55d0e395c) | docs: research TUI agents tab startup freeze | 2026-06-23 14:15:32 EDT |
 
 ## Neighbors
 
@@ -81,4 +81,4 @@
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
 | [research.0c.cdx](../bbugyi200.athena.research.0c.cdx/README.md) | research hood | active |
-| … and 1141 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1157 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
