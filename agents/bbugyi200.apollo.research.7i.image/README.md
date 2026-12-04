@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7i.image
 
-**Global name:** `bbugyi200.apollo.research.7i.image` · **State:** waiting · **Source run:** `run-15578fdcad0b0603cea4c15c6fcdd20b`
+**Global name:** `bbugyi200.apollo.research.7i.image` · **State:** completed · **Source run:** `run-15578fdcad0b0603cea4c15c6fcdd20b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,47 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 20261204050332
+- Timing: 2026-12-04T10:31:49.632310+00:00 → 2026-12-04T10:40:39.111127+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/sase\_blog\_zettel\_album\_round2/sase\_blog\_zettel\_album\_round2\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204050332/sase\_blog\_zet… |
+| `diagrams` | {considered: 13, count: 1, manifest: 202612/sase\_blog\_zettel\_album\_round2/sase\_blog\_zettel\_album\_round2.diagrams.md, source\_ref: file:explicit:8a0073808cbb25436022b25a, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/sase_blog_zettel_album_round2/sase_blog_zettel_album_round2_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204050332/sase_blog_zettel_album_round2_infographic-1106b3a09d34.png
+  ref: file:explicit:612bbfd9b09402f2d9d4d1d8
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_zettel_album_round2/sase_blog_zettel_album_round2_infographic.png
+- kind: markdown
+  label: diagrams:202612/sase_blog_zettel_album_round2/sase_blog_zettel_album_round2.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204050332/sase_blog_zettel_album_round2.diagrams-352ecc8ad149.md
+  ref: file:explicit:148a44856321e4a5185196f0
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_zettel_album_round2/sase_blog_zettel_album_round2.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 13
+count: 1
+manifest: 202612/sase_blog_zettel_album_round2/sase_blog_zettel_album_round2.diagrams.md
+source_ref: file:explicit:8a0073808cbb25436022b25a
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
