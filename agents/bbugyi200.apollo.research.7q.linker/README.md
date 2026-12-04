@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.7q.cdx](../bbugyi200.apollo.research.7q.cdx/README.md) | research.7q hood | completed |
 | [research.7q.cld](../bbugyi200.apollo.research.7q.cld/README.md) | research.7q hood | completed |
-| [research.7q.final](../bbugyi200.apollo.research.7q.final/README.md) | research.7q hood | waiting |
+| [research.7q.final](../bbugyi200.apollo.research.7q.final/README.md) | research.7q hood | completed |
 | [research.7q.gem](../bbugyi200.apollo.research.7q.gem/README.md) | research.7q hood | completed |
 | [research.7q.grk](../bbugyi200.apollo.research.7q.grk/README.md) | research.7q hood | completed |
 | [research.7q.image](../bbugyi200.apollo.research.7q.image/README.md) | research.7q hood | waiting |
