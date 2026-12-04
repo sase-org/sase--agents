@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7n.final
 
-**Global name:** `bbugyi200.apollo.research.7n.final` · **State:** waiting · **Source run:** `run-99901ef71bf74b8d81f50fdf26e0b75d`
+**Global name:** `bbugyi200.apollo.research.7n.final` · **State:** completed · **Source run:** `run-99901ef71bf74b8d81f50fdf26e0b75d`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261204130249
+- Timing: 2026-12-04T18:21:35.447506+00:00 → 2026-12-04T18:35:32.050753+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
