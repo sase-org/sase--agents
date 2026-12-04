@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261204095154
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/alternations\_vibe\_evals\_record/alternations\_vibe\_evals\_record\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204095154/alternation… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/alternations_vibe_evals_record/alternations_vibe_evals_record__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204095154/alternations_vibe_evals_record__final-04c3134849dc.md
+  ref: file:explicit:ebbd648f0fd02a7e2bf6200f
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/alternations_vibe_evals_record/alternations_vibe_evals_record__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
