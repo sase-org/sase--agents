@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261204134709
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/sase\_blog\_zettel\_claims\_review/sase\_blog\_zettel\_claims\_review\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204134709/sase\_blog\_z… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/sase_blog_zettel_claims_review/sase_blog_zettel_claims_review_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204134709/sase_blog_zettel_claims_review_infographic-c8cbe969ee27.png
+  ref: file:explicit:05d697caa6248a631f981b79
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_zettel_claims_review/sase_blog_zettel_claims_review_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.7p.cdx](../bbugyi200.apollo.research.7p.cdx/README.md) | research.7p hood | completed |
 | [research.7p.cld](../bbugyi200.apollo.research.7p.cld/README.md) | research.7p hood | completed |
-| [research.7p.final](../bbugyi200.apollo.research.7p.final/README.md) | research.7p hood | waiting |
+| [research.7p.final](../bbugyi200.apollo.research.7p.final/README.md) | research.7p hood | completed |
 | [research.7p.gem](../bbugyi200.apollo.research.7p.gem/README.md) | research.7p hood | completed |
 | [research.7p.grk](../bbugyi200.apollo.research.7p.grk/README.md) | research.7p hood | completed |
 | [research.7p.linker](../bbugyi200.apollo.research.7p.linker/README.md) | research.7p hood | waiting |
