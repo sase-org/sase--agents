@@ -21,7 +21,13 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.7p.cdx](../bbugyi200.apollo.research.7p.cdx/README.md) | research.7p hood | active |
+| [research.7p.cdx](../bbugyi200.apollo.research.7p.cdx/README.md) | research.7p hood | completed |
+| [research.7p.final](../bbugyi200.apollo.research.7p.final/README.md) | research.7p hood | waiting |
+| [research.7p.gem](../bbugyi200.apollo.research.7p.gem/README.md) | research.7p hood | active |
+| [research.7p.grk](../bbugyi200.apollo.research.7p.grk/README.md) | research.7p hood | active |
+| [research.7p.image](../bbugyi200.apollo.research.7p.image/README.md) | research.7p hood | waiting |
+| [research.7p.linker](../bbugyi200.apollo.research.7p.linker/README.md) | research.7p hood | waiting |
+| [research.7p.mus](../bbugyi200.apollo.research.7p.mus/README.md) | research.7p hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
