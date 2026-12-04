@@ -22,9 +22,9 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.7p.cdx](../bbugyi200.apollo.research.7p.cdx/README.md) | research.7p hood | completed |
-| [research.7p.cld](../bbugyi200.apollo.research.7p.cld/README.md) | research.7p hood | active |
-| [research.7p.gem](../bbugyi200.apollo.research.7p.gem/README.md) | research.7p hood | active |
-| [research.7p.grk](../bbugyi200.apollo.research.7p.grk/README.md) | research.7p hood | active |
+| [research.7p.cld](../bbugyi200.apollo.research.7p.cld/README.md) | research.7p hood | completed |
+| [research.7p.gem](../bbugyi200.apollo.research.7p.gem/README.md) | research.7p hood | completed |
+| [research.7p.grk](../bbugyi200.apollo.research.7p.grk/README.md) | research.7p hood | completed |
 | [research.7p.image](../bbugyi200.apollo.research.7p.image/README.md) | research.7p hood | waiting |
 | [research.7p.linker](../bbugyi200.apollo.research.7p.linker/README.md) | research.7p hood | waiting |
 | [research.7p.mus](../bbugyi200.apollo.research.7p.mus/README.md) | research.7p hood | completed |
