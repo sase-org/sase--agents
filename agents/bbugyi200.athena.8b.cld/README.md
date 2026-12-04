@@ -30,6 +30,6 @@
 | [8b.f0.w1](../../sessions/bbugyi200.athena.8b.f0.w1.md) (session · 2) | 8b hood | completed 1, dismissed 1 |
 | [8b.f0.w1.w0](../bbugyi200.athena.8b.f0.w1.w0/README.md) | 8b hood | dismissed |
 | [8b.f0.w1.w1](../../sessions/bbugyi200.athena.8b.f0.w1.w1.md) (session · 2) | 8b hood | completed 1, dismissed 1 |
-| [8b.f0.w1.w1.f0](../bbugyi200.athena.8b.f0.w1.w1.f0/README.md) | 8b hood | active |
+| [8b.f0.w1.w1.f0](../bbugyi200.athena.8b.f0.w1.w1.f0/README.md) | 8b hood | dismissed |
 | [8b.f0.w1.w1.f1](../bbugyi200.athena.8b.f0.w1.w1.f1/README.md) | 8b hood | active |
 | [8b.f0.w1.w1.f2](../../sessions/bbugyi200.athena.8b.f0.w1.w1.f2.md) (session · 2) | 8b hood | completed 1, dismissed 1 |
