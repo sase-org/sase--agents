@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research
 
-**Global hood:** `bbugyi200.apollo.research` · **Runs:** 873 · **Sessions:** 9 · **States:** active 23, completed 299, dismissed 528, failed 17, waiting 6
+**Global hood:** `bbugyi200.apollo.research` · **Runs:** 873 · **Sessions:** 9 · **States:** active 22, completed 300, dismissed 528, failed 17, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.7k.grk](../../../../../../agents/bbugyi200.apollo.research.7k.grk/README.md) | active | grok-4.6 / grok | 2026-12-04T14:52:53.365926+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7k.grk/prompt.md) |
+| [research.7k.grk](../../../../../../agents/bbugyi200.apollo.research.7k.grk/README.md) | completed | grok-4.6 / grok | 2026-12-04T14:52:53.365926+00:00 → 2026-12-04T15:04:14.837999+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.7k.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.7k.grk/chat.md) |
 | [research.03.image](../../../../../../agents/bbugyi200.apollo.research.03.image/README.md) | completed | — | 2026-06-20T22:03:28+00:00 → 2026-06-20T22:03:28+00:00 | 1 | — |
 | [research.04.cld](../../../../../../agents/bbugyi200.apollo.research.04.cld/README.md) | completed | — | 2026-06-22T11:54:52+00:00 → 2026-06-22T11:54:52+00:00 | 1 | — |
 | [research.0q.cdx](../../../../../../agents/bbugyi200.apollo.research.0q.cdx/README.md) | completed | — | 2026-06-27T12:34:30+00:00 → 2026-06-27T12:34:30+00:00 | 1 | — |
