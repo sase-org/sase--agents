@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.67.cld
 
-**Global name:** `bbugyi200.athena.research.67.cld` · **State:** active · **Source run:** `run-a45855634b4ce04c7eb735d436133ed6`
+**Global name:** `bbugyi200.athena.research.67.cld` · **State:** completed · **Source run:** `run-a45855634b4ce04c7eb735d436133ed6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-04T15:01:24.967936+00:00
+- Timing: 2026-12-04T15:01:24.967936+00:00 → 2026-12-04T15:12:23.606322+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_zettel\_mentors\_record\_claim\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261204095833/sase\_blog\_zettel\_mentors\_record\_claim… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_zettel_mentors_record_claim__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261204095833/sase_blog_zettel_mentors_record_claim__cld-da071647b97a.md
+  ref: file:explicit:bd56933afce4b2e7a02fef6e
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/research/202612/sase_blog_zettel_mentors_record_claim__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
