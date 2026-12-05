@@ -16,3 +16,9 @@
 ## Files
 
 [Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [1k5.f0](../../sessions/bbugyi200.athena.1k5.f0.md) (session · 5) | descendant | completed 4, failed 1 |
