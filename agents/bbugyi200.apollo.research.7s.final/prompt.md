@@ -1,13 +1,8 @@
-%clan(research.7s, tribe=research, summary=[[[bold]RESEARCH PROMPT:[/bold] I want to add `research.<id>.plan` agent and `plan=true` to `#research_swarm`. See the
-^plans-in-research-swarms task in the ~/bob/sase.md file for context.
-
-Can you do some research with the goal of helping me decide the best way to implement
-this? Also, critique this plan in general. Is this a good idea? Would you take a
-different approach? Make any adjustments to the requirements that you think are
-justified but clearly call these out. End your analysis with a recommended solution.]]) %id:research.7s.final %m:claude-fable-5
-%wait:research.7s.cdx %wait:research.7s.cld %wait:research.7s.grk %wait:research.7s.mus %wait:research.7s.gem %q(1.5x, w=0.25)
+%id(final, clan=research.7s)
+%m:claude-fable-5
+%wait:research.7s.cdx %wait:research.7s.cld %wait:research.7s.grk %wait:research.7s.mus %q(1.5x, w=0.25)
 #gh:gh_sase-org__sase 
-You are the lead researcher: 5 independent researchers have reported on the request
+You are the lead researcher: 4 independent researchers (the 5h Gemini agent failed due to hitting a usage limit) have reported on the request
 below, and you will add your own research and merge every perspective into one
 consolidated report.
 
@@ -75,7 +70,7 @@ Steps:
 5. After the write succeeds, register the consolidated report as a durable snapshot so
    the linker agent, `research.7s.linker`, can find it:
 
-   sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"
+   `sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"`
 
    Use the consolidated report's actual absolute path and its path relative to the
    research repo root, for example `research:202609/<name>/<name>__final.md`. Register

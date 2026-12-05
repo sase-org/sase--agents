@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7s.image
 
-**Global name:** `bbugyi200.apollo.research.7s.image` · **State:** waiting · **Source run:** `run-81d2e50e2852c27a655bc3a8fa8a9f91`
+**Global name:** `bbugyi200.apollo.research.7s.image` · **State:** failed · **Source run:** `run-81d2e50e2852c27a655bc3a8fa8a9f91`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 20261205072353
+- Timing: 20261205072353 → 2026-12-05T12:56:29.203884+00:00
 - Commits: 0
 
 ## Files
@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.7s.cdx](../bbugyi200.apollo.research.7s.cdx/README.md) | research.7s hood | completed |
 | [research.7s.cld](../bbugyi200.apollo.research.7s.cld/README.md) | research.7s hood | completed |
-| [research.7s.final](../bbugyi200.apollo.research.7s.final/README.md) | research.7s hood | waiting |
+| [research.7s.final](../bbugyi200.apollo.research.7s.final/README.md) | research.7s hood | completed |
 | [research.7s.gem](../bbugyi200.apollo.research.7s.gem/README.md) | research.7s hood | active |
 | [research.7s.grk](../bbugyi200.apollo.research.7s.grk/README.md) | research.7s hood | completed |
 | [research.7s.linker](../bbugyi200.apollo.research.7s.linker/README.md) | research.7s hood | waiting |
