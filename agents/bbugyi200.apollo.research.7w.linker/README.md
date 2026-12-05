@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7w.linker
 
-**Global name:** `bbugyi200.apollo.research.7w.linker` · **State:** waiting · **Source run:** `run-ed67a40494a483694c38db02e5ed3e3a`
+**Global name:** `bbugyi200.apollo.research.7w.linker` · **State:** completed · **Source run:** `run-ed67a40494a483694c38db02e5ed3e3a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261205100920
+- Timing: 2026-12-05T15:52:44.034009+00:00 → 2026-12-05T15:59:33.251836+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
