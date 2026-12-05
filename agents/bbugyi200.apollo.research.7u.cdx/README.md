@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 2026-12-05T13:25:14.008790+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_workspaces\_checks\_commits\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261205082414/sase\_blog\_workspaces\_checks\_commits\_\_cd… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_workspaces_checks_commits__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261205082414/sase_blog_workspaces_checks_commits__cdx-78daee919452.md
+  ref: file:explicit:ea57f0b732292051bd7e5578
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_workspaces_checks_commits__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -25,7 +44,8 @@
 | [research.7u.final](../bbugyi200.apollo.research.7u.final/README.md) | research.7u hood | waiting |
 | [research.7u.grk](../bbugyi200.apollo.research.7u.grk/README.md) | research.7u hood | active |
 | [research.7u.image](../bbugyi200.apollo.research.7u.image/README.md) | research.7u hood | waiting |
-| [research.7u.mus](../bbugyi200.apollo.research.7u.mus/README.md) | research.7u hood | active |
+| [research.7u.linker](../bbugyi200.apollo.research.7u.linker/README.md) | research.7u hood | waiting |
+| [research.7u.mus](../bbugyi200.apollo.research.7u.mus/README.md) | research.7u hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
