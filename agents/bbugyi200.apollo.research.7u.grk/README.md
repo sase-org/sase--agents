@@ -12,17 +12,36 @@
 - Provider: grok
 - Timing: 2026-12-05T13:26:13.232649+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/vcs\_tools\_compute\_section\_merge/vcs\_tools\_compute\_section\_merge\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261205082416/vcs\_tools\_c… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/vcs_tools_compute_section_merge/vcs_tools_compute_section_merge__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261205082416/vcs_tools_compute_section_merge__grk-207a4349e117.md
+  ref: file:explicit:77d7241a6499dede73818893
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_14/sase/repos/research/202612/vcs_tools_compute_section_merge/vcs_tools_compute_section_merge__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [research.7u.cdx](../bbugyi200.apollo.research.7u.cdx/README.md) | research.7u hood | completed |
-| [research.7u.cld](../bbugyi200.apollo.research.7u.cld/README.md) | research.7u hood | active |
+| [research.7u.cld](../bbugyi200.apollo.research.7u.cld/README.md) | research.7u hood | completed |
 | [research.7u.final](../bbugyi200.apollo.research.7u.final/README.md) | research.7u hood | waiting |
 | [research.7u.image](../bbugyi200.apollo.research.7u.image/README.md) | research.7u hood | waiting |
 | [research.7u.linker](../bbugyi200.apollo.research.7u.linker/README.md) | research.7u hood | waiting |
