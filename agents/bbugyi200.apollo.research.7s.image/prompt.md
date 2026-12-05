@@ -1,4 +1,5 @@
-%id(image, clan=research.7s) %m:gpt-6-astra
+%id(image, clan=research.7s)
+%m:gpt-6-astra
 %wait:research.7s.final %q(1.5x, w=0.25) #gh:gh_sase-org__sase #fork:research.7s.final #research/image
 
 The lead researcher's registered report:
