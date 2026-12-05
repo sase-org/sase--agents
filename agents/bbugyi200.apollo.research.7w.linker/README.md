@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261205100920
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/plan\_gates\_in\_gate\_algebra/plan\_gates\_in\_gate\_algebra.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261205100920/plan\_gates\_in\_gate\_algebra… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/plan_gates_in_gate_algebra/plan_gates_in_gate_algebra.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261205100920/plan_gates_in_gate_algebra-4d78bfb63e90.md
+  ref: file:explicit:4a19e54a88f4623cd02333c7
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/plan_gates_in_gate_algebra/plan_gates_in_gate_algebra.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -25,7 +44,7 @@
 | [research.7w.cld](../bbugyi200.apollo.research.7w.cld/README.md) | research.7w hood | completed |
 | [research.7w.final](../bbugyi200.apollo.research.7w.final/README.md) | research.7w hood | completed |
 | [research.7w.grk](../bbugyi200.apollo.research.7w.grk/README.md) | research.7w hood | completed |
-| [research.7w.image](../bbugyi200.apollo.research.7w.image/README.md) | research.7w hood | waiting |
+| [research.7w.image](../bbugyi200.apollo.research.7w.image/README.md) | research.7w hood | completed |
 | [research.7w.mus](../bbugyi200.apollo.research.7w.mus/README.md) | research.7w hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
