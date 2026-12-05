@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.7s.cdx](../bbugyi200.apollo.research.7s.cdx/README.md) | research.7s hood | active |
-| [research.7s.cld](../bbugyi200.apollo.research.7s.cld/README.md) | research.7s hood | active |
+| [research.7s.cdx](../bbugyi200.apollo.research.7s.cdx/README.md) | research.7s hood | completed |
+| [research.7s.cld](../bbugyi200.apollo.research.7s.cld/README.md) | research.7s hood | completed |
 | [research.7s.final](../bbugyi200.apollo.research.7s.final/README.md) | research.7s hood | waiting |
-| [research.7s.grk](../bbugyi200.apollo.research.7s.grk/README.md) | research.7s hood | active |
+| [research.7s.grk](../bbugyi200.apollo.research.7s.grk/README.md) | research.7s hood | completed |
 | [research.7s.image](../bbugyi200.apollo.research.7s.image/README.md) | research.7s hood | waiting |
 | [research.7s.linker](../bbugyi200.apollo.research.7s.linker/README.md) | research.7s hood | waiting |
 | [research.7s.mus](../bbugyi200.apollo.research.7s.mus/README.md) | research.7s hood | completed |
