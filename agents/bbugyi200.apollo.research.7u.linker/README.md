@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.7u.cdx](../bbugyi200.apollo.research.7u.cdx/README.md) | research.7u hood | active |
+| [research.7u.cdx](../bbugyi200.apollo.research.7u.cdx/README.md) | research.7u hood | completed |
 | [research.7u.cld](../bbugyi200.apollo.research.7u.cld/README.md) | research.7u hood | active |
 | [research.7u.final](../bbugyi200.apollo.research.7u.final/README.md) | research.7u hood | waiting |
 | [research.7u.grk](../bbugyi200.apollo.research.7u.grk/README.md) | research.7u hood | active |

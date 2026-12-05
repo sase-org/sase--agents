@@ -1,0 +1,24 @@
+- **AGENTS:**
+  - [bbugyi200.apollo.research.7u.cdx](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.7u.cdx/README.md)
+
+%id(cdx, clan=research.7u) %m:gpt-6-astra %q(1.5x, w=0.25) #gh:gh_sase-org__sase You are
+researcher cdx in a 4-researcher swarm. The other researchers, `research.7u.cld`,
+`research.7u.grk`, `research.7u.mus`, are independently investigating the same request
+and will write their own self-named reports ending in `__cld.md` and `__grk.md` and
+`__mus.md`. Your report will end in `__cdx.md`.
+
+Conduct your research independently and form your own conclusions. Do NOT attempt to
+locate, open, read, or otherwise consult the other researcher's report from this swarm,
+even if it becomes available before you finish. Do not obtain that peer's findings
+indirectly through its chat transcript, summaries, or requests to the peer. You may
+independently use the same external sources, shared input material, and unrelated prior
+research. You may check filenames or file existence to avoid overwriting your own
+output, but do not inspect the peer's report contents. If you encounter its filename,
+leave the report alone. The lead researcher will read every report and synthesize their
+findings after you have all finished.
+
+I'm thinking about merging the "VCS” and "Tools + Compute" sections of the
+~/bob/sase_blog_zettel.md album note (see the bob-cli's glossary memory web for
+context). Can you do some research with the goal of helping me decide whether this is
+the right approach or not? If not, recommend a different approach. If so recommend a new
+name for the section. #research(suffix=cdx)
