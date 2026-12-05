@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.7v.cdx](../bbugyi200.apollo.research.7v.cdx/README.md) | research.7v hood | completed |
 | [research.7v.cld](../bbugyi200.apollo.research.7v.cld/README.md) | research.7v hood | completed |
 | [research.7v.final](../bbugyi200.apollo.research.7v.final/README.md) | research.7v hood | completed |
-| [research.7v.image](../bbugyi200.apollo.research.7v.image/README.md) | research.7v hood | waiting |
+| [research.7v.image](../bbugyi200.apollo.research.7v.image/README.md) | research.7v hood | completed |
 | [research.7v.linker](../bbugyi200.apollo.research.7v.linker/README.md) | research.7v hood | waiting |
 | [research.7v.mus](../bbugyi200.apollo.research.7v.mus/README.md) | research.7v hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
