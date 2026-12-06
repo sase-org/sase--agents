@@ -1,0 +1,30 @@
+# Session: sase-1wq.1
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1wq](../users/bbugyi200/machines/athena/hoods/sase-1wq/README.md) / sase-1wq.1
+
+Owner: `bbugyi200.athena` · Hood: `sase-1wq` · Members: 2 · Bead: [sase-1wq.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1wq/sase-1wq.1.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["sase-1wq.1--mon [active]"]
+  n1["sase-1wq.1--plan [active]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | sase-1wq.1--mon | active | muse-spark-1.3-contributor / muse | 2026-12-06T21:09:42.698194+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1wq.1--plan | active | muse-spark-1.3-contributor / muse | 2026-12-06T20:12:17.897744+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1wq.1--plan/prompt.md) | — |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1wq.2](../agents/bbugyi200.athena.sase-1wq.2/README.md) | sase-1wq hood | completed |
+| [sase-1wq.3](../agents/bbugyi200.athena.sase-1wq.3/README.md) | sase-1wq hood | active |
+| [sase-1wq.4](../agents/bbugyi200.athena.sase-1wq.4/README.md) | sase-1wq hood | waiting |
+| [sase-1wq.land](../agents/bbugyi200.athena.sase-1wq.land/README.md) | sase-1wq hood | waiting |
