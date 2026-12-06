@@ -31,4 +31,4 @@
 |---|---|---|
 | [sase-1wp.2](../../sessions/bbugyi200.athena.sase-1wp.2.md) (session · 3) | sase-1wp hood | completed 3 |
 | [sase-1wp.3](../bbugyi200.athena.sase-1wp.3/README.md) | sase-1wp hood | completed |
-| [sase-1wp.land](../../sessions/bbugyi200.athena.sase-1wp.land.md) (session · 3) | sase-1wp hood | active 2, completed 1 |
+| [sase-1wp.land](../../sessions/bbugyi200.athena.sase-1wp.land.md) (session · 3) | sase-1wp hood | completed 3 |

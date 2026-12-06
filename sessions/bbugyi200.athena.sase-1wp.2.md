@@ -29,4 +29,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-1wp.1](../agents/bbugyi200.athena.sase-1wp.1/README.md) | sase-1wp hood | completed |
 | [sase-1wp.3](../agents/bbugyi200.athena.sase-1wp.3/README.md) | sase-1wp hood | completed |
-| [sase-1wp.land](bbugyi200.athena.sase-1wp.land.md) (session · 3) | sase-1wp hood | active 2, completed 1 |
+| [sase-1wp.land](bbugyi200.athena.sase-1wp.land.md) (session · 3) | sase-1wp hood | completed 3 |

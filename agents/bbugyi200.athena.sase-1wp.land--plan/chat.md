@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6-astra
 - **AGENT:** sase-1wp.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1wp_land__plan-261206_084236.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1wp_land__code-261206_084236.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/hijack_failed_bootstrap_closeout.md
 
 
