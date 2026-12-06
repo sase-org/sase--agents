@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-f0b6b93234bd5ad505545f7614965232"}
+{"commits":[{"committed_at":1796592450,"sha":"8c836e29fdc43345cb48a2d8afe7b52e5f88c7e3","subject":"fix(workspace): preserve local commits before checkout replacement"}],"schema_version":2,"source_run_id":"run-f0b6b93234bd5ad505545f7614965232"}
