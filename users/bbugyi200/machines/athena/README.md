@@ -1679,7 +1679,7 @@
 | [sase-1we](hoods/sase-1we/README.md) | 9 | 2 | active 1, completed 8 |
 | [sase-1wi](hoods/sase-1wi/README.md) | 7 | 1 | active 1, completed 6 |
 | [sase-1wp](hoods/sase-1wp/README.md) | 8 | 2 | completed 8 |
-| [sase-1wq](hoods/sase-1wq/README.md) | 6 | 1 | active 1, completed 3, waiting 2 |
+| [sase-1wq](hoods/sase-1wq/README.md) | 6 | 1 | completed 4, waiting 2 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |

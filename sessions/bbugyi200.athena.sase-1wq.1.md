@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1wq` · Members: 2 · Bead: [sase-1wq.1
 
 ```mermaid
 flowchart TD
-  n0["sase-1wq.1--mon [active]"]
+  n0["sase-1wq.1--mon [completed]"]
   n1["sase-1wq.1--plan [completed]"]
   n0 --> n1
 ```
@@ -17,8 +17,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | sase-1wq.1--mon | active | muse-spark-1.3-contributor / muse | 2026-12-06T21:09:42.698194+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1wq.1--mon | completed | muse-spark-1.3-contributor / muse | 2026-12-06T21:09:42.698194+00:00 → 2026-12-06T21:54:41.338693+00:00 | [1](../agents/bbugyi200.athena.sase-1wq.1--mon/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1wq.1--mon/chat.md) |
 | <a id="member-plan"></a>plan | sase-1wq.1--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-06T20:12:17.897744+00:00 → 2026-12-06T21:16:57.219317+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1wq.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1wq.1--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| mon | sase | [`916f8cd`](https://github.com/sase-org/sase/commit/916f8cd1a33982e49fd8add69a6eca76d434f0a2) | feat(workspace): restore missing origin on managed checkouts | 2026-12-06 16:53:59 EST |
 
 ## Neighbors
 

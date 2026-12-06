@@ -22,7 +22,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1wq.1](../../sessions/bbugyi200.athena.sase-1wq.1.md) (session · 2) | sase-1wq hood | active 1, completed 1 |
+| [sase-1wq.1](../../sessions/bbugyi200.athena.sase-1wq.1.md) (session · 2) | sase-1wq hood | completed 2 |
 | [sase-1wq.2](../bbugyi200.athena.sase-1wq.2/README.md) | sase-1wq hood | completed |
 | [sase-1wq.3](../bbugyi200.athena.sase-1wq.3/README.md) | sase-1wq hood | completed |
 | [sase-1wq.4](../bbugyi200.athena.sase-1wq.4/README.md) | sase-1wq hood | waiting |
