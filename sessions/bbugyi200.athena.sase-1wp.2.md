@@ -27,6 +27,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1wp.1](../agents/bbugyi200.athena.sase-1wp.1/README.md) | sase-1wp hood | active |
+| [sase-1wp.1](../agents/bbugyi200.athena.sase-1wp.1/README.md) | sase-1wp hood | completed |
 | [sase-1wp.3](../agents/bbugyi200.athena.sase-1wp.3/README.md) | sase-1wp hood | waiting |
 | [sase-1wp.land](../agents/bbugyi200.athena.sase-1wp.land/README.md) | sase-1wp hood | waiting |
