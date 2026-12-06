@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796600453,"sha":"1b704fa41f5ddda525ef05a1da0ca268da47ea30","subject":"feat(commit): fail closed when a managed checkout has no remote baseline"}],"schema_version":2,"source_run_id":"run-ed3c50d929bfafb0187a17d1d0ac2115"}
