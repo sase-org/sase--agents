@@ -46,4 +46,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1wr.2](bbugyi200.athena.sase-1wr.2.md) (session · 3) | sase-1wr hood | completed 3 |
 | [sase-1wr.3](bbugyi200.athena.sase-1wr.3.md) (session · 3) | sase-1wr hood | completed 3 |
 | [sase-1wr.4](../agents/bbugyi200.athena.sase-1wr.4/README.md) | sase-1wr hood | completed |
-| [sase-1wr.land](../agents/bbugyi200.athena.sase-1wr.land/README.md) | sase-1wr hood | waiting |
+| [sase-1wr.land](bbugyi200.athena.sase-1wr.land.md) (session · 3) | sase-1wr hood | active 2, completed 1 |
