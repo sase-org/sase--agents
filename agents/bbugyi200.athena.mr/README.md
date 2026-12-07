@@ -17,10 +17,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`71942fe`](https://github.com/sase-org/sase/commit/71942fe16dacc0fd1ea1819ef53b09bdd000144a) | feat(ace): keep family conversations fully visible | 2026-07-28 07:43:46 EDT |
+| — | `71942fe` | feat(ace): keep family conversations fully visible | 2026-07-28 07:43:46 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [mr.f1](../../sessions/bbugyi200.athena.mr.f1.md) (session · 2) | descendant | active 1, completed 1 |
+| [mr.f1](../../sessions/bbugyi200.athena.mr.f1.md) (session · 2) | descendant | completed 1, dismissed 1 |
