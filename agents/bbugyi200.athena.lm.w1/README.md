@@ -18,4 +18,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [lm](../bbugyi200.athena.lm/README.md) | ancestor | completed |
-| [lm.w0](../bbugyi200.athena.lm.w0/README.md) | lm hood | waiting |
+| [lm.w0](../bbugyi200.athena.lm.w0/README.md) | lm hood | dismissed |

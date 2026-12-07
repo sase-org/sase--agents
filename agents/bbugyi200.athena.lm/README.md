@@ -17,11 +17,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7ba445a`](https://github.com/sase-org/sase/commit/7ba445a4514e0562bd2535c7d8482c1fc7b34cf6) | fix(beads): publish runner claim transitions synchronously | 2026-07-26 10:52:27 EDT |
+| — | `7ba445a` | fix(beads): publish runner claim transitions synchronously | 2026-07-26 10:52:27 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [lm.w0](../bbugyi200.athena.lm.w0/README.md) | descendant | waiting |
+| [lm.w0](../bbugyi200.athena.lm.w0/README.md) | descendant | dismissed |
 | [lm.w1](../bbugyi200.athena.lm.w1/README.md) | descendant | dismissed |
