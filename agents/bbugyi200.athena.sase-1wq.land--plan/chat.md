@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6-astra
 - **AGENT:** sase-1wq.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1wq_land__plan-261206_151112.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1wq_land__code-261206_151112.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_workspace_origin_loss.md
 
 
