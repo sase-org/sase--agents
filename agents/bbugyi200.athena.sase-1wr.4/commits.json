@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-de37d4b7def39bd1b93b37851b9d908b"}
+{"commits":[{"committed_at":1796622863,"sha":"2874fe9f345c8b95990d77b373f208b21c903b50","subject":"feat(tui): show bare wait targets in raw prompts"}],"schema_version":2,"source_run_id":"run-de37d4b7def39bd1b93b37851b9d908b"}
