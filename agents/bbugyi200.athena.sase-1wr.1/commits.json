@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7c0757d1c3315a65e68486c31a2b4fe7"}
+{"commits":[{"committed_at":1796614408,"sha":"c8885f42ebbfb9d36792ab81c4c63d05674153e5","subject":"feat(agent-scan): carry wait identity targets and bare_wait on Agent"}],"schema_version":2,"source_run_id":"run-7c0757d1c3315a65e68486c31a2b4fe7"}
