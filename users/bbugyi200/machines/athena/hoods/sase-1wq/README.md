@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1wq
 
-**Global hood:** `bbugyi200.athena.sase-1wq` · **Runs:** 13 · **Sessions:** 2 · **States:** completed 9, failed 3, waiting 1
+**Global hood:** `bbugyi200.athena.sase-1wq` · **Runs:** 15 · **Sessions:** 3 · **States:** active 2, completed 10, failed 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,11 +10,13 @@
 | [sase-1wq.1--mon](../../../../../../sessions/bbugyi200.athena.sase-1wq.1.md#member-mon) | completed | muse-spark-1.3-contributor / muse | 2026-12-06T21:09:42.698194+00:00 → 2026-12-06T21:54:41.338693+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.1--mon/chat.md) |
 | [sase-1wq.1--plan](../../../../../../sessions/bbugyi200.athena.sase-1wq.1.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-06T20:12:17.897744+00:00 → 2026-12-06T21:16:57.219317+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.1--plan/chat.md) |
 | [sase-1wq.2](../../../../../../agents/bbugyi200.athena.sase-1wq.2/README.md) | completed | gpt-6-luna / codex | 2026-12-06T20:12:11.332226+00:00 → 2026-12-06T21:12:16.140455+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.2/chat.md) |
-| [sase-1wq.land](../../../../../../agents/bbugyi200.athena.sase-1wq.land/README.md) | waiting | gpt-6-astra / codex | 20261206151112 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.land/prompt.md) |
+| [sase-1wq.land--plan](../../../../../../sessions/bbugyi200.athena.sase-1wq.land.md#member-plan) | active | gpt-6-astra / codex | 2026-12-06T23:42:18.963710+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.land--plan/chat.md) |
 | [sase-1wq.4--3](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-3) | completed | grok-4.6 / grok | 2026-12-06T23:18:00.859893+00:00 → 2026-12-06T23:26:49.627931+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.4--3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--3/chat.md) |
 | [sase-1wq.4--2](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-2) | completed | grok-4.6 / grok | 2026-12-06T22:52:13.680591+00:00 → 2026-12-06T22:57:41.014148+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.4--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--2/chat.md) |
 | [sase-1wq.4--mon-0](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-mon-0) | failed | grok-4.6 / grok | 2026-12-06T22:45:43.316937+00:00 → 2026-12-06T22:52:13.832773+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--mon-0/chat.md) |
+| [sase-1wq.land--gate](../../../../../../sessions/bbugyi200.athena.sase-1wq.land.md#member-gate) | completed | gpt-6-astra / codex | 2026-12-06T23:53:56.730697+00:00 → 2026-12-06T23:54:06.589240+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.land--gate/chat.md) |
 | [sase-1wq.4--mon-1](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-mon-1) | failed | grok-4.6 / grok | 2026-12-06T22:55:44.611270+00:00 → 2026-12-06T23:18:01.081284+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--mon-1/chat.md) |
+| [sase-1wq.land--code](../../../../../../sessions/bbugyi200.athena.sase-1wq.land.md#member-code) | active | gpt-6-luna / codex | 2026-12-06T23:55:05.725353+00:00 | 0 | — |
 | [sase-1wq.4--1](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-1) | completed | grok-4.6 / grok | 2026-12-06T22:42:35.519335+00:00 → 2026-12-06T22:46:55.347353+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1wq.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--1/chat.md) |
 | [sase-1wq.4--mon](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-mon) | failed | grok-4.6 / grok | 2026-12-06T22:37:06.043299+00:00 → 2026-12-06T22:42:33.331173+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--mon/chat.md) |
 | [sase-1wq.4--mon-2](../../../../../../sessions/bbugyi200.athena.sase-1wq.4.md#member-mon-2) | completed | grok-4.6 / grok | 2026-12-06T23:25:21.805515+00:00 → 2026-12-06T23:41:41.957618+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1wq.4--mon-2/chat.md) |
