@@ -12,19 +12,38 @@
 - Provider: agy
 - Timing: 2026-12-08T16:17:55.411738+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/how\_i\_use\_sase\_bob\_epic\_example\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261208111503/how\_i\_use\_sase\_bob\_epic\_example\_\_gem-088ddb… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/how_i_use_sase_bob_epic_example__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261208111503/how_i_use_sase_bob_epic_example__gem-088ddbe726cc.md
+  ref: file:explicit:f8d113d3127a2a4dc2972abd
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_14/sase/repos/research/202612/how_i_use_sase_bob_epic_example__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.8m.cdx](../bbugyi200.apollo.research.8m.cdx/README.md) | research.8m hood | active |
-| [research.8m.cld](../bbugyi200.apollo.research.8m.cld/README.md) | research.8m hood | active |
+| [research.8m.cdx](../bbugyi200.apollo.research.8m.cdx/README.md) | research.8m hood | completed |
+| [research.8m.cld](../bbugyi200.apollo.research.8m.cld/README.md) | research.8m hood | completed |
 | [research.8m.final](../bbugyi200.apollo.research.8m.final/README.md) | research.8m hood | waiting |
-| [research.8m.grk](../bbugyi200.apollo.research.8m.grk/README.md) | research.8m hood | active |
+| [research.8m.grk](../bbugyi200.apollo.research.8m.grk/README.md) | research.8m hood | completed |
 | [research.8m.image](../bbugyi200.apollo.research.8m.image/README.md) | research.8m hood | waiting |
 | [research.8m.linker](../bbugyi200.apollo.research.8m.linker/README.md) | research.8m hood | waiting |
 | [research.8m.mus](../bbugyi200.apollo.research.8m.mus/README.md) | research.8m hood | completed |
