@@ -22,9 +22,9 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.69.cdx](../bbugyi200.athena.research.69.cdx/README.md) | research.69 hood | completed |
-| [research.69.cld](../bbugyi200.athena.research.69.cld/README.md) | research.69 hood | active |
+| [research.69.cld](../bbugyi200.athena.research.69.cld/README.md) | research.69 hood | completed |
 | [research.69.final](../bbugyi200.athena.research.69.final/README.md) | research.69 hood | waiting |
-| [research.69.gem](../bbugyi200.athena.research.69.gem/README.md) | research.69 hood | active |
+| [research.69.gem](../bbugyi200.athena.research.69.gem/README.md) | research.69 hood | completed |
 | [research.69.grk](../bbugyi200.athena.research.69.grk/README.md) | research.69 hood | active |
 | [research.69.image](../bbugyi200.athena.research.69.image/README.md) | research.69 hood | waiting |
 | [research.69.linker](../bbugyi200.athena.research.69.linker/README.md) | research.69 hood | waiting |
