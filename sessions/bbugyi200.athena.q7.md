@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `q7` · Members: 2
 
 ```mermaid
 flowchart TD
-  n0["q7--plan [active]"]
+  n0["q7--plan [dismissed]"]
   n1["q7--code [completed]"]
   n0 --> n1
 ```
@@ -17,11 +17,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | q7--plan | active | opus / claude | 2026-07-31T12:34:38.181071+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.q7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.q7--plan/chat.md) |
+| <a id="member-plan"></a>plan | q7--plan | dismissed | opus / claude | 2026-07-31T08:34:38.181071 → 2026-07-31T09:50:29.822023 | 0 | [Prompt](../agents/bbugyi200.athena.q7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.q7--plan/chat.md) |
 | <a id="member-code"></a>code | q7--code | completed | sonnet / claude | 2026-07-31T12:47:38.328849+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.q7--code/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| — | sase | [`146982d`](https://github.com/sase-org/sase/commit/146982d144c3c4c68cba7d65afae5646808dd793) | feat(ace): render tribe description as a labeled block below the header | 2026-07-31 09:44:40 EDT |
+| — | — | `146982d` | feat(ace): render tribe description as a labeled block below the header | 2026-07-31 09:44:40 EDT |

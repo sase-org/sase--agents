@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e023e68`](https://github.com/sase-org/sase/commit/e023e68a9d8e363a92e2504e881d92d00f26c39d) | feat(ace-tribes): drop bundled research tribe display config | 2026-07-31 09:01:44 EDT |
+| — | `e023e68` | feat(ace-tribes): drop bundled research tribe display config | 2026-07-31 09:01:44 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [q1](../../sessions/bbugyi200.athena.q1.md) (session · 2) | ancestor | active 1, completed 1 |
+| [q1](../../sessions/bbugyi200.athena.q1.md) (session · 2) | ancestor | completed 1, dismissed 1 |

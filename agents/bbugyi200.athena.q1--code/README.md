@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`ba611aa`](https://github.com/sase-org/sase/commit/ba611aa4834ce85727808aa2738687dae16515a4) | feat(ace-tribes): require a description for configured agent tribes | 2026-07-31 07:59:03 EDT |
+| — | `ba611aa` | feat(ace-tribes): require a description for configured agent tribes | 2026-07-31 07:59:03 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [q1.f0](../../sessions/bbugyi200.athena.q1.f0.md) (session · 3) | descendant | active 2, completed 1 |
+| [q1.f0](../../sessions/bbugyi200.athena.q1.f0.md) (session · 3) | descendant | active 1, completed 1, dismissed 1 |
