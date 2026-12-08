@@ -1491,7 +1491,7 @@
 | [rc](hoods/rc/README.md) | 3 | 1 | completed 1, dismissed 2 |
 | [rd](hoods/rd/README.md) | 1 | 0 | dismissed 1 |
 | [refresh\_docs](hoods/refresh_docs/README.md) | 64 | 0 | active 2, completed 60, waiting 2 |
-| [research](hoods/research/README.md) | 1269 | 29 | active 5, completed 159, dismissed 1061, failed 39, waiting 5 |
+| [research](hoods/research/README.md) | 1269 | 29 | active 4, completed 160, dismissed 1061, failed 39, waiting 5 |
 | [research\_swarm](hoods/research_swarm/README.md) | 45 | 0 | completed 45 |
 | [rf](hoods/rf/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [rg](hoods/rg/README.md) | 2 | 1 | completed 1, dismissed 1 |
