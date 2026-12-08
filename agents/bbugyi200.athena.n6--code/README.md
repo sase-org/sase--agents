@@ -21,12 +21,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`d4198f1`](https://github.com/sase-org/sase/commit/d4198f1cc9b1e87b361fd80b6e0f99c94c5cec27) | feat: illustrate agents sidecar lifecycle | 2026-07-28 13:17:44 EDT |
+| — | `d4198f1` | feat: illustrate agents sidecar lifecycle | 2026-07-28 13:17:44 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [n6.f0](../bbugyi200.athena.n6.f0/README.md) | descendant | active |
+| [n6.f0](../bbugyi200.athena.n6.f0/README.md) | descendant | dismissed |
 | [n6.f0.f0](../bbugyi200.athena.n6.f0.f0/README.md) | descendant | active |
-| [n6.f0.f1](../bbugyi200.athena.n6.f0.f1/README.md) | descendant | active |
+| [n6.f0.f1](../bbugyi200.athena.n6.f0.f1/README.md) | descendant | dismissed |

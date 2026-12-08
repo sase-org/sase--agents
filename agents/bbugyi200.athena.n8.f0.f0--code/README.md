@@ -21,11 +21,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8049b46`](https://github.com/sase-org/sase/commit/8049b46ccb83fa3f88ecb8aba4d70545111f19aa) | fix: label sidecar commits by repository role | 2026-07-28 13:37:31 EDT |
+| — | `8049b46` | fix: label sidecar commits by repository role | 2026-07-28 13:37:31 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [n8.f0](../bbugyi200.athena.n8.f0/README.md) | ancestor | active |
-| [n8](../bbugyi200.athena.n8/README.md) | ancestor | active |
+| [n8.f0](../bbugyi200.athena.n8.f0/README.md) | ancestor | dismissed |
+| [n8](../bbugyi200.athena.n8/README.md) | ancestor | dismissed |
