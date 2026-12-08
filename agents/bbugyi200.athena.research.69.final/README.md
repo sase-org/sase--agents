@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.69.final
 
-**Global name:** `bbugyi200.athena.research.69.final` · **State:** waiting · **Source run:** `run-eb06316cf7843a3dfc3df53289a1d6e2`
+**Global name:** `bbugyi200.athena.research.69.final` · **State:** completed · **Source run:** `run-eb06316cf7843a3dfc3df53289a1d6e2`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261208134926
+- Timing: 2026-12-08T19:13:20.294797+00:00 → 2026-12-08T19:25:05.680798+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/research\_swarm\_planner\_weight\_and\_linker\_wait/research\_swarm\_planner\_weight\_and\_linker\_wait\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_s… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/research_swarm_planner_weight_and_linker_wait/research_swarm_planner_weight_and_linker_wait__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261208134926/research_swarm_planner_weight_and_linker_wait__final-8ab61fd319e6.md
+  ref: file:explicit:10c2d71df6cdce5d684ce1e9
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/research_swarm_planner_weight_and_linker_wait/research_swarm_planner_weight_and_linker_wait__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
