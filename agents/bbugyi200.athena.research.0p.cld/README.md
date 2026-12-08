@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `77c2177` | docs(research): survey admin center tab migration candidates | 2026-06-26 15:29:32 EDT |
+| sase | [`77c2177`](https://github.com/sase-org/sase/commit/77c2177e9e2d795faf3acce3b7638cc06efca698) | docs(research): survey admin center tab migration candidates | 2026-06-26 15:29:32 EDT |
 
 ## Neighbors
 
@@ -80,4 +80,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

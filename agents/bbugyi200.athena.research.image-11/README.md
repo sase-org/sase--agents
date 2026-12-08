@@ -17,7 +17,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `011a0d8` | chore: add remote agent research infographic | 2026-06-06 13:27:04 EDT |
+| sase | [`011a0d8`](https://github.com/sase-org/sase/commit/011a0d8890500ef362675bd6e0f04ce3069ca704) | chore: add remote agent research infographic | 2026-06-06 13:27:04 EDT |
 
 ## Neighbors
 
@@ -73,4 +73,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1161 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1170 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

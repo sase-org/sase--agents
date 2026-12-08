@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `03a52fe` | docs: add research on TUI + xprompt LSP shared-index freeze | 2026-06-27 16:10:10 EDT |
+| sase | [`03a52fe`](https://github.com/sase-org/sase/commit/03a52fe838468a0b067faf2a393251f54907c1fe) | docs: add research on TUI + xprompt LSP shared-index freeze | 2026-06-27 16:10:10 EDT |
 
 ## Neighbors
 
@@ -82,4 +82,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1156 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1165 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

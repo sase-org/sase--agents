@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `2909601` | docs: add research on Gemini CLI deprecation and Antigravity migration | 2026-06-19 14:07:22 EDT |
+| sase | [`2909601`](https://github.com/sase-org/sase/commit/2909601e80a0fb7af0827728f779eed4be87563d) | docs: add research on Gemini CLI deprecation and Antigravity migration | 2026-06-19 14:07:22 EDT |
 
 ## Neighbors
 
@@ -81,4 +81,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1157 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1166 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

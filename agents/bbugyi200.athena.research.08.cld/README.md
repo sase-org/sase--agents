@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `d6172a0` | docs: add ACE demo-video tooling research | 2026-06-23 06:59:13 EDT |
+| sase | [`d6172a0`](https://github.com/sase-org/sase/commit/d6172a0e204c980a776c87576841cae9ca565a5f) | docs: add ACE demo-video tooling research | 2026-06-23 06:59:13 EDT |
 
 ## Neighbors
 
@@ -80,4 +80,4 @@
 | [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | dismissed |
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
-| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

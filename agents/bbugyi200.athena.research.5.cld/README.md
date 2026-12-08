@@ -17,7 +17,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `1c6e59d` | chore: add new-user onboarding improvements research | 2026-06-09 18:09:48 EDT |
+| sase | [`1c6e59d`](https://github.com/sase-org/sase/commit/1c6e59deae9a19d414c279edffd8ab57787bd004) | chore: add new-user onboarding improvements research | 2026-06-09 18:09:48 EDT |
 
 ## Neighbors
 
@@ -76,4 +76,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

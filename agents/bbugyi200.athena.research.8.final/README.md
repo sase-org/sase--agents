@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `690d4a3` | chore: consolidate repeat STOP variable research into one doc | 2026-06-11 19:21:00 EDT |
+| sase | [`690d4a3`](https://github.com/sase-org/sase/commit/690d4a3bee64454f19ba9f9252e1f405d14f171f) | chore: consolidate repeat STOP variable research into one doc | 2026-06-11 19:21:00 EDT |
 
 ## Variables
 
@@ -95,4 +95,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

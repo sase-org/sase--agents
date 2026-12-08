@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `e072a65` | docs: consolidate TUI startup freeze research | 2026-06-26 11:55:32 EDT |
+| sase | [`e072a65`](https://github.com/sase-org/sase/commit/e072a659bcc85da321227b28923b805f4ec3d75e) | docs: consolidate TUI startup freeze research | 2026-06-26 11:55:32 EDT |
 
 ## Neighbors
 
@@ -82,4 +82,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1156 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1165 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

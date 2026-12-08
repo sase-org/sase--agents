@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | — | `4dde458` | fix(file-hooks): record dispatch outcomes and repair missed commit batches | 2026-08-21 17:35:14 EDT |
+| code | sase | [`4dde458`](https://github.com/sase-org/sase/commit/4dde458f593687ee4e8fb6734c1dbd1b0fef1215) | fix(file-hooks): record dispatch outcomes and repair missed commit batches | 2026-08-21 17:35:14 EDT |
 
 ## Neighbors
 
@@ -84,4 +84,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.0a.final](../agents/bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../agents/bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../agents/bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1157 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1166 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
