@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.8m.cdx](../bbugyi200.apollo.research.8m.cdx/README.md) | research.8m hood | completed |
 | [research.8m.cld](../bbugyi200.apollo.research.8m.cld/README.md) | research.8m hood | completed |
-| [research.8m.gem](../bbugyi200.apollo.research.8m.gem/README.md) | research.8m hood | active |
+| [research.8m.gem](../bbugyi200.apollo.research.8m.gem/README.md) | research.8m hood | completed |
 | [research.8m.grk](../bbugyi200.apollo.research.8m.grk/README.md) | research.8m hood | completed |
 | [research.8m.image](../bbugyi200.apollo.research.8m.image/README.md) | research.8m hood | waiting |
 | [research.8m.linker](../bbugyi200.apollo.research.8m.linker/README.md) | research.8m hood | waiting |

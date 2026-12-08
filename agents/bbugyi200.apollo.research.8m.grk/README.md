@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.8m.cdx](../bbugyi200.apollo.research.8m.cdx/README.md) | research.8m hood | completed |
 | [research.8m.cld](../bbugyi200.apollo.research.8m.cld/README.md) | research.8m hood | completed |
 | [research.8m.final](../bbugyi200.apollo.research.8m.final/README.md) | research.8m hood | waiting |
-| [research.8m.gem](../bbugyi200.apollo.research.8m.gem/README.md) | research.8m hood | active |
+| [research.8m.gem](../bbugyi200.apollo.research.8m.gem/README.md) | research.8m hood | completed |
 | [research.8m.image](../bbugyi200.apollo.research.8m.image/README.md) | research.8m hood | waiting |
 | [research.8m.linker](../bbugyi200.apollo.research.8m.linker/README.md) | research.8m hood | waiting |
 | [research.8m.mus](../bbugyi200.apollo.research.8m.mus/README.md) | research.8m hood | completed |
