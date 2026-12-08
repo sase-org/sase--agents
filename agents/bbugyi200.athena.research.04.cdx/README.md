@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.04.cdx
 
-**Global name:** `bbugyi200.athena.research.04.cdx` · **State:** active · **Source run:** `run-00a01888b3972ed1fbe2ccf052463759`
+**Global name:** `bbugyi200.athena.research.04.cdx` · **State:** dismissed · **Source run:** `run-00a01888b3972ed1fbe2ccf052463759`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-5.6-sol
 - Provider: codex
-- Timing: 2026-08-09T17:54:42.722558+00:00
+- Timing: 2026-08-09T13:54:42.722558 → 2026-08-09T14:07:08.871341
 - Commits: [1](#commits)
 
 ## Files
@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f6159ce`](https://github.com/sase-org/sase/commit/f6159cea5c8d9fcdef16ba6ef799ff39078e65be) | docs: add SASE rename research | 2026-06-22 07:55:20 EDT |
+| — | `f6159ce` | docs: add SASE rename research | 2026-06-22 07:55:20 EDT |
 
 ## Neighbors
 
@@ -38,8 +38,8 @@
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -77,7 +77,7 @@
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
 | [research.0b.cdx](../bbugyi200.athena.research.0b.cdx/README.md) | research hood | dismissed |
-| [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | active |
+| [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | dismissed |
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
 | … and 1158 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

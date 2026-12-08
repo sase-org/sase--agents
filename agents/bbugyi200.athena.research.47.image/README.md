@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.47.image
 
-**Global name:** `bbugyi200.athena.research.47.image` · **State:** active · **Source run:** `run-0606558c41cb689dffe63e34b9c56e6c`
+**Global name:** `bbugyi200.athena.research.47.image` · **State:** dismissed · **Source run:** `run-0606558c41cb689dffe63e34b9c56e6c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-10-09T18:15:37.302418+00:00
+- Timing: 2026-10-09T14:15:37.302418 → 2026-10-09T14:24:33.718137
 - Commits: 0
 - Variables: [1](#variables)
 
@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.47.cdx](../bbugyi200.athena.research.47.cdx/README.md) | research.47 hood | dismissed |
 | [research.47.cld](../bbugyi200.athena.research.47.cld/README.md) | research.47 hood | dismissed |
-| [research.47.final](../bbugyi200.athena.research.47.final/README.md) | research.47 hood | active |
+| [research.47.final](../bbugyi200.athena.research.47.final/README.md) | research.47 hood | dismissed |
 | [research.47.gem](../bbugyi200.athena.research.47.gem/README.md) | research.47 hood | dismissed |
 | [research.47.grk](../bbugyi200.athena.research.47.grk/README.md) | research.47 hood | dismissed |
 | [research.47.linker](../bbugyi200.athena.research.47.linker/README.md) | research.47 hood | dismissed |
@@ -56,8 +56,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -68,7 +68,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.03.cld](../bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |

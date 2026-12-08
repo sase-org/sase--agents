@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6e96ff1`](https://github.com/sase-org/sase/commit/6e96ff12fdb14cab6f7ff6cbb7c8074db6efc678) | feat(llm): load balance cheapest alias by default | 2026-08-01 11:06:49 EDT |
+| — | `6e96ff1` | feat(llm): load balance cheapest alias by default | 2026-08-01 11:06:49 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [rc](../bbugyi200.athena.rc/README.md) | ancestor | active |
+| [rc](../bbugyi200.athena.rc/README.md) | ancestor | dismissed |

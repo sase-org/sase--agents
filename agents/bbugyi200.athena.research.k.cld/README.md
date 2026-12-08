@@ -21,13 +21,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e15a9aa`](https://github.com/sase-org/sase/commit/e15a9aabdb800b758575f8e1fa653079bcbb03ae) | docs(research): add TUI performance profiling findings | 2026-06-15 21:47:22 EDT |
+| — | `e15a9aa` | docs(research): add TUI performance profiling findings | 2026-06-15 21:47:22 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.k.cdx](../bbugyi200.athena.research.k.cdx/README.md) | research.k hood | active |
+| [research.k.cdx](../bbugyi200.athena.research.k.cdx/README.md) | research.k hood | dismissed |
 | [research.k.final](../bbugyi200.athena.research.k.final/README.md) | research.k hood | dismissed |
 | [research.k.image](../bbugyi200.athena.research.k.image/README.md) | research.k hood | dismissed |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
@@ -38,8 +38,8 @@
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -50,7 +50,7 @@
 | [research.03.cld](../bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |

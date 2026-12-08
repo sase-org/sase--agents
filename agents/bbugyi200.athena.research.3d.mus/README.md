@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.3d.mus
 
-**Global name:** `bbugyi200.athena.research.3d.mus` · **State:** active · **Source run:** `run-0082375b808e91089980cf6c9860c0f9`
+**Global name:** `bbugyi200.athena.research.3d.mus` · **State:** dismissed · **Source run:** `run-0082375b808e91089980cf6c9860c0f9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-10-02T16:46:31.992462+00:00
+- Timing: 2026-10-02T12:46:31.992462 → 2026-10-02T12:55:29.756037
 - Commits: 0
 
 ## Files
@@ -36,8 +36,8 @@
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -48,7 +48,7 @@
 | [research.03.cld](../bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |

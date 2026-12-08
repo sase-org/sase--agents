@@ -17,8 +17,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6dc9d4f`](https://github.com/sase-org/sase/commit/6dc9d4fc9158ea900d3f91b24a6a5856fb9e62b5) | chore: Add SDD prompt and plan for tui\_startup\_freeze\_layer1 | 2026-06-23 14:52:52 EDT |
-| sase | [`4998611`](https://github.com/sase-org/sase/commit/49986114d251c67b51e3774bdf4e330f466b9aae) | perf(tui): defer artifact index maintenance off the event loop | 2026-06-23 15:08:32 EDT |
+| — | `6dc9d4f` | chore: Add SDD prompt and plan for tui\_startup\_freeze\_layer1 | 2026-06-23 14:52:52 EDT |
+| — | `4998611` | perf(tui): defer artifact index maintenance off the event loop | 2026-06-23 15:08:32 EDT |
 
 ## Neighbors
 
@@ -36,8 +36,8 @@
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -48,7 +48,7 @@
 | [research.03.cld](../bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |
@@ -74,8 +74,8 @@
 | [research.09.final](../bbugyi200.athena.research.09.final/README.md) | research hood | dismissed |
 | [research.09.image](../bbugyi200.athena.research.09.image/README.md) | research hood | dismissed |
 | [research.0b.cdx](../bbugyi200.athena.research.0b.cdx/README.md) | research hood | dismissed |
-| [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | active |
+| [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | dismissed |
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
-| [research.0c.cdx](../bbugyi200.athena.research.0c.cdx/README.md) | research hood | active |
+| [research.0c.cdx](../bbugyi200.athena.research.0c.cdx/README.md) | research hood | dismissed |
 | … and 1157 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`094ee4a`](https://github.com/sase-org/sase/commit/094ee4ab617c54e6308f212594d3cfec741ca69f) | docs: overhaul README and PyPI rendering | 2026-07-17 10:24:41 EDT |
+| code | — | `094ee4a` | docs: overhaul README and PyPI rendering | 2026-07-17 10:24:41 EDT |
 
 ## Neighbors
 
@@ -42,8 +42,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.00.cld](../agents/bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../agents/bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../agents/bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../agents/bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../agents/bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../agents/bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../agents/bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../agents/bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../agents/bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../agents/bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -54,7 +54,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.03.cld](../agents/bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../agents/bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../agents/bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../agents/bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../agents/bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../agents/bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../agents/bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../agents/bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |

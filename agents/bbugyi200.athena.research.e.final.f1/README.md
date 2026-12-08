@@ -17,8 +17,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f3531a7`](https://github.com/sase-org/sase/commit/f3531a7ab877f8bda57f550e0548207552fadde5) | chore: Add SDD prompt and plan for agents\_tab\_revert\_agent\_commits | 2026-06-14 10:46:44 EDT |
-| sase | [`bf81671`](https://github.com/sase-org/sase/commit/bf816714784875ee326cfdc4f6adc3219edd95af) | feat(ace): add Agents-tab leader \`,r\` revert for done agents | 2026-06-14 11:14:59 EDT |
+| — | `f3531a7` | chore: Add SDD prompt and plan for agents\_tab\_revert\_agent\_commits | 2026-06-14 10:46:44 EDT |
+| — | `bf81671` | feat(ace): add Agents-tab leader \`,r\` revert for done agents | 2026-06-14 11:14:59 EDT |
 
 ## Neighbors
 
@@ -38,8 +38,8 @@
 | [research.00.cld](../bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
 | [research.00.final](../bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
 | [research.00.image](../bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
-| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | active |
-| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | active |
+| [research.01.cdx](../bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
 | [research.01.final](../bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
 | [research.01.image](../bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
 | [research.02.cdx](../bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
@@ -50,7 +50,7 @@
 | [research.03.cld](../bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
 | [research.03.final](../bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
 | [research.03.image](../bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
-| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | active |
+| [research.04.cdx](../bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
 | [research.04.cld](../bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
 | [research.04.final](../bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
 | [research.04.image](../bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |
