@@ -21,12 +21,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`4ee5cd0`](https://github.com/sase-org/sase/commit/4ee5cd092b45fe813c6e359f04f9248f8ff71c6a) | feat(ace): raise history word completion default | 2026-07-29 08:19:15 EDT |
+| — | `4ee5cd0` | feat(ace): raise history word completion default | 2026-07-29 08:19:15 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [ny.f0](../../sessions/bbugyi200.athena.ny.f0.md) (session · 2) | descendant | active 1, completed 1 |
-| [ny.f1](../bbugyi200.athena.ny.f1/README.md) | descendant | active |
-| [ny.f1.f0](../bbugyi200.athena.ny.f1.f0/README.md) | descendant | active |
+| [ny.f0](../../sessions/bbugyi200.athena.ny.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |
+| [ny.f1](../bbugyi200.athena.ny.f1/README.md) | descendant | dismissed |
+| [ny.f1.f0](../bbugyi200.athena.ny.f1.f0/README.md) | descendant | dismissed |

@@ -21,12 +21,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1054f3b`](https://github.com/sase-org/sase/commit/1054f3b79dc1f8b71e8f5b2913f18f3b0a90a699) | feat(ace): delete persistent completion entries | 2026-07-29 08:59:41 EDT |
+| — | `1054f3b` | feat(ace): delete persistent completion entries | 2026-07-29 08:59:41 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [ny](../../sessions/bbugyi200.athena.ny.md) (session · 2) | ancestor | active 1, completed 1 |
-| [ny.f1](../bbugyi200.athena.ny.f1/README.md) | ny hood | active |
-| [ny.f1.f0](../bbugyi200.athena.ny.f1.f0/README.md) | ny hood | active |
+| [ny](../../sessions/bbugyi200.athena.ny.md) (session · 2) | ancestor | completed 1, dismissed 1 |
+| [ny.f1](../bbugyi200.athena.ny.f1/README.md) | ny hood | dismissed |
+| [ny.f1.f0](../bbugyi200.athena.ny.f1.f0/README.md) | ny hood | dismissed |

@@ -21,11 +21,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f36f37d`](https://github.com/sase-org/sase/commit/f36f37d3ceb5154e1b23602f5ce50ed44eebb52d) | feat(ace): link epic summaries to hosted bead pages | 2026-07-29 08:35:18 EDT |
+| — | `f36f37d` | feat(ace): link epic summaries to hosted bead pages | 2026-07-29 08:35:18 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [nx.f0](../../sessions/bbugyi200.athena.nx.f0.md) (session · 2) | descendant | active 1, completed 1 |
-| [nx.f0.f0](../../sessions/bbugyi200.athena.nx.f0.f0.md) (session · 2) | descendant | active 1, completed 1 |
+| [nx.f0](../../sessions/bbugyi200.athena.nx.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |
+| [nx.f0.f0](../../sessions/bbugyi200.athena.nx.f0.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |

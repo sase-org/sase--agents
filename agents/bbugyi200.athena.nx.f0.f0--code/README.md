@@ -21,11 +21,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`13b8aab`](https://github.com/sase-org/sase/commit/13b8aab3687aefc453a9cdf7681572a24ed91844) | fix: keep epic page labels inline with URLs | 2026-07-29 10:26:44 EDT |
+| — | `13b8aab` | fix: keep epic page labels inline with URLs | 2026-07-29 10:26:44 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [nx.f0](../../sessions/bbugyi200.athena.nx.f0.md) (session · 2) | ancestor | active 1, completed 1 |
-| [nx](../../sessions/bbugyi200.athena.nx.md) (session · 2) | ancestor | active 1, completed 1 |
+| [nx.f0](../../sessions/bbugyi200.athena.nx.f0.md) (session · 2) | ancestor | completed 1, dismissed 1 |
+| [nx](../../sessions/bbugyi200.athena.nx.md) (session · 2) | ancestor | completed 1, dismissed 1 |
