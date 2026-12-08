@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8b6f8fd`](https://github.com/sase-org/sase/commit/8b6f8fdfe2d3019706f416da0fe886f78b1e7ad4) | fix: keep epic bead agents at default priority | 2026-08-01 08:18:17 EDT |
+| — | `8b6f8fd` | fix: keep epic bead agents at default priority | 2026-08-01 08:18:17 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [r0.f0](../../sessions/bbugyi200.athena.r0.f0.md) (session · 2) | descendant | active 1, completed 1 |
+| [r0.f0](../../sessions/bbugyi200.athena.r0.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |

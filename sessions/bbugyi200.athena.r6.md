@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `r6` · Members: 2
 ```mermaid
 flowchart TD
   n0["r6--code [completed]"]
-  n1["r6--plan [active]"]
+  n1["r6--plan [dismissed]"]
   n0 --> n1
 ```
 
@@ -18,10 +18,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-code"></a>code | r6--code | completed | sonnet / claude | 2026-08-01T13:04:13.272327+00:00 | [1](../agents/bbugyi200.athena.r6--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.r6--code/chat.md) |
-| <a id="member-plan"></a>plan | r6--plan | active | opus / claude | 2026-08-01T12:54:45.022123+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.r6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.r6--plan/chat.md) |
+| <a id="member-plan"></a>plan | r6--plan | dismissed | opus / claude | 2026-08-01T08:54:45.022123 → 2026-08-01T09:51:07.457681 | 0 | [Prompt](../agents/bbugyi200.athena.r6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.r6--plan/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`6e8029b`](https://github.com/sase-org/sase/commit/6e8029b7b460bf1c38e857bc0f605b0381a6f2cb) | feat(bead): colorize and syntax-highlight \`sase bead show\` | 2026-08-01 09:48:41 EDT |
+| code | — | `6e8029b` | feat(bead): colorize and syntax-highlight \`sase bead show\` | 2026-08-01 09:48:41 EDT |

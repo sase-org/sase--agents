@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`c3de387`](https://github.com/sase-org/sase/commit/c3de3870ef61231e4ca2b3dd90075f63ad860b34) | fix: materialize linked repos as sibling projects | 2026-07-06 18:24:42 EDT |
+| — | `c3de387` | fix: materialize linked repos as sibling projects | 2026-07-06 18:24:42 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [r](../../sessions/bbugyi200.athena.r.md) (session · 2) | ancestor | active 1, completed 1 |
+| [r](../../sessions/bbugyi200.athena.r.md) (session · 2) | ancestor | completed 1, dismissed 1 |

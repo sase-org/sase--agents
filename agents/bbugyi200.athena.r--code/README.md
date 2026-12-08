@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7bd3c07`](https://github.com/sase-org/sase/commit/7bd3c07bbce8011b5ae24ea2d04ad2c2a18e88a1) | fix: catch dirty linked repos without open markers | 2026-07-06 17:42:17 EDT |
+| — | `7bd3c07` | fix: catch dirty linked repos without open markers | 2026-07-06 17:42:17 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [r.f1](../../sessions/bbugyi200.athena.r.f1.md) (session · 2) | descendant | active 1, completed 1 |
+| [r.f1](../../sessions/bbugyi200.athena.r.f1.md) (session · 2) | descendant | completed 1, dismissed 1 |

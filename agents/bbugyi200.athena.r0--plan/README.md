@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [r0.f0](../../sessions/bbugyi200.athena.r0.f0.md) (session · 2) | descendant | active 1, completed 1 |
+| [r0.f0](../../sessions/bbugyi200.athena.r0.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |
