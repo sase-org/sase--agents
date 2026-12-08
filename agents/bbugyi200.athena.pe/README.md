@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [pe](../../users/bbugyi200/machines/athena/hoods/pe/README.md) / pe
 
-**Global name:** `bbugyi200.athena.pe` · **State:** active · **Source run:** `run-900f4debe8a72da3777744008fdac104`
+**Global name:** `bbugyi200.athena.pe` · **State:** dismissed · **Source run:** `run-900f4debe8a72da3777744008fdac104`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** pe
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-5.6-sol
 - Provider: codex
-- Timing: 2026-07-30T14:58:46.158858+00:00
+- Timing: 2026-07-30T10:58:46.158858 → 2026-07-30T11:38:17.288720
 - Commits: [1](#commits)
 
 ## Files
@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e0b1ca4`](https://github.com/sase-org/sase/commit/e0b1ca4450b89a02b8f2bae3b019eddc649e1976) | feat(artifacts)!: copy created artifacts by default | 2026-07-30 11:37:08 EDT |
+| — | `e0b1ca4` | feat(artifacts)!: copy created artifacts by default | 2026-07-30 11:37:08 EDT |
