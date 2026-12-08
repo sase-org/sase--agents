@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`e5106d4`](https://github.com/sase-org/sase/commit/e5106d490f89ae28682a3264555f2d8722a4bacc) | fix(commit): scope conflict-repair verification to target repo | 2026-09-07 15:55:09 EDT |
+| code | — | `e5106d4` | fix(commit): scope conflict-repair verification to target repo | 2026-09-07 15:55:09 EDT |
 
 ## Neighbors
 

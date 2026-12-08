@@ -46,7 +46,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.62.gem](../bbugyi200.athena.research.62.gem/README.md) | research.62 hood | completed |
 | [research.62.image](../bbugyi200.athena.research.62.image/README.md) | research.62 hood | completed |
 | [research.62.linker](../bbugyi200.athena.research.62.linker/README.md) | research.62 hood | completed |
-| [research.62.linker.w0](../../sessions/bbugyi200.athena.research.62.linker.w0.md) (session · 3) | research.62 hood | active 1, completed 2 |
+| [research.62.linker.w0](../../sessions/bbugyi200.athena.research.62.linker.w0.md) (session · 3) | research.62 hood | completed 2, dismissed 1 |
 | [research.62.mus](../bbugyi200.athena.research.62.mus/README.md) | research.62 hood | completed |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
