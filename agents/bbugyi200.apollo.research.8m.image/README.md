@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.8m.image
 
-**Global name:** `bbugyi200.apollo.research.8m.image` · **State:** waiting · **Source run:** `run-19b02dc27e8f3c0dcd9e4a80608741ee`
+**Global name:** `bbugyi200.apollo.research.8m.image` · **State:** completed · **Source run:** `run-19b02dc27e8f3c0dcd9e4a80608741ee`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,47 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 20261208111505
+- Timing: 2026-12-08T16:49:57.977124+00:00 → 2026-12-08T16:59:07.844717+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/how\_i\_use\_sase\_epic\_pick/how\_i\_use\_sase\_epic\_pick.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261208111505/how\_i\_use\_sase\_epic\_p… |
+| `diagrams` | {considered: 16, count: 1, manifest: 202612/how\_i\_use\_sase\_epic\_pick/how\_i\_use\_sase\_epic\_pick.diagrams.md, source\_ref: file:explicit:bb728120cd5464a0d74ac82f, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/how_i_use_sase_epic_pick/how_i_use_sase_epic_pick.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261208111505/how_i_use_sase_epic_pick.diagrams-f737e0bd0be6.md
+  ref: file:explicit:c5b0eae46138694109d2ef0c
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/how_i_use_sase_epic_pick/how_i_use_sase_epic_pick.diagrams.md
+- kind: image
+  label: image:202612/how_i_use_sase_epic_pick/how_i_use_sase_epic_pick_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261208111505/how_i_use_sase_epic_pick_infographic-9393a24ee5d6.png
+  ref: file:explicit:dabdc9720cd36cfd340e0359
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/how_i_use_sase_epic_pick/how_i_use_sase_epic_pick_infographic.png
+```
+
+#### diagrams
+
+```yaml
+considered: 16
+count: 1
+manifest: 202612/how_i_use_sase_epic_pick/how_i_use_sase_epic_pick.diagrams.md
+source_ref: file:explicit:bb728120cd5464a0d74ac82f
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
