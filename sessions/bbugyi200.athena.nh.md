@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `nh` · Members: 2
 
 ```mermaid
 flowchart TD
-  n0["nh--plan [active]"]
+  n0["nh--plan [dismissed]"]
   n1["nh--code [completed]"]
   n0 --> n1
 ```
@@ -17,11 +17,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | nh--plan | active | gpt-5.6-sol / codex | 2026-07-28T21:28:46.731520+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.nh--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.nh--plan/chat.md) |
+| <a id="member-plan"></a>plan | nh--plan | dismissed | gpt-5.6-sol / codex | 2026-07-28T17:28:46.731520 → 2026-07-28T18:01:29.684411 | 0 | [Prompt](../agents/bbugyi200.athena.nh--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.nh--plan/chat.md) |
 | <a id="member-code"></a>code | nh--code | completed | gpt-5.6-sol / codex | 2026-07-28T21:36:56.243863+00:00 | [1](../agents/bbugyi200.athena.nh--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.nh--code/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`5568411`](https://github.com/sase-org/sase/commit/5568411c9545b2c34bd112fb30f0d39afd4aacc2) | fix(tui): tighten commas after xprompt completions | 2026-07-28 18:00:32 EDT |
+| code | — | `5568411` | fix(tui): tighten commas after xprompt completions | 2026-07-28 18:00:32 EDT |

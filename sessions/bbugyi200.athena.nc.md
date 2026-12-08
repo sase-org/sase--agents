@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `nc` · Members: 2
 ```mermaid
 flowchart TD
   n0["nc--code [completed]"]
-  n1["nc--plan [active]"]
+  n1["nc--plan [dismissed]"]
   n0 --> n1
 ```
 
@@ -18,10 +18,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-code"></a>code | nc--code | completed | gpt-5.6-sol / codex | 2026-07-28T19:52:15.681332+00:00 | [1](../agents/bbugyi200.athena.nc--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.nc--code/chat.md) |
-| <a id="member-plan"></a>plan | nc--plan | active | opus / claude | 2026-07-28T19:43:36.931213+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.nc--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.nc--plan/chat.md) |
+| <a id="member-plan"></a>plan | nc--plan | dismissed | opus / claude | 2026-07-28T15:43:36.931213 → 2026-07-28T16:17:21.120259 | 0 | [Prompt](../agents/bbugyi200.athena.nc--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.nc--plan/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`9cdfb37`](https://github.com/sase-org/sase/commit/9cdfb378a43753436abac5a9c673f4efa8c60e51) | fix(ace): escape dead-end panel row focus | 2026-07-28 16:16:27 EDT |
+| code | — | `9cdfb37` | fix(ace): escape dead-end panel row focus | 2026-07-28 16:16:27 EDT |
