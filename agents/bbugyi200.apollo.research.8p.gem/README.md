@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.8p.cld](../bbugyi200.apollo.research.8p.cld/README.md) | research.8p hood | completed |
 | [research.8p.final](../bbugyi200.apollo.research.8p.final/README.md) | research.8p hood | completed |
 | [research.8p.grk](../bbugyi200.apollo.research.8p.grk/README.md) | research.8p hood | completed |
-| [research.8p.image](../bbugyi200.apollo.research.8p.image/README.md) | research.8p hood | waiting |
+| [research.8p.image](../bbugyi200.apollo.research.8p.image/README.md) | research.8p hood | completed |
 | [research.8p.linker](../bbugyi200.apollo.research.8p.linker/README.md) | research.8p hood | waiting |
 | [research.8p.mus](../bbugyi200.apollo.research.8p.mus/README.md) | research.8p hood | completed |
 | [research.8p.plan](../bbugyi200.apollo.research.8p.plan/README.md) | research.8p hood | waiting |
