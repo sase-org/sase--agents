@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.69.cdx
 
-**Global name:** `bbugyi200.athena.research.69.cdx` · **State:** active · **Source run:** `run-e05a03266bfad1ffd63843e6819e64d8`
+**Global name:** `bbugyi200.athena.research.69.cdx` · **State:** completed · **Source run:** `run-e05a03266bfad1ffd63843e6819e64d8`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-08T18:50:25.832213+00:00
+- Timing: 2026-12-08T18:50:25.832213+00:00 → 2026-12-08T18:59:18.843037+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
