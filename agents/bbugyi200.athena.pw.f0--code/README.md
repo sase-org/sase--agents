@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e5361f4`](https://github.com/sase-org/sase/commit/e5361f4dee7eec736acd8e4f32812f804cb998a1) | feat(llm-provider): hide fakey from model pickers and %model completion | 2026-07-31 07:22:44 EDT |
+| — | `e5361f4` | feat(llm-provider): hide fakey from model pickers and %model completion | 2026-07-31 07:22:44 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [pw](../../sessions/bbugyi200.athena.pw.md) (session · 2) | ancestor | active 1, completed 1 |
+| [pw](../../sessions/bbugyi200.athena.pw.md) (session · 2) | ancestor | completed 1, dismissed 1 |

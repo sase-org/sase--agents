@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e0d2476`](https://github.com/sase-org/sase/commit/e0d2476f1d3bbe665b52f80858f138c4485494c0) | Update built-in model aliases for Claude and Codex catalog | 2026-07-31 07:01:24 EDT |
+| — | `e0d2476` | Update built-in model aliases for Claude and Codex catalog | 2026-07-31 07:01:24 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [pw.f0](../../sessions/bbugyi200.athena.pw.f0.md) (session · 2) | descendant | active 1, completed 1 |
+| [pw.f0](../../sessions/bbugyi200.athena.pw.f0.md) (session · 2) | descendant | completed 1, dismissed 1 |
