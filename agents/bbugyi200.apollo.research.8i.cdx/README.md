@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.8i.cdx
 
-**Global name:** `bbugyi200.apollo.research.8i.cdx` · **State:** active · **Source run:** `run-9e55d042f9dbf71cf773122b2759feca`
+**Global name:** `bbugyi200.apollo.research.8i.cdx` · **State:** completed · **Source run:** `run-9e55d042f9dbf71cf773122b2759feca`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-08T13:47:52.111412+00:00
+- Timing: 2026-12-08T13:47:52.111412+00:00 → 2026-12-08T13:55:48.078176+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/winter-break-first-blog-release-timing\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261208084653/winter-break-first-blog-release-timi… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/winter-break-first-blog-release-timing__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261208084653/winter-break-first-blog-release-timing__cdx-0977c57f021a.md
+  ref: file:explicit:f6e54990f7efc9c82e02b50d
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/winter-break-first-blog-release-timing__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
