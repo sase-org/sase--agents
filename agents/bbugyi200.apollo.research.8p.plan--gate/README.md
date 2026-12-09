@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.8p.plan](../../sessions/bbugyi200.apollo.research.8p.plan.md) / research.8p.plan--gate
 
-**Global name:** `bbugyi200.apollo.research.8p.plan--gate` · **State:** active · **Source run:** `run-8cb8bd2d51431f486315dd569372b656`
+**Global name:** `bbugyi200.apollo.research.8p.plan--gate` · **State:** completed · **Source run:** `run-8cb8bd2d51431f486315dd569372b656`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-08T23:26:42.372832+00:00
+- Timing: 2026-12-08T23:26:42.372832+00:00 → 2026-12-08T23:44:16.505314+00:00
 - Commits: 0
 
 ## Neighbors
