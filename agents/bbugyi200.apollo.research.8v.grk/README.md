@@ -12,16 +12,35 @@
 - Provider: grok
 - Timing: 2026-12-09T21:13:36.948556+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_close\_teleprompter/sase\_blog\_close\_teleprompter\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261209161123/sase\_blog\_close\_t… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_close_teleprompter/sase_blog_close_teleprompter__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261209161123/sase_blog_close_teleprompter__grk-ff3dc23de4ed.md
+  ref: file:explicit:09a8deaf39133cdef03e9ca9
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_close_teleprompter/sase_blog_close_teleprompter__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.8v.cdx](../bbugyi200.apollo.research.8v.cdx/README.md) | research.8v hood | active |
+| [research.8v.cdx](../bbugyi200.apollo.research.8v.cdx/README.md) | research.8v hood | completed |
 | [research.8v.cld](../bbugyi200.apollo.research.8v.cld/README.md) | research.8v hood | active |
 | [research.8v.final](../bbugyi200.apollo.research.8v.final/README.md) | research.8v hood | waiting |
 | [research.8v.image](../bbugyi200.apollo.research.8v.image/README.md) | research.8v hood | waiting |
