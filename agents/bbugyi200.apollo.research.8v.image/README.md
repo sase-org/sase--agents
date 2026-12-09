@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261209161126
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/sase\_blog\_conclusion\_cue\_cards/sase\_blog\_conclusion\_cue\_cards\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261209161126/sase\_blog\_c… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/sase_blog_conclusion_cue_cards/sase_blog_conclusion_cue_cards_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261209161126/sase_blog_conclusion_cue_cards_infographic-4f4b61151423.png
+  ref: file:explicit:dbc71ffe1e333e0bedc02b62
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/sase_blog_conclusion_cue_cards/sase_blog_conclusion_cue_cards_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.8v.cdx](../bbugyi200.apollo.research.8v.cdx/README.md) | research.8v hood | completed |
 | [research.8v.cld](../bbugyi200.apollo.research.8v.cld/README.md) | research.8v hood | completed |
-| [research.8v.final](../bbugyi200.apollo.research.8v.final/README.md) | research.8v hood | waiting |
+| [research.8v.final](../bbugyi200.apollo.research.8v.final/README.md) | research.8v hood | completed |
 | [research.8v.grk](../bbugyi200.apollo.research.8v.grk/README.md) | research.8v hood | completed |
 | [research.8v.linker](../bbugyi200.apollo.research.8v.linker/README.md) | research.8v hood | waiting |
 | [research.8v.mus](../bbugyi200.apollo.research.8v.mus/README.md) | research.8v hood | completed |
