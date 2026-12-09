@@ -41,3 +41,9 @@
 ```
 
 Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [ii.f0](../../sessions/bbugyi200.apollo.ii.f0.md) (session · 3) | descendant | completed 3 |
