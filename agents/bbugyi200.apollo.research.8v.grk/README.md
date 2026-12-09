@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.8v.grk
 
-**Global name:** `bbugyi200.apollo.research.8v.grk` · **State:** active · **Source run:** `run-e9098fd8fe2369e67742e335244f6329`
+**Global name:** `bbugyi200.apollo.research.8v.grk` · **State:** completed · **Source run:** `run-e9098fd8fe2369e67742e335244f6329`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-09T21:13:36.948556+00:00
+- Timing: 2026-12-09T21:13:36.948556+00:00 → 2026-12-09T21:24:53.615549+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
