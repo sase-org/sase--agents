@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e489558`](https://github.com/sase-org/sase/commit/e489558571a747220f7912156f1ebed7fb95e7b5) | feat(memory): add on-demand web roster loading axis | 2026-11-25 16:54:19 EST |
+| — | `e489558` | feat(memory): add on-demand web roster loading axis | 2026-11-25 16:54:19 EST |
 
 ## Neighbors
 
@@ -33,4 +33,4 @@
 | [sase-1v7.3](../../sessions/bbugyi200.athena.sase-1v7.3.md) (session · 3) | sase-1v7 hood | completed 2, failed 1 |
 | [sase-1v7.4](../bbugyi200.athena.sase-1v7.4/README.md) | sase-1v7 hood | completed |
 | [sase-1v7.5](../bbugyi200.athena.sase-1v7.5/README.md) | sase-1v7 hood | completed |
-| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | active 1, completed 3 |
+| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | completed 3, failed 1 |

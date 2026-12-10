@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1a468da`](https://github.com/sase-org/sase/commit/1a468da521f18d4a29ad7c2787c41634f9194db1) | feat(memory): add audited roster web read with bare-web guard | 2026-11-25 17:35:21 EST |
+| — | `1a468da` | feat(memory): add audited roster web read with bare-web guard | 2026-11-25 17:35:21 EST |
 
 ## Neighbors
 
@@ -33,4 +33,4 @@
 | [sase-1v7.3](../../sessions/bbugyi200.athena.sase-1v7.3.md) (session · 3) | sase-1v7 hood | completed 2, failed 1 |
 | [sase-1v7.4](../bbugyi200.athena.sase-1v7.4/README.md) | sase-1v7 hood | completed |
 | [sase-1v7.5](../bbugyi200.athena.sase-1v7.5/README.md) | sase-1v7 hood | completed |
-| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | active 1, completed 3 |
+| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | completed 3, failed 1 |

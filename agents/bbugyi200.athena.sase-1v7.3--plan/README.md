@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8e6818d`](https://github.com/sase-org/sase/commit/8e6818d0a6bc0f6eb1b3fd8071385b152af04752) | feat(tui): show on-demand memory rosters | 2026-11-25 18:12:13 EST |
+| — | `8e6818d` | feat(tui): show on-demand memory rosters | 2026-11-25 18:12:13 EST |
 
 ## Neighbors
 
@@ -33,4 +33,4 @@
 | [sase-1v7.2](../bbugyi200.athena.sase-1v7.2/README.md) | sase-1v7 hood | completed |
 | [sase-1v7.4](../bbugyi200.athena.sase-1v7.4/README.md) | sase-1v7 hood | completed |
 | [sase-1v7.5](../bbugyi200.athena.sase-1v7.5/README.md) | sase-1v7 hood | completed |
-| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | active 1, completed 3 |
+| [sase-1v7.land](../../sessions/bbugyi200.athena.sase-1v7.land.md) (session · 4) | sase-1v7 hood | completed 3, failed 1 |
