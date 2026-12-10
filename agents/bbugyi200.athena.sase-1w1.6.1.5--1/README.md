@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`30de410`](https://github.com/sase-org/sase/commit/30de41072d99039019e23d2d6af470fe88dc8c48) | feat(dispatch): verify remote attention acceptance | 2026-11-30 08:06:11 EST |
+| — | `30de410` | feat(dispatch): verify remote attention acceptance | 2026-11-30 08:06:11 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1.6.1 hood | completed 4, failed 3 |

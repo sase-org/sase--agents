@@ -23,18 +23,18 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f079628`](https://github.com/sase-org/sase/commit/f07962869753f885da90cb754bb8f282f51e36e7) | fix: restore rebase-import certification and screenshot --window ownership | 2026-11-27 10:41:58 EST |
+| — | `f079628` | fix: restore rebase-import certification and screenshot --window ownership | 2026-11-27 10:41:58 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1vn.2](../../sessions/bbugyi200.athena.sase-1vn.2.md) (session · 7) | sase-1vn hood | completed 5, failed 2 |
-| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.3.1.1](../bbugyi200.athena.sase-1vn.3.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.2](../bbugyi200.athena.sase-1vn.3.1.2/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.land](../../sessions/bbugyi200.athena.sase-1vn.3.1.land.md) (session · 3) | sase-1vn hood | completed 3 |
-| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.4.1.1](../bbugyi200.athena.sase-1vn.4.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.4.1.2](../../sessions/bbugyi200.athena.sase-1vn.4.1.2.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.4.1.3](../bbugyi200.athena.sase-1vn.4.1.3/README.md) | sase-1vn hood | completed |

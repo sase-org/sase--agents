@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`edda833`](https://github.com/sase-org/sase/commit/edda833d67f42915f6bf33fcf9b13e9568821faf) | feat(mobile): transport fleet attention context | 2026-11-29 18:23:07 EST |
+| — | `edda833` | feat(mobile): transport fleet attention context | 2026-11-29 18:23:07 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1.6.1 hood | completed 4, failed 3 |
 | [sase-1w1.6.1.4](../../sessions/bbugyi200.athena.sase-1w1.6.1.4.md) (session · 3) | sase-1w1.6.1 hood | completed 2, failed 1 |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1w1](../../users/bbugyi200/machines/athena/hoods/sase-1w1/README.md) / [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) / sase-1w1.6--plan
 
-**Global name:** `bbugyi200.athena.sase-1w1.6--plan` · **State:** active · **Source run:** `run-5b8640b08626ec8d6421b9cc7fb8a505`
+**Global name:** `bbugyi200.athena.sase-1w1.6--plan` · **State:** dismissed · **Source run:** `run-5b8640b08626ec8d6421b9cc7fb8a505`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1w1
 
@@ -12,7 +12,7 @@
 - Epic: [sase-1w1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w1/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-29T19:51:33.814451+00:00 → 2026-11-29T20:04:31.199602+00:00
+- Timing: 2026-11-29T14:51:33.814451 → 2026-11-29T15:04:31.578185
 - Commits: 0
 
 ## Files

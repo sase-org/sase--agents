@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1b46158`](https://github.com/sase-org/sase/commit/1b461588eb33d6ce70f0c4414ce3fcd483e8f905) | test(test-cost): rebaseline suite budgets and retain telemetry records | 2026-11-27 16:31:31 EST |
+| — | `1b46158` | test(test-cost): rebaseline suite budgets and retain telemetry records | 2026-11-27 16:31:31 EST |
 
 ## Variables
 
@@ -55,11 +55,11 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1vn.1](../../sessions/bbugyi200.athena.sase-1vn.1.md) (session · 2) | sase-1vn hood | completed 2 |
-| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.3.1.1](../bbugyi200.athena.sase-1vn.3.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.2](../bbugyi200.athena.sase-1vn.3.1.2/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.land](../../sessions/bbugyi200.athena.sase-1vn.3.1.land.md) (session · 3) | sase-1vn hood | completed 3 |
-| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.4.1.1](../bbugyi200.athena.sase-1vn.4.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.4.1.2](../../sessions/bbugyi200.athena.sase-1vn.4.1.2.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.4.1.3](../bbugyi200.athena.sase-1vn.4.1.3/README.md) | sase-1vn hood | completed |

@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b2d84f8`](https://github.com/sase-org/sase/commit/b2d84f855d8de7c46d153391c502b77bff9ea607) | feat(sidecar): raise standing alerts for missing and skipped sidecars | 2026-11-29 21:13:17 EST |
+| — | `b2d84f8` | feat(sidecar): raise standing alerts for missing and skipped sidecars | 2026-11-29 21:13:17 EST |
 
 ## Neighbors
 
@@ -32,7 +32,7 @@
 | [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 5) | sase-1w1 hood | completed 5 |
 | [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 3) | sase-1w1 hood | completed 2, failed 1 |
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1 hood | completed 4, failed 3 |

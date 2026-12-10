@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1vn` · Members: 3 · Bead: [sase-1vn.4
 
 ```mermaid
 flowchart TD
-  n0["sase-1vn.4--plan [active]"]
+  n0["sase-1vn.4--plan [dismissed]"]
   n1["sase-1vn.4--mon [completed]"]
   n0 --> n1
   n2["sase-1vn.4--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1vn.4--plan | active | gpt-6-astra / codex | 2026-11-28T01:08:50.136058+00:00 → 2026-11-28T01:17:42.881298+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1vn.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1vn.4--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1vn.4--plan | dismissed | gpt-6-astra / codex | 2026-11-27T20:08:50.136058 → 2026-11-27T20:17:43.178809 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1vn.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1vn.4--plan/chat.md) |
 | <a id="member-mon"></a>mon | sase-1vn.4--mon | completed | gpt-6-astra / codex | 2026-11-28T01:17:35.327060+00:00 → 2026-11-28T01:20:15.684537+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1vn.4--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1vn.4--gate | completed | gpt-6-astra / codex | 2026-11-28T01:17:10.314534+00:00 → 2026-11-28T01:17:36.483873+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1vn.4--gate/chat.md) |
 
@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1vn.4.1.land](../agents/bbugyi200.athena.sase-1vn.4.1.land/README.md) | descendant | completed |
 | [sase-1vn.1](bbugyi200.athena.sase-1vn.1.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.2](bbugyi200.athena.sase-1vn.2.md) (session · 7) | sase-1vn hood | completed 5, failed 2 |
-| [sase-1vn.3](bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.3](bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.3.1.1](../agents/bbugyi200.athena.sase-1vn.3.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.2](../agents/bbugyi200.athena.sase-1vn.3.1.2/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.land](bbugyi200.athena.sase-1vn.3.1.land.md) (session · 3) | sase-1vn hood | completed 3 |

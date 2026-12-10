@@ -24,7 +24,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`a5fde6c`](https://github.com/sase-org/sase/commit/a5fde6cd11414538858db1cb5c763ccdb75cb156) | feat(axe): recover eligible zombie epic plans | 2026-11-28 01:45:37 EST |
+| — | `a5fde6c` | feat(axe): recover eligible zombie epic plans | 2026-11-28 01:45:37 EST |
 
 ## Variables
 
@@ -49,7 +49,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1vn.4.1.1](../bbugyi200.athena.sase-1vn.4.1.1/README.md) | sase-1vn.4.1 hood | completed |
 | [sase-1vn.4.1.2](../../sessions/bbugyi200.athena.sase-1vn.4.1.2.md) (session · 2) | sase-1vn.4.1 hood | completed 2 |
 | [sase-1vn.4.1.3](../bbugyi200.athena.sase-1vn.4.1.3/README.md) | sase-1vn.4.1 hood | completed |
@@ -57,7 +57,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-1vn.4.1.land](../bbugyi200.athena.sase-1vn.4.1.land/README.md) | sase-1vn.4.1 hood | completed |
 | [sase-1vn.1](../../sessions/bbugyi200.athena.sase-1vn.1.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.2](../../sessions/bbugyi200.athena.sase-1vn.2.md) (session · 7) | sase-1vn hood | completed 5, failed 2 |
-| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.3.1.1](../bbugyi200.athena.sase-1vn.3.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.2](../bbugyi200.athena.sase-1vn.3.1.2/README.md) | sase-1vn hood | completed |
 | [sase-1vn.3.1.land](../../sessions/bbugyi200.athena.sase-1vn.3.1.land.md) (session · 3) | sase-1vn hood | completed 3 |

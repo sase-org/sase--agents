@@ -27,13 +27,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | sase | [`f82fbf5`](https://github.com/sase-org/sase/commit/f82fbf5cb0ad4d95b618570dce07cca52570c803) | feat(dispatch): resolve direct remote toasts through inbox projection and rules | 2026-11-29 22:13:41 EST |
+| 1 | — | `f82fbf5` | feat(dispatch): resolve direct remote toasts through inbox projection and rules | 2026-11-29 22:13:41 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.2](../agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.3](bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1.6.1 hood | completed 4, failed 3 |

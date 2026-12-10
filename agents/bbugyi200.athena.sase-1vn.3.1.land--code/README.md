@@ -22,18 +22,18 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7d1a7f1`](https://github.com/sase-org/sase/commit/7d1a7f18107cfb42b7d3aa63209a90781079b8e4) | fix(axe): retry incomplete inactive-stage settlement after failed turns | 2026-11-27 20:11:06 EST |
+| — | `7d1a7f1` | fix(axe): retry incomplete inactive-stage settlement after failed turns | 2026-11-27 20:11:06 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1vn.3](../../sessions/bbugyi200.athena.sase-1vn.3.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1vn.3.1.1](../bbugyi200.athena.sase-1vn.3.1.1/README.md) | sase-1vn.3.1 hood | completed |
 | [sase-1vn.3.1.2](../bbugyi200.athena.sase-1vn.3.1.2/README.md) | sase-1vn.3.1 hood | completed |
 | [sase-1vn.1](../../sessions/bbugyi200.athena.sase-1vn.1.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.2](../../sessions/bbugyi200.athena.sase-1vn.2.md) (session · 7) | sase-1vn hood | completed 5, failed 2 |
-| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | active 1, completed 2 |
+| [sase-1vn.4](../../sessions/bbugyi200.athena.sase-1vn.4.md) (session · 3) | sase-1vn hood | completed 2, dismissed 1 |
 | [sase-1vn.4.1.1](../bbugyi200.athena.sase-1vn.4.1.1/README.md) | sase-1vn hood | completed |
 | [sase-1vn.4.1.2](../../sessions/bbugyi200.athena.sase-1vn.4.1.2.md) (session · 2) | sase-1vn hood | completed 2 |
 | [sase-1vn.4.1.3](../bbugyi200.athena.sase-1vn.4.1.3/README.md) | sase-1vn hood | completed |

@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | 2026-11-29 15:06:52 EST |
+| — | `e53e844` | fix(publication): settle cleared standing alerts | 2026-11-29 15:06:52 EST |
 
 ## Neighbors
 
@@ -34,7 +34,7 @@
 | [sase-1w1.4](../../sessions/bbugyi200.athena.sase-1w1.4.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
 | [sase-1w1.4](../bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 3) | sase-1w1 hood | completed 2, failed 1 |
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1 hood | completed 4, failed 3 |

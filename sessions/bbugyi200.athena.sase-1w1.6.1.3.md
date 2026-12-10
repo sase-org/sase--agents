@@ -39,13 +39,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 3 | sase | [`7c4ad0c`](https://github.com/sase-org/sase/commit/7c4ad0ca05c0b1ea625bbc19d150dcdbbd114088) | feat(inbox): apply remote bead-gate policy to the durable inbox | 2026-11-29 20:41:23 EST |
+| 3 | — | `7c4ad0c` | feat(inbox): apply remote bead-gate policy to the durable inbox | 2026-11-29 20:41:23 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.2](../agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.4](bbugyi200.athena.sase-1w1.6.1.4.md) (session · 3) | sase-1w1.6.1 hood | completed 2, failed 1 |

@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7c4ad0c`](https://github.com/sase-org/sase/commit/7c4ad0ca05c0b1ea625bbc19d150dcdbbd114088) | feat(inbox): apply remote bead-gate policy to the durable inbox | 2026-11-29 20:41:23 EST |
+| — | `7c4ad0c` | feat(inbox): apply remote bead-gate policy to the durable inbox | 2026-11-29 20:41:23 EST |
 
 ## Neighbors
 
@@ -33,7 +33,7 @@
 | [sase-1w1.2](../bbugyi200.athena.sase-1w1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.3](../../sessions/bbugyi200.athena.sase-1w1.3.md) (session · 5) | sase-1w1 hood | completed 5 |
 | [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 3) | sase-1w1 hood | completed 2, failed 1 |
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1 hood | completed 4, failed 3 |

@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`514a3f6`](https://github.com/sase-org/sase/commit/514a3f69629e86acb9384825fbafa350135050b3) | test(agents\_sync): align publication tests with retry grace | 2026-11-29 19:37:14 EST |
+| — | `514a3f6` | test(agents\_sync): align publication tests with retry grace | 2026-11-29 19:37:14 EST |
 
 ## Neighbors
 
@@ -33,7 +33,7 @@
 | [sase-1w1.4](../../sessions/bbugyi200.athena.sase-1w1.4.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
 | [sase-1w1.4](../bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.5](../../sessions/bbugyi200.athena.sase-1w1.5.md) (session · 3) | sase-1w1 hood | completed 2, failed 1 |
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1 hood | completed 4, failed 3 |

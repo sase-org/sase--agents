@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1w1.6](../../sessions/bbugyi200.athena.sase-1w1.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1w1.6.1.2](../bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1.6.1 hood | completed |
 | [sase-1w1.6.1.3](../../sessions/bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1.6.1 hood | completed 4, failed 3 |
 | [sase-1w1.6.1.4](../../sessions/bbugyi200.athena.sase-1w1.6.1.4.md) (session · 3) | sase-1w1.6.1 hood | completed 2, failed 1 |

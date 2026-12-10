@@ -33,9 +33,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | 2026-11-29 15:06:52 EST |
-| 1 | sase | [`3d2ea76`](https://github.com/sase-org/sase/commit/3d2ea76228c342df6d3a8c05fc85d9010098776c) | fix(publication): honor grace period in pending alert counts | 2026-11-29 17:41:09 EST |
-| 2 | sase | [`514a3f6`](https://github.com/sase-org/sase/commit/514a3f69629e86acb9384825fbafa350135050b3) | test(agents\_sync): align publication tests with retry grace | 2026-11-29 19:37:14 EST |
+| plan | — | `e53e844` | fix(publication): settle cleared standing alerts | 2026-11-29 15:06:52 EST |
+| 1 | — | `3d2ea76` | fix(publication): honor grace period in pending alert counts | 2026-11-29 17:41:09 EST |
+| 2 | — | `514a3f6` | test(agents\_sync): align publication tests with retry grace | 2026-11-29 19:37:14 EST |
 
 ## Neighbors
 
@@ -46,7 +46,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1w1.4](bbugyi200.athena.sase-1w1.4.md) (session · 2) | sase-1w1 hood | active 1, completed 1 |
 | [sase-1w1.4](../agents/bbugyi200.athena.sase-1w1.4/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.5](bbugyi200.athena.sase-1w1.5.md) (session · 3) | sase-1w1 hood | completed 2, failed 1 |
-| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | active 1, completed 2 |
+| [sase-1w1.6](bbugyi200.athena.sase-1w1.6.md) (session · 3) | sase-1w1 hood | completed 2, dismissed 1 |
 | [sase-1w1.6.1.1](../agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.2](../agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | sase-1w1 hood | completed |
 | [sase-1w1.6.1.3](bbugyi200.athena.sase-1w1.6.1.3.md) (session · 7) | sase-1w1 hood | completed 4, failed 3 |
