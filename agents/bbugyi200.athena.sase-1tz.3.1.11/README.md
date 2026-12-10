@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b6f6c63`](https://github.com/sase-org/sase/commit/b6f6c63e3e4bdbbdd188b68d341b46f2dbbe3fcb) | fix(triage): recover from gate request id conflicts | 2026-11-20 10:56:33 EST |
+| — | `b6f6c63` | fix(triage): recover from gate request id conflicts | 2026-11-20 10:56:33 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1tz.3.1.1](../bbugyi200.athena.sase-1tz.3.1.1/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.10](../bbugyi200.athena.sase-1tz.3.1.10/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.2](../bbugyi200.athena.sase-1tz.3.1.2/README.md) | sase-1tz.3.1 hood | completed |
@@ -41,7 +41,7 @@
 | [sase-1tz.3.1.8](../bbugyi200.athena.sase-1tz.3.1.8/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.9](../bbugyi200.athena.sase-1tz.3.1.9/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.land](../bbugyi200.athena.sase-1tz.3.1.land/README.md) | sase-1tz.3.1 hood | completed |
-| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.1.1.1](../bbugyi200.athena.sase-1tz.1.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.2](../bbugyi200.athena.sase-1tz.1.1.2/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.3](../../sessions/bbugyi200.athena.sase-1tz.1.1.3.md) (session · 3) | sase-1tz hood | completed 3 |

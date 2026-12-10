@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`3ae6b09`](https://github.com/sase-org/sase/commit/3ae6b09b72d8efed932981077cbb2266daa631fd) | feat(axe): defer and retry scheduler jobs that overlap a code swap | 2026-11-20 11:30:49 EST |
+| — | `3ae6b09` | feat(axe): defer and retry scheduler jobs that overlap a code swap | 2026-11-20 11:30:49 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1tz.3.1.1](../bbugyi200.athena.sase-1tz.3.1.1/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.10](../bbugyi200.athena.sase-1tz.3.1.10/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.11](../bbugyi200.athena.sase-1tz.3.1.11/README.md) | sase-1tz.3.1 hood | completed |
@@ -41,7 +41,7 @@
 | [sase-1tz.3.1.8](../bbugyi200.athena.sase-1tz.3.1.8/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.9](../bbugyi200.athena.sase-1tz.3.1.9/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.land](../bbugyi200.athena.sase-1tz.3.1.land/README.md) | sase-1tz.3.1 hood | completed |
-| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.1.1.1](../bbugyi200.athena.sase-1tz.1.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.2](../bbugyi200.athena.sase-1tz.1.1.2/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.3](../../sessions/bbugyi200.athena.sase-1tz.1.1.3.md) (session · 3) | sase-1tz hood | completed 3 |

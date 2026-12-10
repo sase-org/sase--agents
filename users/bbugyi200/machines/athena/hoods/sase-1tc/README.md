@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1tc
 
-**Global hood:** `bbugyi200.athena.sase-1tc` · **Runs:** 75 · **Sessions:** 14 · **States:** active 1, completed 57, dismissed 3, failed 14
+**Global hood:** `bbugyi200.athena.sase-1tc` · **Runs:** 75 · **Sessions:** 14 · **States:** completed 57, dismissed 4, failed 14
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -61,7 +61,7 @@
 | [sase-1tc.3.1.6.2](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.2/README.md) | completed | gpt-6-luna / codex | 2026-11-18T13:02:28.020818+00:00 → 2026-11-18T17:12:35.616770+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.2/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.2/prompt.md) |
 | [sase-1tc.3.1.6.3](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.3/README.md) | completed | gpt-6-luna / codex | 2026-11-18T17:14:07.892052+00:00 → 2026-11-18T18:53:48.638491+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.3/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.6.3/prompt.md) |
 | [sase-1tc.3.1.2--1](../../../../../../sessions/bbugyi200.athena.sase-1tc.3.1.2.md#member-1) | completed | gpt-6-luna / codex | 2026-11-18T03:10:29.726924+00:00 → 2026-11-18T03:21:26.570793+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.2--1/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.2--1/prompt.md) |
-| [sase-1tc.1--plan](../../../../../../sessions/bbugyi200.athena.sase-1tc.1.md#member-plan) | active | gpt-6-astra / codex | 2026-11-17T16:21:51.000226+00:00 → 2026-11-17T16:31:52.529506+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.1--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.1--plan/prompt.md) |
+| [sase-1tc.1--plan](../../../../../../sessions/bbugyi200.athena.sase-1tc.1.md#member-plan) | dismissed | gpt-6-astra / codex | 2026-11-17T11:21:51.000226 → 2026-11-17T11:31:52.826256 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.1--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.1--plan/prompt.md) |
 | [sase-1tc.3.1.2--plan](../../../../../../sessions/bbugyi200.athena.sase-1tc.3.1.2.md#member-plan) | completed | gpt-6-luna / codex | 2026-11-18T02:21:18.751083+00:00 → 2026-11-18T03:05:31.392051+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.2--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.3.1.2--plan/prompt.md) |
 | [sase-1tc.2](../../../../../../agents/bbugyi200.athena.sase-1tc.2/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-11-17T23:20:59.142103+00:00 → 2026-11-18T00:04:47.457393+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.2/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.sase-1tc.2/prompt.md) |
 | [sase-1tc.1.1.2--mon](../../../../../../sessions/bbugyi200.athena.sase-1tc.1.1.2.md#member-mon) | failed | muse-spark-1.3-contributor / muse | 2026-11-17T18:35:33.396034+00:00 → 2026-11-17T20:05:02.998646+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1tc.1.1.2--mon/chat.md) |

@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`eca97ab`](https://github.com/sase-org/sase/commit/eca97ab5a75ec31ff224af02472c03198a21f9e3) | feat(artifact-links): add host-origin constant and prompt\_prose binding contract test | 2026-11-20 11:55:13 EST |
+| — | `eca97ab` | feat(artifact-links): add host-origin constant and prompt\_prose binding contract test | 2026-11-20 11:55:13 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [sase-1tz.3.1.10](../bbugyi200.athena.sase-1tz.3.1.10/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.11](../bbugyi200.athena.sase-1tz.3.1.11/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.2](../bbugyi200.athena.sase-1tz.3.1.2/README.md) | sase-1tz.3.1 hood | completed |
@@ -41,7 +41,7 @@
 | [sase-1tz.3.1.8](../bbugyi200.athena.sase-1tz.3.1.8/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.9](../bbugyi200.athena.sase-1tz.3.1.9/README.md) | sase-1tz.3.1 hood | completed |
 | [sase-1tz.3.1.land](../bbugyi200.athena.sase-1tz.3.1.land/README.md) | sase-1tz.3.1 hood | completed |
-| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.1.1.1](../bbugyi200.athena.sase-1tz.1.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.2](../bbugyi200.athena.sase-1tz.1.1.2/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.3](../../sessions/bbugyi200.athena.sase-1tz.1.1.3.md) (session · 3) | sase-1tz hood | completed 3 |

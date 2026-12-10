@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1tz` · Members: 3 · Bead: [sase-1tz.1
 ```mermaid
 flowchart TD
   n0["sase-1tz.1--gate [completed]"]
-  n1["sase-1tz.1--plan [active]"]
+  n1["sase-1tz.1--plan [dismissed]"]
   n0 --> n1
   n2["sase-1tz.1--mon [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1tz.1--gate | completed | opus / claude | 2026-11-19T12:28:13.291019+00:00 → 2026-11-19T12:28:35.204281+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1tz.1--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-1tz.1--plan | active | opus / claude | 2026-11-19T12:11:24.374381+00:00 → 2026-11-19T12:28:43.181841+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1tz.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1tz.1--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1tz.1--plan | dismissed | opus / claude | 2026-11-19T07:11:24.374381 → 2026-11-19T07:28:43.494912 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1tz.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1tz.1--plan/chat.md) |
 | <a id="member-mon"></a>mon | sase-1tz.1--mon | completed | opus / claude | 2026-11-19T12:28:34.001028+00:00 → 2026-11-19T12:32:02.424407+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1tz.1--mon/chat.md) |
 
 ## Neighbors
@@ -52,7 +52,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1tz.2.1.8](../agents/bbugyi200.athena.sase-1tz.2.1.8/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.9](../agents/bbugyi200.athena.sase-1tz.2.1.9/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.land](bbugyi200.athena.sase-1tz.2.1.land.md) (session · 3) | sase-1tz hood | completed 3 |
-| [sase-1tz.3](bbugyi200.athena.sase-1tz.3.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.3](bbugyi200.athena.sase-1tz.3.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.3.1.1](../agents/bbugyi200.athena.sase-1tz.3.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.10](../agents/bbugyi200.athena.sase-1tz.3.1.10/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.11](../agents/bbugyi200.athena.sase-1tz.3.1.11/README.md) | sase-1tz hood | completed |

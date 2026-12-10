@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f960f75`](https://github.com/sase-org/sase/commit/f960f758ca9bc3b88f0a722d5c9c8df14ed1b40f) | feat(agents-sync): memoize unchanged refresh verdicts | 2026-11-20 16:19:07 EST |
+| — | `f960f75` | feat(agents-sync): memoize unchanged refresh verdicts | 2026-11-20 16:19:07 EST |
 
 ## Neighbors
 
@@ -43,7 +43,7 @@
 | [sase-1tz.4.1.8](../bbugyi200.athena.sase-1tz.4.1.8/README.md) | sase-1tz.4.1 hood | completed |
 | [sase-1tz.4.1.9](../bbugyi200.athena.sase-1tz.4.1.9/README.md) | sase-1tz.4.1 hood | completed |
 | [sase-1tz.4.1.land](../bbugyi200.athena.sase-1tz.4.1.land/README.md) | sase-1tz.4.1 hood | completed |
-| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.1.1.1](../bbugyi200.athena.sase-1tz.1.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.2](../bbugyi200.athena.sase-1tz.1.1.2/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.3](../../sessions/bbugyi200.athena.sase-1tz.1.1.3.md) (session · 3) | sase-1tz hood | completed 3 |
@@ -69,7 +69,7 @@
 | [sase-1tz.2.1.8](../bbugyi200.athena.sase-1tz.2.1.8/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.9](../bbugyi200.athena.sase-1tz.2.1.9/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.land](../../sessions/bbugyi200.athena.sase-1tz.2.1.land.md) (session · 3) | sase-1tz hood | completed 3 |
-| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.3.1.1](../bbugyi200.athena.sase-1tz.3.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.10](../bbugyi200.athena.sase-1tz.3.1.10/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.11](../bbugyi200.athena.sase-1tz.3.1.11/README.md) | sase-1tz hood | completed |

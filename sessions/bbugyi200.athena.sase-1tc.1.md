@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-1tc.1--mon [completed]"]
   n1["sase-1tc.1--gate [completed]"]
   n0 --> n1
-  n2["sase-1tc.1--plan [active]"]
+  n2["sase-1tc.1--plan [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | sase-1tc.1--mon | completed | gpt-6-astra / codex | 2026-11-17T16:31:43.911879+00:00 → 2026-11-17T16:33:57.636134+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1tc.1--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1tc.1--gate | completed | gpt-6-astra / codex | 2026-11-17T16:31:22.765553+00:00 → 2026-11-17T16:31:45.170017+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1tc.1--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-1tc.1--plan | active | gpt-6-astra / codex | 2026-11-17T16:21:51.000226+00:00 → 2026-11-17T16:31:52.529506+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1tc.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1tc.1--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1tc.1--plan | dismissed | gpt-6-astra / codex | 2026-11-17T11:21:51.000226 → 2026-11-17T11:31:52.826256 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1tc.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1tc.1--plan/chat.md) |
 
 ## Neighbors
 

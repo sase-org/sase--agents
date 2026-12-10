@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1tz](../../users/bbugyi200/machines/athena/hoods/sase-1tz/README.md) / [sase-1tz.3](../../sessions/bbugyi200.athena.sase-1tz.3.md) / sase-1tz.3--plan
 
-**Global name:** `bbugyi200.athena.sase-1tz.3--plan` · **State:** active · **Source run:** `run-4f3c3d0481033521d3cbb65eeae31cb0`
+**Global name:** `bbugyi200.athena.sase-1tz.3--plan` · **State:** dismissed · **Source run:** `run-4f3c3d0481033521d3cbb65eeae31cb0`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1tz
 
@@ -12,7 +12,7 @@
 - Epic: [sase-1tz](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1tz/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-20T14:02:53.456066+00:00 → 2026-11-20T14:19:06.813638+00:00
+- Timing: 2026-11-20T09:02:53.456066 → 2026-11-20T09:19:07.136549
 - Commits: 0
 
 ## Files
@@ -35,7 +35,7 @@
 | [sase-1tz.3.1.8](../bbugyi200.athena.sase-1tz.3.1.8/README.md) | descendant | completed |
 | [sase-1tz.3.1.9](../bbugyi200.athena.sase-1tz.3.1.9/README.md) | descendant | completed |
 | [sase-1tz.3.1.land](../bbugyi200.athena.sase-1tz.3.1.land/README.md) | descendant | completed |
-| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.1](../../sessions/bbugyi200.athena.sase-1tz.1.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.1.1.1](../bbugyi200.athena.sase-1tz.1.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.2](../bbugyi200.athena.sase-1tz.1.1.2/README.md) | sase-1tz hood | completed |
 | [sase-1tz.1.1.3](../../sessions/bbugyi200.athena.sase-1tz.1.1.3.md) (session · 3) | sase-1tz hood | completed 3 |
