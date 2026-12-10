@@ -15,7 +15,7 @@ flowchart TD
   n0 --> n2
   n3["sase-1we.land--gate [completed]"]
   n0 --> n3
-  n4["sase-1we.land--1 [active]"]
+  n4["sase-1we.land--1 [dismissed]"]
   n0 --> n4
 ```
 
@@ -27,13 +27,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-code"></a>code | sase-1we.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-02T17:15:37.221463+00:00 → 2026-12-02T18:40:17.741609+00:00 | [1](../agents/bbugyi200.athena.sase-1we.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1we.land--code/chat.md) |
 | <a id="member-mon"></a>mon | sase-1we.land--mon | completed | muse-spark-1.3-contributor / muse | 2026-12-02T18:10:52.811790+00:00 → 2026-12-02T18:41:27.398443+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1we.land--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1we.land--gate | completed | gpt-6-astra / codex | 2026-12-02T17:14:40.737880+00:00 → 2026-12-02T17:14:50.772881+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1we.land--gate/chat.md) |
-| <a id="member-1"></a>1 | sase-1we.land--1 | active | muse-spark-1.3-contributor / muse | 2026-12-02T18:41:26.925813+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1we.land--1/prompt.md) | — |
+| <a id="member-1"></a>1 | sase-1we.land--1 | dismissed | muse-spark-1.3-contributor / muse | 2026-12-02T13:41:26.925813 → 2026-12-02T13:56:27.169759 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1we.land--1/prompt.md) | — |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`f655e80`](https://github.com/sase-org/sase/commit/f655e80d16f55d70196e9ad518f6daae5f56268c) | feat(stats): bound pace sparkline years into N-year averages | 2026-12-02 13:38:25 EST |
+| code | — | `f655e80` | feat(stats): bound pace sparkline years into N-year averages | 2026-12-02 13:38:25 EST |
 
 ## Neighbors
 

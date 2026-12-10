@@ -22,11 +22,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`69671d7`](https://github.com/sase-org/sase/commit/69671d7b2316bb9fa566e543bcf8232423e59251) | feat(stats): render project commit pace | 2026-12-02 11:59:15 EST |
+| — | `69671d7` | feat(stats): render project commit pace | 2026-12-02 11:59:15 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1we.1](../bbugyi200.athena.sase-1we.1/README.md) | sase-1we hood | completed |
-| [sase-1we.land](../../sessions/bbugyi200.athena.sase-1we.land.md) (session · 5) | sase-1we hood | active 1, completed 4 |
+| [sase-1we.land](../../sessions/bbugyi200.athena.sase-1we.land.md) (session · 5) | sase-1we hood | completed 4, dismissed 1 |

@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f655e80`](https://github.com/sase-org/sase/commit/f655e80d16f55d70196e9ad518f6daae5f56268c) | feat(stats): bound pace sparkline years into N-year averages | 2026-12-02 13:38:25 EST |
+| — | `f655e80` | feat(stats): bound pace sparkline years into N-year averages | 2026-12-02 13:38:25 EST |
 
 ## Neighbors
 
