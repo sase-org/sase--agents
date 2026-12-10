@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796906500,"sha":"42a36f5e81d45520c6c9397b64a0fa652f20baef","subject":"feat(final): treat empty declaration as noop when not required"}],"schema_version":2,"source_run_id":"run-428d926fee5f454e963e2cf861a07f94"}
