@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.8p.plan](../../sessions/bbugyi200.apollo.research.8p.plan.md) / research.8p.plan--mon
 
-**Global name:** `bbugyi200.apollo.research.8p.plan--mon` · **State:** active · **Source run:** `run-92de4e9f3bdf9e818a01f723487ed6ba`
+**Global name:** `bbugyi200.apollo.research.8p.plan--mon` · **State:** dismissed · **Source run:** `run-92de4e9f3bdf9e818a01f723487ed6ba`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-08T23:44:11.386013+00:00
+- Timing: 2026-12-08T18:44:11.386013 → 2026-12-08T18:48:33.592083
 - Commits: 0
 
 ## Neighbors
