@@ -37,7 +37,7 @@
 | [sase-1tz.1.1.6](../bbugyi200.athena.sase-1tz.1.1.6/README.md) | sase-1tz.1.1 hood | completed |
 | [sase-1tz.1.1.7](../bbugyi200.athena.sase-1tz.1.1.7/README.md) | sase-1tz.1.1 hood | completed |
 | [sase-1tz.1.1.land](../bbugyi200.athena.sase-1tz.1.1.land/README.md) | sase-1tz.1.1 hood | completed |
-| [sase-1tz.2](../../sessions/bbugyi200.athena.sase-1tz.2.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.2](../../sessions/bbugyi200.athena.sase-1tz.2.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.2.1.1](../bbugyi200.athena.sase-1tz.2.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.10](../bbugyi200.athena.sase-1tz.2.1.10/README.md) | sase-1tz hood | completed |
 | [sase-1tz.2.1.11](../bbugyi200.athena.sase-1tz.2.1.11/README.md) | sase-1tz hood | completed |
@@ -67,7 +67,7 @@
 | [sase-1tz.3.1.8](../bbugyi200.athena.sase-1tz.3.1.8/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.9](../bbugyi200.athena.sase-1tz.3.1.9/README.md) | sase-1tz hood | completed |
 | [sase-1tz.3.1.land](../bbugyi200.athena.sase-1tz.3.1.land/README.md) | sase-1tz hood | completed |
-| [sase-1tz.4](../../sessions/bbugyi200.athena.sase-1tz.4.md) (session · 3) | sase-1tz hood | active 1, completed 2 |
+| [sase-1tz.4](../../sessions/bbugyi200.athena.sase-1tz.4.md) (session · 3) | sase-1tz hood | completed 2, dismissed 1 |
 | [sase-1tz.4.1.1](../bbugyi200.athena.sase-1tz.4.1.1/README.md) | sase-1tz hood | completed |
 | [sase-1tz.4.1.10](../../sessions/bbugyi200.athena.sase-1tz.4.1.10.md) (session · 5) | sase-1tz hood | completed 4, failed 1 |
 | [sase-1tz.4.1.11](../bbugyi200.athena.sase-1tz.4.1.11/README.md) | sase-1tz hood | completed |
