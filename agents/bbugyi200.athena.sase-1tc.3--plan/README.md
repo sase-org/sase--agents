@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1tc](../../users/bbugyi200/machines/athena/hoods/sase-1tc/README.md) / [sase-1tc.3](../../sessions/bbugyi200.athena.sase-1tc.3.md) / sase-1tc.3--plan
 
-**Global name:** `bbugyi200.athena.sase-1tc.3--plan` · **State:** active · **Source run:** `run-71a8773024fa0a557abc5eaeeea27be1`
+**Global name:** `bbugyi200.athena.sase-1tc.3--plan` · **State:** dismissed · **Source run:** `run-71a8773024fa0a557abc5eaeeea27be1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1tc
 
@@ -12,7 +12,7 @@
 - Epic: [sase-1tc](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1tc/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-18T00:06:34.893064+00:00 → 2026-11-18T00:16:12.010078+00:00
+- Timing: 2026-11-17T19:06:34.893064 → 2026-11-17T19:16:12.359748
 - Commits: 0
 
 ## Files
@@ -41,7 +41,7 @@
 | [sase-1tc.1.1.land](../../sessions/bbugyi200.athena.sase-1tc.1.1.land.md) (session · 3) | sase-1tc hood | completed 3 |
 | [sase-1tc.2](../bbugyi200.athena.sase-1tc.2/README.md) | sase-1tc hood | completed |
 | [sase-1tc.4](../../sessions/bbugyi200.athena.sase-1tc.4.md) (session · 6) | sase-1tc hood | completed 5, failed 1 |
-| [sase-1tc.5](../../sessions/bbugyi200.athena.sase-1tc.5.md) (session · 3) | sase-1tc hood | active 1, completed 2 |
+| [sase-1tc.5](../../sessions/bbugyi200.athena.sase-1tc.5.md) (session · 3) | sase-1tc hood | completed 2, dismissed 1 |
 | [sase-1tc.5.1.1](../../sessions/bbugyi200.athena.sase-1tc.5.1.1.md) (session · 3) | sase-1tc hood | completed 3 |
 | [sase-1tc.5.1.2](../bbugyi200.athena.sase-1tc.5.1.2/README.md) | sase-1tc hood | completed |
 | [sase-1tc.5.1.land](../bbugyi200.athena.sase-1tc.5.1.land/README.md) | sase-1tc hood | completed |
