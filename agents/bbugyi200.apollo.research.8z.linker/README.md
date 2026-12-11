@@ -25,9 +25,9 @@
 | [research.8z.cld](../bbugyi200.apollo.research.8z.cld/README.md) | research.8z hood | completed |
 | [research.8z.final](../bbugyi200.apollo.research.8z.final/README.md) | research.8z hood | completed |
 | [research.8z.grk](../bbugyi200.apollo.research.8z.grk/README.md) | research.8z hood | completed |
-| [research.8z.image](../bbugyi200.apollo.research.8z.image/README.md) | research.8z hood | waiting |
+| [research.8z.image](../bbugyi200.apollo.research.8z.image/README.md) | research.8z hood | completed |
 | [research.8z.mus](../bbugyi200.apollo.research.8z.mus/README.md) | research.8z hood | completed |
-| [research.8z.plan](../bbugyi200.apollo.research.8z.plan/README.md) | research.8z hood | waiting |
+| [research.8z.plan](../../sessions/bbugyi200.apollo.research.8z.plan.md) (session · 2) | research.8z hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
