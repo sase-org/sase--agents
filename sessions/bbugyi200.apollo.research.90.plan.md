@@ -32,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.90.final](../agents/bbugyi200.apollo.research.90.final/README.md) | research.90 hood | completed |
 | [research.90.grk](../agents/bbugyi200.apollo.research.90.grk/README.md) | research.90 hood | completed |
 | [research.90.image](../agents/bbugyi200.apollo.research.90.image/README.md) | research.90 hood | completed |
-| [research.90.linker](../agents/bbugyi200.apollo.research.90.linker/README.md) | research.90 hood | waiting |
+| [research.90.linker](../agents/bbugyi200.apollo.research.90.linker/README.md) | research.90 hood | completed |
 | [research.90.mus](../agents/bbugyi200.apollo.research.90.mus/README.md) | research.90 hood | completed |
 | [research.0.cdx](../agents/bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../agents/bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
