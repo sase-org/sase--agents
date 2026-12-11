@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.90.cdx](../bbugyi200.apollo.research.90.cdx/README.md) | research.90 hood | completed |
 | [research.90.cld](../bbugyi200.apollo.research.90.cld/README.md) | research.90 hood | completed |
-| [research.90.final](../bbugyi200.apollo.research.90.final/README.md) | research.90 hood | waiting |
+| [research.90.final](../bbugyi200.apollo.research.90.final/README.md) | research.90 hood | completed |
 | [research.90.grk](../bbugyi200.apollo.research.90.grk/README.md) | research.90 hood | completed |
 | [research.90.image](../bbugyi200.apollo.research.90.image/README.md) | research.90 hood | waiting |
 | [research.90.linker](../bbugyi200.apollo.research.90.linker/README.md) | research.90 hood | waiting |
