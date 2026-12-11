@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.8z.cdx](../bbugyi200.apollo.research.8z.cdx/README.md) | research.8z hood | completed |
-| [research.8z.final](../bbugyi200.apollo.research.8z.final/README.md) | research.8z hood | waiting |
+| [research.8z.final](../bbugyi200.apollo.research.8z.final/README.md) | research.8z hood | completed |
 | [research.8z.grk](../bbugyi200.apollo.research.8z.grk/README.md) | research.8z hood | completed |
 | [research.8z.image](../bbugyi200.apollo.research.8z.image/README.md) | research.8z hood | waiting |
 | [research.8z.linker](../bbugyi200.apollo.research.8z.linker/README.md) | research.8z hood | waiting |

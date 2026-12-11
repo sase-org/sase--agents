@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.8z.final
 
-**Global name:** `bbugyi200.apollo.research.8z.final` · **State:** waiting · **Source run:** `run-4ffbbe575bf72260ac1b4ed7fb3cec03`
+**Global name:** `bbugyi200.apollo.research.8z.final` · **State:** completed · **Source run:** `run-4ffbbe575bf72260ac1b4ed7fb3cec03`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261211083227
+- Timing: 2026-12-11T13:44:59.309804+00:00 → 2026-12-11T13:53:33.560975+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/tree\_shaker\_quote\_attribution/tree\_shaker\_quote\_attribution\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261211083227/tree\_shaker\_q… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/tree_shaker_quote_attribution/tree_shaker_quote_attribution__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261211083227/tree_shaker_quote_attribution__final-32e3192516a0.md
+  ref: file:explicit:5fa8c2bf0bc112cd3adb184d
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/tree_shaker_quote_attribution/tree_shaker_quote_attribution__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
