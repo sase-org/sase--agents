@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e6474b1ad67d9fb1eebd01e401e7bf22"}
+{"commits":[{"committed_at":1797100470,"sha":"46a9b8ebdd79e8d9a042fe6c9aa43f3ba9cd9c30","subject":"fix(rust-install): swap the rebuilt extension in atomically"}],"schema_version":2,"source_run_id":"run-e6474b1ad67d9fb1eebd01e401e7bf22"}
