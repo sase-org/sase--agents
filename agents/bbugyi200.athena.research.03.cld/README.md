@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `4d46687` | docs(research): analyze agent chat friction patterns | 2026-06-20 17:44:08 EDT |
+| sase | [`4d46687`](https://github.com/sase-org/sase/commit/4d46687d5102ba7bc1ededa166a3a8db4eeb3114) | docs(research): analyze agent chat friction patterns | 2026-06-20 17:44:08 EDT |
 
 ## Neighbors
 
@@ -80,4 +80,4 @@
 | [research.0b.cld](../bbugyi200.athena.research.0b.cld/README.md) | research hood | dismissed |
 | [research.0b.final](../bbugyi200.athena.research.0b.final/README.md) | research hood | dismissed |
 | [research.0b.image](../bbugyi200.athena.research.0b.image/README.md) | research hood | dismissed |
-| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1175 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

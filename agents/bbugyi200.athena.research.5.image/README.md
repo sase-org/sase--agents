@@ -17,7 +17,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `60f1b5f` | chore: add new-user onboarding infographic | 2026-06-09 18:21:05 EDT |
+| sase | [`60f1b5f`](https://github.com/sase-org/sase/commit/60f1b5fe8026434eaa75eadad6c617dc0804773a) | chore: add new-user onboarding infographic | 2026-06-09 18:21:05 EDT |
 
 ## Neighbors
 
@@ -76,4 +76,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1167 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1175 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

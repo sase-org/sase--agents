@@ -47,7 +47,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.69.grk](../bbugyi200.athena.research.69.grk/README.md) | research.69 hood | completed |
 | [research.69.image](../bbugyi200.athena.research.69.image/README.md) | research.69 hood | completed |
 | [research.69.linker](../bbugyi200.athena.research.69.linker/README.md) | research.69 hood | waiting |
-| [research.69.plan](../bbugyi200.athena.research.69.plan/README.md) | research.69 hood | waiting |
+| [research.69.plan](../../sessions/bbugyi200.athena.research.69.plan.md) (session · 2) | research.69 hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |
@@ -98,4 +98,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1162 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1170 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
