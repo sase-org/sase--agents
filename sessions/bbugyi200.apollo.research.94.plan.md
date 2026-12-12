@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `research` · Members: 3
 
 ```mermaid
 flowchart TD
-  n0["research.94.plan--code [active]"]
+  n0["research.94.plan--code [completed]"]
   n1["research.94.plan--plan [completed]"]
   n0 --> n1
   n2["research.94.plan--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | research.94.plan--code | active | opus / claude | 2026-12-12T17:00:39.919340+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.94.plan--code/prompt.md) | — |
+| <a id="member-code"></a>code | research.94.plan--code | completed | opus / claude | 2026-12-12T17:00:39.919340+00:00 → 2026-12-12T17:02:26.135045+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.94.plan--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.94.plan--code/chat.md) |
 | <a id="member-plan"></a>plan | research.94.plan--plan | completed | opus / claude | 2026-12-12T16:46:41.748301+00:00 → 2026-12-12T16:53:01.357458+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.94.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.94.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | research.94.plan--gate | completed | opus / claude | 2026-12-12T16:59:16.540976+00:00 → 2026-12-12T16:59:45.755539+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.94.plan--gate/chat.md) |
 
@@ -85,4 +85,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.09.cdx](../agents/bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../agents/bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../agents/bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 940 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 948 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
