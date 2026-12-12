@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1c33e617b03776afaa9e38d5e4089853"}
+{"commits":[{"committed_at":1797061159,"sha":"7856fcc6b37c3ec06f67c5346d96294b9e1feaff","subject":"feat(tui): add Escalate to the stranded-resolve modal"}],"schema_version":2,"source_run_id":"run-1c33e617b03776afaa9e38d5e4089853"}

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / sase-1x4.8
 
-**Global name:** `bbugyi200.athena.sase-1x4.8` · **State:** waiting · **Source run:** `run-1c33e617b03776afaa9e38d5e4089853`
+**Global name:** `bbugyi200.athena.sase-1x4.8` · **State:** completed · **Source run:** `run-1c33e617b03776afaa9e38d5e4089853`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1x4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261211203931
-- Commits: 0
+- Timing: 2026-12-12T07:13:57.251094+00:00 → 2026-12-12T07:40:15.623149+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7856fcc`](https://github.com/sase-org/sase/commit/7856fcc6b37c3ec06f67c5346d96294b9e1feaff) | feat(tui): add Escalate to the stranded-resolve modal | 2026-12-12 02:39:19 EST |
 
 ## Neighbors
 
