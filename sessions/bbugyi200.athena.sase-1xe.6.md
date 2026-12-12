@@ -9,9 +9,9 @@ Owner: `bbugyi200.athena` · Hood: `sase-1xe` · Members: 3 · Bead: [sase-1xe.6
 ```mermaid
 flowchart TD
   n0["sase-1xe.6--gate [completed]"]
-  n1["sase-1xe.6--plan [active]"]
+  n1["sase-1xe.6--plan [completed]"]
   n0 --> n1
-  n2["sase-1xe.6--code [active]"]
+  n2["sase-1xe.6--code [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1xe.6--gate | completed | opus / claude | 2026-12-12T22:16:40.398237+00:00 → 2026-12-12T22:16:49.297409+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1xe.6--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-1xe.6--plan | active | opus / claude | 2026-12-12T22:03:52.523640+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.6--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1xe.6--code | active | opus / claude | 2026-12-12T22:17:44.312496+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1xe.6--plan | completed | opus / claude | 2026-12-12T22:03:52.523640+00:00 → 2026-12-12T23:32:39.168320+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.6--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1xe.6--code | completed | opus / claude | 2026-12-12T22:17:44.312496+00:00 → 2026-12-12T23:32:39.168320+00:00 | [1](../agents/bbugyi200.athena.sase-1xe.6--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1xe.6--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`f712a4c`](https://github.com/sase-org/sase/commit/f712a4c77533de8482ce9d25de68fe3632971df4) | fix(monitor): settle dead monitors exactly once | 2026-12-12 18:31:26 EST |
 
 ## Neighbors
 

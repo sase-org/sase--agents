@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-1xe.6--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xe_6__plan-261212_101107.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xe_6__code-261212_101107.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/monitor_recovery.md
 
 

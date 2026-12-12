@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7ccb14975f0a96c9cb457bfd3bb07cc8"}
+{"commits":[{"committed_at":1797118286,"sha":"f712a4c77533de8482ce9d25de68fe3632971df4","subject":"fix(monitor): settle dead monitors exactly once"}],"schema_version":2,"source_run_id":"run-7ccb14975f0a96c9cb457bfd3bb07cc8"}
