@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-37d27f2dddbdf3675d6d684712669fc7"}
+{"commits":[{"committed_at":1797063927,"sha":"36ef1ab1605e62ce32d39169151b699d990642a1","subject":"feat(agent): report escalation incident outcomes"}],"schema_version":2,"source_run_id":"run-37d27f2dddbdf3675d6d684712669fc7"}
