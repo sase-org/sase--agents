@@ -30,7 +30,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1xe.1](../../sessions/bbugyi200.athena.sase-1xe.1.md) (session · 3) | sase-1xe hood | completed 3 |
-| [sase-1xe.3](../bbugyi200.athena.sase-1xe.3/README.md) | sase-1xe hood | waiting |
+| [sase-1xe.3](../bbugyi200.athena.sase-1xe.3/README.md) | sase-1xe hood | completed |
 | [sase-1xe.4](../bbugyi200.athena.sase-1xe.4/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.5](../bbugyi200.athena.sase-1xe.5/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.6](../bbugyi200.athena.sase-1xe.6/README.md) | sase-1xe hood | waiting |
