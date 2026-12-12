@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.95.cld
 
-**Global name:** `bbugyi200.apollo.research.95.cld` · **State:** active · **Source run:** `run-ee83ac3aad22f8ab458cd51bfebf5192`
+**Global name:** `bbugyi200.apollo.research.95.cld` · **State:** completed · **Source run:** `run-ee83ac3aad22f8ab458cd51bfebf5192`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-12T17:11:27.529730+00:00
+- Timing: 2026-12-12T17:11:27.529730+00:00 → 2026-12-12T17:29:39.405577+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_not\_ready\_cue\_cards\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261212120934/sase\_blog\_not\_ready\_cue\_cards\_\_cld-c7ef4f1307… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_not_ready_cue_cards__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261212120934/sase_blog_not_ready_cue_cards__cld-c7ef4f1307cf.md
+  ref: file:explicit:8bf5439341a39a68e3e873ca
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/sase_blog_not_ready_cue_cards__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.95.cdx](../bbugyi200.apollo.research.95.cdx/README.md) | research.95 hood | completed |
 | [research.95.final](../bbugyi200.apollo.research.95.final/README.md) | research.95 hood | waiting |
-| [research.95.grk](../bbugyi200.apollo.research.95.grk/README.md) | research.95 hood | active |
+| [research.95.grk](../bbugyi200.apollo.research.95.grk/README.md) | research.95 hood | completed |
 | [research.95.image](../bbugyi200.apollo.research.95.image/README.md) | research.95 hood | waiting |
 | [research.95.linker](../bbugyi200.apollo.research.95.linker/README.md) | research.95 hood | waiting |
 | [research.95.mus](../bbugyi200.apollo.research.95.mus/README.md) | research.95 hood | completed |
