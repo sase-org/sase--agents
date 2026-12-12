@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1x4
 
-**Global hood:** `bbugyi200.athena.sase-1x4` · **Runs:** 11 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 8
+**Global hood:** `bbugyi200.athena.sase-1x4` · **Runs:** 11 · **Sessions:** 0 · **States:** completed 3, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -11,7 +11,7 @@
 | [sase-1x4.10](../../../../../../agents/bbugyi200.athena.sase-1x4.10/README.md) | waiting | gpt-6-luna / codex | 20261211203930 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.10/prompt.md) |
 | [sase-1x4.6](../../../../../../agents/bbugyi200.athena.sase-1x4.6/README.md) | waiting | gpt-6-luna / codex | 20261211203928 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.6/prompt.md) |
 | [sase-1x4.4](../../../../../../agents/bbugyi200.athena.sase-1x4.4/README.md) | waiting | grok-4.6 / grok | 20261211203926 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.4/prompt.md) |
-| [sase-1x4.3](../../../../../../agents/bbugyi200.athena.sase-1x4.3/README.md) | active | gpt-6-luna / codex | 2026-12-12T02:22:38.780476+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.3/prompt.md) |
+| [sase-1x4.3](../../../../../../agents/bbugyi200.athena.sase-1x4.3/README.md) | completed | gpt-6-luna / codex | 2026-12-12T02:22:38.780476+00:00 → 2026-12-12T04:16:04.761254+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1x4.3/chat.md) |
 | [sase-1x4.9](../../../../../../agents/bbugyi200.athena.sase-1x4.9/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261211203932 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.9/prompt.md) |
 | [sase-1x4.land](../../../../../../agents/bbugyi200.athena.sase-1x4.land/README.md) | waiting | opus / claude | 20261211203933 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.land/prompt.md) |
 | [sase-1x4.1](../../../../../../agents/bbugyi200.athena.sase-1x4.1/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-12T01:40:09.388094+00:00 → 2026-12-12T02:22:11.599719+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1x4.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1x4.1/chat.md) |
