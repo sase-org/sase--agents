@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / sase-1x4.7
 
-**Global name:** `bbugyi200.athena.sase-1x4.7` · **State:** waiting · **Source run:** `run-cd737b8c36395700ed6573afbe6374d0`
+**Global name:** `bbugyi200.athena.sase-1x4.7` · **State:** completed · **Source run:** `run-cd737b8c36395700ed6573afbe6374d0`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1x4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261211203929
-- Commits: 0
+- Timing: 2026-12-12T05:54:34.358177+00:00 → 2026-12-12T06:41:04.190025+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`0bb2abe`](https://github.com/sase-org/sase/commit/0bb2abeb3903f29a20828f363a8ccd99d8d44d8a) | feat(tui): surface escalation chip and withheld-boundary routes | 2026-12-12 01:40:03 EST |
 
 ## Neighbors
 
