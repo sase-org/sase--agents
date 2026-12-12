@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1xe](../../users/bbugyi200/machines/athena/hoods/sase-1xe/README.md) / sase-1xe.5
 
-**Global name:** `bbugyi200.athena.sase-1xe.5` · **State:** waiting · **Source run:** `run-4b5c605bcaebee961d358a14c568baee`
+**Global name:** `bbugyi200.athena.sase-1xe.5` · **State:** completed · **Source run:** `run-4b5c605bcaebee961d358a14c568baee`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1xe
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1xe](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xe/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261212101106
-- Commits: 0
+- Timing: 2026-12-12T21:16:11.598360+00:00 → 2026-12-12T22:03:34.623464+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`e12a3b1`](https://github.com/sase-org/sase/commit/e12a3b14ea50b527057a8eae2969fed9ea7728eb) | fix(claude): see through wrappers in the helper guard | 2026-12-12 17:02:43 EST |
 
 ## Neighbors
 
