@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6f.grk
 
-**Global name:** `bbugyi200.athena.research.6f.grk` · **State:** active · **Source run:** `run-1c922d967ee7393b96500486373bbd82`
+**Global name:** `bbugyi200.athena.research.6f.grk` · **State:** completed · **Source run:** `run-1c922d967ee7393b96500486373bbd82`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-12T00:46:11.469150+00:00
+- Timing: 2026-12-12T00:46:11.469150+00:00 → 2026-12-12T00:54:43.959520+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
