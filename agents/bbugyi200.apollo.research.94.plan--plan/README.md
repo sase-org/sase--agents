@@ -27,7 +27,7 @@
 | [research.94.gem](../bbugyi200.apollo.research.94.gem/README.md) | research.94 hood | completed |
 | [research.94.grk](../bbugyi200.apollo.research.94.grk/README.md) | research.94 hood | completed |
 | [research.94.image](../bbugyi200.apollo.research.94.image/README.md) | research.94 hood | completed |
-| [research.94.linker](../bbugyi200.apollo.research.94.linker/README.md) | research.94 hood | waiting |
+| [research.94.linker](../bbugyi200.apollo.research.94.linker/README.md) | research.94 hood | completed |
 | [research.94.mus](../bbugyi200.apollo.research.94.mus/README.md) | research.94 hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
