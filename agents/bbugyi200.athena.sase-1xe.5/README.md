@@ -26,7 +26,7 @@
 | [sase-1xe.1](../../sessions/bbugyi200.athena.sase-1xe.1.md) (session · 3) | sase-1xe hood | completed 3 |
 | [sase-1xe.2](../bbugyi200.athena.sase-1xe.2/README.md) | sase-1xe hood | completed |
 | [sase-1xe.3](../bbugyi200.athena.sase-1xe.3/README.md) | sase-1xe hood | completed |
-| [sase-1xe.4](../bbugyi200.athena.sase-1xe.4/README.md) | sase-1xe hood | waiting |
+| [sase-1xe.4](../bbugyi200.athena.sase-1xe.4/README.md) | sase-1xe hood | completed |
 | [sase-1xe.6](../bbugyi200.athena.sase-1xe.6/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.7](../bbugyi200.athena.sase-1xe.7/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.8](../bbugyi200.athena.sase-1xe.8/README.md) | sase-1xe hood | waiting |

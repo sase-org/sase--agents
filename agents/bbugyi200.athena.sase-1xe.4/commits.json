@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d943a10a8ce154322363573037c699a5"}
+{"commits":[{"committed_at":1797110101,"sha":"cfd151bd45887eb14de0c878e8c0168d269fd3de","subject":"fix(finalizers): let long config paths through finalizer planning"}],"schema_version":2,"source_run_id":"run-d943a10a8ce154322363573037c699a5"}

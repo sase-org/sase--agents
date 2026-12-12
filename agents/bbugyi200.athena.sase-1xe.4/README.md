@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1xe](../../users/bbugyi200/machines/athena/hoods/sase-1xe/README.md) / sase-1xe.4
 
-**Global name:** `bbugyi200.athena.sase-1xe.4` · **State:** waiting · **Source run:** `run-d943a10a8ce154322363573037c699a5`
+**Global name:** `bbugyi200.athena.sase-1xe.4` · **State:** completed · **Source run:** `run-d943a10a8ce154322363573037c699a5`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1xe
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1xe](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xe/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261212101105
-- Commits: 0
+- Timing: 2026-12-12T20:04:18.141286+00:00 → 2026-12-12T21:15:54.233292+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`cfd151b`](https://github.com/sase-org/sase/commit/cfd151bd45887eb14de0c878e8c0168d269fd3de) | fix(finalizers): let long config paths through finalizer planning | 2026-12-12 16:15:01 EST |
 
 ## Neighbors
 
