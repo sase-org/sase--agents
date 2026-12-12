@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-97cc7bc42689aa478f64719e58e81ef5"}
+{"commits":[{"committed_at":1797061438,"sha":"1dba70bc8c74db616b70200fd1fc0907319e6bae","subject":"feat(agents): implement voluntary escalation via sase agent escalate"}],"schema_version":2,"source_run_id":"run-97cc7bc42689aa478f64719e58e81ef5"}
