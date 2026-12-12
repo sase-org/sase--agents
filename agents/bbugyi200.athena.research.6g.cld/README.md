@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6g.cld
 
-**Global name:** `bbugyi200.athena.research.6g.cld` · **State:** active · **Source run:** `run-7a3222bf281df16510d3052d16013edf`
+**Global name:** `bbugyi200.athena.research.6g.cld` · **State:** completed · **Source run:** `run-7a3222bf281df16510d3052d16013edf`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-12T12:45:30.705229+00:00
+- Timing: 2026-12-12T12:45:30.705229+00:00 → 2026-12-12T12:53:47.591309+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
