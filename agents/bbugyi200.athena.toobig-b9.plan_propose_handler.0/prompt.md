@@ -1,6 +1,6 @@
+%auto
 %id(plan_propose_handler.0, clan=toobig-b9)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `src/sase/main/plan_propose_handler.py` file into multiple files? Use your best
 %wait:toobig-b9.escalation_stage.0
