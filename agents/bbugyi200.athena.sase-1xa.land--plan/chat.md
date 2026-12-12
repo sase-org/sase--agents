@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-1xa.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xa_land__plan-261212_095859.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xa_land__code-261212_095859.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/footprint_unseen_clicks.md
 
 

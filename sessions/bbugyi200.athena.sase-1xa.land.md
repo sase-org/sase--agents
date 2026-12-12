@@ -9,9 +9,9 @@ Owner: `bbugyi200.athena` · Hood: `sase-1xa` · Members: 3 · Bead: [sase-1xa](
 ```mermaid
 flowchart TD
   n0["sase-1xa.land--gate [completed]"]
-  n1["sase-1xa.land--code [active]"]
+  n1["sase-1xa.land--code [completed]"]
   n0 --> n1
-  n2["sase-1xa.land--plan [active]"]
+  n2["sase-1xa.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1xa.land--gate | completed | opus / claude | 2026-12-12T17:37:02.914501+00:00 → 2026-12-12T17:37:12.727017+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1xa.land--gate/chat.md) |
-| <a id="member-code"></a>code | sase-1xa.land--code | active | opus / claude | 2026-12-12T17:38:23.403847+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-1xa.land--plan | active | opus / claude | 2026-12-12T17:22:47.837979+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xa.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xa.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1xa.land--code | completed | opus / claude | 2026-12-12T17:38:23.403847+00:00 → 2026-12-12T18:21:46.989475+00:00 | [1](../agents/bbugyi200.athena.sase-1xa.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1xa.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-1xa.land--plan | completed | opus / claude | 2026-12-12T17:22:47.837979+00:00 → 2026-12-12T18:21:46.989475+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xa.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xa.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`5362956`](https://github.com/sase-org/sase/commit/5362956b843682de440d085ec5bd848539d593b8) | fix(footprint): record clicks, picks, and shared keys that run a command | 2026-12-12 13:19:32 EST |
 
 ## Neighbors
 
