@@ -24,5 +24,5 @@
 |---|---|---|
 | [sase-1xa.1](../bbugyi200.athena.sase-1xa.1/README.md) | sase-1xa hood | completed |
 | [sase-1xa.2](../bbugyi200.athena.sase-1xa.2/README.md) | sase-1xa hood | active |
-| [sase-1xa.3](../bbugyi200.athena.sase-1xa.3/README.md) | sase-1xa hood | active |
+| [sase-1xa.3](../bbugyi200.athena.sase-1xa.3/README.md) | sase-1xa hood | completed |
 | [sase-1xa.4](../bbugyi200.athena.sase-1xa.4/README.md) | sase-1xa hood | waiting |
