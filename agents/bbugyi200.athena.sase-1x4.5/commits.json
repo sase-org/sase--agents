@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ff5dba54a9256be55afe446b7a6dc203"}
+{"commits":[{"committed_at":1797054805,"sha":"72f29d12bd16eb35b87c759a0f82aa9cf3f9c849","subject":"feat(plan): stage-time plan escalation to pipe successor below floor"}],"schema_version":2,"source_run_id":"run-ff5dba54a9256be55afe446b7a6dc203"}
