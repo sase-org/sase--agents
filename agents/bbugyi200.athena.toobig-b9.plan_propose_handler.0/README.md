@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-b9](../../users/bbugyi200/machines/athena/hoods/toobig-b9/README.md) / toobig-b9.plan\_propose\_handler.0
 
-**Global name:** `bbugyi200.athena.toobig-b9.plan_propose_handler.0` · **State:** waiting · **Source run:** `run-bf6b81857a24111246c4d2be4076a5c9`
+**Global name:** `bbugyi200.athena.toobig-b9.plan_propose_handler.0` · **State:** completed · **Source run:** `run-bf6b81857a24111246c4d2be4076a5c9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-b9
 
@@ -10,12 +10,18 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261212073850
-- Commits: 0
+- Timing: 2026-12-12T13:59:58.590205+00:00 → 2026-12-12T14:14:55.758050+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`300eabf`](https://github.com/sase-org/sase/commit/300eabf72e91066318e33f246f6baa947cd0ec1b) | refactor(plan): split plan\_propose\_handler into focused modules | 2026-12-12 09:14:37 EST |
 
 ## Neighbors
 

@@ -1,6 +1,6 @@
+%auto
 %id(sase_chop_escalation_chop.0, clan=toobig-b9)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `src/sase/scripts/sase_chop_escalation_chop.py` file into multiple files? Use your best
 %wait:toobig-b9.plan_propose_handler.0
