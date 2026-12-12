@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261212111023
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/sase\_blog\_conclusion\_proofread\_round2/sase\_blog\_conclusion\_proofread\_round2\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/202612121110… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/sase_blog_conclusion_proofread_round2/sase_blog_conclusion_proofread_round2_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261212111023/sase_blog_conclusion_proofread_round2_infographic-e64610731c0c.png
+  ref: file:explicit:0c7cb4b51a01c81da44a3f12
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/sase_blog_conclusion_proofread_round2/sase_blog_conclusion_proofread_round2_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.94.cdx](../bbugyi200.apollo.research.94.cdx/README.md) | research.94 hood | completed |
 | [research.94.cld](../bbugyi200.apollo.research.94.cld/README.md) | research.94 hood | completed |
-| [research.94.final](../bbugyi200.apollo.research.94.final/README.md) | research.94 hood | waiting |
+| [research.94.final](../bbugyi200.apollo.research.94.final/README.md) | research.94 hood | completed |
 | [research.94.gem](../bbugyi200.apollo.research.94.gem/README.md) | research.94 hood | completed |
 | [research.94.grk](../bbugyi200.apollo.research.94.grk/README.md) | research.94 hood | completed |
 | [research.94.linker](../bbugyi200.apollo.research.94.linker/README.md) | research.94 hood | waiting |
