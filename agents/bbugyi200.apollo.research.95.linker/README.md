@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261212120939
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_why\_not\_ready/sase\_blog\_why\_not\_ready.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261212120939/sase\_blog\_why\_not\_ready-c89e3d3f… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_why_not_ready/sase_blog_why_not_ready.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261212120939/sase_blog_why_not_ready-c89e3d3f8040.md
+  ref: file:explicit:23d3a0f666a705cab8e8ac19
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/sase_blog_why_not_ready/sase_blog_why_not_ready.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -25,9 +44,9 @@
 | [research.95.cld](../bbugyi200.apollo.research.95.cld/README.md) | research.95 hood | completed |
 | [research.95.final](../bbugyi200.apollo.research.95.final/README.md) | research.95 hood | completed |
 | [research.95.grk](../bbugyi200.apollo.research.95.grk/README.md) | research.95 hood | completed |
-| [research.95.image](../bbugyi200.apollo.research.95.image/README.md) | research.95 hood | waiting |
+| [research.95.image](../bbugyi200.apollo.research.95.image/README.md) | research.95 hood | completed |
 | [research.95.mus](../bbugyi200.apollo.research.95.mus/README.md) | research.95 hood | completed |
-| [research.95.plan](../bbugyi200.apollo.research.95.plan/README.md) | research.95 hood | waiting |
+| [research.95.plan](../../sessions/bbugyi200.apollo.research.95.plan.md) (session · 2) | research.95 hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
