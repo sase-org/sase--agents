@@ -12,19 +12,38 @@
 - Provider: agy
 - Timing: 2026-12-12T16:13:35.493453+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_conclusion\_second\_proofread\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261212111021/sase\_blog\_conclusion\_second\_proofread… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_conclusion_second_proofread__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261212111021/sase_blog_conclusion_second_proofread__gem-b74a817087e1.md
+  ref: file:explicit:f55b29003ce448dad0365fe8
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_14/sase/repos/research/202612/sase_blog_conclusion_second_proofread__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [research.94.cdx](../bbugyi200.apollo.research.94.cdx/README.md) | research.94 hood | completed |
-| [research.94.cld](../bbugyi200.apollo.research.94.cld/README.md) | research.94 hood | active |
+| [research.94.cld](../bbugyi200.apollo.research.94.cld/README.md) | research.94 hood | completed |
 | [research.94.final](../bbugyi200.apollo.research.94.final/README.md) | research.94 hood | waiting |
-| [research.94.grk](../bbugyi200.apollo.research.94.grk/README.md) | research.94 hood | active |
+| [research.94.grk](../bbugyi200.apollo.research.94.grk/README.md) | research.94 hood | completed |
 | [research.94.image](../bbugyi200.apollo.research.94.image/README.md) | research.94 hood | waiting |
 | [research.94.linker](../bbugyi200.apollo.research.94.linker/README.md) | research.94 hood | waiting |
 | [research.94.mus](../bbugyi200.apollo.research.94.mus/README.md) | research.94 hood | completed |
