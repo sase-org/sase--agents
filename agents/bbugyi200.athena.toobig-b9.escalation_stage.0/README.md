@@ -29,7 +29,7 @@
 |---|---|---|
 | [toobig-b9.escalation\_publish.0](../../sessions/bbugyi200.athena.toobig-b9.escalation_publish.0.md) (session · 3) | toobig-b9 hood | completed 3 |
 | [toobig-b9.plan\_propose\_handler.0](../bbugyi200.athena.toobig-b9.plan_propose_handler.0/README.md) | toobig-b9 hood | completed |
-| [toobig-b9.sase\_chop\_escalation\_chop.0](../bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/README.md) | toobig-b9 hood | waiting |
+| [toobig-b9.sase\_chop\_escalation\_chop.0](../bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/README.md) | toobig-b9 hood | completed |
 | [toobig-b9.test\_axe\_chop\_escalation.0](../bbugyi200.athena.toobig-b9.test_axe_chop_escalation.0/README.md) | toobig-b9 hood | waiting |
 | [toobig-b9.test\_escalation\_stage.0](../bbugyi200.athena.toobig-b9.test_escalation_stage.0/README.md) | toobig-b9 hood | waiting |
 | [toobig-b9.test\_plan\_escalation\_stage.0](../bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/README.md) | toobig-b9 hood | waiting |

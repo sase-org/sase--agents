@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6j.grk
 
-**Global name:** `bbugyi200.athena.research.6j.grk` · **State:** active · **Source run:** `run-47ee89fd505a512c5984b8e17517fb3c`
+**Global name:** `bbugyi200.athena.research.6j.grk` · **State:** completed · **Source run:** `run-47ee89fd505a512c5984b8e17517fb3c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-12T14:23:43.404864+00:00
+- Timing: 2026-12-12T14:23:43.404864+00:00 → 2026-12-12T14:34:53.362330+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6j.cdx](../bbugyi200.athena.research.6j.cdx/README.md) | research.6j hood | active |
+| [research.6j.cdx](../bbugyi200.athena.research.6j.cdx/README.md) | research.6j hood | completed |
 | [research.6j.cld](../bbugyi200.athena.research.6j.cld/README.md) | research.6j hood | active |
 | [research.6j.final](../bbugyi200.athena.research.6j.final/README.md) | research.6j hood | waiting |
 | [research.6j.image](../bbugyi200.athena.research.6j.image/README.md) | research.6j hood | waiting |

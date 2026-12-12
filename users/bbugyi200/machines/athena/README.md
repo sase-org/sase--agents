@@ -1498,7 +1498,7 @@
 | [rc](hoods/rc/README.md) | 3 | 1 | completed 1, dismissed 2 |
 | [rd](hoods/rd/README.md) | 1 | 0 | dismissed 1 |
 | [refresh\_docs](hoods/refresh_docs/README.md) | 64 | 0 | active 2, completed 60, waiting 2 |
-| [research](hoods/research/README.md) | 1299 | 32 | active 10, completed 182, dismissed 1062, failed 39, waiting 6 |
+| [research](hoods/research/README.md) | 1299 | 32 | active 8, completed 184, dismissed 1062, failed 39, waiting 6 |
 | [research\_swarm](hoods/research_swarm/README.md) | 45 | 0 | completed 45 |
 | [rf](hoods/rf/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [rg](hoods/rg/README.md) | 2 | 1 | completed 1, dismissed 1 |
@@ -2540,7 +2540,7 @@
 | [toobig-b6](hoods/toobig-b6/README.md) | 1 | 0 | completed 1 |
 | [toobig-b7](hoods/toobig-b7/README.md) | 1 | 0 | completed 1 |
 | [toobig-b8](hoods/toobig-b8/README.md) | 1 | 0 | completed 1 |
-| [toobig-b9](hoods/toobig-b9/README.md) | 9 | 1 | completed 5, waiting 4 |
+| [toobig-b9](hoods/toobig-b9/README.md) | 9 | 1 | completed 6, waiting 3 |
 | [toobig-c](hoods/toobig-c/README.md) | 3 | 0 | dismissed 3 |
 | [toobig-d](hoods/toobig-d/README.md) | 1 | 0 | dismissed 1 |
 | [toobig-e](hoods/toobig-e/README.md) | 2 | 0 | dismissed 2 |

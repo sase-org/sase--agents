@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6j.cdx](../bbugyi200.athena.research.6j.cdx/README.md) | research.6j hood | active |
+| [research.6j.cdx](../bbugyi200.athena.research.6j.cdx/README.md) | research.6j hood | completed |
 | [research.6j.cld](../bbugyi200.athena.research.6j.cld/README.md) | research.6j hood | active |
 | [research.6j.final](../bbugyi200.athena.research.6j.final/README.md) | research.6j hood | waiting |
-| [research.6j.grk](../bbugyi200.athena.research.6j.grk/README.md) | research.6j hood | active |
+| [research.6j.grk](../bbugyi200.athena.research.6j.grk/README.md) | research.6j hood | completed |
 | [research.6j.image](../bbugyi200.athena.research.6j.image/README.md) | research.6j hood | waiting |
 | [research.6j.mus](../bbugyi200.athena.research.6j.mus/README.md) | research.6j hood | completed |
 | [research.6j.plan](../bbugyi200.athena.research.6j.plan/README.md) | research.6j hood | waiting |

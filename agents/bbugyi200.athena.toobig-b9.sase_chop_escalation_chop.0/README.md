@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-b9](../../users/bbugyi200/machines/athena/hoods/toobig-b9/README.md) / toobig-b9.sase\_chop\_escalation\_chop.0
 
-**Global name:** `bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0` · **State:** waiting · **Source run:** `run-009c33400ef9b76535b7abe4732eccbd`
+**Global name:** `bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0` · **State:** completed · **Source run:** `run-009c33400ef9b76535b7abe4732eccbd`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-b9
 
@@ -10,12 +10,18 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261212073931
-- Commits: 0
+- Timing: 2026-12-12T14:16:05.371710+00:00 → 2026-12-12T14:33:16.109854+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7ea3c61`](https://github.com/sase-org/sase/commit/7ea3c61c276d0022e9b59e2b9b7571ba8da61c52) | refactor(escalation): split escalation chop into focused modules | 2026-12-12 09:32:58 EST |
 
 ## Neighbors
 
