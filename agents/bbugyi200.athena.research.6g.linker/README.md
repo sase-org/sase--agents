@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261212074414
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_conclusion\_annotation\_merge/sase\_blog\_conclusion\_annotation\_merge.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261212074414/sase… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_conclusion_annotation_merge/sase_blog_conclusion_annotation_merge.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261212074414/sase_blog_conclusion_annotation_merge-151dbd0dba39.md
+  ref: file:explicit:ac2c0b2cb6ec3a6fb5f43795
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/sase_blog_conclusion_annotation_merge/sase_blog_conclusion_annotation_merge.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,11 +42,11 @@
 |---|---|---|
 | [research.6g.cdx](../bbugyi200.athena.research.6g.cdx/README.md) | research.6g hood | completed |
 | [research.6g.cld](../bbugyi200.athena.research.6g.cld/README.md) | research.6g hood | completed |
-| [research.6g.final](../bbugyi200.athena.research.6g.final/README.md) | research.6g hood | waiting |
+| [research.6g.final](../bbugyi200.athena.research.6g.final/README.md) | research.6g hood | completed |
 | [research.6g.grk](../bbugyi200.athena.research.6g.grk/README.md) | research.6g hood | completed |
-| [research.6g.image](../bbugyi200.athena.research.6g.image/README.md) | research.6g hood | waiting |
+| [research.6g.image](../bbugyi200.athena.research.6g.image/README.md) | research.6g hood | completed |
 | [research.6g.mus](../bbugyi200.athena.research.6g.mus/README.md) | research.6g hood | completed |
-| [research.6g.plan](../bbugyi200.athena.research.6g.plan/README.md) | research.6g hood | waiting |
+| [research.6g.plan](../../sessions/bbugyi200.athena.research.6g.plan.md) (session · 3) | research.6g hood | completed 3 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |

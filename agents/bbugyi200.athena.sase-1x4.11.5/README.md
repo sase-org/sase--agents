@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / sase-1x4.11.5
 
-**Global name:** `bbugyi200.athena.sase-1x4.11.5` · **State:** waiting · **Source run:** `run-498bf6a1fd972f01cdba91f6a9a510fa`
+**Global name:** `bbugyi200.athena.sase-1x4.11.5` · **State:** completed · **Source run:** `run-498bf6a1fd972f01cdba91f6a9a510fa`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1x4.11](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/sase-1x4.11.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261212035351
-- Commits: 0
+- Timing: 2026-12-12T11:46:37.957825+00:00 → 2026-12-12T13:11:19.477501+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`be551d1`](https://github.com/sase-org/sase/commit/be551d1898505142499c874298044f0f9f0dbe21) | feat(agents): show escalation chip, lock-free ledger reads, and --esc | 2026-12-12 08:10:05 EST |
 
 ## Neighbors
 

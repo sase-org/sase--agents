@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-498bf6a1fd972f01cdba91f6a9a510fa"}
+{"commits":[{"committed_at":1797081005,"sha":"be551d1898505142499c874298044f0f9f0dbe21","subject":"feat(agents): show escalation chip, lock-free ledger reads, and --esc"}],"schema_version":2,"source_run_id":"run-498bf6a1fd972f01cdba91f6a9a510fa"}
