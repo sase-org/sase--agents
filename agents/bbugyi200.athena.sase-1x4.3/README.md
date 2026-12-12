@@ -36,7 +36,7 @@
 | [sase-1x4.11.3](../bbugyi200.athena.sase-1x4.11.3/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.11.4](../bbugyi200.athena.sase-1x4.11.4/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.11.5](../bbugyi200.athena.sase-1x4.11.5/README.md) | sase-1x4 hood | completed |
-| [sase-1x4.11.land](../../sessions/bbugyi200.athena.sase-1x4.11.land.md) (session · 3) | sase-1x4 hood | active 2, completed 1 |
+| [sase-1x4.11.land](../../sessions/bbugyi200.athena.sase-1x4.11.land.md) (session · 3) | sase-1x4 hood | completed 3 |
 | [sase-1x4.2](../bbugyi200.athena.sase-1x4.2/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.4](../bbugyi200.athena.sase-1x4.4/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.5](../bbugyi200.athena.sase-1x4.5/README.md) | sase-1x4 hood | completed |

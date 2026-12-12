@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / [sase-1x4.11.land](../../sessions/bbugyi200.athena.sase-1x4.11.land.md) / sase-1x4.11.land--code
 
-**Global name:** `bbugyi200.athena.sase-1x4.11.land--code` · **State:** active · **Source run:** `run-5b8a1bad8213917b1ec7f2f31af2f907`
+**Global name:** `bbugyi200.athena.sase-1x4.11.land--code` · **State:** completed · **Source run:** `run-5b8a1bad8213917b1ec7f2f31af2f907`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -11,8 +11,18 @@
 - Bead: [sase-1x4.11](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/sase-1x4.11.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-12T13:44:43.064717+00:00
-- Commits: 0
+- Timing: 2026-12-12T13:44:43.064717+00:00 → 2026-12-12T15:16:24.461085+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`2b60c18`](https://github.com/sase-org/sase/commit/2b60c188f3e131114174d948def1250a90d2b9b0) | fix(escalation): finish the escalation-floors landing | 2026-12-12 10:13:24 EST |
 
 ## Neighbors
 
