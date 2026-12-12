@@ -1,0 +1,29 @@
+# Agent: toobig-b9.plan\_propose\_handler.0
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-b9](../../users/bbugyi200/machines/athena/hoods/toobig-b9/README.md) / toobig-b9.plan\_propose\_handler.0
+
+**Global name:** `bbugyi200.athena.toobig-b9.plan_propose_handler.0` · **State:** waiting · **Source run:** `run-bf6b81857a24111246c4d2be4076a5c9`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-b9
+
+## Summary
+
+- Model: grok-4.6
+- Provider: grok
+- Timing: 20261212073850
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [toobig-b9.escalation\_publish.0](../../sessions/bbugyi200.athena.toobig-b9.escalation_publish.0.md) (session · 3) | toobig-b9 hood | completed 3 |
+| [toobig-b9.escalation\_stage.0](../bbugyi200.athena.toobig-b9.escalation_stage.0/README.md) | toobig-b9 hood | active |
+| [toobig-b9.sase\_chop\_escalation\_chop.0](../bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/README.md) | toobig-b9 hood | waiting |
+| [toobig-b9.test\_axe\_chop\_escalation.0](../bbugyi200.athena.toobig-b9.test_axe_chop_escalation.0/README.md) | toobig-b9 hood | waiting |
+| [toobig-b9.test\_escalation\_stage.0](../bbugyi200.athena.toobig-b9.test_escalation_stage.0/README.md) | toobig-b9 hood | waiting |
+| [toobig-b9.test\_plan\_escalation\_stage.0](../bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/README.md) | toobig-b9 hood | waiting |
