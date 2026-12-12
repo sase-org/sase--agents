@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1xe](../../users/bbugyi200/machines/athena/hoods/sase-1xe/README.md) / [sase-1xe.1](../../sessions/bbugyi200.athena.sase-1xe.1.md) / sase-1xe.1--code
 
-**Global name:** `bbugyi200.athena.sase-1xe.1--code` · **State:** active · **Source run:** `run-7e9ca5d86aaa7bf0af67ca9d3ae61018`
+**Global name:** `bbugyi200.athena.sase-1xe.1--code` · **State:** completed · **Source run:** `run-7e9ca5d86aaa7bf0af67ca9d3ae61018`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1xe
 
@@ -12,8 +12,18 @@
 - Epic: [sase-1xe](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xe/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-12T15:23:46.896041+00:00
-- Commits: 0
+- Timing: 2026-12-12T15:23:46.896041+00:00 → 2026-12-12T17:23:40.363365+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`4420f8a`](https://github.com/sase-org/sase/commit/4420f8a9ff298fc9cb480d777de34367174d02bc) | fix(agents-sync): keep private prompt captures out of public sidecars | 2026-12-12 12:22:21 EST |
 
 ## Neighbors
 

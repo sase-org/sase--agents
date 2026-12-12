@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-1xe` · Members: 3 · Bead: [sase-1xe.1
 
 ```mermaid
 flowchart TD
-  n0["sase-1xe.1--plan [active]"]
-  n1["sase-1xe.1--code [active]"]
+  n0["sase-1xe.1--plan [completed]"]
+  n1["sase-1xe.1--code [completed]"]
   n0 --> n1
   n2["sase-1xe.1--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1xe.1--plan | active | opus / claude | 2026-12-12T15:12:10.725104+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.1--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1xe.1--code | active | opus / claude | 2026-12-12T15:23:46.896041+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1xe.1--plan | completed | opus / claude | 2026-12-12T15:12:10.725104+00:00 → 2026-12-12T17:23:40.363365+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.1--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1xe.1--code | completed | opus / claude | 2026-12-12T15:23:46.896041+00:00 → 2026-12-12T17:23:40.363365+00:00 | [1](../agents/bbugyi200.athena.sase-1xe.1--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1xe.1--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-1xe.1--gate | completed | opus / claude | 2026-12-12T15:21:36.365060+00:00 → 2026-12-12T15:21:49.854023+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1xe.1--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`4420f8a`](https://github.com/sase-org/sase/commit/4420f8a9ff298fc9cb480d777de34367174d02bc) | fix(agents-sync): keep private prompt captures out of public sidecars | 2026-12-12 12:22:21 EST |
 
 ## Neighbors
 

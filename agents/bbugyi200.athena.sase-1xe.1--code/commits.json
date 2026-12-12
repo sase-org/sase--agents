@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7e9ca5d86aaa7bf0af67ca9d3ae61018"}
+{"commits":[{"committed_at":1797096141,"sha":"4420f8a9ff298fc9cb480d777de34367174d02bc","subject":"fix(agents-sync): keep private prompt captures out of public sidecars"}],"schema_version":2,"source_run_id":"run-7e9ca5d86aaa7bf0af67ca9d3ae61018"}

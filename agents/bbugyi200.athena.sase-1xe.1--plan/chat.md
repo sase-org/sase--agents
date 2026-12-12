@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-1xe.1--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xe_1__plan-261212_101102.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xe_1__code-261212_101102.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/capture_privacy_gate.md
 
 
