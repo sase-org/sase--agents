@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / sase-1x4.4
 
-**Global name:** `bbugyi200.athena.sase-1x4.4` · **State:** waiting · **Source run:** `run-6ef938fb23547334c1450c6ec8e4b021`
+**Global name:** `bbugyi200.athena.sase-1x4.4` · **State:** completed · **Source run:** `run-6ef938fb23547334c1450c6ec8e4b021`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1x4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261211203926
-- Commits: 0
+- Timing: 2026-12-12T04:16:25.316566+00:00 → 2026-12-12T05:06:06.333520+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`adbab2f`](https://github.com/sase-org/sase/commit/adbab2f65f090394a5281b0572f86e32cf792fd8) | feat(escalation): convert below-floor questions into pipe handoffs | 2026-12-12 00:05:07 EST |
 
 ## Neighbors
 

@@ -32,7 +32,7 @@
 | [sase-1x4.1](../bbugyi200.athena.sase-1x4.1/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.10](../bbugyi200.athena.sase-1x4.10/README.md) | sase-1x4 hood | waiting |
 | [sase-1x4.2](../bbugyi200.athena.sase-1x4.2/README.md) | sase-1x4 hood | completed |
-| [sase-1x4.4](../bbugyi200.athena.sase-1x4.4/README.md) | sase-1x4 hood | waiting |
+| [sase-1x4.4](../bbugyi200.athena.sase-1x4.4/README.md) | sase-1x4 hood | completed |
 | [sase-1x4.5](../bbugyi200.athena.sase-1x4.5/README.md) | sase-1x4 hood | waiting |
 | [sase-1x4.6](../bbugyi200.athena.sase-1x4.6/README.md) | sase-1x4 hood | waiting |
 | [sase-1x4.7](../bbugyi200.athena.sase-1x4.7/README.md) | sase-1x4 hood | waiting |
