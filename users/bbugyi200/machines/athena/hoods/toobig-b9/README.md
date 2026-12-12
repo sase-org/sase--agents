@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / toobig-b9
 
-**Global hood:** `bbugyi200.athena.toobig-b9` · **Runs:** 11 · **Sessions:** 2 · **States:** completed 9, failed 1, waiting 1
+**Global hood:** `bbugyi200.athena.toobig-b9` · **Runs:** 11 · **Sessions:** 2 · **States:** completed 10, failed 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [toobig-b9.sase\_chop\_escalation\_chop.0](../../../../../../agents/bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/README.md) | completed | opus / claude | 2026-12-12T14:16:05.371710+00:00 → 2026-12-12T14:33:16.109854+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-b9.sase_chop_escalation_chop.0/chat.md) |
-| [toobig-b9.test\_plan\_escalation\_stage.0](../../../../../../agents/bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/README.md) | waiting | opus / claude | 20261212074134 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/prompt.md) |
+| [toobig-b9.test\_plan\_escalation\_stage.0](../../../../../../agents/bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/README.md) | completed | opus / claude | 2026-12-12T19:06:28.528927+00:00 → 2026-12-12T19:17:17.744109+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-b9.test_plan_escalation_stage.0/chat.md) |
 | [toobig-b9.escalation\_stage.0](../../../../../../agents/bbugyi200.athena.toobig-b9.escalation_stage.0/README.md) | completed | gpt-6-luna / codex | 2026-12-12T13:03:33.780503+00:00 → 2026-12-12T13:59:32.629671+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-b9.escalation_stage.0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-b9.escalation_stage.0/chat.md) |
 | [toobig-b9.test\_axe\_chop\_escalation.0--mon](../../../../../../sessions/bbugyi200.athena.toobig-b9.test_axe_chop_escalation.0.md#member-mon) | failed | opus / claude | 2026-12-12T16:51:49.600865+00:00 → 2026-12-12T18:33:58.228734+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.toobig-b9.test_axe_chop_escalation.0--mon/chat.md) |
 | [toobig-b9.escalation\_publish.0--plan](../../../../../../sessions/bbugyi200.athena.toobig-b9.escalation_publish.0.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-12T12:38:41.948182+00:00 → 2026-12-12T12:56:34.760925+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.toobig-b9.escalation_publish.0--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.toobig-b9.escalation_publish.0--plan/chat.md) |
