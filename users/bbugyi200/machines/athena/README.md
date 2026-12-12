@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** sase · **Hoods:** 2703 · **Runs:** 18015
+**Project:** sase · **Hoods:** 2703 · **Runs:** 18024
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -1497,7 +1497,7 @@
 | [rc](hoods/rc/README.md) | 3 | 1 | completed 1, dismissed 2 |
 | [rd](hoods/rd/README.md) | 1 | 0 | dismissed 1 |
 | [refresh\_docs](hoods/refresh_docs/README.md) | 64 | 0 | active 2, completed 60, waiting 2 |
-| [research](hoods/research/README.md) | 1279 | 31 | active 5, completed 171, dismissed 1062, failed 39, waiting 2 |
+| [research](hoods/research/README.md) | 1288 | 31 | active 8, completed 173, dismissed 1062, failed 39, waiting 6 |
 | [research\_swarm](hoods/research_swarm/README.md) | 45 | 0 | completed 45 |
 | [rf](hoods/rf/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [rg](hoods/rg/README.md) | 2 | 1 | completed 1, dismissed 1 |
