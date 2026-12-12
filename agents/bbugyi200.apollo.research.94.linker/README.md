@@ -24,7 +24,7 @@
 | [research.94.cdx](../bbugyi200.apollo.research.94.cdx/README.md) | research.94 hood | completed |
 | [research.94.cld](../bbugyi200.apollo.research.94.cld/README.md) | research.94 hood | completed |
 | [research.94.final](../bbugyi200.apollo.research.94.final/README.md) | research.94 hood | waiting |
-| [research.94.gem](../bbugyi200.apollo.research.94.gem/README.md) | research.94 hood | active |
+| [research.94.gem](../bbugyi200.apollo.research.94.gem/README.md) | research.94 hood | completed |
 | [research.94.grk](../bbugyi200.apollo.research.94.grk/README.md) | research.94 hood | completed |
 | [research.94.image](../bbugyi200.apollo.research.94.image/README.md) | research.94 hood | waiting |
 | [research.94.mus](../bbugyi200.apollo.research.94.mus/README.md) | research.94 hood | completed |
