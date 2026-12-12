@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1x4](../../users/bbugyi200/machines/athena/hoods/sase-1x4/README.md) / sase-1x4.11.2
 
-**Global name:** `bbugyi200.athena.sase-1x4.11.2` · **State:** active · **Source run:** `run-0f6f76bba964e0780dd4e8fe7730d5f9`
+**Global name:** `bbugyi200.athena.sase-1x4.11.2` · **State:** completed · **Source run:** `run-0f6f76bba964e0780dd4e8fe7730d5f9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1x4
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1x4.11](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x4/sase-1x4.11.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-12T09:38:00.389777+00:00
-- Commits: 0
+- Timing: 2026-12-12T09:38:00.389777+00:00 → 2026-12-12T10:44:31.549244+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`c0c931a`](https://github.com/sase-org/sase/commit/c0c931ae3f21414992f1fb8e5ee7356c6e35cf67) | fix(escalation): persist truthful incident outcomes | 2026-12-12 05:42:26 EST |
 
 ## Neighbors
 

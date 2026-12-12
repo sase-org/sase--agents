@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-0f6f76bba964e0780dd4e8fe7730d5f9"}
+{"commits":[{"committed_at":1797072146,"sha":"c0c931ae3f21414992f1fb8e5ee7356c6e35cf67","subject":"fix(escalation): persist truthful incident outcomes"}],"schema_version":2,"source_run_id":"run-0f6f76bba964e0780dd4e8fe7730d5f9"}
