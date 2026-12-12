@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [toobig-b9](../../users/bbugyi200/machines/athena/hoods/toobig-b9/README.md) / toobig-b9.test\_escalation\_stage.0
 
-**Global name:** `bbugyi200.athena.toobig-b9.test_escalation_stage.0` · **State:** waiting · **Source run:** `run-a349aea3894805a14422e6012567a8be`
+**Global name:** `bbugyi200.athena.toobig-b9.test_escalation_stage.0` · **State:** completed · **Source run:** `run-a349aea3894805a14422e6012567a8be`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** toobig-b9
 
@@ -10,12 +10,18 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261212074052
-- Commits: 0
+- Timing: 2026-12-12T18:53:33.750263+00:00 → 2026-12-12T19:05:59.597761+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`f780717`](https://github.com/sase-org/sase/commit/f780717d8dcbab2a729aa99908d47e6843b58b83) | test(escalation): split escalation stage tests into focused modules | 2026-12-12 14:05:44 EST |
 
 ## Neighbors
 

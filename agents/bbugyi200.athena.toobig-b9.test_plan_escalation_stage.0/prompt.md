@@ -1,6 +1,6 @@
+%auto
 %id(test_plan_escalation_stage.0, clan=toobig-b9)
 %model:@medium
-%auto
 %queue(capacity=5)
 #gh:gh_sase-org__sase Can you help me split the `tests/test_plan_escalation_stage.py` file into multiple files? Use your best
 %wait:toobig-b9.test_escalation_stage.0
