@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797088043,"sha":"82cc6da5ee91c9417b646740ae5e2469a9206d07","subject":"fix(completion): protect installed completion scripts from tests and takeovers"}],"schema_version":2,"source_run_id":"run-5a3e2a9126db3d12ff5a71ea8200cd56"}
