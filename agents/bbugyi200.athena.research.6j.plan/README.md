@@ -26,7 +26,7 @@
 | [research.6j.final](../bbugyi200.athena.research.6j.final/README.md) | research.6j hood | completed |
 | [research.6j.grk](../bbugyi200.athena.research.6j.grk/README.md) | research.6j hood | completed |
 | [research.6j.image](../bbugyi200.athena.research.6j.image/README.md) | research.6j hood | completed |
-| [research.6j.linker](../bbugyi200.athena.research.6j.linker/README.md) | research.6j hood | waiting |
+| [research.6j.linker](../bbugyi200.athena.research.6j.linker/README.md) | research.6j hood | completed |
 | [research.6j.mus](../bbugyi200.athena.research.6j.mus/README.md) | research.6j hood | completed |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
