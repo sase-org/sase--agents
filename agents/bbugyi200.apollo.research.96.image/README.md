@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261213141038
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: infographic:202612/sase\_blog\_friend\_review\_adjudication/sase\_blog\_friend\_review\_adjudication\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261213… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: infographic:202612/sase_blog_friend_review_adjudication/sase_blog_friend_review_adjudication_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261213141038/sase_blog_friend_review_adjudication_infographic-6d0b81f467da.png
+  ref: file:explicit:076967cc5a10e6e69e847634
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/sase_blog_friend_review_adjudication/sase_blog_friend_review_adjudication_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.96.cdx](../bbugyi200.apollo.research.96.cdx/README.md) | research.96 hood | completed |
 | [research.96.cld](../bbugyi200.apollo.research.96.cld/README.md) | research.96 hood | completed |
-| [research.96.final](../bbugyi200.apollo.research.96.final/README.md) | research.96 hood | waiting |
+| [research.96.final](../bbugyi200.apollo.research.96.final/README.md) | research.96 hood | completed |
 | [research.96.gem](../bbugyi200.apollo.research.96.gem/README.md) | research.96 hood | completed |
 | [research.96.grk](../bbugyi200.apollo.research.96.grk/README.md) | research.96 hood | completed |
 | [research.96.linker](../bbugyi200.apollo.research.96.linker/README.md) | research.96 hood | waiting |
