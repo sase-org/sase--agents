@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797124927,"sha":"335ada5f529c2b7efddcf004c823599998184511","subject":"fix(sudo): redact credential values from run receipts"}],"schema_version":2,"source_run_id":"run-a459142bcfe6322f3085ca1501cee8c7"}
