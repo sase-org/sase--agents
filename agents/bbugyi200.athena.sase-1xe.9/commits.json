@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-111bdd6e238f8ecdc6215e069e820bc3"}
+{"commits":[{"committed_at":1797125823,"sha":"1471ad454f9e7355969c8edf719e5b7f15163948","subject":"fix(tui): cancel restart when pre-restart draft stash fails"}],"schema_version":2,"source_run_id":"run-111bdd6e238f8ecdc6215e069e820bc3"}
