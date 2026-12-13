@@ -22,9 +22,9 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.96.cdx](../bbugyi200.apollo.research.96.cdx/README.md) | research.96 hood | completed |
-| [research.96.cld](../bbugyi200.apollo.research.96.cld/README.md) | research.96 hood | active |
+| [research.96.cld](../bbugyi200.apollo.research.96.cld/README.md) | research.96 hood | completed |
 | [research.96.final](../bbugyi200.apollo.research.96.final/README.md) | research.96 hood | waiting |
-| [research.96.gem](../bbugyi200.apollo.research.96.gem/README.md) | research.96 hood | active |
+| [research.96.gem](../bbugyi200.apollo.research.96.gem/README.md) | research.96 hood | completed |
 | [research.96.grk](../bbugyi200.apollo.research.96.grk/README.md) | research.96 hood | completed |
 | [research.96.image](../bbugyi200.apollo.research.96.image/README.md) | research.96 hood | waiting |
 | [research.96.linker](../bbugyi200.apollo.research.96.linker/README.md) | research.96 hood | waiting |
