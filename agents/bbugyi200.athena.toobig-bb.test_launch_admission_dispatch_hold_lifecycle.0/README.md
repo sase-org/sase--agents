@@ -27,5 +27,5 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [toobig-bb.test\_sudo\_ledger\_settlement.0](../bbugyi200.athena.toobig-bb.test_sudo_ledger_settlement.0/README.md) | toobig-bb hood | active |
+| [toobig-bb.test\_sudo\_ledger\_settlement.0](../bbugyi200.athena.toobig-bb.test_sudo_ledger_settlement.0/README.md) | toobig-bb hood | completed |
 | [toobig-bb.test\_tui\_key\_seams.0](../bbugyi200.athena.toobig-bb.test_tui_key_seams.0/README.md) | toobig-bb hood | completed |
