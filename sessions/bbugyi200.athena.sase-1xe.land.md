@@ -9,9 +9,9 @@ Owner: `bbugyi200.athena` · Hood: `sase-1xe` · Members: 3 · Bead: [sase-1xe](
 ```mermaid
 flowchart TD
   n0["sase-1xe.land--gate [completed]"]
-  n1["sase-1xe.land--plan [active]"]
+  n1["sase-1xe.land--plan [completed]"]
   n0 --> n1
-  n2["sase-1xe.land--code [active]"]
+  n2["sase-1xe.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1xe.land--gate | completed | opus / claude | 2026-12-13T02:13:00.870070+00:00 → 2026-12-13T02:13:10.216088+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1xe.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-1xe.land--plan | active | opus / claude | 2026-12-13T01:38:20.675131+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.land--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1xe.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-13T02:13:53.994016+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1xe.land--plan | completed | opus / claude | 2026-12-13T01:38:20.675131+00:00 → 2026-12-13T02:54:22.027668+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xe.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xe.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1xe.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-13T02:13:53.994016+00:00 → 2026-12-13T02:54:22.027668+00:00 | [1](../agents/bbugyi200.athena.sase-1xe.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1xe.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`4d8d982`](https://github.com/sase-org/sase/commit/4d8d9822f1abcae5c7eabcff69d2fe4c57ac2c1a) | fix(sase-1xe): close four landing gaps across sudo, TUI restart, done-markers, and hold admission | 2026-12-12 21:51:59 EST |
 
 ## Neighbors
 
