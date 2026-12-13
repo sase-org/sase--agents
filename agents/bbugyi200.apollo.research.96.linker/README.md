@@ -26,9 +26,9 @@
 | [research.96.final](../bbugyi200.apollo.research.96.final/README.md) | research.96 hood | completed |
 | [research.96.gem](../bbugyi200.apollo.research.96.gem/README.md) | research.96 hood | completed |
 | [research.96.grk](../bbugyi200.apollo.research.96.grk/README.md) | research.96 hood | completed |
-| [research.96.image](../bbugyi200.apollo.research.96.image/README.md) | research.96 hood | waiting |
+| [research.96.image](../bbugyi200.apollo.research.96.image/README.md) | research.96 hood | completed |
 | [research.96.mus](../bbugyi200.apollo.research.96.mus/README.md) | research.96 hood | completed |
-| [research.96.plan](../bbugyi200.apollo.research.96.plan/README.md) | research.96 hood | waiting |
+| [research.96.plan](../../sessions/bbugyi200.apollo.research.96.plan.md) (session · 2) | research.96 hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
