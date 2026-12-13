@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6l.cld
 
-**Global name:** `bbugyi200.athena.research.6l.cld` · **State:** active · **Source run:** `run-e078dcba55b818ddffb0021555e3d803`
+**Global name:** `bbugyi200.athena.research.6l.cld` · **State:** completed · **Source run:** `run-e078dcba55b818ddffb0021555e3d803`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-13T23:26:05.597708+00:00
+- Timing: 2026-12-13T23:26:05.597708+00:00 → 2026-12-13T23:40:16.885513+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/multiple\_project\_tags\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261213182434/multiple\_project\_tags\_\_cld-41eff027b013.md, ref: file… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/multiple_project_tags__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261213182434/multiple_project_tags__cld-41eff027b013.md
+  ref: file:explicit:7866e92eef372949221fdaac
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/multiple_project_tags__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.6l.cdx](../bbugyi200.athena.research.6l.cdx/README.md) | research.6l hood | completed |
 | [research.6l.final](../bbugyi200.athena.research.6l.final/README.md) | research.6l hood | waiting |
-| [research.6l.gem](../bbugyi200.athena.research.6l.gem/README.md) | research.6l hood | active |
+| [research.6l.gem](../bbugyi200.athena.research.6l.gem/README.md) | research.6l hood | completed |
 | [research.6l.grk](../bbugyi200.athena.research.6l.grk/README.md) | research.6l hood | completed |
 | [research.6l.image](../bbugyi200.athena.research.6l.image/README.md) | research.6l hood | waiting |
 | [research.6l.linker](../bbugyi200.athena.research.6l.linker/README.md) | research.6l hood | waiting |
