@@ -35,3 +35,9 @@
 ```
 
 Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [1m9.f0](../bbugyi200.athena.1m9.f0/README.md) | descendant | completed |
