@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | — | `2cd570c` | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
+| 1 | sase | [`2cd570c`](https://github.com/sase-org/sase/commit/2cd570c338ad908791b1152e6acc7656731dda1a) | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
 
 ## Neighbors
 
@@ -96,4 +96,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.09.cdx](../agents/bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../agents/bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../agents/bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 949 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 958 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |

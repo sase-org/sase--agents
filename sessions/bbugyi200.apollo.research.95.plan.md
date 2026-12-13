@@ -2,23 +2,26 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [research](../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.95.plan
 
-Owner: `bbugyi200.apollo` · Hood: `research` · Members: 2
+Owner: `bbugyi200.apollo` · Hood: `research` · Members: 3
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["research.95.plan--plan [completed]"]
-  n1["research.95.plan--gate [completed]"]
+  n0["research.95.plan--code [active]"]
+  n1["research.95.plan--plan [completed]"]
   n0 --> n1
+  n2["research.95.plan--gate [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-code"></a>code | research.95.plan--code | active | opus / claude | 2026-12-12T17:58:26.054173+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.95.plan--code/prompt.md) | — |
 | <a id="member-plan"></a>plan | research.95.plan--plan | completed | opus / claude | 2026-12-12T17:40:50.571875+00:00 → 2026-12-12T17:51:25.049032+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.95.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.95.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.95.plan--gate | completed | opus / claude | 2026-12-12T17:51:17.625610+00:00 → 2026-12-12T17:57:57.946855+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.95.plan--gate | completed | opus / claude | 2026-12-12T17:51:17.625610+00:00 → 2026-12-12T17:57:57.946855+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.95.plan--gate/chat.md) |
 
 ## Neighbors
 
@@ -81,4 +84,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.09.cdx](../agents/bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../agents/bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../agents/bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 949 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 958 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
