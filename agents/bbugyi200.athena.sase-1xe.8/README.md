@@ -10,8 +10,8 @@
 
 - Bead: [sase-1xe.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xe/sase-1xe.8.md)
 - Epic: [sase-1xe](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xe/README.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6-luna
+- Provider: codex
 - Timing: 20261212101109
 - Commits: 0
 
@@ -29,6 +29,6 @@
 | [sase-1xe.4](../bbugyi200.athena.sase-1xe.4/README.md) | sase-1xe hood | completed |
 | [sase-1xe.5](../bbugyi200.athena.sase-1xe.5/README.md) | sase-1xe hood | completed |
 | [sase-1xe.6](../../sessions/bbugyi200.athena.sase-1xe.6.md) (session · 3) | sase-1xe hood | completed 3 |
-| [sase-1xe.7](../bbugyi200.athena.sase-1xe.7/README.md) | sase-1xe hood | waiting |
+| [sase-1xe.7](../bbugyi200.athena.sase-1xe.7/README.md) | sase-1xe hood | completed |
 | [sase-1xe.9](../bbugyi200.athena.sase-1xe.9/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.land](../bbugyi200.athena.sase-1xe.land/README.md) | sase-1xe hood | waiting |

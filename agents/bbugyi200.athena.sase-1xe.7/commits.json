@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ae7261b9db20fb3def545e6a14fdbc25"}
+{"commits":[{"committed_at":1797121664,"sha":"38f74f2e599d37b608bd185f17cff2b8077c7f36","subject":"fix(bead-attachments): find attachment stores from managed workspaces"}],"schema_version":2,"source_run_id":"run-ae7261b9db20fb3def545e6a14fdbc25"}

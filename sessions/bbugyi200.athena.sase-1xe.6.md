@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1xe.3](../agents/bbugyi200.athena.sase-1xe.3/README.md) | sase-1xe hood | completed |
 | [sase-1xe.4](../agents/bbugyi200.athena.sase-1xe.4/README.md) | sase-1xe hood | completed |
 | [sase-1xe.5](../agents/bbugyi200.athena.sase-1xe.5/README.md) | sase-1xe hood | completed |
-| [sase-1xe.7](../agents/bbugyi200.athena.sase-1xe.7/README.md) | sase-1xe hood | waiting |
+| [sase-1xe.7](../agents/bbugyi200.athena.sase-1xe.7/README.md) | sase-1xe hood | completed |
 | [sase-1xe.8](../agents/bbugyi200.athena.sase-1xe.8/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.9](../agents/bbugyi200.athena.sase-1xe.9/README.md) | sase-1xe hood | waiting |
 | [sase-1xe.land](../agents/bbugyi200.athena.sase-1xe.land/README.md) | sase-1xe hood | waiting |
