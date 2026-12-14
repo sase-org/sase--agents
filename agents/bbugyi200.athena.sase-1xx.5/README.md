@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1xx](../../users/bbugyi200/machines/athena/hoods/sase-1xx/README.md) / sase-1xx.5
 
-**Global name:** `bbugyi200.athena.sase-1xx.5` · **State:** waiting · **Source run:** `run-63548e639ea4d988844f6f0a199fe9fa`
+**Global name:** `bbugyi200.athena.sase-1xx.5` · **State:** completed · **Source run:** `run-63548e639ea4d988844f6f0a199fe9fa`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1xx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1xx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xx/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261213192004
-- Commits: 0
+- Timing: 2026-12-14T02:07:37.337335+00:00 → 2026-12-14T05:05:51.253316+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`84fe328`](https://github.com/sase-org/sase/commit/84fe3284073571a66ffa5148b86a890897e57ed3) | feat(project-tags): treat side-by-side tags as one unit outside launch | 2026-12-14 00:04:51 EST |
 
 ## Neighbors
 
