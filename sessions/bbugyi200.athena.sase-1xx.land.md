@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-1xx` · Members: 3 · Bead: [sase-1xx](
 
 ```mermaid
 flowchart TD
-  n0["sase-1xx.land--plan [active]"]
-  n1["sase-1xx.land--code [active]"]
+  n0["sase-1xx.land--plan [completed]"]
+  n1["sase-1xx.land--code [completed]"]
   n0 --> n1
   n2["sase-1xx.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1xx.land--plan | active | opus / claude | 2026-12-14T14:24:30.164642+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xx.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xx.land--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1xx.land--code | active | opus / claude | 2026-12-14T15:08:09.022757+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1xx.land--plan | completed | opus / claude | 2026-12-14T14:24:30.164642+00:00 → 2026-12-14T17:05:57.645173+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1xx.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1xx.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1xx.land--code | completed | opus / claude | 2026-12-14T15:08:09.022757+00:00 → 2026-12-14T17:05:57.645173+00:00 | [1](../agents/bbugyi200.athena.sase-1xx.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1xx.land--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-1xx.land--gate | completed | opus / claude | 2026-12-14T15:07:18.878769+00:00 → 2026-12-14T15:07:25.412873+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1xx.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`e563d84`](https://github.com/sase-org/sase/commit/e563d84c4a876a44ecf4ceed8f43bef332c4fa8b) | fix(project-tags): finish side-by-side tags on every launch path | 2026-12-14 12:03:57 EST |
 
 ## Neighbors
 

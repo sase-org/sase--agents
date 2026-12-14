@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-1xx.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xx_land__plan-261214_062614.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1xx_land__code-261214_062614.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_multi_project_tags.md
 
 
