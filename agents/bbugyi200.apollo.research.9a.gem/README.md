@@ -12,10 +12,29 @@
 - Provider: agy
 - Timing: 2026-12-14T23:31:59.217052+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_zettel\_seed\_triage\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261214182843/sase\_blog\_zettel\_seed\_triage\_\_gem-801134b3a609… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_zettel_seed_triage__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214182843/sase_blog_zettel_seed_triage__gem-801134b3a609.md
+  ref: file:explicit:a888b8fd914a9388c9ebf15f
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_14/sase/repos/research/202612/sase_blog_zettel_seed_triage__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -24,7 +43,7 @@
 | [research.9a.cdx](../bbugyi200.apollo.research.9a.cdx/README.md) | research.9a hood | completed |
 | [research.9a.cld](../bbugyi200.apollo.research.9a.cld/README.md) | research.9a hood | completed |
 | [research.9a.final](../bbugyi200.apollo.research.9a.final/README.md) | research.9a hood | waiting |
-| [research.9a.grk](../bbugyi200.apollo.research.9a.grk/README.md) | research.9a hood | active |
+| [research.9a.grk](../bbugyi200.apollo.research.9a.grk/README.md) | research.9a hood | completed |
 | [research.9a.image](../bbugyi200.apollo.research.9a.image/README.md) | research.9a hood | waiting |
 | [research.9a.linker](../bbugyi200.apollo.research.9a.linker/README.md) | research.9a hood | waiting |
 | [research.9a.mus](../bbugyi200.apollo.research.9a.mus/README.md) | research.9a hood | completed |
