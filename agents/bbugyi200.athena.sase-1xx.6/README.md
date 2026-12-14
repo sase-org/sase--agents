@@ -35,5 +35,5 @@
 | [sase-1xx.4](../bbugyi200.athena.sase-1xx.4/README.md) | sase-1xx hood | completed |
 | [sase-1xx.5](../bbugyi200.athena.sase-1xx.5/README.md) | sase-1xx hood | completed |
 | [sase-1xx.7](../bbugyi200.athena.sase-1xx.7/README.md) | sase-1xx hood | completed |
-| [sase-1xx.8](../bbugyi200.athena.sase-1xx.8/README.md) | sase-1xx hood | active |
+| [sase-1xx.8](../bbugyi200.athena.sase-1xx.8/README.md) | sase-1xx hood | completed |
 | [sase-1xx.land](../bbugyi200.athena.sase-1xx.land/README.md) | sase-1xx hood | waiting |
