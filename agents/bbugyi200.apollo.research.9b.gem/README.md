@@ -12,17 +12,36 @@
 - Provider: agy
 - Timing: 2026-12-14T23:36:44.833478+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_tool\_typical\_runtime\_header\_parity\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261214183223/sase\_tool\_typical\_runtime\_header\_pa… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_tool_typical_runtime_header_parity__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214183223/sase_tool_typical_runtime_header_parity__gem-fd8da40bd527.md
+  ref: file:explicit:a5b71f88a702f89d714de1e3
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/sase/repos/research/202612/sase_tool_typical_runtime_header_parity__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [research.9b.cdx](../bbugyi200.apollo.research.9b.cdx/README.md) | research.9b hood | completed |
-| [research.9b.cld](../bbugyi200.apollo.research.9b.cld/README.md) | research.9b hood | active |
+| [research.9b.cld](../bbugyi200.apollo.research.9b.cld/README.md) | research.9b hood | completed |
 | [research.9b.final](../bbugyi200.apollo.research.9b.final/README.md) | research.9b hood | waiting |
 | [research.9b.grk](../bbugyi200.apollo.research.9b.grk/README.md) | research.9b hood | completed |
 | [research.9b.image](../bbugyi200.apollo.research.9b.image/README.md) | research.9b hood | waiting |
