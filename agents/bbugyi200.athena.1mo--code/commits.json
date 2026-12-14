@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797287390,"sha":"534c8979976279966eca5e8f47ed6c2735a17cbe","subject":"fix(prompt): make Alt+F work whatever bytes the terminal sends"}],"schema_version":2,"source_run_id":"run-e0ba2425e41f080ee14a8ae9a255972a"}

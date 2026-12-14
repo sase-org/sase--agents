@@ -1,0 +1,20 @@
+%id(cdx, clan=research.6p)
+%m:gpt-6-astra %q(1.5x, w=0.25)
+#gh:gh_sase-org__sase 
+You are researcher cdx in a 5-researcher swarm.
+The other researchers, `research.6p.cld`, `research.6p.grk`, `research.6p.mus`, `research.6p.gem`, are independently investigating the same request and will write their own self-named reports ending in `__cld.md` and `__grk.md` and `__mus.md` and `__gem.md`. Your report will end in `__cdx.md`.
+
+Conduct your research independently and form your own conclusions. Do NOT attempt to
+locate, open, read, or otherwise consult the other researcher's report from this swarm,
+even if it becomes available before you finish. Do not obtain that peer's findings
+indirectly through its chat transcript, summaries, or requests to the peer. You may
+independently use the same external sources, shared input material, and unrelated prior
+research. You may check filenames or file existence to avoid overwriting your own
+output, but do not inspect the peer's report contents. If you encounter its filename,
+leave the report alone. The lead researcher will read every report and synthesize their
+findings after you have all finished.
+
+Does sase really have 13 different helpers named `is_relative_to`? See the
+~/bob/sase_blog_zettel/ai_slop.md file for context. If so, can you help me consolidate
+these using a shared library maybe? Look for any other examples of utility functions
+that should be factored out to shared utilities while you are at it. #research(suffix=cdx)
