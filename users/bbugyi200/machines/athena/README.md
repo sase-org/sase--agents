@@ -1699,7 +1699,7 @@
 | [sase-1x4](hoods/sase-1x4/README.md) | 22 | 3 | active 1, completed 21 |
 | [sase-1xa](hoods/sase-1xa/README.md) | 7 | 1 | completed 7 |
 | [sase-1xe](hoods/sase-1xe/README.md) | 18 | 4 | completed 18 |
-| [sase-1xx](hoods/sase-1xx/README.md) | 9 | 0 | completed 6, waiting 3 |
+| [sase-1xx](hoods/sase-1xx/README.md) | 9 | 0 | active 1, completed 7, waiting 1 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |

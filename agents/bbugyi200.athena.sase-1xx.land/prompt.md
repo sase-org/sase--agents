@@ -2,7 +2,7 @@
 %id(land, clan=sase-1xx, bead=sase-1xx)
 %model:@xlarge
 %auto
-%w(sase-1xx.1,sase-1xx.2,sase-1xx.3,sase-1xx.4,sase-1xx.5,sase-1xx.6,sase-1xx.7,sase-1xx.8, for_epic=false)
+%w(sase-1xx.7,sase-1xx.8, for_epic=false)
 %w(bead=sase-1xx.1)
 %w(bead=sase-1xx.2)
 %w(bead=sase-1xx.3)
