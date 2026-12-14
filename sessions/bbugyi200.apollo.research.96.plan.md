@@ -11,7 +11,7 @@ flowchart TD
   n0["research.96.plan--plan [completed]"]
   n1["research.96.plan--gate [completed]"]
   n0 --> n1
-  n2["research.96.plan--code [active]"]
+  n2["research.96.plan--code [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.96.plan--plan | completed | opus / claude | 2026-12-13T19:37:50.464589+00:00 → 2026-12-13T19:44:09.965226+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.96.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.96.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | research.96.plan--gate | completed | opus / claude | 2026-12-13T19:48:46.582443+00:00 → 2026-12-13T19:49:03.842465+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.96.plan--gate/chat.md) |
-| <a id="member-code"></a>code | research.96.plan--code | active | gpt-6-luna / codex | 2026-12-13T19:49:30.533364+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.96.plan--code/prompt.md) | — |
+| <a id="member-code"></a>code | research.96.plan--code | completed | gpt-6-luna / codex | 2026-12-13T19:49:30.533364+00:00 → 2026-12-13T19:53:39.316189+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.96.plan--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.96.plan--code/chat.md) |
 
 ## Neighbors
 
@@ -85,4 +85,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.09.cdx](../agents/bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../agents/bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../agents/bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 957 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 966 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
