@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `research` · Members: 3
 
 ```mermaid
 flowchart TD
-  n0["research.95.plan--code [active]"]
+  n0["research.95.plan--code [dismissed]"]
   n1["research.95.plan--plan [completed]"]
   n0 --> n1
   n2["research.95.plan--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | research.95.plan--code | active | opus / claude | 2026-12-12T17:58:26.054173+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.95.plan--code/prompt.md) | — |
+| <a id="member-code"></a>code | research.95.plan--code | dismissed | opus / claude | 2026-12-12T12:58:26.054173 → 2026-12-12T13:01:40.398780 | 0 | [Prompt](../agents/bbugyi200.apollo.research.95.plan--code/prompt.md) | — |
 | <a id="member-plan"></a>plan | research.95.plan--plan | completed | opus / claude | 2026-12-12T17:40:50.571875+00:00 → 2026-12-12T17:51:25.049032+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.95.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.95.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | research.95.plan--gate | completed | opus / claude | 2026-12-12T17:51:17.625610+00:00 → 2026-12-12T17:57:57.946855+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.95.plan--gate/chat.md) |
 
