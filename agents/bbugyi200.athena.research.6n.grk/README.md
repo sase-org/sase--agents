@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6n.grk
 
-**Global name:** `bbugyi200.athena.research.6n.grk` · **State:** active · **Source run:** `run-aec4cbfa58c8c1e030b3e6cbbcfdd7c3`
+**Global name:** `bbugyi200.athena.research.6n.grk` · **State:** completed · **Source run:** `run-aec4cbfa58c8c1e030b3e6cbbcfdd7c3`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-14T02:22:11.100393+00:00
+- Timing: 2026-12-14T02:22:11.100393+00:00 → 2026-12-14T02:38:30.194076+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_not\_ready\_page9\_annotations/sase\_blog\_not\_ready\_page9\_annotations\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261213211849… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_not_ready_page9_annotations/sase_blog_not_ready_page9_annotations__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261213211849/sase_blog_not_ready_page9_annotations__grk-faa0cf881b69.md
+  ref: file:explicit:539a630dd053b5e6f5a051cd
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_19/sase/repos/research/202612/sase_blog_not_ready_page9_annotations/sase_blog_not_ready_page9_annotations__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
