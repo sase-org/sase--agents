@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `2cd570c` | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
+| sase | [`2cd570c`](https://github.com/sase-org/sase/commit/2cd570c338ad908791b1152e6acc7656731dda1a) | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
 
 ## Neighbors
 
@@ -84,4 +84,4 @@
 | [research.09.cdx](../bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 967 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 985 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
