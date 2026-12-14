@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.6n.gem](../agents/bbugyi200.athena.research.6n.gem/README.md) | research.6n hood | completed |
 | [research.6n.grk](../agents/bbugyi200.athena.research.6n.grk/README.md) | research.6n hood | completed |
 | [research.6n.image](../agents/bbugyi200.athena.research.6n.image/README.md) | research.6n hood | completed |
-| [research.6n.linker](../agents/bbugyi200.athena.research.6n.linker/README.md) | research.6n hood | waiting |
+| [research.6n.linker](../agents/bbugyi200.athena.research.6n.linker/README.md) | research.6n hood | completed |
 | [research.6n.mus](../agents/bbugyi200.athena.research.6n.mus/README.md) | research.6n hood | completed |
 | [research.0.cdx](../agents/bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../agents/bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |

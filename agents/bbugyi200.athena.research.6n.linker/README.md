@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6n.linker
 
-**Global name:** `bbugyi200.athena.research.6n.linker` · **State:** waiting · **Source run:** `run-ca9d61a640c7511c30d09ff5ee5cc2d2`
+**Global name:** `bbugyi200.athena.research.6n.linker` · **State:** completed · **Source run:** `run-ca9d61a640c7511c30d09ff5ee5cc2d2`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261213211854
+- Timing: 2026-12-14T03:04:17.302486+00:00 → 2026-12-14T03:10:01.468557+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
