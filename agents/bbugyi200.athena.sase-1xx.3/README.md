@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1xx](../../users/bbugyi200/machines/athena/hoods/sase-1xx/README.md) / sase-1xx.3
 
-**Global name:** `bbugyi200.athena.sase-1xx.3` · **State:** active · **Source run:** `run-dbf12c56e2d477d60beef3bd9671e8dc`
+**Global name:** `bbugyi200.athena.sase-1xx.3` · **State:** completed · **Source run:** `run-dbf12c56e2d477d60beef3bd9671e8dc`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1xx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1xx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xx/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-14T00:43:55.567521+00:00
-- Commits: 0
+- Timing: 2026-12-14T00:43:55.567521+00:00 → 2026-12-14T02:22:55.063093+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`cb14d73`](https://github.com/sase-org/sase/commit/cb14d73d62852cf8662bfccf6f6089c73e76feee) | feat(launch): run swarms, repeats, and typed units once per project | 2026-12-13 21:21:50 EST |
 
 ## Neighbors
 
