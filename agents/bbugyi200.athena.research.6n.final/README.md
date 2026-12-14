@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6n.final
 
-**Global name:** `bbugyi200.athena.research.6n.final` · **State:** waiting · **Source run:** `run-47135c3abd7edeacd707eae0f822bbe4`
+**Global name:** `bbugyi200.athena.research.6n.final` · **State:** completed · **Source run:** `run-47135c3abd7edeacd707eae0f822bbe4`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261213211852
+- Timing: 2026-12-14T02:39:24.951075+00:00 → 2026-12-14T02:54:26.492100+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/sase\_blog\_page9\_heading\_and\_contradiction/sase\_blog\_page9\_heading\_and\_contradiction\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/2026… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/sase_blog_page9_heading_and_contradiction/sase_blog_page9_heading_and_contradiction__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261213211852/sase_blog_page9_heading_and_contradiction__final-1ef41917f996.md
+  ref: file:explicit:bdeaabc56cc316b151840cd1
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/sase_blog_page9_heading_and_contradiction/sase_blog_page9_heading_and_contradiction__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
