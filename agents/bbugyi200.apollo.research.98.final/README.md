@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.98.final
 
-**Global name:** `bbugyi200.apollo.research.98.final` · **State:** waiting · **Source run:** `run-8368f99a6dd474167699e777d27ff856`
+**Global name:** `bbugyi200.apollo.research.98.final` · **State:** completed · **Source run:** `run-8368f99a6dd474167699e777d27ff856`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261213185130
+- Timing: 2026-12-14T00:10:57.929056+00:00 → 2026-12-14T00:20:52.258854+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/future\_work\_merge\_into\_how\_i\_use/future\_work\_merge\_into\_how\_i\_use\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261213185130/future\_… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/future_work_merge_into_how_i_use/future_work_merge_into_how_i_use__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261213185130/future_work_merge_into_how_i_use__final-4340a8600f85.md
+  ref: file:explicit:42917e1ba8776a452eea6c37
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/future_work_merge_into_how_i_use/future_work_merge_into_how_i_use__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
