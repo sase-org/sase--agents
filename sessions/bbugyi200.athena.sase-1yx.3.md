@@ -1,0 +1,43 @@
+# Session: sase-1yx.3
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.3
+
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 2 · Bead: [sase-1yx.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.3.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["sase-1yx.3--plan [completed]"]
+  n1["sase-1yx.3--gate [active]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-plan"></a>plan | sase-1yx.3--plan | completed | opus / claude | 2026-12-15T20:45:19.792781+00:00 → 2026-12-15T20:59:23.754352+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.3--plan/chat.md) |
+| <a id="member-gate"></a>gate | sase-1yx.3--gate | active | opus / claude | 2026-12-15T20:59:18.002239+00:00 | 0 | — | — |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1yx.1](../agents/bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.10](../agents/bbugyi200.athena.sase-1yx.10/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.11](../agents/bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2](bbugyi200.athena.sase-1yx.2.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
+| [sase-1yx.2.1.1](../agents/bbugyi200.athena.sase-1yx.2.1.1/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.2](../agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | sase-1yx hood | active |
+| [sase-1yx.2.1.3](../agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.5](../agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.6](../agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.7](../agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.4](../agents/bbugyi200.athena.sase-1yx.4/README.md) | sase-1yx hood | active |
+| [sase-1yx.5](../agents/bbugyi200.athena.sase-1yx.5/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.6](../agents/bbugyi200.athena.sase-1yx.6/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.7](../agents/bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.8](../agents/bbugyi200.athena.sase-1yx.8/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.9](../agents/bbugyi200.athena.sase-1yx.9/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.land](../agents/bbugyi200.athena.sase-1yx.land/README.md) | sase-1yx hood | waiting |
