@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1yu
 
-**Global hood:** `bbugyi200.athena.sase-1yu` · **Runs:** 10 · **Sessions:** 0 · **States:** completed 6, waiting 4
+**Global hood:** `bbugyi200.athena.sase-1yu` · **Runs:** 10 · **Sessions:** 0 · **States:** completed 7, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-1yu.6](../../../../../../agents/bbugyi200.athena.sase-1yu.6/README.md) | completed | opus / claude | 2026-12-15T20:51:30.651688+00:00 → 2026-12-15T21:31:16.088375+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yu.6/chat.md) |
-| [sase-1yu.8](../../../../../../agents/bbugyi200.athena.sase-1yu.8/README.md) | waiting | opus / claude | 20261215130330 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.8/prompt.md) |
+| [sase-1yu.8](../../../../../../agents/bbugyi200.athena.sase-1yu.8/README.md) | completed | opus / claude | 2026-12-15T22:04:30.667567+00:00 → 2026-12-15T23:00:18.469090+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yu.8/chat.md) |
 | [sase-1yu.9](../../../../../../agents/bbugyi200.athena.sase-1yu.9/README.md) | waiting | opus / claude | 20261215130331 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.9/prompt.md) |
 | [sase-1yu.1](../../../../../../agents/bbugyi200.athena.sase-1yu.1/README.md) | completed | opus / claude | 2026-12-15T18:04:15.919357+00:00 → 2026-12-15T19:41:34.285914+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yu.1/chat.md) |
 | [sase-1yu.5](../../../../../../agents/bbugyi200.athena.sase-1yu.5/README.md) | waiting | opus / claude | 20261215130328 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.5/prompt.md) |

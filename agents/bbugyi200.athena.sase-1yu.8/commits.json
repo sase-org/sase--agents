@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-47fde4e54b6e288ad2020b9f99296f6d"}
+{"commits":[{"committed_at":1797375552,"sha":"d918356a4c4605ea5318a3113c47faeac64d97bd","subject":"feat(plan): carry the expect_commit opt-out from approved plans to the launch stamp"}],"schema_version":2,"source_run_id":"run-47fde4e54b6e288ad2020b9f99296f6d"}

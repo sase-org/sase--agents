@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yu](../../users/bbugyi200/machines/athena/hoods/sase-1yu/README.md) / sase-1yu.8
 
-**Global name:** `bbugyi200.athena.sase-1yu.8` · **State:** waiting · **Source run:** `run-47fde4e54b6e288ad2020b9f99296f6d`
+**Global name:** `bbugyi200.athena.sase-1yu.8` · **State:** completed · **Source run:** `run-47fde4e54b6e288ad2020b9f99296f6d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yu
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yu](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yu/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261215130330
-- Commits: 0
+- Timing: 2026-12-15T22:04:30.667567+00:00 → 2026-12-15T23:00:18.469090+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`d918356`](https://github.com/sase-org/sase/commit/d918356a4c4605ea5318a3113c47faeac64d97bd) | feat(plan): carry the expect\_commit opt-out from approved plans to the launch stamp | 2026-12-15 17:59:12 EST |
 
 ## Neighbors
 
