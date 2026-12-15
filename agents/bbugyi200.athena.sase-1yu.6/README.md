@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yu](../../users/bbugyi200/machines/athena/hoods/sase-1yu/README.md) / sase-1yu.6
 
-**Global name:** `bbugyi200.athena.sase-1yu.6` · **State:** waiting · **Source run:** `run-0628eab4ef0caf687aff44181d3ec144`
+**Global name:** `bbugyi200.athena.sase-1yu.6` · **State:** completed · **Source run:** `run-0628eab4ef0caf687aff44181d3ec144`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yu
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yu](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yu/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261215130329
-- Commits: 0
+- Timing: 2026-12-15T20:51:30.651688+00:00 → 2026-12-15T21:31:16.088375+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8e5c96d`](https://github.com/sase-org/sase/commit/8e5c96d5c61865b1eddb3603c11cb4ab8e531781) | feat(finalizers): publish the commit\_expectation advisory in sase final context | 2026-12-15 16:29:37 EST |
 
 ## Neighbors
 
