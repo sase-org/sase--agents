@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.9b.gem](../agents/bbugyi200.apollo.research.9b.gem/README.md) | research.9b hood | completed |
 | [research.9b.grk](../agents/bbugyi200.apollo.research.9b.grk/README.md) | research.9b hood | completed |
 | [research.9b.image](../agents/bbugyi200.apollo.research.9b.image/README.md) | research.9b hood | completed |
-| [research.9b.linker](../agents/bbugyi200.apollo.research.9b.linker/README.md) | research.9b hood | waiting |
+| [research.9b.linker](../agents/bbugyi200.apollo.research.9b.linker/README.md) | research.9b hood | completed |
 | [research.9b.mus](../agents/bbugyi200.apollo.research.9b.mus/README.md) | research.9b hood | completed |
 | [research.0.cdx](../agents/bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../agents/bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
