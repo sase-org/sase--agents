@@ -12,10 +12,45 @@
 - Provider: codex
 - Timing: 20261214190655
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: infographic:202612/bob\_sase\_delegation\_design/bob\_sase\_delegation\_design\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261214190655/bob\_sase\_dele… |
+| `diagrams` | {considered: 20, count: 3, manifest: 202612/bob\_sase\_delegation\_design/bob\_sase\_delegation\_design.diagrams.md, source\_ref: file:explicit:19618224bc92372628cc28e3, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: infographic:202612/bob_sase_delegation_design/bob_sase_delegation_design_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214190655/bob_sase_delegation_design_infographic-b20e0f66f84c.png
+  ref: file:explicit:d784f32fbe0f3e7ab1cb80ea
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/bob_sase_delegation_design/bob_sase_delegation_design_infographic.png
+- kind: markdown
+  label: diagrams:202612/bob_sase_delegation_design/bob_sase_delegation_design.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214190655/bob_sase_delegation_design.diagrams-0aabab098d86.md
+  ref: file:explicit:c26747714bbf60e86af1e7b0
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/bob_sase_delegation_design/bob_sase_delegation_design.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 20
+count: 3
+manifest: 202612/bob_sase_delegation_design/bob_sase_delegation_design.diagrams.md
+source_ref: file:explicit:19618224bc92372628cc28e3
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +58,7 @@
 |---|---|---|
 | [research.9c.cdx](../bbugyi200.apollo.research.9c.cdx/README.md) | research.9c hood | completed |
 | [research.9c.cld](../bbugyi200.apollo.research.9c.cld/README.md) | research.9c hood | completed |
-| [research.9c.final](../bbugyi200.apollo.research.9c.final/README.md) | research.9c hood | waiting |
+| [research.9c.final](../bbugyi200.apollo.research.9c.final/README.md) | research.9c hood | completed |
 | [research.9c.gem](../bbugyi200.apollo.research.9c.gem/README.md) | research.9c hood | completed |
 | [research.9c.grk](../bbugyi200.apollo.research.9c.grk/README.md) | research.9c hood | completed |
 | [research.9c.linker](../bbugyi200.apollo.research.9c.linker/README.md) | research.9c hood | waiting |
