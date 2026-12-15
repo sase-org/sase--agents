@@ -29,8 +29,8 @@
 ```yaml
 - kind: markdown
   label: research:202612/tool_runs_expanded_header_parity/tool_runs_expanded_header_parity__final.md
-  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214183224/tool_runs_expanded_header_parity__final-343ed0f8908f.md
-  ref: file:explicit:79d1afab9eb8c0f9b2ef4ef1
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214183224/tool_runs_expanded_header_parity__final-b20f78035436.md
+  ref: file:explicit:d65bbb8d22b97b23de937ed4
   source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/tool_runs_expanded_header_parity/tool_runs_expanded_header_parity__final.md
 ```
 
