@@ -45,9 +45,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9a.final](../bbugyi200.apollo.research.9a.final/README.md) | research.9a hood | completed |
 | [research.9a.grk](../bbugyi200.apollo.research.9a.grk/README.md) | research.9a hood | completed |
 | [research.9a.image](../bbugyi200.apollo.research.9a.image/README.md) | research.9a hood | completed |
-| [research.9a.linker](../bbugyi200.apollo.research.9a.linker/README.md) | research.9a hood | waiting |
+| [research.9a.linker](../bbugyi200.apollo.research.9a.linker/README.md) | research.9a hood | completed |
 | [research.9a.mus](../bbugyi200.apollo.research.9a.mus/README.md) | research.9a hood | completed |
-| [research.9a.plan](../../sessions/bbugyi200.apollo.research.9a.plan.md) (session · 2) | research.9a hood | active 1, completed 1 |
+| [research.9a.plan](../../sessions/bbugyi200.apollo.research.9a.plan.md) (session · 3) | research.9a hood | active 1, completed 2 |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | dismissed |
@@ -98,4 +98,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.09.cdx](../bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 984 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 993 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
