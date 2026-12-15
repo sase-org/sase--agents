@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7aeae8b9c9c4f4eda11b921f82347a2f"}
+{"commits":[{"committed_at":1797369401,"sha":"7786fb17880ab305d792caac5a48a972601d1407","subject":"feat(plan): round-trip the expect_commit opt-out on plans, phase beads, and work plans"}],"schema_version":2,"source_run_id":"run-7aeae8b9c9c4f4eda11b921f82347a2f"}

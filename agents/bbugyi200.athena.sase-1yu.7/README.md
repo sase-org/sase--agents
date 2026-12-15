@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yu](../../users/bbugyi200/machines/athena/hoods/sase-1yu/README.md) / sase-1yu.7
 
-**Global name:** `bbugyi200.athena.sase-1yu.7` · **State:** waiting · **Source run:** `run-7aeae8b9c9c4f4eda11b921f82347a2f`
+**Global name:** `bbugyi200.athena.sase-1yu.7` · **State:** completed · **Source run:** `run-7aeae8b9c9c4f4eda11b921f82347a2f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yu
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yu](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yu/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261215130326
-- Commits: 0
+- Timing: 2026-12-15T19:42:17.528839+00:00 → 2026-12-15T21:18:28.260398+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7786fb1`](https://github.com/sase-org/sase/commit/7786fb17880ab305d792caac5a48a972601d1407) | feat(plan): round-trip the expect\_commit opt-out on plans, phase beads, and work plans | 2026-12-15 16:16:41 EST |
 
 ## Neighbors
 
