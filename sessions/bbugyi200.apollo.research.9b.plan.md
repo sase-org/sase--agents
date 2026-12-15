@@ -2,22 +2,25 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [research](../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.9b.plan
 
-Owner: `bbugyi200.apollo` · Hood: `research` · Members: 2
+Owner: `bbugyi200.apollo` · Hood: `research` · Members: 3
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["research.9b.plan--gate [active]"]
-  n1["research.9b.plan--plan [completed]"]
+  n0["research.9b.plan--gate [completed]"]
+  n1["research.9b.plan--code [active]"]
   n0 --> n1
+  n2["research.9b.plan--plan [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-gate"></a>gate | research.9b.plan--gate | active | opus / claude | 2026-12-15T00:16:14.195358+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.9b.plan--gate | completed | opus / claude | 2026-12-15T00:26:16.344773+00:00 → 2026-12-15T00:26:39.798685+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.9b.plan--gate/chat.md) |
+| <a id="member-code"></a>code | research.9b.plan--code | active | opus / claude | 2026-12-15T00:27:26.079764+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.9b.plan--code/prompt.md) | — |
 | <a id="member-plan"></a>plan | research.9b.plan--plan | completed | opus / claude | 2026-12-15T00:07:04.644542+00:00 → 2026-12-15T00:16:24.795981+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.9b.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.9b.plan--plan/chat.md) |
 
 ## Neighbors
