@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-fb35277d068dd07f6f9c4efcd7f8ee4f"}
+{"commits":[{"committed_at":1797372512,"sha":"3ab60d60864c7da227134fe911a7e2d1191817b7","subject":"feat(ace): render commit-expectation chip and detail line on Agents rows"}],"schema_version":2,"source_run_id":"run-fb35277d068dd07f6f9c4efcd7f8ee4f"}
