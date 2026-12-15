@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.9b.plan](../../sessions/bbugyi200.apollo.research.9b.plan.md) / research.9b.plan--code
 
-**Global name:** `bbugyi200.apollo.research.9b.plan--code` · **State:** active · **Source run:** `run-cb1dc70edbff752347dd0812fcf84070`
+**Global name:** `bbugyi200.apollo.research.9b.plan--code` · **State:** completed · **Source run:** `run-cb1dc70edbff752347dd0812fcf84070`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,18 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-15T00:27:26.079764+00:00
-- Commits: 0
+- Timing: 2026-12-15T00:27:26.079764+00:00 → 2026-12-15T02:01:33.615314+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`1917d5d`](https://github.com/sase-org/sase/commit/1917d5d6447cdeb4aa27ddceb2c6ae78e46eb830) | fix(tool-runs): show typical runtime in the expanded Tool runs header field | 2026-12-14 21:01:10 EST |
 
 ## Neighbors
 
