@@ -32,7 +32,7 @@
 | [sase-1yu.1](../bbugyi200.athena.sase-1yu.1/README.md) | sase-1yu hood | completed |
 | [sase-1yu.3](../bbugyi200.athena.sase-1yu.3/README.md) | sase-1yu hood | completed |
 | [sase-1yu.4](../bbugyi200.athena.sase-1yu.4/README.md) | sase-1yu hood | completed |
-| [sase-1yu.5](../bbugyi200.athena.sase-1yu.5/README.md) | sase-1yu hood | waiting |
+| [sase-1yu.5](../bbugyi200.athena.sase-1yu.5/README.md) | sase-1yu hood | completed |
 | [sase-1yu.6](../bbugyi200.athena.sase-1yu.6/README.md) | sase-1yu hood | completed |
 | [sase-1yu.7](../bbugyi200.athena.sase-1yu.7/README.md) | sase-1yu hood | completed |
 | [sase-1yu.8](../bbugyi200.athena.sase-1yu.8/README.md) | sase-1yu hood | completed |

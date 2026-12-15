@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6cbe62be963d3a2fd8d8e1bb7cb31f7d"}
+{"commits":[{"committed_at":1797376185,"sha":"752223b858b505cebd93f3d171fd2536a86e51d8","subject":"feat(finalizers): surface settled commit expectations on every surface"}],"schema_version":2,"source_run_id":"run-6cbe62be963d3a2fd8d8e1bb7cb31f7d"}

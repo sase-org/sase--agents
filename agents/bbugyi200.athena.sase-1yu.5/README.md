@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yu](../../users/bbugyi200/machines/athena/hoods/sase-1yu/README.md) / sase-1yu.5
 
-**Global name:** `bbugyi200.athena.sase-1yu.5` · **State:** waiting · **Source run:** `run-6cbe62be963d3a2fd8d8e1bb7cb31f7d`
+**Global name:** `bbugyi200.athena.sase-1yu.5` · **State:** completed · **Source run:** `run-6cbe62be963d3a2fd8d8e1bb7cb31f7d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yu
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yu](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yu/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261215130328
-- Commits: 0
+- Timing: 2026-12-15T20:48:33.914742+00:00 → 2026-12-15T23:11:52.508289+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`752223b`](https://github.com/sase-org/sase/commit/752223b858b505cebd93f3d171fd2536a86e51d8) | feat(finalizers): surface settled commit expectations on every surface | 2026-12-15 18:09:45 EST |
 
 ## Neighbors
 
