@@ -2,14 +2,14 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1yu
 
-**Global hood:** `bbugyi200.athena.sase-1yu` · **Runs:** 10 · **Sessions:** 0 · **States:** active 1, completed 1, waiting 8
+**Global hood:** `bbugyi200.athena.sase-1yu` · **Runs:** 10 · **Sessions:** 0 · **States:** completed 2, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-1yu.6](../../../../../../agents/bbugyi200.athena.sase-1yu.6/README.md) | waiting | opus / claude | 20261215130329 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.6/prompt.md) |
 | [sase-1yu.8](../../../../../../agents/bbugyi200.athena.sase-1yu.8/README.md) | waiting | opus / claude | 20261215130330 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.8/prompt.md) |
 | [sase-1yu.9](../../../../../../agents/bbugyi200.athena.sase-1yu.9/README.md) | waiting | opus / claude | 20261215130331 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.9/prompt.md) |
-| [sase-1yu.1](../../../../../../agents/bbugyi200.athena.sase-1yu.1/README.md) | active | opus / claude | 2026-12-15T18:04:15.919357+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.1/prompt.md) |
+| [sase-1yu.1](../../../../../../agents/bbugyi200.athena.sase-1yu.1/README.md) | completed | opus / claude | 2026-12-15T18:04:15.919357+00:00 → 2026-12-15T19:41:34.285914+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yu.1/chat.md) |
 | [sase-1yu.5](../../../../../../agents/bbugyi200.athena.sase-1yu.5/README.md) | waiting | opus / claude | 20261215130328 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.5/prompt.md) |
 | [sase-1yu.7](../../../../../../agents/bbugyi200.athena.sase-1yu.7/README.md) | waiting | opus / claude | 20261215130326 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.7/prompt.md) |
 | [sase-1yu.3](../../../../../../agents/bbugyi200.athena.sase-1yu.3/README.md) | waiting | opus / claude | 20261215130325 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yu.3/prompt.md) |
