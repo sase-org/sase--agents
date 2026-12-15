@@ -22,10 +22,10 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.60.cdx](../bbugyi200.athena.research.60.cdx/README.md) | research.60 hood | completed |
-| [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research.60 hood | active |
+| [research.60.cld](../bbugyi200.athena.research.60.cld/README.md) | research.60 hood | completed |
 | [research.60.final](../bbugyi200.athena.research.60.final/README.md) | research.60 hood | waiting |
-| [research.60.gem](../bbugyi200.athena.research.60.gem/README.md) | research.60 hood | active |
-| [research.60.grk](../bbugyi200.athena.research.60.grk/README.md) | research.60 hood | active |
+| [research.60.gem](../bbugyi200.athena.research.60.gem/README.md) | research.60 hood | completed |
+| [research.60.grk](../bbugyi200.athena.research.60.grk/README.md) | research.60 hood | completed |
 | [research.60.linker](../bbugyi200.athena.research.60.linker/README.md) | research.60 hood | waiting |
 | [research.60.mus](../bbugyi200.athena.research.60.mus/README.md) | research.60 hood | completed |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
