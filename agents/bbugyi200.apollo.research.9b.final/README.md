@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261214183224
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/tool\_runs\_expanded\_header\_parity/tool\_runs\_expanded\_header\_parity\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261214183224/tool\_ru… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/tool_runs_expanded_header_parity/tool_runs_expanded_header_parity__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261214183224/tool_runs_expanded_header_parity__final-343ed0f8908f.md
+  ref: file:explicit:79d1afab9eb8c0f9b2ef4ef1
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/research/202612/tool_runs_expanded_header_parity/tool_runs_expanded_header_parity__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
