@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.9a.plan](../../sessions/bbugyi200.apollo.research.9a.plan.md) / research.9a.plan--code
 
-**Global name:** `bbugyi200.apollo.research.9a.plan--code` · **State:** active · **Source run:** `run-88cee787434d8bb9088b0492359c9d33`
+**Global name:** `bbugyi200.apollo.research.9a.plan--code` · **State:** completed · **Source run:** `run-88cee787434d8bb9088b0492359c9d33`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-15T00:14:29.856589+00:00
+- Timing: 2026-12-15T00:14:29.856589+00:00 → 2026-12-15T00:18:26.903792+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

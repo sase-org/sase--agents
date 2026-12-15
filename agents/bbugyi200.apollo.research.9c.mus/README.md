@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.9c.cdx](../bbugyi200.apollo.research.9c.cdx/README.md) | research.9c hood | active |
+| [research.9c.cdx](../bbugyi200.apollo.research.9c.cdx/README.md) | research.9c hood | completed |
 | [research.9c.cld](../bbugyi200.apollo.research.9c.cld/README.md) | research.9c hood | active |
 | [research.9c.final](../bbugyi200.apollo.research.9c.final/README.md) | research.9c hood | waiting |
 | [research.9c.gem](../bbugyi200.apollo.research.9c.gem/README.md) | research.9c hood | active |
