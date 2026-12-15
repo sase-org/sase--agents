@@ -44,10 +44,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.6w.cld](../bbugyi200.athena.research.6w.cld/README.md) | research.6w hood | completed |
 | [research.6w.final](../bbugyi200.athena.research.6w.final/README.md) | research.6w hood | completed |
 | [research.6w.grk](../bbugyi200.athena.research.6w.grk/README.md) | research.6w hood | completed |
-| [research.6w.image](../bbugyi200.athena.research.6w.image/README.md) | research.6w hood | waiting |
+| [research.6w.image](../bbugyi200.athena.research.6w.image/README.md) | research.6w hood | completed |
 | [research.6w.linker](../bbugyi200.athena.research.6w.linker/README.md) | research.6w hood | waiting |
 | [research.6w.mus](../bbugyi200.athena.research.6w.mus/README.md) | research.6w hood | completed |
-| [research.6w.plan](../bbugyi200.athena.research.6w.plan/README.md) | research.6w hood | waiting |
+| [research.6w.plan](../../sessions/bbugyi200.athena.research.6w.plan.md) (session · 2) | research.6w hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |
