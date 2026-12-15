@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | sase | [`1917d5d`](https://github.com/sase-org/sase/commit/1917d5d6447cdeb4aa27ddceb2c6ae78e46eb830) | fix(tool-runs): show typical runtime in the expanded Tool runs header field | 2026-12-14 21:01:10 EST |
+| code | — | `1917d5d` | fix(tool-runs): show typical runtime in the expanded Tool runs header field | 2026-12-14 21:01:10 EST |
 
 ## Neighbors
 

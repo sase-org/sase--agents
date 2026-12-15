@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`2cd570c`](https://github.com/sase-org/sase/commit/2cd570c338ad908791b1152e6acc7656731dda1a) | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
+| — | `2cd570c` | feat(issues): add Bug/Feature/Question chooser templates and doc pointers | 2026-12-11 11:05:32 EST |
 
 ## Neighbors
 
