@@ -2,23 +2,26 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [research](../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6y.plan
 
-Owner: `bbugyi200.athena` · Hood: `research` · Members: 2
+Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["research.6y.plan--gate [active]"]
+  n0["research.6y.plan--gate [completed]"]
   n1["research.6y.plan--plan [completed]"]
   n0 --> n1
+  n2["research.6y.plan--mon [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-gate"></a>gate | research.6y.plan--gate | active | opus / claude | 2026-12-16T15:06:54.947771+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.6y.plan--gate | completed | opus / claude | 2026-12-16T15:36:21.554589+00:00 → 2026-12-16T15:37:01.887539+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.6y.plan--gate/chat.md) |
 | <a id="member-plan"></a>plan | research.6y.plan--plan | completed | opus / claude | 2026-12-16T14:57:11.680755+00:00 → 2026-12-16T15:07:02.474734+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.6y.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.6y.plan--plan/chat.md) |
+| <a id="member-mon"></a>mon | research.6y.plan--mon | completed | opus / claude | 2026-12-16T15:36:48.786169+00:00 → 2026-12-16T15:40:27.938589+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.6y.plan--mon/chat.md) |
 
 ## Neighbors
 
@@ -82,4 +85,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.0a.final](../agents/bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../agents/bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../agents/bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1249 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1255 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |

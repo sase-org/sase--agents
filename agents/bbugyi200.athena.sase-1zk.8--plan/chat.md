@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-1zk.8--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1zk_8__plan-261216_103838.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1zk_8__code-261216_103838.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/unique_atomic_writes.md
 
 

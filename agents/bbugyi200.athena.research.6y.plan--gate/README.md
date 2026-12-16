@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / [research.6y.plan](../../sessions/bbugyi200.athena.research.6y.plan.md) / research.6y.plan--gate
 
-**Global name:** `bbugyi200.athena.research.6y.plan--gate` · **State:** active · **Source run:** `run-13e858749d8c6478d60e212f60703708`
+**Global name:** `bbugyi200.athena.research.6y.plan--gate` · **State:** completed · **Source run:** `run-13e858749d8c6478d60e212f60703708`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,8 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-16T15:06:54.947771+00:00
+- Timing: 2026-12-16T15:36:21.554589+00:00 → 2026-12-16T15:37:01.887539+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -75,4 +79,4 @@
 | [research.0a.final](../bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1249 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1255 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
