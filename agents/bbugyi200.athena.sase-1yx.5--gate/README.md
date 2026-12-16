@@ -2,22 +2,17 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.5](../../sessions/bbugyi200.athena.sase-1yx.5.md) / sase-1yx.5--gate
 
-**Global name:** `bbugyi200.athena.sase-1yx.5--gate` · **State:** completed · **Source run:** `run-a42b78c253e5598b91d696e7f06842bd`
+**Global name:** `bbugyi200.athena.sase-1yx.5--gate` · **State:** active · **Source run:** `run-a88431219c81e4396dba485c1259b2fe`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.5.md)
-- Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
-- Model: gpt-6-luna
+- Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-16T15:35:08.711141+00:00 → 2026-12-16T15:35:43.118515+00:00
+- Timing: 2026-12-16T17:09:04.292881+00:00
 - Commits: 0
-
-## Files
-
-[Chat](chat.md)
 
 ## Neighbors
 
@@ -66,8 +61,8 @@
 | [sase-1yx.6.1.10](../bbugyi200.athena.sase-1yx.6.1.10/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.6.1.12](../bbugyi200.athena.sase-1yx.6.1.12/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.6.1.2](../bbugyi200.athena.sase-1yx.6.1.2/README.md) | sase-1yx hood | active |
-| [sase-1yx.6.1.3](../bbugyi200.athena.sase-1yx.6.1.3/README.md) | sase-1yx hood | active |
+| [sase-1yx.6.1.2](../bbugyi200.athena.sase-1yx.6.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.3](../bbugyi200.athena.sase-1yx.6.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.4](../bbugyi200.athena.sase-1yx.6.1.4/README.md) | sase-1yx hood | active |
 | [sase-1yx.6.1.5](../bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx hood | active |
 | [sase-1yx.6.1.6](../bbugyi200.athena.sase-1yx.6.1.6/README.md) | sase-1yx hood | waiting |

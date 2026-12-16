@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / sase-1zk.2
 
-**Global name:** `bbugyi200.athena.sase-1zk.2` · **State:** active · **Source run:** `run-9bf961270d578c0814f7be92337eccb9`
+**Global name:** `bbugyi200.athena.sase-1zk.2` · **State:** completed · **Source run:** `run-9bf961270d578c0814f7be92337eccb9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-16T16:19:37.546658+00:00
-- Commits: 0
+- Timing: 2026-12-16T16:19:37.546658+00:00 → 2026-12-16T17:05:50.657816+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ee07496`](https://github.com/sase-org/sase/commit/ee0749687403c09894b9908b5a3d5943e12130bc) | fix(agent-hijack): isolate hijack recovery admission state per fixture | 2026-12-16 12:04:58 EST |
 
 ## Neighbors
 
