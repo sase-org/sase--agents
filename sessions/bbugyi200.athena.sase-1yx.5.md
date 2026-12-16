@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-plan"></a>plan | sase-1yx.5--plan | completed | gpt-6.3-astra / codex | 2026-12-16T16:54:48.943577+00:00 → 2026-12-16T17:09:10.933413+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.5--gate | completed | gpt-6.3-astra / codex | 2026-12-16T17:10:35.265055+00:00 → 2026-12-16T17:11:15.536941+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.5--gate/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | sase-1yx.5--mon-0 | completed | gpt-6-luna / codex | 2026-12-16T16:09:13.688235+00:00 → 2026-12-16T16:16:09.882684+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.5--mon-0/chat.md) |
-| <a id="member-2"></a>2 | sase-1yx.5--2 | completed | gpt-6-luna / codex | 2026-12-16T16:01:36.031196+00:00 → 2026-12-16T16:10:47.609892+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--2/chat.md) |
+| <a id="member-2"></a>2 | sase-1yx.5--2 | completed | gpt-6.3-astra / codex | 2026-12-16T17:36:40.154237+00:00 → 2026-12-16T17:42:40.330771+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--2/chat.md) |
 
 ## Neighbors
 
@@ -88,5 +88,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.5](../agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.6.1.7](bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
-| [sase-1yx.6.1.7.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.7.1.1/README.md) | sase-1yx hood | active |
+| [sase-1yx.6.1.7.1.1](bbugyi200.athena.sase-1yx.6.1.7.1.1.md) (session · 2) | sase-1yx hood | active 1, completed 1 |
 | … and 12 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
