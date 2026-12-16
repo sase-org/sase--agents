@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.5](../../sessions/bbugyi200.athena.sase-1yx.5.md) / sase-1yx.5--gate
 
-**Global name:** `bbugyi200.athena.sase-1yx.5--gate` · **State:** active · **Source run:** `run-a42b78c253e5598b91d696e7f06842bd`
+**Global name:** `bbugyi200.athena.sase-1yx.5--gate` · **State:** completed · **Source run:** `run-a42b78c253e5598b91d696e7f06842bd`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,8 +12,12 @@
 - Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-16T15:28:22.695046+00:00
+- Timing: 2026-12-16T15:35:08.711141+00:00 → 2026-12-16T15:35:43.118515+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -57,7 +61,7 @@
 | [sase-1yx.4.1.8](../bbugyi200.athena.sase-1yx.4.1.8/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.9](../bbugyi200.athena.sase-1yx.4.1.9/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.land](../bbugyi200.athena.sase-1yx.4.1.land/README.md) | sase-1yx hood | completed |
-| [sase-1yx.6](../bbugyi200.athena.sase-1yx.6/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.6](../../sessions/bbugyi200.athena.sase-1yx.6.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
 | [sase-1yx.7](../bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.8](../bbugyi200.athena.sase-1yx.8/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.9](../bbugyi200.athena.sase-1yx.9/README.md) | sase-1yx hood | waiting |
