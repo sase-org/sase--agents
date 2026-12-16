@@ -1,0 +1,1 @@
+#gh:gh_sase-org__sase #fork:jg Ok. Can you help me enable this (on all machines--so in the sase.yml file in my chezmoi repo, right?)? #plan %m:gpt-6.3-astra
