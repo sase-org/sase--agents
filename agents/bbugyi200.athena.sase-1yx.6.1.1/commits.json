@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b7270c6cad100ac9a387c4bcb0044d66"}
+{"commits":[{"committed_at":1797446870,"sha":"36b700c4bb5febee8ef841c81af951ed0cc26687","subject":"feat(bead): refuse task launch when a bead has active blockers"}],"schema_version":2,"source_run_id":"run-b7270c6cad100ac9a387c4bcb0044d66"}
