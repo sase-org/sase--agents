@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c6aef07fc0e02e5a9329187b08b6ad8c"}
+{"commits":[{"committed_at":1797462323,"sha":"a398a1fb056d10cf08a9088e45bafafc20680499","subject":"feat(gates): omit timeout waits forever and add escalation retry with inbox fallback"}],"schema_version":2,"source_run_id":"run-c6aef07fc0e02e5a9329187b08b6ad8c"}
