@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.2.1.7
 
-**Global name:** `bbugyi200.athena.sase-1yx.2.1.7` · **State:** waiting · **Source run:** `run-00a3d3de1d810abf5150844441f97a7e`
+**Global name:** `bbugyi200.athena.sase-1yx.2.1.7` · **State:** completed · **Source run:** `run-00a3d3de1d810abf5150844441f97a7e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.2.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.2.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261215172236
-- Commits: 0
+- Timing: 2026-12-15T23:11:58.880262+00:00 → 2026-12-16T00:40:26.897875+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`d579004`](https://github.com/sase-org/sase/commit/d579004b2c7f5ac5d2c91a8078773d9311c215cd) | docs(wait): describe cross-project routing for bead= waits | 2026-12-15 19:38:44 EST |
 
 ## Neighbors
 
@@ -47,7 +53,7 @@
 | [sase-1yx.4.1.10](../bbugyi200.athena.sase-1yx.4.1.10/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.4.1.11](../bbugyi200.athena.sase-1yx.4.1.11/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.4.1.12](../bbugyi200.athena.sase-1yx.4.1.12/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.4.1.2](../bbugyi200.athena.sase-1yx.4.1.2/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.4.1.2](../bbugyi200.athena.sase-1yx.4.1.2/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.3](../bbugyi200.athena.sase-1yx.4.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.4](../bbugyi200.athena.sase-1yx.4.1.4/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.4.1.5](../bbugyi200.athena.sase-1yx.4.1.5/README.md) | sase-1yx hood | waiting |

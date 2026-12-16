@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1yx
 
-**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 48 · **Sessions:** 4 · **States:** active 4, completed 13, waiting 31
+**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 48 · **Sessions:** 4 · **States:** active 4, completed 15, waiting 29
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [sase-1yx.2.1.7](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | waiting | opus / claude | 20261215172236 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.7/prompt.md) |
+| [sase-1yx.2.1.7](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | completed | opus / claude | 2026-12-15T23:11:58.880262+00:00 → 2026-12-16T00:40:26.897875+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.7/chat.md) |
 | [sase-1yx.2.1.1.1.2](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | waiting | opus / claude | 20261215175319 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/prompt.md) |
 | [sase-1yx.4--mon](../../../../../../sessions/bbugyi200.athena.sase-1yx.4.md#member-mon) | completed | opus / claude | 2026-12-15T21:19:47.352693+00:00 → 2026-12-15T21:30:31.019481+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4--mon/chat.md) |
 | [sase-1yx.3--plan](../../../../../../sessions/bbugyi200.athena.sase-1yx.3.md#member-plan) | completed | opus / claude | 2026-12-15T20:45:19.792781+00:00 → 2026-12-15T20:59:23.754352+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.3--plan/chat.md) |
@@ -20,7 +20,7 @@
 | [sase-1yx.2.1.1--mon](../../../../../../sessions/bbugyi200.athena.sase-1yx.2.1.1.md#member-mon) | completed | opus / claude | 2026-12-15T22:46:15.066768+00:00 → 2026-12-15T22:56:24.337725+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.1--mon/chat.md) |
 | [sase-1yx.4.1.8](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | waiting | opus / claude | 20261215173537 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.8/prompt.md) |
 | [sase-1yx.4.1.7](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.7/README.md) | waiting | opus / claude | 20261215173536 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.7/prompt.md) |
-| [sase-1yx.4.1.2](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.2/README.md) | waiting | opus / claude | 20261215173531 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.2/prompt.md) |
+| [sase-1yx.4.1.2](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.2/README.md) | completed | opus / claude | 2026-12-15T23:36:25.016003+00:00 → 2026-12-16T00:41:03.911508+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.2/chat.md) |
 | [sase-1yx.2--plan](../../../../../../sessions/bbugyi200.athena.sase-1yx.2.md#member-plan) | active | opus / claude | 2026-12-15T20:44:20.577777+00:00 → 2026-12-15T21:01:27.831297+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2--plan/chat.md) |
 | [sase-1yx.2.1.1--plan](../../../../../../sessions/bbugyi200.athena.sase-1yx.2.1.1.md#member-plan) | active | opus / claude | 2026-12-15T22:28:04.064794+00:00 → 2026-12-15T22:46:38.600072+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.1--plan/chat.md) |
 | [sase-1yx.11](../../../../../../agents/bbugyi200.athena.sase-1yx.11/README.md) | waiting | opus / claude | 20261215154322 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.11/prompt.md) |
