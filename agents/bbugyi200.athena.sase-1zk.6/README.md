@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / sase-1zk.6
 
-**Global name:** `bbugyi200.athena.sase-1zk.6` · **State:** waiting · **Source run:** `run-4afbc2bbcee04d40db8d24705078ee30`
+**Global name:** `bbugyi200.athena.sase-1zk.6` · **State:** completed · **Source run:** `run-4afbc2bbcee04d40db8d24705078ee30`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261216103836
-- Commits: 0
+- Timing: 2026-12-16T21:50:56.359636+00:00 → 2026-12-16T22:11:51.369431+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`94c3dad`](https://github.com/sase-org/sase/commit/94c3dad407773cc585fcc033d3d5c851e77d2b49) | test(service): guard host registry SIGTERM | 2026-12-16 17:11:01 EST |
 
 ## Neighbors
 

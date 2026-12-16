@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-4afbc2bbcee04d40db8d24705078ee30"}
+{"commits":[{"committed_at":1797459061,"sha":"94c3dad407773cc585fcc033d3d5c851e77d2b49","subject":"test(service): guard host registry SIGTERM"}],"schema_version":2,"source_run_id":"run-4afbc2bbcee04d40db8d24705078ee30"}
