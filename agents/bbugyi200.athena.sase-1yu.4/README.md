@@ -37,4 +37,4 @@
 | [sase-1yu.7](../bbugyi200.athena.sase-1yu.7/README.md) | sase-1yu hood | completed |
 | [sase-1yu.8](../bbugyi200.athena.sase-1yu.8/README.md) | sase-1yu hood | completed |
 | [sase-1yu.9](../bbugyi200.athena.sase-1yu.9/README.md) | sase-1yu hood | completed |
-| [sase-1yu.land](../../sessions/bbugyi200.athena.sase-1yu.land.md) (session · 3) | sase-1yu hood | active 2, completed 1 |
+| [sase-1yu.land](../../sessions/bbugyi200.athena.sase-1yu.land.md) (session · 3) | sase-1yu hood | completed 3 |

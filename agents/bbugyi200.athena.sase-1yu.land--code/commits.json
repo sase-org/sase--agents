@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-0655ef0cd83233bb439dd32cd4300247"}
+{"commits":[{"committed_at":1797387987,"sha":"38fca4606faddd3507f6690690c8854e2bf5e1ef","subject":"feat(commit-expectation): settle chains that end at a gate and warn on dead-end monitors"}],"schema_version":2,"source_run_id":"run-0655ef0cd83233bb439dd32cd4300247"}
