@@ -41,7 +41,7 @@
 | [sase-1yx.2.1.6](../bbugyi200.athena.sase-1yx.2.1.6/README.md) | descendant | completed |
 | [sase-1yx.2.1.7](../bbugyi200.athena.sase-1yx.2.1.7/README.md) | descendant | completed |
 | [sase-1yx.2.1.8](../../sessions/bbugyi200.athena.sase-1yx.2.1.8.md) (session · 3) | descendant | completed 3 |
-| [sase-1yx.2.1.land](../bbugyi200.athena.sase-1yx.2.1.land/README.md) | descendant | waiting |
+| [sase-1yx.2.1.land](../bbugyi200.athena.sase-1yx.2.1.land/README.md) | descendant | completed |
 | [sase-1yx.1](../bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10](../bbugyi200.athena.sase-1yx.10/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.11](../bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |
@@ -60,7 +60,7 @@
 | [sase-1yx.4.1.8](../bbugyi200.athena.sase-1yx.4.1.8/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.9](../bbugyi200.athena.sase-1yx.4.1.9/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.land](../bbugyi200.athena.sase-1yx.4.1.land/README.md) | sase-1yx hood | completed |
-| [sase-1yx.5](../bbugyi200.athena.sase-1yx.5/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.5](../../sessions/bbugyi200.athena.sase-1yx.5.md) (session · 2) | sase-1yx hood | active 1, completed 1 |
 | [sase-1yx.6](../bbugyi200.athena.sase-1yx.6/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.7](../bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.8](../bbugyi200.athena.sase-1yx.8/README.md) | sase-1yx hood | waiting |

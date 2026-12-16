@@ -62,9 +62,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.2.1.6](../agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | sase-1yx hood | completed |
 | [sase-1yx.2.1.7](../agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | sase-1yx hood | completed |
 | [sase-1yx.2.1.8](bbugyi200.athena.sase-1yx.2.1.8.md) (session · 3) | sase-1yx hood | completed 3 |
-| [sase-1yx.2.1.land](../agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.land](../agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | sase-1yx hood | completed |
 | [sase-1yx.3](bbugyi200.athena.sase-1yx.3.md) (session · 3) | sase-1yx hood | completed 3 |
-| [sase-1yx.5](../agents/bbugyi200.athena.sase-1yx.5/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.5](bbugyi200.athena.sase-1yx.5.md) (session · 2) | sase-1yx hood | active 1, completed 1 |
 | [sase-1yx.6](../agents/bbugyi200.athena.sase-1yx.6/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.7](../agents/bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.8](../agents/bbugyi200.athena.sase-1yx.8/README.md) | sase-1yx hood | waiting |
