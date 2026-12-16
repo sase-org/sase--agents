@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6y.linker
 
-**Global name:** `bbugyi200.athena.research.6y.linker` · **State:** waiting · **Source run:** `run-fca3809d9a56e3330c293cde50da05f8`
+**Global name:** `bbugyi200.athena.research.6y.linker` · **State:** completed · **Source run:** `run-fca3809d9a56e3330c293cde50da05f8`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261216092019
+- Timing: 2026-12-16T15:07:53.794992+00:00 → 2026-12-16T15:16:01.091033+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/master\_gate\_green\_codex\_cliff\_round/master\_gate\_green\_codex\_cliff\_round.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261216092019/master\_g… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/master_gate_green_codex_cliff_round/master_gate_green_codex_cliff_round.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261216092019/master_gate_green_codex_cliff_round-e856fe84ceb8.md
+  ref: file:explicit:47d9b2bde6472ee853eb23b4
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_12/sase/repos/research/202612/master_gate_green_codex_cliff_round/master_gate_green_codex_cliff_round.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
