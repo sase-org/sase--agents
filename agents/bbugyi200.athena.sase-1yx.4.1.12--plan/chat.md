@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-1yx.4.1.12--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1yx_4_1_12__plan-261216_073052.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1yx_4_1_12__code-261216_073052.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/bob_dispatch_crash_suite.md
 
 
