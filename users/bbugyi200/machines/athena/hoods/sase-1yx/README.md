@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1yx
 
-**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 54 · **Sessions:** 5 · **States:** active 5, completed 23, waiting 26
+**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 54 · **Sessions:** 5 · **States:** active 5, completed 24, waiting 25
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -58,5 +58,5 @@
 | [sase-1yx.10](../../../../../../agents/bbugyi200.athena.sase-1yx.10/README.md) | waiting | opus / claude | 20261215154321 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.10/prompt.md) |
 | [sase-1yx.3--1](../../../../../../sessions/bbugyi200.athena.sase-1yx.3.md#member-1) | completed | opus / claude | 2026-12-15T22:01:45.843052+00:00 → 2026-12-15T22:04:21.793231+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.3--1/chat.md) |
 | [sase-1yx.2.1.4.1.land](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land/README.md) | waiting | opus / claude | 20261215201216 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land/prompt.md) |
-| [sase-1yx.2.1.5](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | waiting | opus / claude | 20261215172234 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.5/prompt.md) |
+| [sase-1yx.2.1.5](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | completed | opus / claude | 2026-12-15T23:00:24.911142+00:00 → 2026-12-16T04:04:37.737605+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.5/chat.md) |
 | [sase-1yx.4.1.1](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.1/README.md) | completed | opus / claude | 2026-12-15T23:18:13.801815+00:00 → 2026-12-16T01:54:18.020658+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.1/chat.md) |
