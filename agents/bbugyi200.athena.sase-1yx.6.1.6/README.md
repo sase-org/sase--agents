@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.6
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.6` · **State:** waiting · **Source run:** `run-5a6620f8a33fa09d989d47fca70694a3`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.6` · **State:** completed · **Source run:** `run-5a6620f8a33fa09d989d47fca70694a3`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261216105034
-- Commits: 0
+- Timing: 2026-12-16T18:53:24.287379+00:00 → 2026-12-16T21:52:23.216431+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`3b07b83`](https://github.com/sase-org/sase/commit/3b07b83a02fbaf535f3986465293a04ebf4cb12d) | feat(bead): add approved-launch admission phase with flag, tick, and CLI | 2026-12-16 16:47:46 EST |
 
 ## Neighbors
 
@@ -34,7 +40,7 @@
 | [sase-1yx.6.1.5](../bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.7](../../sessions/bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx.6.1 hood | active 1, completed 2 |
 | [sase-1yx.6.1.7.1.1](../../sessions/bbugyi200.athena.sase-1yx.6.1.7.1.1.md) (session · 3) | sase-1yx.6.1 hood | completed 3 |
-| [sase-1yx.6.1.7.1.2](../bbugyi200.athena.sase-1yx.6.1.7.1.2/README.md) | sase-1yx.6.1 hood | waiting |
+| [sase-1yx.6.1.7.1.2](../../sessions/bbugyi200.athena.sase-1yx.6.1.7.1.2.md) (session · 6) | sase-1yx.6.1 hood | active 1, completed 3, failed 2 |
 | [sase-1yx.6.1.7.1.3](../bbugyi200.athena.sase-1yx.6.1.7.1.3/README.md) | sase-1yx.6.1 hood | waiting |
 | [sase-1yx.6.1.7.1.4](../bbugyi200.athena.sase-1yx.6.1.7.1.4/README.md) | sase-1yx.6.1 hood | waiting |
 | [sase-1yx.6.1.7.1.5](../bbugyi200.athena.sase-1yx.6.1.7.1.5/README.md) | sase-1yx.6.1 hood | waiting |

@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5a6620f8a33fa09d989d47fca70694a3"}
+{"commits":[{"committed_at":1797457666,"sha":"3b07b83a02fbaf535f3986465293a04ebf4cb12d","subject":"feat(bead): add approved-launch admission phase with flag, tick, and CLI"}],"schema_version":2,"source_run_id":"run-5a6620f8a33fa09d989d47fca70694a3"}
