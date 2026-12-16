@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-4fcfd2613ecd1a05ea05ca98fd3c143e"}
+{"commits":[{"committed_at":1797383098,"sha":"7de14e31af663832ae754a76ed77bc0dfe099084","subject":"feat(finalizers): retire expected_commit_policy flag and add cross-phase acceptance tests"}],"schema_version":2,"source_run_id":"run-4fcfd2613ecd1a05ea05ca98fd3c143e"}
