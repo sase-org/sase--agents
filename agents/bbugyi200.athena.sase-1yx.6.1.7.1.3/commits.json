@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-a8331eb5d32897031da53a9a80ab35ac"}
+{"commits":[{"committed_at":1797464473,"sha":"b1cbeb07d690eacf11f7157d83bf4813489591dd","subject":"feat(bead): stamp return policy on typed create and refuse done-closes with exit 2"}],"schema_version":2,"source_run_id":"run-a8331eb5d32897031da53a9a80ab35ac"}
