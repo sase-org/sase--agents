@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.4
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.4` · **State:** active · **Source run:** `run-dc794c405554b42f4c8551b20fc7ffc3`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.4` · **State:** completed · **Source run:** `run-dc794c405554b42f4c8551b20fc7ffc3`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-16T15:52:57.451288+00:00
-- Commits: 0
+- Timing: 2026-12-16T15:52:57.451288+00:00 → 2026-12-16T19:13:01.501615+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`b3d4a03`](https://github.com/sase-org/sase/commit/b3d4a0349c47c5fb587c0ab481277a207dcd21b6) | feat(agent): add host completion lookup and settlement | 2026-12-16 14:10:59 EST |
 
 ## Neighbors
 
