@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.2.1.2
 
-**Global name:** `bbugyi200.athena.sase-1yx.2.1.2` · **State:** active · **Source run:** `run-c5f27a71d13dc51bca24e87650829b1e`
+**Global name:** `bbugyi200.athena.sase-1yx.2.1.2` · **State:** completed · **Source run:** `run-c5f27a71d13dc51bca24e87650829b1e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.2.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.2.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-16T12:44:00.633288+00:00
-- Commits: 0
+- Timing: 2026-12-16T12:44:00.633288+00:00 → 2026-12-16T13:28:47.654255+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9e7f0e4`](https://github.com/sase-org/sase/commit/9e7f0e43051d5b8e04fc088f0f87750e65650c68) | feat(monitor): notify reboot-lost monitors and re-arm pure sleep waits | 2026-12-16 08:27:04 EST |
 
 ## Neighbors
 
@@ -50,7 +56,7 @@
 | [sase-1yx.4.1.1](../bbugyi200.athena.sase-1yx.4.1.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.10](../bbugyi200.athena.sase-1yx.4.1.10/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.11](../bbugyi200.athena.sase-1yx.4.1.11/README.md) | sase-1yx hood | completed |
-| [sase-1yx.4.1.12](../bbugyi200.athena.sase-1yx.4.1.12/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.4.1.12](../../sessions/bbugyi200.athena.sase-1yx.4.1.12.md) (session · 2) | sase-1yx hood | active 1, completed 1 |
 | [sase-1yx.4.1.2](../bbugyi200.athena.sase-1yx.4.1.2/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.3](../bbugyi200.athena.sase-1yx.4.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.4.1.4](../bbugyi200.athena.sase-1yx.4.1.4/README.md) | sase-1yx hood | completed |
