@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.6y.cld
 
-**Global name:** `bbugyi200.athena.research.6y.cld` · **State:** active · **Source run:** `run-40151e0ca3eadf8cdd4b71fb4557d71e`
+**Global name:** `bbugyi200.athena.research.6y.cld` · **State:** completed · **Source run:** `run-40151e0ca3eadf8cdd4b71fb4557d71e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-16T14:22:30.886123+00:00
+- Timing: 2026-12-16T14:22:30.886123+00:00 → 2026-12-16T14:37:26.438198+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,10 +40,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6y.cdx](../bbugyi200.athena.research.6y.cdx/README.md) | research.6y hood | active |
+| [research.6y.cdx](../bbugyi200.athena.research.6y.cdx/README.md) | research.6y hood | completed |
 | [research.6y.final](../bbugyi200.athena.research.6y.final/README.md) | research.6y hood | waiting |
 | [research.6y.gem](../bbugyi200.athena.research.6y.gem/README.md) | research.6y hood | active |
-| [research.6y.grk](../bbugyi200.athena.research.6y.grk/README.md) | research.6y hood | active |
+| [research.6y.grk](../bbugyi200.athena.research.6y.grk/README.md) | research.6y hood | completed |
 | [research.6y.image](../bbugyi200.athena.research.6y.image/README.md) | research.6y hood | waiting |
 | [research.6y.linker](../bbugyi200.athena.research.6y.linker/README.md) | research.6y hood | waiting |
 | [research.6y.mus](../bbugyi200.athena.research.6y.mus/README.md) | research.6y hood | completed |
