@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.2
 ```mermaid
 flowchart TD
   n0["sase-1yx.2.1.4--plan [active]"]
-  n1["sase-1yx.2.1.4--mon [active]"]
+  n1["sase-1yx.2.1.4--mon [completed]"]
   n0 --> n1
   n2["sase-1yx.2.1.4--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-1yx.2.1.4--plan | active | opus / claude | 2026-12-16T00:51:25.097704+00:00 → 2026-12-16T01:09:11.567562+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.2.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4--plan/chat.md) |
-| <a id="member-mon"></a>mon | sase-1yx.2.1.4--mon | active | opus / claude | 2026-12-16T01:09:01.527170+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1yx.2.1.4--mon | completed | opus / claude | 2026-12-16T01:09:01.527170+00:00 → 2026-12-16T01:14:01.342874+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.2.1.4--gate | completed | opus / claude | 2026-12-16T01:08:23.601150+00:00 → 2026-12-16T01:09:03.634330+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4--gate/chat.md) |
 
 ## Neighbors
@@ -28,9 +28,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1yx.2](bbugyi200.athena.sase-1yx.2.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1yx.2.1.4.1.1](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | descendant | active |
+| [sase-1yx.2.1.4.1.2](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | descendant | active |
+| [sase-1yx.2.1.4.1.3](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | descendant | waiting |
+| [sase-1yx.2.1.4.1.land](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land/README.md) | descendant | waiting |
 | [sase-1yx.2.1.1](bbugyi200.athena.sase-1yx.2.1.1.md) (session · 3) | sase-1yx.2.1 hood | active 1, completed 2 |
 | [sase-1yx.2.1.1](../agents/bbugyi200.athena.sase-1yx.2.1.1/README.md) | sase-1yx.2.1 hood | waiting |
-| [sase-1yx.2.1.1.1.1](../agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | sase-1yx.2.1 hood | active |
+| [sase-1yx.2.1.1.1.1](../agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | sase-1yx.2.1 hood | completed |
 | [sase-1yx.2.1.1.1.2](../agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | sase-1yx.2.1 hood | waiting |
 | [sase-1yx.2.1.1.1.3](../agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | sase-1yx.2.1 hood | waiting |
 | [sase-1yx.2.1.1.1.4](../agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | sase-1yx.2.1 hood | waiting |

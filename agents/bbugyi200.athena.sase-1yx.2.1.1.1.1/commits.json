@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ae6c0433fec80f5086bc38626e2ce4ab"}
+{"commits":[{"committed_at":1797384978,"sha":"93b59ce8771d14149e33395492e680f30d15f931","subject":"feat(core): add the epic re-arm facade over the sase-core reducer"}],"schema_version":2,"source_run_id":"run-ae6c0433fec80f5086bc38626e2ce4ab"}
