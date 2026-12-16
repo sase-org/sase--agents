@@ -70,6 +70,6 @@
 | [sase-1yx.6.1.4](../bbugyi200.athena.sase-1yx.6.1.4/README.md) | sase-1yx hood | active |
 | [sase-1yx.6.1.5](../bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx hood | active |
 | [sase-1yx.6.1.6](../bbugyi200.athena.sase-1yx.6.1.6/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.6.1.7](../bbugyi200.athena.sase-1yx.6.1.7/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.6.1.7](../../sessions/bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
 | [sase-1yx.6.1.8](../bbugyi200.athena.sase-1yx.6.1.8/README.md) | sase-1yx hood | waiting |
 | … and 6 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
