@@ -1,5 +1,5 @@
-#gh:gh_sase-org__sase
 %id(8, clan=sase-1yx.6.1, bead=sase-1yx.6.1.8)
+#gh:gh_sase-org__sase
 %model:@medium
 %auto
 %w(sase-1yx.6.1.5, for_epic=false)
