@@ -1,0 +1,1 @@
+#gh:gh_sase-org__sase #coder:~/.sase/plans/202612/link_sase_bob.md %m:gpt-6.3-astra
