@@ -1,0 +1,33 @@
+# Agent: sase-1zk.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / sase-1zk.land
+
+**Global name:** `bbugyi200.athena.sase-1zk.land` · **State:** waiting · **Source run:** `run-195bc591794676a2e5033741b4849b09`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
+
+## Summary
+
+- Bead: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261216103840
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1zk.1](../../sessions/bbugyi200.athena.sase-1zk.1.md) (session · 3) | sase-1zk hood | completed 2, failed 1 |
+| [sase-1zk.2](../bbugyi200.athena.sase-1zk.2/README.md) | sase-1zk hood | active |
+| [sase-1zk.3](../bbugyi200.athena.sase-1zk.3/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.4](../bbugyi200.athena.sase-1zk.4/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.5](../bbugyi200.athena.sase-1zk.5/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.6](../bbugyi200.athena.sase-1zk.6/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.7](../bbugyi200.athena.sase-1zk.7/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.8](../bbugyi200.athena.sase-1zk.8/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.9](../bbugyi200.athena.sase-1zk.9/README.md) | sase-1zk hood | waiting |
