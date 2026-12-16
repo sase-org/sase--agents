@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-fe2ab9b5261fa7ac6b88ca803e21c617"}
+{"commits":[{"committed_at":1797393747,"sha":"d98be1fec150afda421672431226ae2df99a1d3d","subject":"fix(install-venv): build sase_core_rs from a core at or past sase-core-revision.txt"}],"schema_version":2,"source_run_id":"run-fe2ab9b5261fa7ac6b88ca803e21c617"}
