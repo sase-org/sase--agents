@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c984b009ec1a27fd8a07a73268603c3a"}
+{"commits":[{"committed_at":1797432988,"sha":"b55fc94ea8463207a263183d7eb91c99e04a1ea3","subject":"fix(agent-kill): guard live gate decisions during row kills"}],"schema_version":2,"source_run_id":"run-c984b009ec1a27fd8a07a73268603c3a"}

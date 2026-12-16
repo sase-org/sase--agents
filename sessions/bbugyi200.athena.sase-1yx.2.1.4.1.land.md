@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.2
 
 ```mermaid
 flowchart TD
-  n0["sase-1yx.2.1.4.1.land--plan [active]"]
-  n1["sase-1yx.2.1.4.1.land--code [active]"]
+  n0["sase-1yx.2.1.4.1.land--plan [completed]"]
+  n1["sase-1yx.2.1.4.1.land--code [completed]"]
   n0 --> n1
   n2["sase-1yx.2.1.4.1.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1yx.2.1.4.1.land--plan | active | gpt-6.3-astra / codex | 2026-12-16T12:51:19.208477+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1yx.2.1.4.1.land--code | active | gpt-6-luna / codex | 2026-12-16T13:11:45.339797+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-1yx.2.1.4.1.land--plan | completed | gpt-6.3-astra / codex | 2026-12-16T12:51:19.208477+00:00 → 2026-12-16T15:00:21.658609+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1yx.2.1.4.1.land--code | completed | gpt-6-luna / codex | 2026-12-16T13:11:45.339797+00:00 → 2026-12-16T15:00:21.658609+00:00 | [1](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.2.1.4.1.land--gate | completed | gpt-6.3-astra / codex | 2026-12-16T13:10:40.031909+00:00 → 2026-12-16T13:10:51.705744+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.2.1.4.1.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`b55fc94`](https://github.com/sase-org/sase/commit/b55fc94ea8463207a263183d7eb91c99e04a1ea3) | fix(agent-kill): guard live gate decisions during row kills | 2026-12-16 09:56:28 EST |
 
 ## Variables
 
@@ -63,7 +69,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-1yx.2.1.5](../agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | sase-1yx.2.1 hood | completed |
 | [sase-1yx.2.1.6](../agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | sase-1yx.2.1 hood | completed |
 | [sase-1yx.2.1.7](../agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | sase-1yx.2.1 hood | completed |
-| [sase-1yx.2.1.8](../agents/bbugyi200.athena.sase-1yx.2.1.8/README.md) | sase-1yx.2.1 hood | waiting |
+| [sase-1yx.2.1.8](bbugyi200.athena.sase-1yx.2.1.8.md) (session · 3) | sase-1yx.2.1 hood | active 1, completed 2 |
 | [sase-1yx.2.1.land](../agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | sase-1yx.2.1 hood | waiting |
 | [sase-1yx.1](../agents/bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10](../agents/bbugyi200.athena.sase-1yx.10/README.md) | sase-1yx hood | waiting |
