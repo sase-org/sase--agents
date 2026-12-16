@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c9f2ad69f138774373d31af463eb66e0"}
+{"commits":[{"committed_at":1797395530,"sha":"0263557d84395178f03df0084b007047236b9919","subject":"feat(agent): guard gate-owned processes from non-gate kills"}],"schema_version":2,"source_run_id":"run-c9f2ad69f138774373d31af463eb66e0"}
