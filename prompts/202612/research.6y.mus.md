@@ -1,0 +1,29 @@
+- **AGENTS:**
+  - [bbugyi200.athena.research.6y.mus](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.mus/README.md)
+
+%id(mus, clan=research.6y) %m:muse/muse-spark-1.3-contributor@xhigh %q(1.5x, w=0.25)
+#gh:gh_sase-org__sase You are researcher mus in a 5-researcher swarm. The other
+researchers, `research.6y.cdx`, `research.6y.cld`, `research.6y.grk`, `research.6y.gem`,
+are independently investigating the same request and will write their own self-named
+reports ending in `__cdx.md` and `__cld.md` and `__grk.md` and `__gem.md`. Your report
+will end in `__mus.md`.
+
+Conduct your research independently and form your own conclusions. Do NOT attempt to
+locate, open, read, or otherwise consult the other researcher's report from this swarm,
+even if it becomes available before you finish. Do not obtain that peer's findings
+indirectly through its chat transcript, summaries, or requests to the peer. You may
+independently use the same external sources, shared input material, and unrelated prior
+research. You may check filenames or file existence to avoid overwriting your own
+output, but do not inspect the peer's report contents. If you encounter its filename,
+leave the report alone. The lead researcher will read every report and synthesize their
+findings after you have all finished.
+
+Can you do some research with the goal of identifying and fixing the highest impact sase
+task beads for this project?
+
+The swarm's research report should include a ranked list of task beads that should be
+worked (in that order). The planner agent in this swarm should create an epic with
+phases that are worked sequentially (i.e. one after the other). The epic lander agent
+should be responsible for verifying the fixes and closing the task beads. Use your best
+judgement regarding how many task beads we should address and close in this round.
+#research(suffix=mus)
