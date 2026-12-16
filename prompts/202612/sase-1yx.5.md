@@ -1,70 +1,98 @@
 - **AGENTS:**
   - [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md)
 
-%queue(weight=1) #fork:sase-1yx.5--2 %model:gpt-6-luna@xhigh
+#fork:sase-1yx.5 %model:@large
 
 %macros_enabled:false
 
-# Monitored command finished
+# Gate answered
 
-**Command:**
+**Decision:** Repair and retry · Epic 2 dispatch on Athena
 
-```text
-apollo_sync_rc=0; ssh apollo /home/bryan/.cargo/bin/bob plugins sync || apollo_sync_rc=$?; mac_update_rc=0; ssh mac /Users/bbugyi/.local/bin/sase update -v -t dev -y || mac_update_rc=$?; mac_sync_rc=0; ssh mac /Users/bbugyi/.cargo/bin/bob plugins sync || mac_sync_rc=$?; ssh mac "/Users/bbugyi/.cargo/bin/bob --version; /Users/bbugyi/.local/bin/sase version -j | jq -c \"[.packages[] | select(.name == \\\"sase\\\" or .name == \\\"sase-bob\\\") | {name, display_version, git: .git.commit, dirty: .git.dirty, plugin_signals}]\""; sleep 225; echo APOLLO_SYNC_RC=$apollo_sync_rc MAC_UPDATE_RC=$mac_update_rc MAC_SYNC_RC=$mac_sync_rc
-```
+|                  |                                                    |
+| ---------------- | -------------------------------------------------- |
+| **Outcome**      | ANSWERED — Repair and retry                        |
+| **Answered via** | tui                                                |
+| **Opened**       | 2026-12-16T17:09:05Z                               |
+| **Answered**     | 2026-12-16T17:10:39Z                               |
+| **Commands**     | 1 of 1 completed                                   |
+| **Gate**         | custom/custom-52570522-85ed-4a7b-b79c-8755bae3a874 |
 
-**Directory:**
+## Results
 
-```text
-/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_19
-```
+### approve — `commands/check`
 
-|              |                                                                                                                                                                                                              |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Outcome**  | COMPLETED — exit 0                                                                                                                                                                                           |
-| **Started**  | 2026-12-16T16:09:13.688235+00:00                                                                                                                                                                             |
-| **Finished** | 2026-12-16T16:14:39.120125Z                                                                                                                                                                                  |
-| **Elapsed**  | 3m 59s of a 45m 0s budget                                                                                                                                                                                    |
-| **Output**   | 7 KiB · evidence refs: `file:monitor-diagnostic-manifest:pq4n4q2s8a8v`, `file:monitor-retained-log:pq4n4q2s8a8v` · raw output omitted: `facts_only` · full log: `sase monitor show pq4n4q2s8a8v --all-lines` |
-
-**Why this was monitored:** Sync Apollo plugins, refresh the Mac SASE toolchain to
-landed dispatch sources, and wait three Athena ticks
-
-## Continuation checkpoint
-
-- **Ref:** `local:continuation/checkpoints/monitor_start-b9ac27eb3d4a118d.json`
-
-**Checkpoint (JSON):**
-
-```text
+```json
 {
-  "kind": "monitor_start",
-  "payload": {
-    "command": "apollo_sync_rc=0; ssh apollo /home/bryan/.cargo/bin/bob plugins sync || apollo_sync_rc=$?; mac_update_rc=0; ssh mac /Users/bbugyi/.local/bin/sase update -v -t dev -y || mac_update_rc=$?; mac_sync_rc=0; ssh mac /Users/bbugyi/.cargo/bin/bob plugins sync || mac_sync_rc=$?; ssh mac \"/Users/bbugyi/.cargo/bin/bob --version; /Users/bbugyi/.local/bin/sase version -j | jq -c \\\"[.packages[] | select(.name == \\\\\\\"sase\\\\\\\" or .name == \\\\\\\"sase-bob\\\\\\\") | {name, display_version, git: .git.commit, dirty: .git.dirty, plugin_signals}]\\\"\"; sleep 225; echo APOLLO_SYNC_RC=$apollo_sync_rc MAC_UPDATE_RC=$mac_update_rc MAC_SYNC_RC=$mac_sync_rc",
-    "cwd": "/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_19",
-    "member_agent_name": "sase-1yx.5--mon-0",
-    "monitor_id": "pq4n4q2s8a8v",
-    "next_output": "auto",
-    "parent_node_ids": [
-      "agent-delta:20261216110038:8ede3ff06085e14c"
-    ],
-    "project_name": "gh_sase-org__sase",
-    "request_fingerprint": "sha256:a623d3a91f6cb025e67d2a1ebeb1b911d7caf75dc03a5d6343bccfa9cfdf514b",
-    "starter_agent": "sase-1yx.5--2",
-    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/16/20261216110038"
-  },
-  "recorded_at_epoch": 1797437440.0950277,
-  "schema_version": 1
+  "detail": "Athena \u00b7 task type 1 \u00b7 paused 1 \u00b7 config off 1 \u00b7 unexpected doctor findings 0 \u00b7 baseline markers 1 \u00b7 baseline tags 0 \u00b7 tagged now 0 \u00b7 requests 0 \u00b7 launch attempts 0. Nothing changed.",
+  "status": "ok"
 }
 ```
 
 ## Your next action
 
-Read the monitor result carefully. Verify Bob and sase-bob revisions on all three hosts
-against the landed commits and confirm Apollo and Mac are read-only. Run the clean
-Athena doctor and aggregate dispatch status checks after three ticks; verify baseline,
-zero launches, no ungated launches, and stale-note harvest counts. If any required check
-fails, follow the rollout manifest rollback convention and keep sase-1yx.5 open. On
-success, use /sase_notify for the single confirmation, record the verified result on
-sase-1yx.5, run epic-symbols, resolve any leftovers, then close only this phase.
-%macros_enabled:true
+This is the continuation of the assigned phase sase-1yx.5 only. Use /sase_memory_read
+for sase_beads.md and relevant notes. Read sase bead read sase-1yx.5 -r "Need repair
+status and prior rollout evidence" plus sase artifact read
+plan:202612/bob_loop_umbrella.md "Need rollout-2 and gate conventions". No manual status
+changes, new beads, memory edits, live vault text, direct vault edits, test requests,
++dev agents, or ancestor closes. Only counts from live probes. Follow the original phase
+instructions, including /sase_final. Before any close run sase bead epic-symbols
+sase-1yx.5 and clear or re-key any leftovers. Bryan approved the Repair and retry gate.
+You are the large repair turn. The option command was read-only. Check its JSON and
+reverify the facts before any change. Read the rollout manifest on sase-1yx.4 note 40
+and pilot/rails summaries if needed. Do not repeat installs that already landed. On
+preflight failure diagnose safely. Never override a real stop trigger, widen exposure,
+or clear an unrelated trip.
+
+1. Verify install and task type via sase version -j and bob --version, locally and by
+   SSH on apollo and best-effort mac (login zsh with ~/.cargo/bin and ~/.local/bin on
+   PATH). All three have met the manifest now, including Mac. Compare plugin counts via
+   bob plugins sync --dry-run --no-pull -f json using the origin checkout from
+   /sase_repo gh:bobs-org/bob-plugins on Athena if its ordinary source is stale. Retain
+   matching deploys. Only sync real drift via bob plugins sync without force. The
+   approved scope includes no new global SASE install or epic 3 flag. Confirm tailnet-34
+   closed and bob_sase.tick.default_directory() still returns bob-cli, sase and dev
+   public, sase-spotify and tailnet private. Check for new incidents and confirm no
+   tagged requests would bypass the baseline.
+2. Use /sase_repo chezmoi and read AGENTS.md. In the clean linked checkout apply the
+   reverse of 149125630ff8c5818039ff03f8eb688b41c61170 (git diff 14912563 2e1378e8 | git
+   apply, checking first). In home/dot_config/sase/sase_athena.yml ALSO insert '
+   public_ok: [dev]' under bob_sase, above dispatch_ok. Overlay lists concatenate, do
+   not replace the global list. Dry run already verified 6 public_ok, 5 dispatch_ok
+   [bob-cli, sase, sase-spotify, tailnet, dev], dispatch.enabled true and
+   bob_dispatch.jobs.dispatch_tick.enabled true at 60s only on Athena. Shared
+   home/dot_config/bob/config.yml has agents.writer athena. Check only those changes.
+   This approval includes committing and publishing this chezmoi change through
+   /sase_git_commit with -B keep. Run chezmoi update -a --force on Athena. On Apollo and
+   best-effort Mac use chezmoi update --apply=false then chezmoi apply
+   ~/.config/bob/config.yml. Verify the pin and effective config, not doctor wording
+   alone. Restart the Athena scheduler via sase scheduler restart if needed. No row
+   kills.
+3. Reconcile manual notes on Athena via supported Bob bridge verbs only. Count active
+   notes by exact run using BobClient().list_agents(), SaseAgents().lookup,
+   bridge._same_run and SaseClient().agents(). The preflight found two inactive old runs
+   and one still-live umbrella land name with newer run keys. For confirmed stale local
+   manual notes with no live worker, use targeted sase bob refresh -f json via
+   subprocess (dynamic names in memory, print counts only). Never pass an empty names
+   list, overwrite a live rearmed note, credit a different run, or settle a task.
+   Resolve or document the live rearm separately. Ensure zero genuinely stale running
+   notes.
+4. Confirm the trip is still the earlier rollout pause (reason paused at 16:21:11 UTC on
+   Dec 16) and only then run sase bob dispatch resume -r 'sase-1yx.5 approved repair'.
+   Use /sase_monitor for a bounded wait capturing three DISTINCT NEW scheduled
+   last_tick.at values with intake on, harvest in stages, outcome ok or quiet no_op, no
+   not_writer, no launch, no failures or trip. Sample sase bob dispatch status -f json
+   about every 10s for up to 6 min, printing aggregate counts only. Pass all close and
+   recovery instructions to its successor. Require all doctor checks ok. Check baseline
+   via read-only SQLite at bob_sase.ledger.ledger_path(), meta key baseline_taken_at
+   valid. Zero baseline tags and zero last-tick harvested are correct with no tags or
+   dispatch requests. Verify cumulative requests.launch_attempts, no ungated launches
+   and no stale notes. Check off-host jobs remain disabled.
+5. On success send exactly one ✅ via /sase_notify ending 'Tag any open task in bob-cli,
+   sase, sase-spotify, tailnet, or dev with #agent'. Record results and close only this
+   phase with sase bead close sase-1yx.5 --note plus the verified evidence after the
+   symbols check. On a new failed live check follow the umbrella rollback and repair
+   conventions. Pause intake, remove exposure and intake enablement while preserving
+   harvest, writer pin, ledger and notes. One alert per new failure only. The old
+   incident already has an alert. No silent stranded phase. %macros_enabled:true
