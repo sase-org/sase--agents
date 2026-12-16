@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-53c016883e055a5c8a5c9dfc256f9d6e"}
+{"commits":[{"committed_at":1797452461,"sha":"e5950cc8bd9a404a09aa1eda6f0a02826e0b5d83","subject":"fix(tui): release prompt-finalizers worker from the pool thread"}],"schema_version":2,"source_run_id":"run-53c016883e055a5c8a5c9dfc256f9d6e"}
