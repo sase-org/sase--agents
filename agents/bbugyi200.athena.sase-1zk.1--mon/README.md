@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1zk.2](../bbugyi200.athena.sase-1zk.2/README.md) | sase-1zk hood | completed |
-| [sase-1zk.3](../bbugyi200.athena.sase-1zk.3/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.3](../bbugyi200.athena.sase-1zk.3/README.md) | sase-1zk hood | completed |
 | [sase-1zk.4](../bbugyi200.athena.sase-1zk.4/README.md) | sase-1zk hood | waiting |
 | [sase-1zk.5](../bbugyi200.athena.sase-1zk.5/README.md) | sase-1zk hood | waiting |
 | [sase-1zk.6](../bbugyi200.athena.sase-1zk.6/README.md) | sase-1zk hood | waiting |
