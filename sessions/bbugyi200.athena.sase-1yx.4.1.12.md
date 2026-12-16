@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.4.1.12
 
-Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 2 · Bead: [sase-1yx.4.1.12](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.4.1.12.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.4.1.12](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.4.1.12.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["sase-1yx.4.1.12--gate [completed]"]
-  n1["sase-1yx.4.1.12--plan [active]"]
+  n1["sase-1yx.4.1.12--code [active]"]
   n0 --> n1
+  n2["sase-1yx.4.1.12--plan [active]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,6 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1yx.4.1.12--gate | completed | gpt-6.3-astra / codex | 2026-12-16T13:31:06.096801+00:00 → 2026-12-16T13:31:15.793390+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.4.1.12--gate/chat.md) |
+| <a id="member-code"></a>code | sase-1yx.4.1.12--code | active | grok-4.6 / grok | 2026-12-16T13:34:17.645601+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | sase-1yx.4.1.12--plan | active | gpt-6.3-astra / codex | 2026-12-16T13:24:10.075533+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.4.1.12--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.4.1.12--plan/chat.md) |
 
 ## Neighbors
