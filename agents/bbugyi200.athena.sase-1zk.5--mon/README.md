@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / [sase-1zk.5](../../sessions/bbugyi200.athena.sase-1zk.5.md) / sase-1zk.5--mon
 
-**Global name:** `bbugyi200.athena.sase-1zk.5--mon` · **State:** active · **Source run:** `run-f84ac9f2ef7c12bd1868b8a6112777d0`
+**Global name:** `bbugyi200.athena.sase-1zk.5--mon` · **State:** failed · **Source run:** `run-f84ac9f2ef7c12bd1868b8a6112777d0`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
@@ -12,8 +12,12 @@
 - Epic: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-16T20:19:33.742857+00:00
+- Timing: 2026-12-16T20:19:33.742857+00:00 → 2026-12-16T21:08:56.613977+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
