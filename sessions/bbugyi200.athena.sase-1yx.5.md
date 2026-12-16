@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-1yx.5--1 [completed]"]
   n1["sase-1yx.5--3 [completed]"]
   n0 --> n1
-  n2["sase-1yx.5--mon [active]"]
+  n2["sase-1yx.5--mon [completed]"]
   n0 --> n2
   n3["sase-1yx.5--plan [completed]"]
   n0 --> n3
@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | sase-1yx.5--1 | completed | gpt-6.3-astra / codex | 2026-12-16T17:14:29.062243+00:00 → 2026-12-16T17:30:20.348895+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--1/chat.md) |
 | <a id="member-3"></a>3 | sase-1yx.5--3 | completed | gpt-6-luna / codex | 2026-12-16T16:16:09.563211+00:00 → 2026-12-16T16:31:28.386360+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--3/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--3/chat.md) |
-| <a id="member-mon"></a>mon | sase-1yx.5--mon | active | gpt-6.3-astra / codex | 2026-12-16T17:29:37.041371+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1yx.5--mon | completed | gpt-6.3-astra / codex | 2026-12-16T17:29:37.041371+00:00 → 2026-12-16T17:34:26.970353+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.5--mon/chat.md) |
 | <a id="member-plan"></a>plan | sase-1yx.5--plan | completed | gpt-6.3-astra / codex | 2026-12-16T16:54:48.943577+00:00 → 2026-12-16T17:09:10.933413+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.5--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.5--gate | completed | gpt-6.3-astra / codex | 2026-12-16T17:10:35.265055+00:00 → 2026-12-16T17:11:15.536941+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.5--gate/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | sase-1yx.5--mon-0 | completed | gpt-6-luna / codex | 2026-12-16T16:09:13.688235+00:00 → 2026-12-16T16:16:09.882684+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.5--mon-0/chat.md) |
@@ -85,8 +85,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.2](../agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.4](../agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | sase-1yx hood | active |
-| [sase-1yx.6.1.5](../agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx hood | active |
+| [sase-1yx.6.1.5](../agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.6.1.7](bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
-| [sase-1yx.6.1.8](../agents/bbugyi200.athena.sase-1yx.6.1.8/README.md) | sase-1yx hood | waiting |
-| … and 6 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
+| [sase-1yx.6.1.7](bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.6.1.7.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.7.1.1/README.md) | sase-1yx hood | active |
+| … and 12 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
