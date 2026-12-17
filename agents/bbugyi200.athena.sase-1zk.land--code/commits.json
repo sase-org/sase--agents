@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-180c93053403cc9ef1f47ea0cb21c747"}
+{"commits":[{"committed_at":1797478478,"sha":"659e947a5e8e761673868e2a559418f8c504e208","subject":"test(service): stop run_host tests only after SIGTERM is armed"}],"schema_version":2,"source_run_id":"run-180c93053403cc9ef1f47ea0cb21c747"}

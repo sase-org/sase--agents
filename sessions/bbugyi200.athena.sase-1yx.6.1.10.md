@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.6
 
 ```mermaid
 flowchart TD
-  n0["sase-1yx.6.1.10--mon [active]"]
+  n0["sase-1yx.6.1.10--mon [completed]"]
   n1["sase-1yx.6.1.10--gate [completed]"]
   n0 --> n1
   n2["sase-1yx.6.1.10--plan [active]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | sase-1yx.6.1.10--mon | active | gpt-6.3-astra / codex | 2026-12-17T02:50:29.239922+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1yx.6.1.10--mon | completed | gpt-6.3-astra / codex | 2026-12-17T02:50:29.239922+00:00 → 2026-12-17T02:53:43.615057+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.10--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.6.1.10--gate | completed | gpt-6.3-astra / codex | 2026-12-17T02:50:03.178046+00:00 → 2026-12-17T02:50:30.542745+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.10--gate/chat.md) |
 | <a id="member-plan"></a>plan | sase-1yx.6.1.10--plan | active | gpt-6.3-astra / codex | 2026-12-17T02:40:03.251368+00:00 → 2026-12-17T02:50:36.703622+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.10--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.10--plan/chat.md) |
 
@@ -28,6 +28,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1yx.6](bbugyi200.athena.sase-1yx.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1yx.6.1.10.1.1](bbugyi200.athena.sase-1yx.6.1.10.1.1.md) (session · 3) | descendant | completed 2, failed 1 |
+| [sase-1yx.6.1.10.1.2](../agents/bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md) | descendant | active |
+| [sase-1yx.6.1.10.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | descendant | waiting |
+| [sase-1yx.6.1.10.1.4](../agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | descendant | waiting |
+| [sase-1yx.6.1.10.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.10.1.land/README.md) | descendant | waiting |
 | [sase-1yx.6.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.11](../agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | sase-1yx.6.1 hood | waiting |
 | [sase-1yx.6.1.12](../agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | sase-1yx.6.1 hood | waiting |

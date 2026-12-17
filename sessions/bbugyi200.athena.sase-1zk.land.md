@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-1zk` · Members: 3 · Bead: [sase-1zk](
 
 ```mermaid
 flowchart TD
-  n0["sase-1zk.land--code [active]"]
-  n1["sase-1zk.land--plan [active]"]
+  n0["sase-1zk.land--code [completed]"]
+  n1["sase-1zk.land--plan [completed]"]
   n0 --> n1
   n2["sase-1zk.land--gate [completed]"]
   n0 --> n2
@@ -19,8 +19,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-1zk.land--code | active | grok-4.6 / grok | 2026-12-17T03:14:49.434204+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-1zk.land--plan | active | opus / claude | 2026-12-17T02:28:26.149123+00:00 | [1](../agents/bbugyi200.athena.sase-1zk.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1zk.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1zk.land--code | completed | grok-4.6 / grok | 2026-12-17T03:14:49.434204+00:00 → 2026-12-17T03:36:33.224251+00:00 | [1](../agents/bbugyi200.athena.sase-1zk.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1zk.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-1zk.land--plan | completed | opus / claude | 2026-12-17T02:28:26.149123+00:00 → 2026-12-17T03:36:33.224251+00:00 | [1](../agents/bbugyi200.athena.sase-1zk.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1zk.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1zk.land--gate | completed | opus / claude | 2026-12-17T03:13:36.525595+00:00 → 2026-12-17T03:13:45.256864+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zk.land--gate/chat.md) |
 
 ## Commits
@@ -28,6 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
 | plan | sase | [`66bb977`](https://github.com/sase-org/sase/commit/66bb977208c3a2f7c5505ddb82b9a41c3382b50a) | test(bead): accept 3.12 argparse help in sase bead return test | 2026-12-16 22:12:29 EST |
+| code | sase | [`659e947`](https://github.com/sase-org/sase/commit/659e947a5e8e761673868e2a559418f8c504e208) | test(service): stop run\_host tests only after SIGTERM is armed | 2026-12-16 22:34:38 EST |
 
 ## Neighbors
 
