@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1yx
 
-**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 98 · **Sessions:** 13 · **States:** active 6, completed 77, failed 2, waiting 13
+**Global hood:** `bbugyi200.athena.sase-1yx` · **Runs:** 98 · **Sessions:** 13 · **States:** active 6, completed 78, failed 2, waiting 12
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,7 +12,7 @@
 | [sase-1yx.4--mon](../../../../../../sessions/bbugyi200.athena.sase-1yx.4.md#member-mon) | completed | opus / claude | 2026-12-15T21:19:47.352693+00:00 → 2026-12-15T21:30:31.019481+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4--mon/chat.md) |
 | [sase-1yx.2.1.8--1](../../../../../../sessions/bbugyi200.athena.sase-1yx.2.1.8.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-16T15:05:43.808963+00:00 → 2026-12-16T15:10:16.445931+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.8--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.2.1.8--1/chat.md) |
 | [sase-1yx.3--plan](../../../../../../sessions/bbugyi200.athena.sase-1yx.3.md#member-plan) | completed | opus / claude | 2026-12-15T20:45:19.792781+00:00 → 2026-12-15T20:59:23.754352+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.3--plan/chat.md) |
-| [sase-1yx.6.1.7.1.land](../../../../../../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | waiting | opus / claude | 20261216122503 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/prompt.md) |
+| [sase-1yx.6.1.7.1.land](../../../../../../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | completed | opus / claude | 2026-12-17T01:21:22.881357+00:00 → 2026-12-17T01:38:08.492291+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/chat.md) |
 | [sase-1yx.4.1.9](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.9/README.md) | completed | opus / claude | 2026-12-16T04:04:39.347872+00:00 → 2026-12-16T04:36:16.794398+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.9/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.9/chat.md) |
 | [sase-1yx.4.1.3](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.3/README.md) | completed | opus / claude | 2026-12-15T23:37:31.044225+00:00 → 2026-12-16T00:09:41.865468+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.3/chat.md) |
 | [sase-1yx.4.1.5](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.5/README.md) | completed | opus / claude | 2026-12-16T02:31:47.638045+00:00 → 2026-12-16T04:15:48.525367+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1yx.4.1.5/chat.md) |

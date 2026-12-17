@@ -1713,7 +1713,7 @@
 | [sase-1xe](hoods/sase-1xe/README.md) | 18 | 4 | completed 18 |
 | [sase-1xx](hoods/sase-1xx/README.md) | 11 | 1 | completed 11 |
 | [sase-1yu](hoods/sase-1yu/README.md) | 12 | 1 | completed 12 |
-| [sase-1yx](hoods/sase-1yx/README.md) | 98 | 13 | active 6, completed 77, failed 2, waiting 13 |
+| [sase-1yx](hoods/sase-1yx/README.md) | 98 | 13 | active 6, completed 78, failed 2, waiting 12 |
 | [sase-1zk](hoods/sase-1zk/README.md) | 21 | 4 | completed 16, failed 3, waiting 2 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
