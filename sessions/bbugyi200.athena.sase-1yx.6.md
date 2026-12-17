@@ -41,8 +41,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.12.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | descendant | completed |
 | [sase-1yx.6.1.12.1.4](bbugyi200.athena.sase-1yx.6.1.12.1.4.md) (session · 7) | descendant | completed 4, failed 3 |
 | [sase-1yx.6.1.12.1.5](bbugyi200.athena.sase-1yx.6.1.12.1.5.md) (session · 5) | descendant | completed 3, failed 2 |
-| [sase-1yx.6.1.12.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | descendant | waiting |
-| [sase-1yx.6.1.12.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | descendant | waiting |
+| [sase-1yx.6.1.12.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | descendant | completed |
+| [sase-1yx.6.1.12.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | descendant | active |
 | [sase-1yx.6.1.2](../agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | descendant | completed |
 | [sase-1yx.6.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | descendant | completed |
 | [sase-1yx.6.1.4](../agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | descendant | completed |

@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.12.1.land
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.land` · **State:** waiting · **Source run:** `run-a855e6efda6deb9f308cb1d8d4365577`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.land` · **State:** active · **Source run:** `run-dbf7ac38878a550943b490f29fb1c968`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.6.1.12.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261217010518
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-17T12:16:03.333545+00:00
 - Commits: 0
 
 ## Files
@@ -29,7 +29,7 @@
 | [sase-1yx.6.1.12.1.3](../bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | sase-1yx.6.1.12.1 hood | completed |
 | [sase-1yx.6.1.12.1.4](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) (session · 7) | sase-1yx.6.1.12.1 hood | completed 4, failed 3 |
 | [sase-1yx.6.1.12.1.5](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md) (session · 5) | sase-1yx.6.1.12.1 hood | completed 3, failed 2 |
-| [sase-1yx.6.1.12.1.6](../bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1.12.1 hood | waiting |
+| [sase-1yx.6.1.12.1.6](../bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1.12.1 hood | completed |
 | [sase-1yx.6.1.1](../bbugyi200.athena.sase-1yx.6.1.1/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.10](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.md) (session · 3) | sase-1yx.6.1 hood | active 1, completed 2 |
 | [sase-1yx.6.1.10.1.1](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.1.1.md) (session · 3) | sase-1yx.6.1 hood | completed 2, failed 1 |
