@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [research.72.cdx](../agents/bbugyi200.athena.research.72.cdx/README.md) | research.72 hood | completed |
 | [research.72.final](../agents/bbugyi200.athena.research.72.final/README.md) | research.72 hood | completed |
-| [research.72.final.f0](bbugyi200.athena.research.72.final.f0.md) (session · 3) | research.72 hood | active 1, completed 2 |
+| [research.72.final.f0](bbugyi200.athena.research.72.final.f0.md) (session · 5) | research.72 hood | completed 5 |
 | [research.72.gem](../agents/bbugyi200.athena.research.72.gem/README.md) | research.72 hood | completed |
 | [research.72.grk](../agents/bbugyi200.athena.research.72.grk/README.md) | research.72 hood | completed |
 | [research.72.image](../agents/bbugyi200.athena.research.72.image/README.md) | research.72 hood | completed |
