@@ -25,4 +25,5 @@
 |---|---|---|
 | [sase-1zy.1](../bbugyi200.athena.sase-1zy.1/README.md) | sase-1zy hood | completed |
 | [sase-1zy.2](../../sessions/bbugyi200.athena.sase-1zy.2.md) (session · 2) | sase-1zy hood | active 1, completed 1 |
+| [sase-1zy.2](../bbugyi200.athena.sase-1zy.2/README.md) | sase-1zy hood | completed |
 | [sase-1zy.land](../bbugyi200.athena.sase-1zy.land/README.md) | sase-1zy hood | waiting |
