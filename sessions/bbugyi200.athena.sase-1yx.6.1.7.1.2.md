@@ -121,7 +121,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.5](bbugyi200.athena.sase-1yx.5.md) (session · 7) | sase-1yx hood | completed 7 |
 | [sase-1yx.7](../agents/bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | completed |
 | [sase-1yx.8](bbugyi200.athena.sase-1yx.8.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
-| [sase-1yx.8.1.1](../agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | sase-1yx hood | active |
+| [sase-1yx.8.1.1](../agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.8.1.2](../agents/bbugyi200.athena.sase-1yx.8.1.2/README.md) | sase-1yx hood | active |
 | [sase-1yx.8.1.3](../agents/bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.8.1.4](../agents/bbugyi200.athena.sase-1yx.8.1.4/README.md) | sase-1yx hood | waiting |
