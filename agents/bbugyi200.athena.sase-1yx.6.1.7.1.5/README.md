@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.7.1.5
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.7.1.5` · **State:** waiting · **Source run:** `run-de2efa993de75ee56fa8af10170dfd8f`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.7.1.5` · **State:** completed · **Source run:** `run-de2efa993de75ee56fa8af10170dfd8f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.6.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.7.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261216122502
-- Commits: 0
+- Timing: 2026-12-17T01:00:59.225138+00:00 → 2026-12-17T01:20:57.047667+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`4df43b5`](https://github.com/sase-org/sase/commit/4df43b5d33666637c15d237b130e86adb21289d1) | test(finalizer): prove checkpoint-resume close refuses missing returns | 2026-12-16 20:19:20 EST |
 
 ## Neighbors
 

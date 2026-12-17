@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-de2efa993de75ee56fa8af10170dfd8f"}
+{"commits":[{"committed_at":1797470360,"sha":"4df43b5d33666637c15d237b130e86adb21289d1","subject":"test(finalizer): prove checkpoint-resume close refuses missing returns"}],"schema_version":2,"source_run_id":"run-de2efa993de75ee56fa8af10170dfd8f"}
