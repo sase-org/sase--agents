@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1zt
 
-**Global hood:** `bbugyi200.athena.sase-1zt` · **Runs:** 8 · **Sessions:** 1 · **States:** active 1, completed 2, failed 1, waiting 4
+**Global hood:** `bbugyi200.athena.sase-1zt` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 3, failed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -11,6 +11,7 @@
 | [sase-1zt.1--1](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-17T14:56:26.487870+00:00 → 2026-12-17T15:14:30.406867+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--1/chat.md) |
 | [sase-1zt.2](../../../../../../agents/bbugyi200.athena.sase-1zt.2/README.md) | waiting | grok-4.6 / grok | 20261217093553 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.2/prompt.md) |
 | [sase-1zt.1--plan](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-17T14:37:02.147558+00:00 → 2026-12-17T14:51:07.621605+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--plan/chat.md) |
+| [sase-1zt.1--2](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-2) | completed | muse-spark-1.3-contributor / muse | 2026-12-17T15:23:53.274185+00:00 → 2026-12-17T15:29:14.770652+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.1--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--2/chat.md) |
 | [sase-1zt.1--mon](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-mon) | failed | muse-spark-1.3-contributor / muse | 2026-12-17T14:49:06.635422+00:00 → 2026-12-17T14:56:26.595653+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--mon/chat.md) |
-| [sase-1zt.1--mon-0](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-mon-0) | active | muse-spark-1.3-contributor / muse | 2026-12-17T15:11:38.120026+00:00 | 0 | — |
+| [sase-1zt.1--mon-0](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-mon-0) | failed | muse-spark-1.3-contributor / muse | 2026-12-17T15:11:38.120026+00:00 → 2026-12-17T15:23:53.357012+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--mon-0/chat.md) |
 | [sase-1zt.4](../../../../../../agents/bbugyi200.athena.sase-1zt.4/README.md) | waiting | gpt-6-luna / codex | 20261217093555 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.4/prompt.md) |
