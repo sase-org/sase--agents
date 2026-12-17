@@ -40,4 +40,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [jg.f0](../../sessions/bbugyi200.apollo.jg.f0.md) (session · 4) | descendant | active 1, completed 3 |
+| [jg.f0](../../sessions/bbugyi200.apollo.jg.f0.md) (session · 4) | descendant | completed 4 |

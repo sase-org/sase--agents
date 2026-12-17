@@ -40,5 +40,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [jd](../../sessions/bbugyi200.apollo.jd.md) (session · 2) | ancestor | active 1, completed 1 |
-| [jd.f0](../bbugyi200.apollo.jd.f0/README.md) | jd hood | active |
+| [jd](../../sessions/bbugyi200.apollo.jd.md) (session · 2) | ancestor | completed 1, dismissed 1 |
+| [jd.f0](../bbugyi200.apollo.jd.f0/README.md) | jd hood | dismissed |
