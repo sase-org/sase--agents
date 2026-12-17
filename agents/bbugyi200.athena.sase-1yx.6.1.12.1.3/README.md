@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.12.1.3
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.3` · **State:** active · **Source run:** `run-25efbc1ae960f582b01dae6ecdb6b663`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.3` · **State:** completed · **Source run:** `run-25efbc1ae960f582b01dae6ecdb6b663`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,12 @@
 - Epic: [sase-1yx.6.1.12.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-17T07:13:48.480614+00:00
+- Timing: 2026-12-17T07:13:48.480614+00:00 → 2026-12-17T07:48:36.937470+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -26,7 +26,7 @@
 | [sase-1yx.6.1.12](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-1yx.6](../../sessions/bbugyi200.athena.sase-1yx.6.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-1yx.6.1.12.1.1](../bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx.6.1.12.1 hood | completed |
-| [sase-1yx.6.1.12.1.2](../bbugyi200.athena.sase-1yx.6.1.12.1.2/README.md) | sase-1yx.6.1.12.1 hood | active |
+| [sase-1yx.6.1.12.1.2](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.2.md) (session · 2) | sase-1yx.6.1.12.1 hood | active 2 |
 | [sase-1yx.6.1.12.1.4](../bbugyi200.athena.sase-1yx.6.1.12.1.4/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.12.1.5](../bbugyi200.athena.sase-1yx.6.1.12.1.5/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.12.1.6](../bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1.12.1 hood | waiting |

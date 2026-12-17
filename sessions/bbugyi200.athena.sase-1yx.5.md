@@ -88,5 +88,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.11](../agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.12](bbugyi200.athena.sase-1yx.6.1.12.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.6.1.12.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx hood | completed |
-| [sase-1yx.6.1.12.1.2](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2/README.md) | sase-1yx hood | active |
+| [sase-1yx.6.1.12.1.2](bbugyi200.athena.sase-1yx.6.1.12.1.2.md) (session · 2) | sase-1yx hood | active 2 |
 | … and 24 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
