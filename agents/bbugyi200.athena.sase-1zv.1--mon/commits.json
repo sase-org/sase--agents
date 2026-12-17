@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797528824,"sha":"f874800ce8413bf11a2b81fcb562c6c5378d7709","subject":"fix(tui): prevent stale Statistics results when switching views"}],"schema_version":2,"source_run_id":"run-bfb1a8b5b53cb4a230f7ecc012b1a61a"}
