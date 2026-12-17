@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.71.cdx](../bbugyi200.athena.research.71.cdx/README.md) | research.71 hood | completed |
-| [research.71.final](../bbugyi200.athena.research.71.final/README.md) | research.71 hood | active |
+| [research.71.final](../bbugyi200.athena.research.71.final/README.md) | research.71 hood | completed |
 | [research.71.gem](../bbugyi200.athena.research.71.gem/README.md) | research.71 hood | completed |
 | [research.71.image](../bbugyi200.athena.research.71.image/README.md) | research.71 hood | waiting |
 | [research.71.linker](../bbugyi200.athena.research.71.linker/README.md) | research.71 hood | waiting |
