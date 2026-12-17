@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `sase-1zk` · Members: 3 · Bead: [sase-1zk.8
 
 ```mermaid
 flowchart TD
-  n0["sase-1zk.8--plan [completed]"]
-  n1["sase-1zk.8--gate [completed]"]
+  n0["sase-1zk.8--plan [active]"]
+  n1["sase-1zk.8--code [active]"]
   n0 --> n1
-  n2["sase-1zk.8--code [completed]"]
+  n2["sase-1zk.8--gate [completed]"]
   n0 --> n2
 ```
 
@@ -19,15 +19,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1zk.8--plan | completed | gpt-6.3-astra / codex | 2026-12-16T23:06:34.819257+00:00 → 2026-12-16T23:52:03.688101+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zk.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.8--plan/chat.md) |
-| <a id="member-gate"></a>gate | sase-1zk.8--gate | completed | gpt-6.3-astra / codex | 2026-12-16T23:11:46.257430+00:00 → 2026-12-16T23:11:57.298698+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zk.8--gate/chat.md) |
-| <a id="member-code"></a>code | sase-1zk.8--code | completed | muse-spark-1.3-contributor / muse | 2026-12-16T23:12:48.682137+00:00 → 2026-12-16T23:52:03.688101+00:00 | [1](../agents/bbugyi200.athena.sase-1zk.8--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1zk.8--code/chat.md) |
-
-## Commits
-
-| Role | Repo | Commit | Subject | Committed |
-|---|---|---|---|---|
-| code | sase | [`e70e3e9`](https://github.com/sase-org/sase/commit/e70e3e933547e4eecaf2ec50ba43072dc8e1e37a) | feat(atomic): give each concurrent writer its own temp file | 2026-12-16 18:50:05 EST |
+| <a id="member-plan"></a>plan | sase-1zk.8--plan | active | gpt-6.3-astra / codex | 2026-12-17T00:32:18.340175+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zk.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.8--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1zk.8--code | active | gpt-6-luna / codex | 2026-12-17T00:38:32.508563+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | sase-1zk.8--gate | completed | gpt-6.3-astra / codex | 2026-12-17T00:37:37.103110+00:00 → 2026-12-17T00:37:45.953724+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zk.8--gate/chat.md) |
 
 ## Neighbors
 

@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / [sase-1zk.8](../../sessions/bbugyi200.athena.sase-1zk.8.md) / sase-1zk.8--gate
 
-**Global name:** `bbugyi200.athena.sase-1zk.8--gate` · **State:** completed · **Source run:** `run-a15854346f758a6b041694547589a6db`
+**Global name:** `bbugyi200.athena.sase-1zk.8--gate` · **State:** completed · **Source run:** `run-5ab6d15f95d898caafb12098f169e6ba`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
 ## Summary
 
 - Bead: [sase-1zk.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/sase-1zk.8.md)
-- Epic: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-16T23:11:46.257430+00:00 → 2026-12-16T23:11:57.298698+00:00
+- Timing: 2026-12-17T00:37:37.103110+00:00 → 2026-12-17T00:37:45.953724+00:00
 - Commits: 0
 
 ## Files
