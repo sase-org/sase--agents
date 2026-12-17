@@ -2,21 +2,23 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.land
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.land` · **State:** waiting · **Source run:** `run-ea9df19d2c7479c93f2a3e639f7bc153`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.land` · **State:** completed · **Source run:** `run-2a6af81e3d897b602ee2142389635199`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261217070829
-- Commits: 0
+- Model: —
+- Provider: —
+- Timing: 2026-12-17T14:32:46+00:00 → 2026-12-17T14:32:46+00:00
+- Commits: [1](#commits)
 
-## Files
+## Commits
 
-[Prompt](prompt.md)
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | 2026-12-17 09:32:46 EST |
 
 ## Neighbors
 
@@ -38,7 +40,7 @@
 | [sase-1yx.6.1.12.1.4](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) (session · 7) | sase-1yx.6.1 hood | completed 4, failed 3 |
 | [sase-1yx.6.1.12.1.5](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md) (session · 5) | sase-1yx.6.1 hood | completed 3, failed 2 |
 | [sase-1yx.6.1.12.1.6](../bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1 hood | completed |
-| [sase-1yx.6.1.12.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) (session · 6) | sase-1yx.6.1 hood | active 1, completed 5 |
+| [sase-1yx.6.1.12.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) (session · 7) | sase-1yx.6.1 hood | completed 7 |
 | [sase-1yx.6.1.2](../bbugyi200.athena.sase-1yx.6.1.2/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.3](../bbugyi200.athena.sase-1yx.6.1.3/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.4](../bbugyi200.athena.sase-1yx.6.1.4/README.md) | sase-1yx.6.1 hood | completed |

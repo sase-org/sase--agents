@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.6.1.12.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) / sase-1yx.6.1.12.1.land--mon-0
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.land--mon-0` · **State:** active · **Source run:** `run-f7c1e74c8f111276c97280aad37b1e5a`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.land--mon-0` · **State:** completed · **Source run:** `run-f7c1e74c8f111276c97280aad37b1e5a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -11,8 +11,12 @@
 - Bead: [sase-1yx.6.1.12.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-17T13:13:08.602811+00:00
+- Timing: 2026-12-17T13:13:08.602811+00:00 → 2026-12-17T13:55:44.160221+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -48,7 +52,8 @@
 | [sase-1yx.6.1.7.1.land](../bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.8](../bbugyi200.athena.sase-1yx.6.1.8/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.6.1.9](../bbugyi200.athena.sase-1yx.6.1.9/README.md) | sase-1yx.6.1 hood | completed |
-| [sase-1yx.6.1.land](../bbugyi200.athena.sase-1yx.6.1.land/README.md) | sase-1yx.6.1 hood | waiting |
+| [sase-1yx.6.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.land.md) (session · 3) | sase-1yx.6.1 hood | active 2, completed 1 |
+| [sase-1yx.6.1.land](../bbugyi200.athena.sase-1yx.6.1.land/README.md) | sase-1yx.6.1 hood | completed |
 | [sase-1yx.1](../bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10](../bbugyi200.athena.sase-1yx.10/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.11](../bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |
