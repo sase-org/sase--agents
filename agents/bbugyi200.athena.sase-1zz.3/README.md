@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zz](../../users/bbugyi200/machines/athena/hoods/sase-1zz/README.md) / sase-1zz.3
 
-**Global name:** `bbugyi200.athena.sase-1zz.3` · **State:** active · **Source run:** `run-8630c54af1f186c848d72fa5870103ad`
+**Global name:** `bbugyi200.athena.sase-1zz.3` · **State:** completed · **Source run:** `run-8630c54af1f186c848d72fa5870103ad`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zz
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1zz](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zz/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-17T22:15:09.840448+00:00
-- Commits: 0
+- Timing: 2026-12-17T22:15:09.840448+00:00 → 2026-12-17T23:23:49.759309+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`a5e4b81`](https://github.com/sase-org/sase/commit/a5e4b812ca32dfc1d65b22c5d850603850d22fd2) | fix(release): repair release workflow and steward train facts | 2026-12-17 18:22:57 EST |
 
 ## Neighbors
 
