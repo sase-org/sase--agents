@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / [research.72.final.f0](../../sessions/bbugyi200.athena.research.72.final.f0.md) / research.72.final.f0--gate
 
-**Global name:** `bbugyi200.athena.research.72.final.f0--gate` · **State:** active · **Source run:** `run-db22cb7b9997804f101631c1d4d00c37`
+**Global name:** `bbugyi200.athena.research.72.final.f0--gate` · **State:** completed · **Source run:** `run-db22cb7b9997804f101631c1d4d00c37`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,8 +10,12 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-17T16:27:50.163126+00:00
+- Timing: 2026-12-17T16:34:12.394931+00:00 → 2026-12-17T16:37:16.594851+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -22,8 +26,8 @@
 | [research.72.gem](../bbugyi200.athena.research.72.gem/README.md) | research.72 hood | completed |
 | [research.72.grk](../bbugyi200.athena.research.72.grk/README.md) | research.72 hood | completed |
 | [research.72.image](../bbugyi200.athena.research.72.image/README.md) | research.72 hood | completed |
-| [research.72.linker](../bbugyi200.athena.research.72.linker/README.md) | research.72 hood | waiting |
-| [research.72.plan](../bbugyi200.athena.research.72.plan/README.md) | research.72 hood | waiting |
+| [research.72.linker](../bbugyi200.athena.research.72.linker/README.md) | research.72 hood | completed |
+| [research.72.plan](../../sessions/bbugyi200.athena.research.72.plan.md) (session · 3) | research.72 hood | completed 3 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |

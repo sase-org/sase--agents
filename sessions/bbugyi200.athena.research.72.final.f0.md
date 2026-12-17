@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [research](../users/bbugyi200/machines/athena/hoods/research/README.md) / research.72.final.f0
 
-Owner: `bbugyi200.athena` · Hood: `research` · Members: 2
+Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["research.72.final.f0--plan [completed]"]
-  n1["research.72.final.f0--gate [active]"]
+  n1["research.72.final.f0--code [active]"]
   n0 --> n1
+  n2["research.72.final.f0--gate [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.72.final.f0--plan | completed | gpt-6.3-astra / codex | 2026-12-17T16:21:38.178689+00:00 → 2026-12-17T16:27:57.659721+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.72.final.f0--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.72.final.f0--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.72.final.f0--gate | active | gpt-6.3-astra / codex | 2026-12-17T16:27:50.163126+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | research.72.final.f0--code | active | muse-spark-1.3-contributor / muse | 2026-12-17T16:38:36.940097+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.72.final.f0--code/prompt.md) | — |
+| <a id="member-gate"></a>gate | research.72.final.f0--gate | completed | gpt-6.3-astra / codex | 2026-12-17T16:34:12.394931+00:00 → 2026-12-17T16:37:16.594851+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.72.final.f0--gate/chat.md) |
 
 ## Neighbors
 
@@ -29,8 +32,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.72.gem](../agents/bbugyi200.athena.research.72.gem/README.md) | research.72 hood | completed |
 | [research.72.grk](../agents/bbugyi200.athena.research.72.grk/README.md) | research.72 hood | completed |
 | [research.72.image](../agents/bbugyi200.athena.research.72.image/README.md) | research.72 hood | completed |
-| [research.72.linker](../agents/bbugyi200.athena.research.72.linker/README.md) | research.72 hood | waiting |
-| [research.72.plan](../agents/bbugyi200.athena.research.72.plan/README.md) | research.72 hood | waiting |
+| [research.72.linker](../agents/bbugyi200.athena.research.72.linker/README.md) | research.72 hood | completed |
+| [research.72.plan](bbugyi200.athena.research.72.plan.md) (session · 3) | research.72 hood | completed 3 |
 | [research.0.cdx](../agents/bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../agents/bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../agents/bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |
