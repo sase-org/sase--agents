@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.12.1.2
 
-Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 2 · Bead: [sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.2.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.2.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["sase-1yx.6.1.12.1.2--plan [completed]"]
-  n1["sase-1yx.6.1.12.1.2--mon [active]"]
+  n1["sase-1yx.6.1.12.1.2--1 [completed]"]
   n0 --> n1
+  n2["sase-1yx.6.1.12.1.2--mon [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-1yx.6.1.12.1.2--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-17T07:13:38.864333+00:00 → 2026-12-17T08:13:47.329201+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2--plan/chat.md) |
-| <a id="member-mon"></a>mon | sase-1yx.6.1.12.1.2--mon | active | muse-spark-1.3-contributor / muse | 2026-12-17T07:19:41.792896+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | sase-1yx.6.1.12.1.2--1 | completed | muse-spark-1.3-contributor / muse | 2026-12-17T08:15:10.712971+00:00 → 2026-12-17T08:16:57.440936+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2--1/chat.md) |
+| <a id="member-mon"></a>mon | sase-1yx.6.1.12.1.2--mon | completed | muse-spark-1.3-contributor / muse | 2026-12-17T07:19:41.792896+00:00 → 2026-12-17T08:15:10.940892+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.2--mon/chat.md) |
 
 ## Neighbors
 
@@ -28,7 +31,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6](bbugyi200.athena.sase-1yx.6.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-1yx.6.1.12.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx.6.1.12.1 hood | completed |
 | [sase-1yx.6.1.12.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | sase-1yx.6.1.12.1 hood | completed |
-| [sase-1yx.6.1.12.1.4](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4/README.md) | sase-1yx.6.1.12.1 hood | waiting |
+| [sase-1yx.6.1.12.1.4](bbugyi200.athena.sase-1yx.6.1.12.1.4.md) (session · 4) | sase-1yx.6.1.12.1 hood | active 1, completed 2, failed 1 |
 | [sase-1yx.6.1.12.1.5](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.5/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.12.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.12.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | sase-1yx.6.1.12.1 hood | waiting |
