@@ -19,7 +19,7 @@ flowchart TD
   n0 --> n4
   n5["sase-1yx.6.1.12.1.4--1 [completed]"]
   n0 --> n5
-  n6["sase-1yx.6.1.12.1.4--3 [active]"]
+  n6["sase-1yx.6.1.12.1.4--3 [completed]"]
   n0 --> n6
 ```
 
@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-1"></a>mon-1 | sase-1yx.6.1.12.1.4--mon-1 | failed | muse-spark-1.3-contributor / muse | 2026-12-17T09:46:56.420688+00:00 → 2026-12-17T09:54:44.254078+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--mon-1/chat.md) |
 | <a id="member-mon"></a>mon | sase-1yx.6.1.12.1.4--mon | failed | muse-spark-1.3-contributor / muse | 2026-12-17T08:29:11.480146+00:00 → 2026-12-17T08:48:54.307869+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--mon/chat.md) |
 | <a id="member-1"></a>1 | sase-1yx.6.1.12.1.4--1 | completed | muse-spark-1.3-contributor / muse | 2026-12-17T08:48:53.893817+00:00 → 2026-12-17T09:13:43.339665+00:00 | [1](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--1/chat.md) |
-| <a id="member-3"></a>3 | sase-1yx.6.1.12.1.4--3 | active | muse-spark-1.3-contributor / muse | 20261217045343 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--3/prompt.md) | — |
+| <a id="member-3"></a>3 | sase-1yx.6.1.12.1.4--3 | completed | muse-spark-1.3-contributor / muse | 2026-12-17T09:56:56.715352+00:00 → 2026-12-17T10:03:35.269855+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--3/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.4--3/chat.md) |
 
 ## Commits
 
@@ -50,7 +50,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.12.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx.6.1.12.1 hood | completed |
 | [sase-1yx.6.1.12.1.2](bbugyi200.athena.sase-1yx.6.1.12.1.2.md) (session · 3) | sase-1yx.6.1.12.1 hood | completed 3 |
 | [sase-1yx.6.1.12.1.3](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | sase-1yx.6.1.12.1 hood | completed |
-| [sase-1yx.6.1.12.1.5](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.5/README.md) | sase-1yx.6.1.12.1 hood | waiting |
+| [sase-1yx.6.1.12.1.5](bbugyi200.athena.sase-1yx.6.1.12.1.5.md) (session · 2) | sase-1yx.6.1.12.1 hood | active 1, completed 1 |
 | [sase-1yx.6.1.12.1.6](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.12.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | sase-1yx.6.1.12.1 hood | waiting |
 | [sase-1yx.6.1.1](../agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | sase-1yx.6.1 hood | completed |
