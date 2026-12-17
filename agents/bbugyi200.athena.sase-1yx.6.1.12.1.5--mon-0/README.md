@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.6.1.12.1.5](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md) / sase-1yx.6.1.12.1.5--mon-0
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.5--mon-0` · **State:** active · **Source run:** `run-3fb99775ee3db882e664b8f72f0f273b`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.12.1.5--mon-0` · **State:** failed · **Source run:** `run-3fb99775ee3db882e664b8f72f0f273b`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -11,8 +11,12 @@
 - Bead: [sase-1yx.6.1.12.1.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.12.1.5.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-17T10:54:51.395641+00:00
+- Timing: 2026-12-17T10:54:51.395641+00:00 → 2026-12-17T11:01:55.991403+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
