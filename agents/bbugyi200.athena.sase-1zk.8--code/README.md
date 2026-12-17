@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / [sase-1zk.8](../../sessions/bbugyi200.athena.sase-1zk.8.md) / sase-1zk.8--code
 
-**Global name:** `bbugyi200.athena.sase-1zk.8--code` · **State:** active · **Source run:** `run-56d30e42b2bef51d0e7505b49eb792b9`
+**Global name:** `bbugyi200.athena.sase-1zk.8--code` · **State:** completed · **Source run:** `run-56d30e42b2bef51d0e7505b49eb792b9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
@@ -11,8 +11,18 @@
 - Bead: [sase-1zk.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/sase-1zk.8.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-17T00:38:32.508563+00:00
-- Commits: 0
+- Timing: 2026-12-17T00:38:32.508563+00:00 → 2026-12-17T01:21:53.584654+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`e56a25d`](https://github.com/sase-org/sase/commit/e56a25d632e16726814d3892d333d2d9708b3b9b) | fix(atomic): finish writer cleanup verification | 2026-12-16 20:20:39 EST |
 
 ## Neighbors
 
