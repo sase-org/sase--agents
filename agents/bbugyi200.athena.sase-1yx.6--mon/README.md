@@ -30,7 +30,7 @@
 | [sase-1yx.6.1.10.1.3](../bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | descendant | completed |
 | [sase-1yx.6.1.10.1.4](../bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | descendant | completed |
 | [sase-1yx.6.1.10.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) (session · 3) | descendant | completed 3 |
-| [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | descendant | waiting |
+| [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | descendant | completed |
 | [sase-1yx.6.1.12](../bbugyi200.athena.sase-1yx.6.1.12/README.md) | descendant | waiting |
 | [sase-1yx.6.1.2](../bbugyi200.athena.sase-1yx.6.1.2/README.md) | descendant | completed |
 | [sase-1yx.6.1.3](../bbugyi200.athena.sase-1yx.6.1.3/README.md) | descendant | completed |
