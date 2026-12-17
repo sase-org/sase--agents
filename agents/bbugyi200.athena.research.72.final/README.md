@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.72.final
 
-**Global name:** `bbugyi200.athena.research.72.final` · **State:** waiting · **Source run:** `run-5f5bf96b3d0165da2ac76b0fba01708c`
+**Global name:** `bbugyi200.athena.research.72.final` · **State:** completed · **Source run:** `run-5f5bf96b3d0165da2ac76b0fba01708c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,17 +10,37 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261217104308
+- Timing: 2026-12-17T16:04:54.219226+00:00 → 2026-12-17T16:21:07.531373+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/statistics\_fuzzy\_view\_selector/statistics\_fuzzy\_view\_selector\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261217104308/statistics\_… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/statistics_fuzzy_view_selector/statistics_fuzzy_view_selector__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261217104308/statistics_fuzzy_view_selector__final-b81991bd2140.md
+  ref: file:explicit:35461b0c470f4b396e791d97
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15/sase/repos/research/202612/statistics_fuzzy_view_selector/statistics_fuzzy_view_selector__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [research.72.final.f0](../bbugyi200.athena.research.72.final.f0/README.md) | descendant | active |
 | [research.72.cdx](../bbugyi200.athena.research.72.cdx/README.md) | research.72 hood | completed |
 | [research.72.gem](../bbugyi200.athena.research.72.gem/README.md) | research.72 hood | completed |
 | [research.72.grk](../bbugyi200.athena.research.72.grk/README.md) | research.72 hood | completed |
