@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.7
 
-**Global name:** `bbugyi200.athena.sase-1yx.7` · **State:** waiting · **Source run:** `run-a899f98e2d43554fc547a93fc54a4ce7`
+**Global name:** `bbugyi200.athena.sase-1yx.7` · **State:** active · **Source run:** `run-b0210bd2d1d880e94a378e56197ca067`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.7](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.7.md)
-- Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
-- Model: gemini-4-hydrogen-xhigh
+- Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261217072812
+- Timing: 2026-12-17T20:35:42.435437+00:00
 - Commits: 0
 
 ## Files
@@ -73,4 +72,4 @@
 | [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.12](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.6.1.12.1.1](../bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx hood | completed |
-| … and 25 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
+| … and 34 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
