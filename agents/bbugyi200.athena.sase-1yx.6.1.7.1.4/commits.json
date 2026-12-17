@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-2f106d03ef99294c8b107462ce969472"}
+{"commits":[{"committed_at":1797469128,"sha":"721287cb1cdf88f7ea1ab4db6b2ad349b9f6e903","subject":"feat(finalizer): validate bead returns before close"}],"schema_version":2,"source_run_id":"run-2f106d03ef99294c8b107462ce969472"}

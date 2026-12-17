@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.7.1.4
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.7.1.4` · **State:** waiting · **Source run:** `run-2f106d03ef99294c8b107462ce969472`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.7.1.4` · **State:** completed · **Source run:** `run-2f106d03ef99294c8b107462ce969472`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.6.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.7.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261216122501
-- Commits: 0
+- Timing: 2026-12-16T23:43:26.647131+00:00 → 2026-12-17T01:00:33.120160+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`721287c`](https://github.com/sase-org/sase/commit/721287cb1cdf88f7ea1ab4db6b2ad349b9f6e903) | feat(finalizer): validate bead returns before close | 2026-12-16 19:58:48 EST |
 
 ## Neighbors
 
