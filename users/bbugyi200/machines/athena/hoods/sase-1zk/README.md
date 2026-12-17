@@ -2,17 +2,19 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1zk
 
-**Global hood:** `bbugyi200.athena.sase-1zk` · **Runs:** 21 · **Sessions:** 4 · **States:** completed 16, failed 3, waiting 2
+**Global hood:** `bbugyi200.athena.sase-1zk` · **Runs:** 23 · **Sessions:** 5 · **States:** active 2, completed 17, failed 3, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
+| [sase-1zk.9--code](../../../../../../sessions/bbugyi200.athena.sase-1zk.9.md#member-code) | active | gpt-6-luna / codex | 2026-12-17T01:34:58.409803+00:00 | 0 | — |
 | [sase-1zk.1--1](../../../../../../sessions/bbugyi200.athena.sase-1zk.1.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-16T16:13:43.733769+00:00 → 2026-12-16T16:18:04.071360+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.1--1/chat.md) |
 | [sase-1zk.land](../../../../../../agents/bbugyi200.athena.sase-1zk.land/README.md) | waiting | opus / claude | 20261216103840 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.land/prompt.md) |
 | [sase-1zk.5--plan](../../../../../../sessions/bbugyi200.athena.sase-1zk.5.md#member-plan) | completed | gpt-6.3-astra / codex | 2026-12-16T20:02:17.757664+00:00 → 2026-12-16T20:22:27.168251+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.5--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.5--plan/chat.md) |
 | [sase-1zk.5--gate](../../../../../../sessions/bbugyi200.athena.sase-1zk.5.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-16T20:08:01.233201+00:00 → 2026-12-16T20:08:11.445233+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.5--gate/chat.md) |
 | [sase-1zk.8--plan](../../../../../../sessions/bbugyi200.athena.sase-1zk.8.md#member-plan) | completed | gpt-6.3-astra / codex | 2026-12-17T00:32:18.340175+00:00 → 2026-12-17T01:21:53.584654+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.8--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.8--plan/chat.md) |
-| [sase-1zk.9](../../../../../../agents/bbugyi200.athena.sase-1zk.9/README.md) | waiting | gpt-6.3-astra / codex | 20261216103839 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.9/prompt.md) |
+| [sase-1zk.9--plan](../../../../../../sessions/bbugyi200.athena.sase-1zk.9.md#member-plan) | active | gpt-6.3-astra / codex | 2026-12-17T01:22:21.837793+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.9--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.9--plan/chat.md) |
 | [sase-1zk.6](../../../../../../agents/bbugyi200.athena.sase-1zk.6/README.md) | completed | gpt-6-luna / codex | 2026-12-16T21:50:56.359636+00:00 → 2026-12-16T22:11:51.369431+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zk.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.6/chat.md) |
+| [sase-1zk.9--gate](../../../../../../sessions/bbugyi200.athena.sase-1zk.9.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-17T01:33:58.935617+00:00 → 2026-12-17T01:34:08.331879+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.9--gate/chat.md) |
 | [sase-1zk.5--code](../../../../../../sessions/bbugyi200.athena.sase-1zk.5.md#member-code) | completed | grok-4.6 / grok | 2026-12-16T20:09:14.382623+00:00 → 2026-12-16T20:22:27.168251+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.5--code/chat.md) |
 | [sase-1zk.8--code](../../../../../../sessions/bbugyi200.athena.sase-1zk.8.md#member-code) | completed | gpt-6-luna / codex | 2026-12-17T00:38:32.508563+00:00 → 2026-12-17T01:21:53.584654+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.8--code/chat.md) |
 | [sase-1zk.8--gate](../../../../../../sessions/bbugyi200.athena.sase-1zk.8.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-17T00:37:37.103110+00:00 → 2026-12-17T00:37:45.953724+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-1zk.8--gate/chat.md) |
