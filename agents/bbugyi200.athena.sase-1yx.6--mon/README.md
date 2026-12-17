@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1yx.6.1.1](../bbugyi200.athena.sase-1yx.6.1.1/README.md) | descendant | completed |
-| [sase-1yx.6.1.10](../bbugyi200.athena.sase-1yx.6.1.10/README.md) | descendant | waiting |
+| [sase-1yx.6.1.10](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.md) (session · 3) | descendant | active 2, completed 1 |
 | [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | descendant | waiting |
 | [sase-1yx.6.1.12](../bbugyi200.athena.sase-1yx.6.1.12/README.md) | descendant | waiting |
 | [sase-1yx.6.1.2](../bbugyi200.athena.sase-1yx.6.1.2/README.md) | descendant | completed |
