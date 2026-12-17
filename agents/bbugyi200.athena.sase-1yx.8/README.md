@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.8
 
-**Global name:** `bbugyi200.athena.sase-1yx.8` · **State:** waiting · **Source run:** `run-5c93745dc99de11ec01f3bd7af93f11a`
+**Global name:** `bbugyi200.athena.sase-1yx.8` · **State:** waiting · **Source run:** `run-1cc44ea26cda3db0b95a7c3b9e32575f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -10,9 +10,9 @@
 
 - Bead: [sase-1yx.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.md)
 - Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261216073559
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 20261217072813
 - Commits: 0
 
 ## Files
