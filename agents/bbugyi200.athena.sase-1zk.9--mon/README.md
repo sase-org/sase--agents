@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / [sase-1zk.9](../../sessions/bbugyi200.athena.sase-1zk.9.md) / sase-1zk.9--mon
 
-**Global name:** `bbugyi200.athena.sase-1zk.9--mon` · **State:** active · **Source run:** `run-9a7ea75b3c476feb08a81c0ec12ab2e9`
+**Global name:** `bbugyi200.athena.sase-1zk.9--mon` · **State:** completed · **Source run:** `run-9a7ea75b3c476feb08a81c0ec12ab2e9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zk
 
@@ -12,8 +12,12 @@
 - Epic: [sase-1zk](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-17T01:47:38.537311+00:00
+- Timing: 2026-12-17T01:47:38.537311+00:00 → 2026-12-17T02:17:33.995384+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -27,4 +31,4 @@
 | [sase-1zk.6](../bbugyi200.athena.sase-1zk.6/README.md) | sase-1zk hood | completed |
 | [sase-1zk.7](../bbugyi200.athena.sase-1zk.7/README.md) | sase-1zk hood | completed |
 | [sase-1zk.8](../../sessions/bbugyi200.athena.sase-1zk.8.md) (session · 3) | sase-1zk hood | completed 3 |
-| [sase-1zk.land](../bbugyi200.athena.sase-1zk.land/README.md) | sase-1zk hood | waiting |
+| [sase-1zk.land](../../sessions/bbugyi200.athena.sase-1zk.land.md) (session · 3) | sase-1zk hood | active 2, completed 1 |
