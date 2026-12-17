@@ -2,26 +2,35 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1zk](../users/bbugyi200/machines/athena/hoods/sase-1zk/README.md) / sase-1zk.9
 
-Owner: `bbugyi200.athena` · Hood: `sase-1zk` · Members: 3 · Bead: [sase-1zk.9](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/sase-1zk.9.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1zk` · Members: 4 · Bead: [sase-1zk.9](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zk/sase-1zk.9.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["sase-1zk.9--code [active]"]
-  n1["sase-1zk.9--plan [active]"]
+  n0["sase-1zk.9--code [completed]"]
+  n1["sase-1zk.9--plan [completed]"]
   n0 --> n1
   n2["sase-1zk.9--gate [completed]"]
   n0 --> n2
+  n3["sase-1zk.9--mon [active]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-1zk.9--code | active | gpt-6-luna / codex | 2026-12-17T01:34:58.409803+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-1zk.9--plan | active | gpt-6.3-astra / codex | 2026-12-17T01:22:21.837793+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zk.9--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.9--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1zk.9--code | completed | gpt-6-luna / codex | 2026-12-17T01:34:58.409803+00:00 → 2026-12-17T01:50:22.629269+00:00 | [1](../agents/bbugyi200.athena.sase-1zk.9--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1zk.9--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-1zk.9--plan | completed | gpt-6.3-astra / codex | 2026-12-17T01:22:21.837793+00:00 → 2026-12-17T01:50:22.629269+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zk.9--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zk.9--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1zk.9--gate | completed | gpt-6.3-astra / codex | 2026-12-17T01:33:58.935617+00:00 → 2026-12-17T01:34:08.331879+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zk.9--gate/chat.md) |
+| <a id="member-mon"></a>mon | sase-1zk.9--mon | active | gpt-6-luna / codex | 2026-12-17T01:47:38.537311+00:00 | 0 | — | — |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`3899e5b`](https://github.com/sase-org/sase/commit/3899e5b3f1d4b56d6982e8e9f4e451934030d34a) | test(tui): reveal monitor turn heading in visual snapshot | 2026-12-16 20:49:08 EST |
 
 ## Neighbors
 
