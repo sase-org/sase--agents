@@ -2,32 +2,36 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.land
 
-Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 4 · Bead: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["sase-1yx.6.1.land--gate [completed]"]
-  n1["sase-1yx.6.1.land--code [active]"]
+  n0["sase-1yx.6.1.land--mon [active]"]
+  n1["sase-1yx.6.1.land--gate [completed]"]
   n0 --> n1
-  n2["sase-1yx.6.1.land--plan [active]"]
+  n2["sase-1yx.6.1.land--code [completed]"]
   n0 --> n2
+  n3["sase-1yx.6.1.land--plan [completed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | sase-1yx.6.1.land--mon | active | gpt-6-luna / codex | 2026-12-17T16:23:52.785119+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | sase-1yx.6.1.land--gate | completed | gpt-6.3-astra / codex | 2026-12-17T14:37:25.808657+00:00 → 2026-12-17T14:37:35.343673+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.land--gate/chat.md) |
-| <a id="member-code"></a>code | sase-1yx.6.1.land--code | active | gpt-6-luna / codex | 2026-12-17T14:38:04.996238+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-1yx.6.1.land--plan | active | gpt-6.3-astra / codex | 2026-12-17T13:44:09.410952+00:00 | [1](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-1yx.6.1.land--code | completed | gpt-6-luna / codex | 2026-12-17T14:38:04.996238+00:00 → 2026-12-17T16:32:32.940214+00:00 | [1](../agents/bbugyi200.athena.sase-1yx.6.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-1yx.6.1.land--plan | completed | gpt-6.3-astra / codex | 2026-12-17T13:44:09.410952+00:00 → 2026-12-17T16:32:32.940214+00:00 | [1](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.6.1.land--plan/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
 | plan | sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | 2026-12-17 09:32:46 EST |
+| code | sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | 2026-12-17 11:26:34 EST |
 
 ## Neighbors
 

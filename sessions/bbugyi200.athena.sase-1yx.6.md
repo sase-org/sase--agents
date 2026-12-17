@@ -57,7 +57,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.7.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | descendant | completed |
 | [sase-1yx.6.1.8](../agents/bbugyi200.athena.sase-1yx.6.1.8/README.md) | descendant | completed |
 | [sase-1yx.6.1.9](../agents/bbugyi200.athena.sase-1yx.6.1.9/README.md) | descendant | completed |
-| [sase-1yx.6.1.land](bbugyi200.athena.sase-1yx.6.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [sase-1yx.6.1.land](bbugyi200.athena.sase-1yx.6.1.land.md) (session · 4) | descendant | active 1, completed 3 |
 | [sase-1yx.6.1.land](../agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | descendant | completed |
 | [sase-1yx.1](../agents/bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10](../agents/bbugyi200.athena.sase-1yx.10/README.md) | sase-1yx hood | waiting |

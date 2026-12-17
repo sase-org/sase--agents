@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.6.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.land.md) / sase-1yx.6.1.land--code
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.land--code` · **State:** active · **Source run:** `run-c8d076af7f51f4fb18683d9766753b72`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.land--code` · **State:** completed · **Source run:** `run-c8d076af7f51f4fb18683d9766753b72`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -11,8 +11,18 @@
 - Bead: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-17T14:38:04.996238+00:00
-- Commits: 0
+- Timing: 2026-12-17T14:38:04.996238+00:00 → 2026-12-17T16:32:32.940214+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | 2026-12-17 11:26:34 EST |
 
 ## Neighbors
 
