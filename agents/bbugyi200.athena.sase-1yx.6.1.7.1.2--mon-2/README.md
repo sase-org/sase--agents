@@ -100,6 +100,6 @@
 | [sase-1yx.4.1.land](../bbugyi200.athena.sase-1yx.4.1.land/README.md) | sase-1yx hood | completed |
 | [sase-1yx.5](../../sessions/bbugyi200.athena.sase-1yx.5.md) (session · 7) | sase-1yx hood | completed 7 |
 | [sase-1yx.7](../bbugyi200.athena.sase-1yx.7/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.8](../bbugyi200.athena.sase-1yx.8/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.8](../../sessions/bbugyi200.athena.sase-1yx.8.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
 | [sase-1yx.9](../bbugyi200.athena.sase-1yx.9/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.land](../bbugyi200.athena.sase-1yx.land/README.md) | sase-1yx hood | waiting |
