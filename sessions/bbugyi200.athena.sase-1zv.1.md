@@ -31,6 +31,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1zv.2](../agents/bbugyi200.athena.sase-1zv.2/README.md) | sase-1zv hood | completed |
-| [sase-1zv.3](bbugyi200.athena.sase-1zv.3.md) (session · 2) | sase-1zv hood | active 1, completed 1 |
+| [sase-1zv.3](bbugyi200.athena.sase-1zv.3.md) (session · 4) | sase-1zv hood | active 1, completed 2, failed 1 |
 | [sase-1zv.4](../agents/bbugyi200.athena.sase-1zv.4/README.md) | sase-1zv hood | waiting |
 | [sase-1zv.land](../agents/bbugyi200.athena.sase-1zv.land/README.md) | sase-1zv hood | waiting |
