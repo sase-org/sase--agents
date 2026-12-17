@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `sase-1zt` · Members: 3 · Bead: [sase-1zt](
 
 ```mermaid
 flowchart TD
-  n0["sase-1zt.land--plan [active]"]
+  n0["sase-1zt.land--plan [completed]"]
   n1["sase-1zt.land--gate [completed]"]
   n0 --> n1
-  n2["sase-1zt.land--code [active]"]
+  n2["sase-1zt.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-1zt.land--plan | active | gpt-6.3-astra / codex | 2026-12-17T17:20:43.013748+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zt.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zt.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1zt.land--plan | completed | gpt-6.3-astra / codex | 2026-12-17T17:20:43.013748+00:00 → 2026-12-17T18:08:43.701462+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zt.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zt.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-1zt.land--gate | completed | gpt-6.3-astra / codex | 2026-12-17T17:43:57.940434+00:00 → 2026-12-17T17:44:09.568114+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zt.land--gate/chat.md) |
-| <a id="member-code"></a>code | sase-1zt.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-17T17:45:13.066309+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | sase-1zt.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-17T17:45:13.066309+00:00 → 2026-12-17T18:08:43.701462+00:00 | [1](../agents/bbugyi200.athena.sase-1zt.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1zt.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`205c40c`](https://github.com/sase-org/sase/commit/205c40cfd7fd9f5168e0e70a9a18a535687ac32d) | fix(visual): repair Gemini picker snapshot and correct routing docs | 2026-12-17 13:06:25 EST |
 
 ## Variables
 
