@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `1917d5d` | fix(tool-runs): show typical runtime in the expanded Tool runs header field | 2026-12-14 21:01:10 EST |
+| sase | [`1917d5d`](https://github.com/sase-org/sase/commit/1917d5d6447cdeb4aa27ddceb2c6ae78e46eb830) | fix(tool-runs): show typical runtime in the expanded Tool runs header field | 2026-12-14 21:01:10 EST |
 
 ## Neighbors
 
@@ -85,4 +85,4 @@
 | [research.09.cdx](../bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 993 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 999 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |

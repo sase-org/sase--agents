@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.9c.plan--plan | completed | opus / claude | 2026-12-15T00:48:20.010698+00:00 → 2026-12-15T01:09:36.583639+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.9c.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.9c.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.9c.plan--gate | completed | opus / claude | 2026-12-15T01:09:30.229820+00:00 → 2026-12-15T02:12:55.469017+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.9c.plan--gate | completed | opus / claude | 2026-12-15T01:09:30.229820+00:00 → 2026-12-15T02:12:55.469017+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.9c.plan--gate/chat.md) |
 
 ## Neighbors
 
@@ -82,4 +82,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.09.cdx](../agents/bbugyi200.apollo.research.09.cdx/README.md) | research hood | dismissed |
 | [research.09.cld](../agents/bbugyi200.apollo.research.09.cld/README.md) | research hood | dismissed |
 | [research.09.final](../agents/bbugyi200.apollo.research.09.final/README.md) | research hood | dismissed |
-| … and 993 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 999 more in the [hood roster](../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
