@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / chop
 
-**Global hood:** `bbugyi200.athena.chop` · **Runs:** 247 · **Sessions:** 6 · **States:** active 3, completed 26, dismissed 209, failed 6, waiting 3
+**Global hood:** `bbugyi200.athena.chop` · **Runs:** 247 · **Sessions:** 6 · **States:** active 3, completed 27, dismissed 209, failed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -166,7 +166,7 @@
 | [chop.refresh\_docs.sase.4\_812596.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.4_812596.2/README.md) | completed | — | 2026-08-11T23:47:13+00:00 → 2026-08-11T23:47:13+00:00 | 1 | — |
 | [chop.refresh\_docs.sase.1\_363178.1](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_363178.1/README.md) | dismissed | gpt-5.6-sol / codex | 2026-08-09T19:30:43.753053 → 2026-08-09T19:31:24.231804 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_363178.1/prompt.md) |
 | [chop.refresh\_docs.sase.2\_130761.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.2_130761.2/README.md) | dismissed | opus / claude | 2026-09-25T07:58:17 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.2_130761.2/prompt.md) |
-| [chop.refresh\_docs.sase.1\_343886.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_343886.2/README.md) | waiting | gpt-6.3-astra / codex | 20261216080458 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_343886.2/prompt.md) |
+| [chop.refresh\_docs.sase.1\_343886.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_343886.2/README.md) | completed | gpt-6.3-astra / codex | 2026-12-17T04:54:53.860822+00:00 → 2026-12-17T05:16:01.389349+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_343886.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.1_343886.2/chat.md) |
 | [chop.refresh\_docs.sase.8\_756829.1](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.8_756829.1/README.md) | dismissed | opus / claude | 2026-09-22T22:58:44.914479 → 2026-09-22T23:19:25.747803 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.8_756829.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.8_756829.1/chat.md) |
 | [chop.refresh\_docs.sase.5\_808460.1](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.5_808460.1/README.md) | dismissed | opus / claude | 2026-09-21T21:03:26.104147 → 2026-09-21T21:34:25.076177 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.5_808460.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.5_808460.1/chat.md) |
 | [chop.refresh\_docs.sase.5\_362617.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.5_362617.2/README.md) | dismissed | gpt-5.6-sol / codex | 2026-09-11T13:38:59 → 2026-09-12T05:28:29.929451 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.sase.5_362617.2/prompt.md) |
