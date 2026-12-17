@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-1zt
 
-**Global hood:** `bbugyi200.athena.sase-1zt` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 4, failed 2, waiting 3
+**Global hood:** `bbugyi200.athena.sase-1zt` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 5, failed 2, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [sase-1zt.3](../../../../../../agents/bbugyi200.athena.sase-1zt.3/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261217093554 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.3/prompt.md) |
+| [sase-1zt.3](../../../../../../agents/bbugyi200.athena.sase-1zt.3/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-17T16:46:58.566781+00:00 → 2026-12-17T17:15:16.093656+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.3/chat.md) |
 | [sase-1zt.land](../../../../../../agents/bbugyi200.athena.sase-1zt.land/README.md) | waiting | gpt-6.3-astra / codex | 20261217093556 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.land/prompt.md) |
 | [sase-1zt.1--1](../../../../../../sessions/bbugyi200.athena.sase-1zt.1.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-17T14:56:26.487870+00:00 → 2026-12-17T15:14:30.406867+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.1--1/chat.md) |
 | [sase-1zt.2](../../../../../../agents/bbugyi200.athena.sase-1zt.2/README.md) | completed | grok-4.6 / grok | 2026-12-17T15:29:50.007096+00:00 → 2026-12-17T16:46:31.666255+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-1zt.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-1zt.2/chat.md) |
