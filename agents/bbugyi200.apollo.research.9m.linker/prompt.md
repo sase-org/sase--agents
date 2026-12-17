@@ -1,4 +1,5 @@
-%id(linker, clan=research.9m) %m:@xlarge
+%id(linker, clan=research.9m)
+%m:@xlarge
 %wait:research.9m.final %wait:research.9m.image %q(1.5x, w=0.25)
 #gh:gh_sase-org__sase 
 You are the linker agent for a research swarm. The lead researcher,
@@ -133,13 +134,13 @@ Steps:
      gives it return links. Use this shape:
 
      ````markdown
-     <div id="figure-publication-order">
+     `<div id="figure-publication-order">`
 
-     <the manifest's mermaid fence, byte-for-byte>
+     `<the manifest's mermaid fence, byte-for-byte>`
 
      _The linker publishes once, after every companion finishes._
 
-     </div>
+     `</div>`
      ````
 
      Never put an ID or attribute on the fence itself, and never substitute an `<a>`
@@ -211,7 +212,7 @@ Steps:
 
 8. **Register** it as a durable snapshot:
 
-   sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"
+   `sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"`
 
    Use the report's actual absolute path and its path relative to the research repo
    root, for example `research:202609/<name>/<name>.md`. Use no `--move`. If
