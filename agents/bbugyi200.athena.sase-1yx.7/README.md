@@ -10,8 +10,8 @@
 
 - Bead: [sase-1yx.7](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.7.md)
 - Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
-- Model: grok-4.6
-- Provider: grok
+- Model: gemini-4-hydrogen-xhigh
+- Provider: agy
 - Timing: 20261217072812
 - Commits: 0
 

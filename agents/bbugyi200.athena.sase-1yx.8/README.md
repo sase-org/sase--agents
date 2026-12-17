@@ -10,8 +10,8 @@
 
 - Bead: [sase-1yx.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.md)
 - Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: gemini-4-neon-xhigh
+- Provider: agy
 - Timing: 20261217072813
 - Commits: 0
 

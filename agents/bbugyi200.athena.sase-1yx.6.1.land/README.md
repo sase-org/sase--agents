@@ -2,23 +2,21 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.6.1.land
 
-**Global name:** `bbugyi200.athena.sase-1yx.6.1.land` · **State:** completed · **Source run:** `run-2a6af81e3d897b602ee2142389635199`
+**Global name:** `bbugyi200.athena.sase-1yx.6.1.land` · **State:** completed · **Source run:** `run-b9df5906c59fba765756b6449429f0d8`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.6.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.6.1.md)
-- Model: —
-- Provider: —
-- Timing: 2026-12-17T14:32:46+00:00 → 2026-12-17T14:32:46+00:00
-- Commits: [1](#commits)
+- Model: gemini-4-neon-xhigh
+- Provider: agy
+- Timing: 2026-12-17T19:59:24.241528+00:00 → 2026-12-17T20:15:15.382295+00:00
+- Commits: 0
 
-## Commits
+## Files
 
-| Repo | Commit | Subject | Committed |
-|---|---|---|---|
-| sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | 2026-12-17 09:32:46 EST |
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

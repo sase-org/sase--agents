@@ -1,7 +1,7 @@
-%auto
 %id(land, clan=sase-1yx.6.1, bead=sase-1yx.6.1)
+%auto
 #gh:gh_sase-org__sase
-%model:@xlarge
+%m:gemini-4-neon-xhigh 
 %w(sase-1yx.6.1.1,sase-1yx.6.1.2,sase-1yx.6.1.3,sase-1yx.6.1.4,sase-1yx.6.1.5,sase-1yx.6.1.6,sase-1yx.6.1.7,sase-1yx.6.1.8,sase-1yx.6.1.9,sase-1yx.6.1.10,sase-1yx.6.1.11,sase-1yx.6.1.12, for_epic=false)
 %w(bead=sase-1yx.6.1.1)
 %w(bead=sase-1yx.6.1.2)
