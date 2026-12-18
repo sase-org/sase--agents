@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `research` · Members: 3
 ```mermaid
 flowchart TD
   n0["research.77.plan--plan [completed]"]
-  n1["research.77.plan--mon [active]"]
+  n1["research.77.plan--mon [completed]"]
   n0 --> n1
   n2["research.77.plan--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.77.plan--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:29:41.201060+00:00 → 2026-12-18T13:43:07.463651+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.77.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.77.plan--plan/chat.md) |
-| <a id="member-mon"></a>mon | research.77.plan--mon | active | gemini-4-neon-xhigh / agy | 2026-12-18T13:46:48.949859+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | research.77.plan--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:46:48.949859+00:00 → 2026-12-18T13:52:18.079450+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.77.plan--mon/chat.md) |
 | <a id="member-gate"></a>gate | research.77.plan--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:45:40.981315+00:00 → 2026-12-18T13:47:01.712502+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.research.77.plan--gate/chat.md) |
 
 ## Neighbors
@@ -83,4 +83,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.0a.final](../agents/bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
 | [research.0a.final.f1](../agents/bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
 | [research.0a.image](../agents/bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
-| … and 1286 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
+| … and 1293 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
