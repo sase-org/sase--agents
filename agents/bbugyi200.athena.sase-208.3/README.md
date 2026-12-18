@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-208](../../users/bbugyi200/machines/athena/hoods/sase-208/README.md) / sase-208.3
 
-**Global name:** `bbugyi200.athena.sase-208.3` · **State:** waiting · **Source run:** `run-67b2bdaba73842abc3ad9aeb55ad8f1c`
+**Global name:** `bbugyi200.athena.sase-208.3` · **State:** completed · **Source run:** `run-67b2bdaba73842abc3ad9aeb55ad8f1c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-208
 
@@ -12,12 +12,18 @@
 - Epic: [sase-208](https://github.com/sase-org/sase--beads/blob/main/pages/sase-208/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261218102647
-- Commits: 0
+- Timing: 2026-12-18T16:33:53.982472+00:00 → 2026-12-18T21:47:47.631981+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`1a7b6da`](https://github.com/sase-org/sase/commit/1a7b6da530cde710bfdc859fa123110e78f0a022) | feat(plan): surface top-level tale model across TUI and CLI review views | 2026-12-18 16:14:12 EST |
 
 ## Neighbors
 

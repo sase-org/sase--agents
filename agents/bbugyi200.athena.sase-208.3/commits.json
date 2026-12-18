@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-67b2bdaba73842abc3ad9aeb55ad8f1c"}
+{"commits":[{"committed_at":1797628452,"sha":"1a7b6da530cde710bfdc859fa123110e78f0a022","subject":"feat(plan): surface top-level tale model across TUI and CLI review views"}],"schema_version":2,"source_run_id":"run-67b2bdaba73842abc3ad9aeb55ad8f1c"}
