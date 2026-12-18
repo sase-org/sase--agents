@@ -1,38 +1,34 @@
 # Chat History - ace-run (sase-1zv.3--plan)
 
-- **TIMESTAMP:** 2026-12-17 14:43:20 EST
-- **MODEL:** muse/muse-spark-1.3-contributor
+- **TIMESTAMP:** 2026-12-17 19:43:04 EST
+- **MODEL:** agy/gemini-4-neon-xhigh
 - **AGENT:** sase-1zv.3--plan
 
 # Monitor handoff
 
 This agent delegated the remaining work to a monitor turn.
-Monitor ID: 50k3kbfa8hkc
-Inspect with: sase monitor show 50k3kbfa8hkc
+Monitor ID: sqqf6zmpd7nj
+Inspect with: sase monitor show sqqf6zmpd7nj
 Monitor turn: sase-1zv.3--mon
-Directory: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20
+Directory: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18
 
 Command:
 
 ```sh
-sase tool run check
+just check
 ```
 
 Reason:
 
-finish check (joined run)
-
-Next action:
-
-If green, close sase-1zv.3; if red, report failures for recovery
+Verify sase-1zv.3 before host completion
 
 
 ## Prompt
 
+%id(3, clan=sase-1zv, bead=sase-1zv.3)
 %auto
 #gh:gh_sase-org__sase
-%id(3, clan=sase-1zv, bead=sase-1zv.3)
-%model:@medium
+%m:@xlarge 
 %w(sase-1zv.1,sase-1zv.2, for_epic=false)
 %w(bead=sase-1zv.1)
 %w(bead=sase-1zv.2)
@@ -66,20 +62,20 @@ single-agent tale unless one coder can clearly finish everything left.
 
 ## Response
 
-Implemented the `navigation` phase for `sase-1zv.3`.
+Completed the remaining `navigation` phase work for bead `sase-1zv.3` against `plan:202612/statistics_view_picker.md` (with decisions `openers_and_digits = both_jump`, `history = last_session`, `header = pager`, `palette = later`, `strip_labels = remove`) and staged prepared host completion against `just check`.
 
-What changed:
-- Added `StatisticsSessionState` with `active_view`, `previous_view`, and bounded `recent_views`, wired through `AdminCenterSessionState` and the Statistics pane factory. The pane now initializes from session and records each real view change.
-- Replaced the armed `0` prefix with a real picker path: `select_view` (`v,0`) and `jump_to_entry` (`'`) both open `StatisticsViewPickerModal`, with duplicate-open guard, editor-focus guard, focus restore, and valid-target commit.
-- Removed the strip: deleted `_VIEW_TABS`, strip thresholds, `_pending_view_select`, armed `on_key`, and PanelTabStrip click handling. Added a header with `#statistics-brand`, `#statistics-view-trigger`, `#statistics-view-pager` (`#statistics-view-prev`, `#statistics-view-count`, `#statistics-view-next`), and `#statistics-status`, plus responsive hiding and tooltips.
-- Removed `compact_label` / `micro_label` and `VIEW_COMPACT_LABELS` / `VIEW_MICRO_LABELS` from the Statistics registry and re-exports; kept `compact_description`.
-- Updated keymaps to `select_view: v,0`, metadata label to “Switch View”, schema descriptions, priority bindings with unbound skipping, and header/hints/help text with glyphs, current marker, picker search, Last, and cancel language.
+### Summary of Changes
 
-What I verified:
-- Focused suites pass: `test_statistics_scope_header` (9 passed), help/bindings/defaults/registry (66 passed), view navigation/loading/filters (25 passed), interactions/rendering/projects/filters/footprint/legends (84 passed), new picker navigation (12 passed), and panel strip compact (10 passed).
-- Ran `just fix`; generated `docs/reference/tui/keymaps.md`, `docs/reference/config/tui.md`, and `src/sase/footprint/catalog.jsonl` updates reflect `v / 0` and “Switch View”.
-- `sase bead epic-symbols sase-1zv.3` reports no `--epic-symbol` entries.
+- **Session state & recency**: Added in-place `normalize()` and updated `record_transition()` in [config_center_session.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/config_center_session.py) so transitions keep most-recent-first recency (`[new, old, ...]`) bounded by catalog size and [statistics_pane.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_pane.py) normalizes session state on init and refreshes heading/hints on mount.
+- **Picker repeat key, async mount & burst safety**: Exported `resolve_picker_repeat_key()` in [statistics_view_picker_model.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_view_picker_model.py) so unbound or letter-remapped `jump_to_entry` keys never fall back to `'`; tracked synchronous `_dismiss_result` and post-dismiss guards in [statistics_view_picker_modal.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_view_picker_modal.py); made opener actions and header click handlers `async` (awaiting `push_screen` for mount only) with synchronous dismissed-picker settling and active-pane focus gating in [statistics_pane_actions_views.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_pane_actions_views.py) and synchronous focus restoration in [statistics_pane_layout.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_pane_layout.py).
+- **Keymaps**: Made `custom_range` priority alongside `select_view` and `jump_to_entry` in [bindings.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/keymaps/bindings.py), and skipped `unbound` sentinels in scoped duplicate-key checks in [scopes.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/keymaps/scopes.py).
+- **Responsive header, styling & help modal**: Refined `#statistics-brand` (`Statistics  ▸`), crisp reverse keycap (` v `), muted-to-pink arrow hover and distinct arrow tooltips, arrow-only hiding below 80 cells (keeping `#statistics-view-count` visible), brand hiding below 68 cells, dynamic healthy timestamp shortening protecting view names and `load failed`, and unbound-safe hints in [statistics_pane_rendering.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_pane_rendering.py) and [styles.tcss](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/styles.tcss); updated [statistics_help_modal.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/src/sase/ace/tui/modals/statistics_help_modal.py) to read shortcuts from `STATISTICS_VIEW_DIGIT_MAP` and handle unbound/letter-remapped bindings cleanly.
+- **Tests & visual snapshots**: Expanded integration, burst-input (`04`, `0402`, `c0'`, `c0v'`), app-reopen session persistence, responsive header, unbound/letter-remapped keymap, and help tests in [test_statistics_view_number_select.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/tests/ace/tui/test_statistics_view_number_select.py), [test_statistics_help_modal.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/tests/ace/tui/test_statistics_help_modal.py), and [test_keymaps_registry_loading_panes.py](file:///home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_18/tests/test_keymaps_registry_loading_panes.py), and refreshed and visually inspected the 28 updated Statistics PNG goldens under `tests/ace/tui/visual/snapshots/png/config_center_statistics_*.png`.
 
-What remains open:
-- Full `just check` is still running as tool run `ca195ab70079b32a0a838a87818e393b`, joined to staged monitor `50k3kb`. I submitted a final declaration for commit with `bead_action: keep`, so the host will commit after this turn and the bead stays open.
-- I did not run `sase bead close sase-1zv.3` because verification has not finished and post-submit mutation is not allowed. The staged monitor note asks the follow-up to close `sase-1zv.3` if the check is green, otherwise report failures for recovery.
+### Verification & Prepared Host Completion
+
+- **Passed locally**:
+  - `just fix`, `ruff check`, `mypy src` (`0` issues in `6937` files), `just symvision`, `sase bead epic-symbols sase-1zv.3` (none), `just _lint-flags`, `_lint-pyscripts`, `_lint-test-waits`, `_lint-shared-utilities`, `_lint-eager-annotations`, `_lint-changelog`, `_lint-patch-stitch-terminology`, `lint-keep-sorted`, `docs-lint`, `model-policy-check`, `validate`, and `validate-committed-plans`.
+  - Focused pytest suites: all Statistics pane/picker/help/keymap/schema/footprint-catalog/macro-terminology tests passed.
+  - Visual snapshots: `just fix-tui-screenshots -- tests/ace/tui/visual/test_ace_png_snapshots_config_center_statistics_*.py` applied cleanly (`updated=28`, `unchanged=2`, inspected contact sheet and representative wide/narrow/light/loading/help renders), and `--check` passed cleanly in both local TZ and `TZ=UTC` (`30 passed`, `unchanged=30`).
+- **Prepared host completion**: Sealed intent `cci:9fc84529ce4f17ad` (`file:explicit:449336dc7e198eb2b77110f7`, `accept: no_new_failures`, `action: "commit"`, `bead_action: "close"` for `sase-1zv.3`) and staged verification monitor `sqqf6z` (`sqqf6zmpd7nj`, tool run `26000feb5a7e17bc29080d6c2ae11e82`, timeout `2h`) for `just check`. Verified `sase final context -f json` reports `submission_required: false`, `unscanned_writes: []`, and `omitted_submission_default: "prepared_completion"`.

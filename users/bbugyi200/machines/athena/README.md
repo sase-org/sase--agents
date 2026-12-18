@@ -1729,7 +1729,7 @@
 | [sase-1yx](hoods/sase-1yx/README.md) | 151 | 23 | active 10, completed 123, failed 8, waiting 10 |
 | [sase-1zk](hoods/sase-1zk/README.md) | 27 | 6 | completed 24, failed 3 |
 | [sase-1zt](hoods/sase-1zt/README.md) | 11 | 2 | completed 9, failed 2 |
-| [sase-1zv](hoods/sase-1zv/README.md) | 9 | 2 | active 1, completed 5, failed 1, waiting 2 |
+| [sase-1zv](hoods/sase-1zv/README.md) | 9 | 2 | active 1, completed 6, waiting 2 |
 | [sase-1zy](hoods/sase-1zy/README.md) | 6 | 1 | active 1, completed 5 |
 | [sase-1zz](hoods/sase-1zz/README.md) | 10 | 1 | active 1, completed 5, failed 1, waiting 3 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
