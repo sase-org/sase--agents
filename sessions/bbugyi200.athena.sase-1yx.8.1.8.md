@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 3 · Bead: [sase-1yx.8
 
 ```mermaid
 flowchart TD
-  n0["sase-1yx.8.1.8--mon [active]"]
+  n0["sase-1yx.8.1.8--mon [completed]"]
   n1["sase-1yx.8.1.8--gate [completed]"]
   n0 --> n1
   n2["sase-1yx.8.1.8--plan [active]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | sase-1yx.8.1.8--mon | active | gpt-6.3-astra / codex | 2026-12-18T02:58:00.456431+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1yx.8.1.8--mon | completed | gpt-6.3-astra / codex | 2026-12-18T02:58:00.456431+00:00 → 2026-12-18T03:01:13.462389+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.8.1.8--gate | completed | gpt-6.3-astra / codex | 2026-12-18T02:57:36.253855+00:00 → 2026-12-18T02:58:02.074810+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8--gate/chat.md) |
 | <a id="member-plan"></a>plan | sase-1yx.8.1.8--plan | active | gpt-6.3-astra / codex | 2026-12-18T02:27:56.305936+00:00 → 2026-12-18T02:58:09.633090+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8--plan/chat.md) |
 
@@ -28,6 +28,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1yx.8](bbugyi200.athena.sase-1yx.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1yx.8.1.8.1.1](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md) | descendant | completed |
+| [sase-1yx.8.1.8.1.2](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md) | descendant | active |
+| [sase-1yx.8.1.8.1.3](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.4](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.4/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.5](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.5/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.6](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.6/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.land](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land/README.md) | descendant | waiting |
 | [sase-1yx.8.1.1](../agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.2](../agents/bbugyi200.athena.sase-1yx.8.1.2/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.3](../agents/bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx.8.1 hood | completed |

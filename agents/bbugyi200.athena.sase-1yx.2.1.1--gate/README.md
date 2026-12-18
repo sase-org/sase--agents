@@ -91,4 +91,4 @@
 | [sase-1yx.6.1.7.1.land](../bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.8](../bbugyi200.athena.sase-1yx.6.1.8/README.md) | sase-1yx hood | completed |
 | [sase-1yx.6.1.9](../bbugyi200.athena.sase-1yx.6.1.9/README.md) | sase-1yx hood | completed |
-| … and 15 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
+| … and 22 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |

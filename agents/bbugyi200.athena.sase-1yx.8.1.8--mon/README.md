@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.8.1.8](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.md) / sase-1yx.8.1.8--mon
 
-**Global name:** `bbugyi200.athena.sase-1yx.8.1.8--mon` · **State:** active · **Source run:** `run-5168e363ba5f57c0ea7204d993dbb780`
+**Global name:** `bbugyi200.athena.sase-1yx.8.1.8--mon` · **State:** completed · **Source run:** `run-5168e363ba5f57c0ea7204d993dbb780`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,14 +12,25 @@
 - Epic: [sase-1yx.8.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-18T02:58:00.456431+00:00
+- Timing: 2026-12-18T02:58:00.456431+00:00 → 2026-12-18T03:01:13.462389+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [sase-1yx.8](../../sessions/bbugyi200.athena.sase-1yx.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [sase-1yx.8.1.8.1.1](../bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md) | descendant | completed |
+| [sase-1yx.8.1.8.1.2](../bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md) | descendant | active |
+| [sase-1yx.8.1.8.1.3](../bbugyi200.athena.sase-1yx.8.1.8.1.3/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.4](../bbugyi200.athena.sase-1yx.8.1.8.1.4/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.5](../bbugyi200.athena.sase-1yx.8.1.8.1.5/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.6](../bbugyi200.athena.sase-1yx.8.1.8.1.6/README.md) | descendant | waiting |
+| [sase-1yx.8.1.8.1.land](../bbugyi200.athena.sase-1yx.8.1.8.1.land/README.md) | descendant | waiting |
 | [sase-1yx.8.1.1](../bbugyi200.athena.sase-1yx.8.1.1/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.2](../bbugyi200.athena.sase-1yx.8.1.2/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.3](../bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx.8.1 hood | completed |
