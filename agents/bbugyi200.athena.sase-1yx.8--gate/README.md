@@ -29,7 +29,7 @@
 | [sase-1yx.8.1.4](../bbugyi200.athena.sase-1yx.8.1.4/README.md) | descendant | completed |
 | [sase-1yx.8.1.5](../bbugyi200.athena.sase-1yx.8.1.5/README.md) | descendant | completed |
 | [sase-1yx.8.1.6](../bbugyi200.athena.sase-1yx.8.1.6/README.md) | descendant | completed |
-| [sase-1yx.8.1.7](../bbugyi200.athena.sase-1yx.8.1.7/README.md) | descendant | waiting |
+| [sase-1yx.8.1.7](../bbugyi200.athena.sase-1yx.8.1.7/README.md) | descendant | completed |
 | [sase-1yx.8.1.8](../bbugyi200.athena.sase-1yx.8.1.8/README.md) | descendant | waiting |
 | [sase-1yx.8.1.land](../bbugyi200.athena.sase-1yx.8.1.land/README.md) | descendant | waiting |
 | [sase-1yx.1](../bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
