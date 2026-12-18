@@ -44,8 +44,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.78.gem](../bbugyi200.athena.research.78.gem/README.md) | research.78 hood | completed |
 | [research.78.grk](../bbugyi200.athena.research.78.grk/README.md) | research.78 hood | completed |
 | [research.78.image](../bbugyi200.athena.research.78.image/README.md) | research.78 hood | completed |
-| [research.78.linker](../bbugyi200.athena.research.78.linker/README.md) | research.78 hood | waiting |
-| [research.78.plan](../bbugyi200.athena.research.78.plan/README.md) | research.78 hood | waiting |
+| [research.78.linker](../bbugyi200.athena.research.78.linker/README.md) | research.78 hood | completed |
+| [research.78.plan](../../sessions/bbugyi200.athena.research.78.plan.md) (session · 2) | research.78 hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |

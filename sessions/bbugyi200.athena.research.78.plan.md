@@ -1,0 +1,83 @@
+# Session: research.78.plan
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [research](../users/bbugyi200/machines/athena/hoods/research/README.md) / research.78.plan
+
+Owner: `bbugyi200.athena` · Hood: `research` · Members: 2
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["research.78.plan--gate [active]"]
+  n1["research.78.plan--plan [completed]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-gate"></a>gate | research.78.plan--gate | active | gemini-4-neon-xhigh / agy | 2026-12-18T14:59:38.934815+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | research.78.plan--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T14:45:32.752614+00:00 → 2026-12-18T15:00:00.995917+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.78.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.78.plan--plan/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [research.78.cdx](../agents/bbugyi200.athena.research.78.cdx/README.md) | research.78 hood | completed |
+| [research.78.final](../agents/bbugyi200.athena.research.78.final/README.md) | research.78 hood | completed |
+| [research.78.gem](../agents/bbugyi200.athena.research.78.gem/README.md) | research.78 hood | completed |
+| [research.78.grk](../agents/bbugyi200.athena.research.78.grk/README.md) | research.78 hood | completed |
+| [research.78.image](../agents/bbugyi200.athena.research.78.image/README.md) | research.78 hood | completed |
+| [research.78.linker](../agents/bbugyi200.athena.research.78.linker/README.md) | research.78 hood | completed |
+| [research.0.cdx](../agents/bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
+| [research.0.cld](../agents/bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
+| [research.0.final](../agents/bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |
+| [research.0.image](../agents/bbugyi200.athena.research.0.image/README.md) | research hood | dismissed |
+| [research.00.cdx](../agents/bbugyi200.athena.research.00.cdx/README.md) | research hood | dismissed |
+| [research.00.cld](../agents/bbugyi200.athena.research.00.cld/README.md) | research hood | dismissed |
+| [research.00.final](../agents/bbugyi200.athena.research.00.final/README.md) | research hood | dismissed |
+| [research.00.image](../agents/bbugyi200.athena.research.00.image/README.md) | research hood | dismissed |
+| [research.01.cdx](../agents/bbugyi200.athena.research.01.cdx/README.md) | research hood | dismissed |
+| [research.01.cld](../agents/bbugyi200.athena.research.01.cld/README.md) | research hood | dismissed |
+| [research.01.final](../agents/bbugyi200.athena.research.01.final/README.md) | research hood | dismissed |
+| [research.01.image](../agents/bbugyi200.athena.research.01.image/README.md) | research hood | dismissed |
+| [research.02.cdx](../agents/bbugyi200.athena.research.02.cdx/README.md) | research hood | dismissed |
+| [research.02.cld](../agents/bbugyi200.athena.research.02.cld/README.md) | research hood | dismissed |
+| [research.02.final](../agents/bbugyi200.athena.research.02.final/README.md) | research hood | dismissed |
+| [research.02.image](../agents/bbugyi200.athena.research.02.image/README.md) | research hood | dismissed |
+| [research.03.cdx](../agents/bbugyi200.athena.research.03.cdx/README.md) | research hood | dismissed |
+| [research.03.cld](../agents/bbugyi200.athena.research.03.cld/README.md) | research hood | dismissed |
+| [research.03.final](../agents/bbugyi200.athena.research.03.final/README.md) | research hood | dismissed |
+| [research.03.image](../agents/bbugyi200.athena.research.03.image/README.md) | research hood | dismissed |
+| [research.04.cdx](../agents/bbugyi200.athena.research.04.cdx/README.md) | research hood | dismissed |
+| [research.04.cld](../agents/bbugyi200.athena.research.04.cld/README.md) | research hood | dismissed |
+| [research.04.final](../agents/bbugyi200.athena.research.04.final/README.md) | research hood | dismissed |
+| [research.04.image](../agents/bbugyi200.athena.research.04.image/README.md) | research hood | dismissed |
+| [research.05.cdx](../agents/bbugyi200.athena.research.05.cdx/README.md) | research hood | dismissed |
+| [research.05.cld](../agents/bbugyi200.athena.research.05.cld/README.md) | research hood | dismissed |
+| [research.05.final](../agents/bbugyi200.athena.research.05.final/README.md) | research hood | dismissed |
+| [research.05.image](../agents/bbugyi200.athena.research.05.image/README.md) | research hood | dismissed |
+| [research.06.cdx](../agents/bbugyi200.athena.research.06.cdx/README.md) | research hood | dismissed |
+| [research.06.cld](../agents/bbugyi200.athena.research.06.cld/README.md) | research hood | dismissed |
+| [research.06.final](../agents/bbugyi200.athena.research.06.final/README.md) | research hood | dismissed |
+| [research.06.image](../agents/bbugyi200.athena.research.06.image/README.md) | research hood | dismissed |
+| [research.07.cdx](../agents/bbugyi200.athena.research.07.cdx/README.md) | research hood | dismissed |
+| [research.07.cld](../agents/bbugyi200.athena.research.07.cld/README.md) | research hood | completed |
+| [research.07.final](../agents/bbugyi200.athena.research.07.final/README.md) | research hood | completed |
+| [research.07.final.f1](../agents/bbugyi200.athena.research.07.final.f1/README.md) | research hood | completed |
+| [research.07.image](../agents/bbugyi200.athena.research.07.image/README.md) | research hood | completed |
+| [research.08.cdx](../agents/bbugyi200.athena.research.08.cdx/README.md) | research hood | dismissed |
+| [research.08.cld](../agents/bbugyi200.athena.research.08.cld/README.md) | research hood | dismissed |
+| [research.08.final](../agents/bbugyi200.athena.research.08.final/README.md) | research hood | completed |
+| [research.08.image](../agents/bbugyi200.athena.research.08.image/README.md) | research hood | completed |
+| [research.09.cdx](../agents/bbugyi200.athena.research.09.cdx/README.md) | research hood | dismissed |
+| [research.09.cld](../agents/bbugyi200.athena.research.09.cld/README.md) | research hood | dismissed |
+| [research.09.final](../agents/bbugyi200.athena.research.09.final/README.md) | research hood | dismissed |
+| [research.09.image](../agents/bbugyi200.athena.research.09.image/README.md) | research hood | dismissed |
+| [research.0a.cdx](../agents/bbugyi200.athena.research.0a.cdx/README.md) | research hood | dismissed |
+| [research.0a.cld](../agents/bbugyi200.athena.research.0a.cld/README.md) | research hood | dismissed |
+| [research.0a.final](../agents/bbugyi200.athena.research.0a.final/README.md) | research hood | dismissed |
+| [research.0a.final.f1](../agents/bbugyi200.athena.research.0a.final.f1/README.md) | research hood | completed |
+| [research.0a.image](../agents/bbugyi200.athena.research.0a.image/README.md) | research hood | dismissed |
+| … and 1293 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/research/README.md) | research hood | — |
