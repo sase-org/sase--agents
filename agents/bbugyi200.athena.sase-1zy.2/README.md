@@ -30,4 +30,4 @@
 |---|---|---|
 | [sase-1zy.1](../bbugyi200.athena.sase-1zy.1/README.md) | sase-1zy hood | completed |
 | [sase-1zy.3](../bbugyi200.athena.sase-1zy.3/README.md) | sase-1zy hood | completed |
-| [sase-1zy.land](../bbugyi200.athena.sase-1zy.land/README.md) | sase-1zy hood | waiting |
+| [sase-1zy.land](../bbugyi200.athena.sase-1zy.land/README.md) | sase-1zy hood | completed |

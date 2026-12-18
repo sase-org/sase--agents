@@ -25,7 +25,7 @@
 |---|---|---|
 | [sase-1yx.8](../../sessions/bbugyi200.athena.sase-1yx.8.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-1yx.8.1.2](../bbugyi200.athena.sase-1yx.8.1.2/README.md) | sase-1yx.8.1 hood | completed |
-| [sase-1yx.8.1.3](../bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx.8.1 hood | waiting |
+| [sase-1yx.8.1.3](../bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.4](../bbugyi200.athena.sase-1yx.8.1.4/README.md) | sase-1yx.8.1 hood | waiting |
 | [sase-1yx.8.1.5](../bbugyi200.athena.sase-1yx.8.1.5/README.md) | sase-1yx.8.1 hood | waiting |
 | [sase-1yx.8.1.6](../bbugyi200.athena.sase-1yx.8.1.6/README.md) | sase-1yx.8.1 hood | waiting |

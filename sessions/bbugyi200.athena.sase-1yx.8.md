@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-1yx.8.1.1](../agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | descendant | completed |
 | [sase-1yx.8.1.2](../agents/bbugyi200.athena.sase-1yx.8.1.2/README.md) | descendant | completed |
-| [sase-1yx.8.1.3](../agents/bbugyi200.athena.sase-1yx.8.1.3/README.md) | descendant | waiting |
+| [sase-1yx.8.1.3](../agents/bbugyi200.athena.sase-1yx.8.1.3/README.md) | descendant | completed |
 | [sase-1yx.8.1.4](../agents/bbugyi200.athena.sase-1yx.8.1.4/README.md) | descendant | waiting |
 | [sase-1yx.8.1.5](../agents/bbugyi200.athena.sase-1yx.8.1.5/README.md) | descendant | waiting |
 | [sase-1yx.8.1.6](../agents/bbugyi200.athena.sase-1yx.8.1.6/README.md) | descendant | waiting |

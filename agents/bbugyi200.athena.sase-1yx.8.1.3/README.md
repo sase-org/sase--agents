@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.8.1.3
 
-**Global name:** `bbugyi200.athena.sase-1yx.8.1.3` · **State:** waiting · **Source run:** `run-680ecf5551ab7207fa1427c07ee2406d`
+**Global name:** `bbugyi200.athena.sase-1yx.8.1.3` · **State:** completed · **Source run:** `run-680ecf5551ab7207fa1427c07ee2406d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1yx.8.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.1.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 20261217153227
-- Commits: 0
+- Timing: 2026-12-17T21:29:49.139452+00:00 → 2026-12-18T00:09:04.826648+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`d8901c9`](https://github.com/sase-org/sase/commit/d8901c9dba982938bb30842d09be801f320f85c2) | feat(bead): add delegated task-parent adapters and research-swarm work launch | 2026-12-17 19:06:28 EST |
 
 ## Neighbors
 
