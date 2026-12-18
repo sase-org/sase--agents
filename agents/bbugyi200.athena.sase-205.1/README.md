@@ -30,4 +30,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-205.2](../bbugyi200.athena.sase-205.2/README.md) | sase-205 hood | completed |
-| [sase-205.land](../bbugyi200.athena.sase-205.land/README.md) | sase-205 hood | waiting |
+| [sase-205.land](../../sessions/bbugyi200.athena.sase-205.land.md) (session · 3) | sase-205 hood | active 2, completed 1 |
