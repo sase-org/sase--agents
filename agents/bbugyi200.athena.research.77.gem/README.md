@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.77.gem
 
-**Global name:** `bbugyi200.athena.research.77.gem` · **State:** active · **Source run:** `run-84b524a997e4e5412504ae7a60cc356e`
+**Global name:** `bbugyi200.athena.research.77.gem` · **State:** completed · **Source run:** `run-84b524a997e4e5412504ae7a60cc356e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-18T12:59:43.350063+00:00
+- Timing: 2026-12-18T12:59:43.350063+00:00 → 2026-12-18T13:12:54.960428+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/allow\_large\_xlarge\_tales\_and\_tale\_model\_routing\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261218075714/allow\_large\_xlarge\_tales\_an… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/allow_large_xlarge_tales_and_tale_model_routing__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261218075714/allow_large_xlarge_tales_and_tale_model_routing__gem-ec13803585b6.md
+  ref: file:explicit:cd14d04587d3eae6fd076771
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_29/sase/repos/research/202612/allow_large_xlarge_tales_and_tale_model_routing__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
