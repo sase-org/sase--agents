@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-208.1](../bbugyi200.athena.sase-208.1/README.md) | sase-208 hood | completed |
-| [sase-208.2](../bbugyi200.athena.sase-208.2/README.md) | sase-208 hood | active |
+| [sase-208.2](../bbugyi200.athena.sase-208.2/README.md) | sase-208 hood | completed |
 | [sase-208.3](../bbugyi200.athena.sase-208.3/README.md) | sase-208 hood | waiting |
 | [sase-208.4](../bbugyi200.athena.sase-208.4/README.md) | sase-208 hood | waiting |
 | [sase-208.6](../bbugyi200.athena.sase-208.6/README.md) | sase-208 hood | waiting |

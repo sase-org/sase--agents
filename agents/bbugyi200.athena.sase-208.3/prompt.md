@@ -1,7 +1,7 @@
+%auto
 #gh:gh_sase-org__sase
 %id(3, clan=sase-208, bead=sase-208.3)
 %model:@medium
-%auto
 %w(sase-208.1,sase-208.2, for_epic=false)
 %w(bead=sase-208.1)
 %w(bead=sase-208.2)
