@@ -12,10 +12,40 @@
 - Provider: codex
 - Timing: 20261218074844
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/usage\_stats\_view/usage\_stats\_view.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261218074844/usage\_stats\_view.diagrams-f1830a12616… |
+| `diagrams` | {considered: 16, count: 3, manifest: 202612/usage\_stats\_view/usage\_stats\_view.diagrams.md, source\_ref: file:explicit:a76d47a4181702ff26a95d51, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/usage_stats_view/usage_stats_view.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261218074844/usage_stats_view.diagrams-f1830a12616b.md
+  ref: file:explicit:854fbb7360bdbd56f51a2a4c
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_23/sase/repos/research/202612/usage_stats_view/usage_stats_view.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 16
+count: 3
+manifest: 202612/usage_stats_view/usage_stats_view.diagrams.md
+source_ref: file:explicit:a76d47a4181702ff26a95d51
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
