@@ -43,6 +43,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9p.cdx](../bbugyi200.apollo.research.9p.cdx/README.md) | research.9p hood | completed |
 | [research.9p.final](../bbugyi200.apollo.research.9p.final/README.md) | research.9p hood | completed |
 | [research.9p.grk](../bbugyi200.apollo.research.9p.grk/README.md) | research.9p hood | completed |
-| [research.9p.image](../bbugyi200.apollo.research.9p.image/README.md) | research.9p hood | waiting |
+| [research.9p.image](../bbugyi200.apollo.research.9p.image/README.md) | research.9p hood | completed |
 | [research.9p.linker](../bbugyi200.apollo.research.9p.linker/README.md) | research.9p hood | waiting |
 | [research.9p.plan](../bbugyi200.apollo.research.9p.plan/README.md) | research.9p hood | waiting |

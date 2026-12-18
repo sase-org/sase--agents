@@ -218,7 +218,7 @@
 | [research.9b](hoods/research.9b/README.md) | 11 | 1 | completed 11 |
 | [research.9c](hoods/research.9c/README.md) | 10 | 1 | completed 10 |
 | [research.9m](hoods/research.9m/README.md) | 6 | 0 | completed 6 |
-| [research.9p](hoods/research.9p/README.md) | 7 | 0 | completed 4, waiting 3 |
+| [research.9p](hoods/research.9p/README.md) | 7 | 0 | completed 5, waiting 2 |
 | [research.a](hoods/research.a/README.md) | 6 | 0 | dismissed 6 |
 | [research.b](hoods/research.b/README.md) | 8 | 0 | completed 1, dismissed 7 |
 | [research.c](hoods/research.c/README.md) | 6 | 0 | dismissed 6 |
