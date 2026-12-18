@@ -4,6 +4,11 @@
 - **MODEL:** agy/gemini-4-neon-high
 - **AGENT:** sase-205.3.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_205_3_land__plan-261218_134321.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_205_3_land__code-261218_134321.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_research_replay_and_close_sase_205.md
 
 
