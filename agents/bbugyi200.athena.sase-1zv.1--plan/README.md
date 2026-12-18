@@ -26,4 +26,4 @@
 | [sase-1zv.2](../bbugyi200.athena.sase-1zv.2/README.md) | sase-1zv hood | completed |
 | [sase-1zv.3](../../sessions/bbugyi200.athena.sase-1zv.3.md) (session · 4) | sase-1zv hood | active 1, completed 3 |
 | [sase-1zv.4](../../sessions/bbugyi200.athena.sase-1zv.4.md) (session · 3) | sase-1zv hood | completed 3 |
-| [sase-1zv.land](../../sessions/bbugyi200.athena.sase-1zv.land.md) (session · 3) | sase-1zv hood | active 2, completed 1 |
+| [sase-1zv.land](../../sessions/bbugyi200.athena.sase-1zv.land.md) (session · 3) | sase-1zv hood | completed 3 |

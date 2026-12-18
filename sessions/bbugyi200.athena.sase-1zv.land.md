@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `sase-1zv` · Members: 3 · Bead: [sase-1zv](
 
 ```mermaid
 flowchart TD
-  n0["sase-1zv.land--code [active]"]
+  n0["sase-1zv.land--code [completed]"]
   n1["sase-1zv.land--gate [completed]"]
   n0 --> n1
-  n2["sase-1zv.land--plan [active]"]
+  n2["sase-1zv.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-1zv.land--code | active | gemini-4-hydrogen-xhigh / agy | 2026-12-18T03:11:37.927504+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | sase-1zv.land--code | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-18T03:11:37.927504+00:00 → 2026-12-18T05:55:11.267180+00:00 | [1](../agents/bbugyi200.athena.sase-1zv.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-1zv.land--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-1zv.land--gate | completed | gpt-6.3-astra / codex | 2026-12-18T03:10:41.495992+00:00 → 2026-12-18T03:10:51.303153+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zv.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-1zv.land--plan | active | gpt-6.3-astra / codex | 2026-12-18T02:55:27.127524+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zv.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zv.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-1zv.land--plan | completed | gpt-6.3-astra / codex | 2026-12-18T02:55:27.127524+00:00 → 2026-12-18T05:55:11.267180+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zv.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zv.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`aa98cad`](https://github.com/sase-org/sase/commit/aa98cadc0ab5e6e724a4d1a9e2a8775493bb16ad) | fix(statistics): finish view picker search, input, loading, contrast, and docs | 2026-12-18 00:53:02 EST |
 
 ## Variables
 

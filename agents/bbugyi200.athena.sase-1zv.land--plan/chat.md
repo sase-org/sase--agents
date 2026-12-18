@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-1zv.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1zv_land__plan-261217_114233.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1zv_land__code-261217_114233.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_statistics_picker.md
 
 
