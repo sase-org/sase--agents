@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1d1e415c758a4813a8925faf54317088"}
+{"commits":[{"committed_at":1797628706,"sha":"e81cb45c27f5723abb338a148e6eab6f3506bc88","subject":"fix(agents-sync): harden research migration rollback and retries"}],"schema_version":2,"source_run_id":"run-1d1e415c758a4813a8925faf54317088"}
