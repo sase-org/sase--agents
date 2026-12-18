@@ -9,13 +9,13 @@ Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 5 · Bead: [sase-1yx.8
 ```mermaid
 flowchart TD
   n0["sase-1yx.8.1.8.1.land--plan [completed]"]
-  n1["sase-1yx.8.1.8.1.land--code [active]"]
+  n1["sase-1yx.8.1.8.1.land--code [completed]"]
   n0 --> n1
   n2["sase-1yx.8.1.8.1.land--mon [failed]"]
   n0 --> n2
   n3["sase-1yx.8.1.8.1.land--gate [completed]"]
   n0 --> n3
-  n4["sase-1yx.8.1.8.1.land--1 [active]"]
+  n4["sase-1yx.8.1.8.1.land--1 [completed]"]
   n0 --> n4
 ```
 
@@ -24,10 +24,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-1yx.8.1.8.1.land--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-18T12:30:41.301154+00:00 → 2026-12-18T12:41:40.968874+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--plan/chat.md) |
-| <a id="member-code"></a>code | sase-1yx.8.1.8.1.land--code | active | gpt-6-luna / codex | 2026-12-18T13:38:42.458297+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | sase-1yx.8.1.8.1.land--code | completed | gpt-6-luna / codex | 2026-12-18T13:38:42.458297+00:00 → 2026-12-18T16:39:09.323698+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--code/chat.md) |
 | <a id="member-mon"></a>mon | sase-1yx.8.1.8.1.land--mon | failed | gemini-4-neon-xhigh / agy | 2026-12-18T12:40:39.980900+00:00 → 2026-12-18T13:28:20.426401+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.8.1.8.1.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:37:09.783227+00:00 → 2026-12-18T13:37:17.032883+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--gate/chat.md) |
-| <a id="member-1"></a>1 | sase-1yx.8.1.8.1.land--1 | active | gemini-4-neon-xhigh / agy | 2026-12-18T13:28:19.973674+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--1/chat.md) |
+| <a id="member-1"></a>1 | sase-1yx.8.1.8.1.land--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:28:19.973674+00:00 → 2026-12-18T16:39:09.323698+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.land--1/chat.md) |
 
 ## Neighbors
 
