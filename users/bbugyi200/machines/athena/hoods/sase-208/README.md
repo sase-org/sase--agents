@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-208
 
-**Global hood:** `bbugyi200.athena.sase-208` · **Runs:** 11 · **Sessions:** 1 · **States:** completed 7, failed 1, waiting 3
+**Global hood:** `bbugyi200.athena.sase-208` · **Runs:** 11 · **Sessions:** 1 · **States:** completed 8, failed 1, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -16,4 +16,4 @@
 | [sase-208.1](../../../../../../agents/bbugyi200.athena.sase-208.1/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-18T15:27:53.474735+00:00 → 2026-12-18T16:15:58.282489+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-208.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-208.1/chat.md) |
 | [sase-208.land](../../../../../../agents/bbugyi200.athena.sase-208.land/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218102653 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-208.land/prompt.md) |
 | [sase-208.2](../../../../../../agents/bbugyi200.athena.sase-208.2/README.md) | completed | gpt-6-luna / codex | 2026-12-18T15:27:45.397715+00:00 → 2026-12-18T16:27:49.922261+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-208.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-208.2/chat.md) |
-| [sase-208.4](../../../../../../agents/bbugyi200.athena.sase-208.4/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261218102648 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-208.4/prompt.md) |
+| [sase-208.4](../../../../../../agents/bbugyi200.athena.sase-208.4/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-18T22:33:44.203467+00:00 → 2026-12-18T23:45:12.515263+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-208.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-208.4/chat.md) |

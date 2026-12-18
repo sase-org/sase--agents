@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-208](../../users/bbugyi200/machines/athena/hoods/sase-208/README.md) / sase-208.4
 
-**Global name:** `bbugyi200.athena.sase-208.4` · **State:** waiting · **Source run:** `run-fa9847c49d455f9a8db298e6b73c534e`
+**Global name:** `bbugyi200.athena.sase-208.4` · **State:** completed · **Source run:** `run-fa9847c49d455f9a8db298e6b73c534e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-208
 
@@ -12,12 +12,18 @@
 - Epic: [sase-208](https://github.com/sase-org/sase--beads/blob/main/pages/sase-208/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261218102648
-- Commits: 0
+- Timing: 2026-12-18T22:33:44.203467+00:00 → 2026-12-18T23:45:12.515263+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`3393e5f`](https://github.com/sase-org/sase/commit/3393e5f06ff6d5215924b9d2dcd9e59f31013b62) | feat(legend): implement legend proposal gates, research checks, and gate transport | 2026-12-18 18:43:13 EST |
 
 ## Neighbors
 
