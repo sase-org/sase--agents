@@ -1,0 +1,30 @@
+# Agent: sase-203.5
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-203](../../users/bbugyi200/machines/athena/hoods/sase-203/README.md) / sase-203.5
+
+**Global name:** `bbugyi200.athena.sase-203.5` · **State:** waiting · **Source run:** `run-dde84b9be153927c85c4f8bbaceb47e6`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-203
+
+## Summary
+
+- Bead: [sase-203.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-203/sase-203.5.md)
+- Epic: [sase-203](https://github.com/sase-org/sase--beads/blob/main/pages/sase-203/README.md)
+- Model: gemini-4-hydrogen-xhigh
+- Provider: agy
+- Timing: 20261218084504
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-203.1](../bbugyi200.athena.sase-203.1/README.md) | sase-203 hood | completed |
+| [sase-203.2](../bbugyi200.athena.sase-203.2/README.md) | sase-203 hood | active |
+| [sase-203.3](../bbugyi200.athena.sase-203.3/README.md) | sase-203 hood | waiting |
+| [sase-203.4](../bbugyi200.athena.sase-203.4/README.md) | sase-203 hood | waiting |
+| [sase-203.land](../bbugyi200.athena.sase-203.land/README.md) | sase-203 hood | waiting |
