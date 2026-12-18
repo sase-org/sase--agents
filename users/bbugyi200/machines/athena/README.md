@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** sase · **Hoods:** 2753 · **Runs:** 18592
+**Project:** sase · **Hoods:** 2754 · **Runs:** 18596
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -858,6 +858,7 @@
 | [1o0](hoods/1o0/README.md) | 3 | 1 | completed 3 |
 | [1o1](hoods/1o1/README.md) | 3 | 1 | completed 3 |
 | [1o4](hoods/1o4/README.md) | 7 | 1 | completed 6, failed 1 |
+| [1o6](hoods/1o6/README.md) | 4 | 1 | active 1, completed 3 |
 | [1o7](hoods/1o7/README.md) | 3 | 1 | completed 3 |
 | [1p](hoods/1p/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [1u](hoods/1u/README.md) | 3 | 1 | active 1, completed 1, dismissed 1 |
@@ -1531,7 +1532,7 @@
 | [rc](hoods/rc/README.md) | 3 | 1 | completed 1, dismissed 2 |
 | [rd](hoods/rd/README.md) | 1 | 0 | dismissed 1 |
 | [refresh\_docs](hoods/refresh_docs/README.md) | 64 | 0 | active 2, completed 60, waiting 2 |
-| [research](hoods/research/README.md) | 1416 | 41 | active 17, completed 284, dismissed 1062, failed 39, waiting 14 |
+| [research](hoods/research/README.md) | 1416 | 41 | active 15, completed 286, dismissed 1062, failed 39, waiting 14 |
 | [research\_swarm](hoods/research_swarm/README.md) | 45 | 0 | completed 45 |
 | [rf](hoods/rf/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [rg](hoods/rg/README.md) | 2 | 1 | completed 1, dismissed 1 |

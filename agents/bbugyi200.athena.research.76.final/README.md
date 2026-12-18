@@ -22,8 +22,8 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.76.cdx](../bbugyi200.athena.research.76.cdx/README.md) | research.76 hood | completed |
-| [research.76.gem](../bbugyi200.athena.research.76.gem/README.md) | research.76 hood | active |
-| [research.76.grk](../bbugyi200.athena.research.76.grk/README.md) | research.76 hood | active |
+| [research.76.gem](../bbugyi200.athena.research.76.gem/README.md) | research.76 hood | completed |
+| [research.76.grk](../bbugyi200.athena.research.76.grk/README.md) | research.76 hood | completed |
 | [research.76.image](../bbugyi200.athena.research.76.image/README.md) | research.76 hood | waiting |
 | [research.76.linker](../bbugyi200.athena.research.76.linker/README.md) | research.76 hood | waiting |
 | [research.76.plan](../bbugyi200.athena.research.76.plan/README.md) | research.76 hood | waiting |
