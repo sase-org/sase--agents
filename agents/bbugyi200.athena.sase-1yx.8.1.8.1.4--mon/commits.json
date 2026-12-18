@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797583264,"sha":"0e7365c36cb5557ae154212a2b3466a8ab5cdca0","subject":"fix(sdd): skip bare-git SDD init when external stores are configured"}],"schema_version":2,"source_run_id":"run-c3f9d9819e2a5e5426ee279081c39aa3"}
