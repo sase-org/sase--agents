@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-9465eb0494b52229b248799d169fe139"}
+{"commits":[{"committed_at":1797617253,"sha":"685afa31c6dd0caceaf9a4099f31673dfdf197b3","subject":"feat(agents-sync): shard research publications by swarm"}],"schema_version":2,"source_run_id":"run-9465eb0494b52229b248799d169fe139"}

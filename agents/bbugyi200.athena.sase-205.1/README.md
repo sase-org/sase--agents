@@ -29,5 +29,5 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-205.2](../bbugyi200.athena.sase-205.2/README.md) | sase-205 hood | active |
+| [sase-205.2](../bbugyi200.athena.sase-205.2/README.md) | sase-205 hood | completed |
 | [sase-205.land](../bbugyi200.athena.sase-205.land/README.md) | sase-205 hood | waiting |
