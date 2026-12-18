@@ -37,6 +37,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-204.2](bbugyi200.athena.sase-204.2.md) (session · 5) | sase-204 hood | completed 3, failed 2 |
-| [sase-204.3](../agents/bbugyi200.athena.sase-204.3/README.md) | sase-204 hood | waiting |
-| [sase-204.4](../agents/bbugyi200.athena.sase-204.4/README.md) | sase-204 hood | waiting |
+| [sase-204.3](bbugyi200.athena.sase-204.3.md) (session · 3) | sase-204 hood | completed 2, failed 1 |
+| [sase-204.4](bbugyi200.athena.sase-204.4.md) (session · 5) | sase-204 hood | completed 2, failed 2, waiting 1 |
 | [sase-204.land](../agents/bbugyi200.athena.sase-204.land/README.md) | sase-204 hood | waiting |
