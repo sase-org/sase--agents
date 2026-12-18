@@ -2,23 +2,65 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.8.1.8.1.3
 
-Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 2 · Bead: [sase-1yx.8.1.8.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.1.8.1.3.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 16 · Bead: [sase-1yx.8.1.8.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.1.8.1.3.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["sase-1yx.8.1.8.1.3--mon [active]"]
-  n1["sase-1yx.8.1.8.1.3--plan [completed]"]
+  n0["sase-1yx.8.1.8.1.3--7 [completed]"]
+  n1["sase-1yx.8.1.8.1.3--mon-1 [failed]"]
   n0 --> n1
+  n2["sase-1yx.8.1.8.1.3--esc_45547363 [active]"]
+  n0 --> n2
+  n3["sase-1yx.8.1.8.1.3--mon-4 [failed]"]
+  n0 --> n3
+  n4["sase-1yx.8.1.8.1.3--mon-3 [failed]"]
+  n0 --> n4
+  n5["sase-1yx.8.1.8.1.3--mon [failed]"]
+  n0 --> n5
+  n6["sase-1yx.8.1.8.1.3--6 [completed]"]
+  n0 --> n6
+  n7["sase-1yx.8.1.8.1.3--mon-2 [failed]"]
+  n0 --> n7
+  n8["sase-1yx.8.1.8.1.3--plan [completed]"]
+  n0 --> n8
+  n9["sase-1yx.8.1.8.1.3--3 [completed]"]
+  n0 --> n9
+  n10["sase-1yx.8.1.8.1.3--mon-0 [failed]"]
+  n0 --> n10
+  n11["sase-1yx.8.1.8.1.3--4 [completed]"]
+  n0 --> n11
+  n12["sase-1yx.8.1.8.1.3--5 [completed]"]
+  n0 --> n12
+  n13["sase-1yx.8.1.8.1.3--mon-5 [completed]"]
+  n0 --> n13
+  n14["sase-1yx.8.1.8.1.3--2 [completed]"]
+  n0 --> n14
+  n15["sase-1yx.8.1.8.1.3--1 [completed]"]
+  n0 --> n15
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | sase-1yx.8.1.8.1.3--mon | active | gpt-6-luna / codex | 2026-12-18T05:10:05.733890+00:00 | 0 | — | — |
+| <a id="member-7"></a>7 | sase-1yx.8.1.8.1.3--7 | completed | gpt-6-luna / codex | 2026-12-18T06:04:30.242238+00:00 → 2026-12-18T06:23:49.826217+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--7/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--7/chat.md) |
+| <a id="member-mon-1"></a>mon-1 | sase-1yx.8.1.8.1.3--mon-1 | failed | gpt-6-luna / codex | 2026-12-18T05:40:22.027970+00:00 → 2026-12-18T05:45:55.322570+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-1/chat.md) |
+| <a id="member-esc_45547363"></a>esc\_45547363 | sase-1yx.8.1.8.1.3--esc\_45547363 | active | gpt-6.3-astra / codex | 2026-12-18T06:27:43.111794+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--esc_45547363/prompt.md) | — |
+| <a id="member-mon-4"></a>mon-4 | sase-1yx.8.1.8.1.3--mon-4 | failed | gpt-6-luna / codex | 2026-12-18T05:58:32.159143+00:00 → 2026-12-18T06:00:44.594309+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-4/chat.md) |
+| <a id="member-mon-3"></a>mon-3 | sase-1yx.8.1.8.1.3--mon-3 | failed | gpt-6-luna / codex | 2026-12-18T05:52:01.324673+00:00 → 2026-12-18T05:57:07.968423+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-3/chat.md) |
+| <a id="member-mon"></a>mon | sase-1yx.8.1.8.1.3--mon | failed | gpt-6-luna / codex | 2026-12-18T05:10:05.733890+00:00 → 2026-12-18T05:33:13.294108+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon/chat.md) |
+| <a id="member-6"></a>6 | sase-1yx.8.1.8.1.3--6 | completed | gpt-6-luna / codex | 2026-12-18T06:00:44.401367+00:00 → 2026-12-18T06:02:54.450952+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--6/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--6/chat.md) |
+| <a id="member-mon-2"></a>mon-2 | sase-1yx.8.1.8.1.3--mon-2 | failed | gpt-6-luna / codex | 2026-12-18T05:47:48.684412+00:00 → 2026-12-18T05:50:12.034302+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-2/chat.md) |
 | <a id="member-plan"></a>plan | sase-1yx.8.1.8.1.3--plan | completed | gpt-6-luna / codex | 2026-12-18T04:53:16.334637+00:00 → 2026-12-18T05:13:27.875268+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--plan/chat.md) |
+| <a id="member-3"></a>3 | sase-1yx.8.1.8.1.3--3 | completed | gpt-6-luna / codex | 2026-12-18T05:45:54.969838+00:00 → 2026-12-18T05:48:29.521674+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--3/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--3/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | sase-1yx.8.1.8.1.3--mon-0 | failed | gpt-6-luna / codex | 2026-12-18T05:34:53.613652+00:00 → 2026-12-18T05:38:00.253665+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-0/chat.md) |
+| <a id="member-4"></a>4 | sase-1yx.8.1.8.1.3--4 | completed | gpt-6-luna / codex | 2026-12-18T05:50:11.650601+00:00 → 2026-12-18T05:52:42.198795+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--4/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--4/chat.md) |
+| <a id="member-5"></a>5 | sase-1yx.8.1.8.1.3--5 | completed | gpt-6-luna / codex | 2026-12-18T05:57:07.722133+00:00 → 2026-12-18T05:59:03.863170+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--5/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--5/chat.md) |
+| <a id="member-mon-5"></a>mon-5 | sase-1yx.8.1.8.1.3--mon-5 | completed | gpt-6-luna / codex | 2026-12-18T06:01:45.685616+00:00 → 2026-12-18T06:04:30.634140+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--mon-5/chat.md) |
+| <a id="member-2"></a>2 | sase-1yx.8.1.8.1.3--2 | completed | gpt-6-luna / codex | 2026-12-18T05:37:59.954361+00:00 → 2026-12-18T05:41:18.444128+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--2/chat.md) |
+| <a id="member-1"></a>1 | sase-1yx.8.1.8.1.3--1 | completed | gpt-6-luna / codex | 2026-12-18T05:33:13.003070+00:00 → 2026-12-18T05:36:07.591789+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.8.1.8.1.3--1/chat.md) |
 
 ## Neighbors
 
