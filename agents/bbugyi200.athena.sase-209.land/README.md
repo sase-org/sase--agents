@@ -23,5 +23,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-209.1](../bbugyi200.athena.sase-209.1/README.md) | sase-209 hood | completed |
-| [sase-209.2](../bbugyi200.athena.sase-209.2/README.md) | sase-209 hood | waiting |
+| [sase-209.2](../../sessions/bbugyi200.athena.sase-209.2.md) (session · 3) | sase-209 hood | completed 1, failed 1, waiting 1 |
 | [sase-209.3](../bbugyi200.athena.sase-209.3/README.md) | sase-209 hood | waiting |
