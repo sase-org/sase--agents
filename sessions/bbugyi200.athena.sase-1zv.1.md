@@ -32,5 +32,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-1zv.2](../agents/bbugyi200.athena.sase-1zv.2/README.md) | sase-1zv hood | completed |
 | [sase-1zv.3](bbugyi200.athena.sase-1zv.3.md) (session · 4) | sase-1zv hood | active 1, completed 3 |
-| [sase-1zv.4](../agents/bbugyi200.athena.sase-1zv.4/README.md) | sase-1zv hood | waiting |
+| [sase-1zv.4](bbugyi200.athena.sase-1zv.4.md) (session · 3) | sase-1zv hood | completed 3 |
 | [sase-1zv.land](../agents/bbugyi200.athena.sase-1zv.land/README.md) | sase-1zv hood | waiting |
