@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** sase · **Hoods:** 133 · **Runs:** 2317
+**Project:** sase · **Hoods:** 133 · **Runs:** 2324
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -91,10 +91,10 @@
 | [ii](hoods/ii/README.md) | 4 | 1 | completed 4 |
 | [il](hoods/il/README.md) | 1 | 0 | completed 1 |
 | [is](hoods/is/README.md) | 1 | 0 | completed 1 |
-| [jb](hoods/jb/README.md) | 2 | 0 | active 1, completed 1 |
-| [jd](hoods/jd/README.md) | 4 | 1 | active 2, completed 2 |
+| [jb](hoods/jb/README.md) | 2 | 0 | completed 1, dismissed 1 |
+| [jd](hoods/jd/README.md) | 4 | 1 | completed 2, dismissed 2 |
 | [jf](hoods/jf/README.md) | 1 | 0 | completed 1 |
-| [jg](hoods/jg/README.md) | 5 | 1 | active 1, completed 4 |
+| [jg](hoods/jg/README.md) | 5 | 1 | completed 5 |
 | [jm](hoods/jm/README.md) | 1 | 0 | completed 1 |
 | [l](hoods/l/README.md) | 3 | 0 | completed 2, dismissed 1 |
 | [m](hoods/m/README.md) | 1 | 0 | dismissed 1 |
@@ -102,7 +102,7 @@
 | [o](hoods/o/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [p](hoods/p/README.md) | 1 | 1 | dismissed 1 |
 | [r](hoods/r/README.md) | 3 | 0 | completed 2, dismissed 1 |
-| [research](hoods/research/README.md) | 1105 | 20 | active 19, completed 537, dismissed 532, failed 17 |
+| [research](hoods/research/README.md) | 1112 | 20 | active 20, completed 540, dismissed 532, failed 17, waiting 3 |
 | [sase-100](hoods/sase-100/README.md) | 23 | 2 | completed 13, dismissed 1, failed 9 |
 | [sase-10j](hoods/sase-10j/README.md) | 4 | 0 | completed 2, dismissed 2 |
 | [sase-12o](hoods/sase-12o/README.md) | 8 | 1 | completed 5, dismissed 1, failed 2 |
