@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.78.cdx](../bbugyi200.athena.research.78.cdx/README.md) | research.78 hood | completed |
 | [research.78.final](../bbugyi200.athena.research.78.final/README.md) | research.78 hood | waiting |
-| [research.78.gem](../bbugyi200.athena.research.78.gem/README.md) | research.78 hood | active |
+| [research.78.gem](../bbugyi200.athena.research.78.gem/README.md) | research.78 hood | completed |
 | [research.78.grk](../bbugyi200.athena.research.78.grk/README.md) | research.78 hood | completed |
 | [research.78.image](../bbugyi200.athena.research.78.image/README.md) | research.78 hood | waiting |
 | [research.78.plan](../bbugyi200.athena.research.78.plan/README.md) | research.78 hood | waiting |
