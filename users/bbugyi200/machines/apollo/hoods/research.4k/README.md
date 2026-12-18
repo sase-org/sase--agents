@@ -1,0 +1,16 @@
+# Hood: research.4k
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.4k
+
+**Global hood:** `bbugyi200.apollo.research.4k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 8
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.4k.image](../../../../../../agents/bbugyi200.apollo.research.4k.image/README.md) | completed | gpt-6-astra / codex | 2026-11-13T23:14:49.941821+00:00 → 2026-11-13T23:24:18.726458+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.image/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.image/prompt.md) |
+| [research.4k.linker](../../../../../../agents/bbugyi200.apollo.research.4k.linker/README.md) | completed | opus / claude | 2026-11-13T23:24:37.477613+00:00 → 2026-11-13T23:33:38.885699+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.linker/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.linker/prompt.md) |
+| [research.4k.cld](../../../../../../agents/bbugyi200.apollo.research.4k.cld/README.md) | completed | opus / claude | 2026-11-13T22:41:43.116881+00:00 → 2026-11-13T22:58:41.910172+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.cld/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.cld/prompt.md) |
+| [research.4k.gem](../../../../../../agents/bbugyi200.apollo.research.4k.gem/README.md) | completed | gemini-3.8-flash-high / agy | 2026-11-13T22:42:23.705506+00:00 → 2026-11-13T22:54:16.828331+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.gem/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.gem/prompt.md) |
+| [research.4k.cdx](../../../../../../agents/bbugyi200.apollo.research.4k.cdx/README.md) | completed | gpt-6-astra / codex | 2026-11-13T22:41:30.497195+00:00 → 2026-11-13T22:51:23.099908+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.cdx/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.cdx/prompt.md) |
+| [research.4k.grk](../../../../../../agents/bbugyi200.apollo.research.4k.grk/README.md) | completed | grok-4.6 / grok | 2026-11-13T22:41:50.873991+00:00 → 2026-11-13T22:57:44.816184+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.grk/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.grk/prompt.md) |
+| [research.4k.final](../../../../../../agents/bbugyi200.apollo.research.4k.final/README.md) | completed | claude-fable-5 / claude | 2026-11-13T22:59:00.106425+00:00 → 2026-11-13T23:13:34.653352+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.final/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.final/prompt.md) |
+| [research.4k.mus](../../../../../../agents/bbugyi200.apollo.research.4k.mus/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-11-13T22:41:58.966016+00:00 → 2026-11-13T22:52:40.575331+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.research.4k.mus/chat.md), [prompt](../../../../../../agents/bbugyi200.apollo.research.4k.mus/prompt.md) |

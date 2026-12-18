@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** sase · **Hoods:** 133 · **Runs:** 2324
+**Project:** sase · **Hoods:** 312 · **Runs:** 2324
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -102,7 +102,186 @@
 | [o](hoods/o/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [p](hoods/p/README.md) | 1 | 1 | dismissed 1 |
 | [r](hoods/r/README.md) | 3 | 0 | completed 2, dismissed 1 |
-| [research](hoods/research/README.md) | 1112 | 20 | active 20, completed 540, dismissed 532, failed 17, waiting 3 |
+| [research.0](hoods/research.0/README.md) | 4 | 0 | completed 1, dismissed 3 |
+| [research.01](hoods/research.01/README.md) | 5 | 0 | completed 4, dismissed 1 |
+| [research.02](hoods/research.02/README.md) | 8 | 0 | dismissed 8 |
+| [research.03](hoods/research.03/README.md) | 4 | 0 | completed 4 |
+| [research.04](hoods/research.04/README.md) | 4 | 0 | completed 4 |
+| [research.05](hoods/research.05/README.md) | 4 | 0 | completed 4 |
+| [research.06](hoods/research.06/README.md) | 4 | 0 | completed 4 |
+| [research.07](hoods/research.07/README.md) | 5 | 0 | completed 5 |
+| [research.08](hoods/research.08/README.md) | 8 | 0 | dismissed 8 |
+| [research.09](hoods/research.09/README.md) | 8 | 0 | dismissed 8 |
+| [research.0a](hoods/research.0a/README.md) | 9 | 0 | completed 1, dismissed 8 |
+| [research.0b](hoods/research.0b/README.md) | 11 | 1 | dismissed 9, failed 2 |
+| [research.0c](hoods/research.0c/README.md) | 9 | 0 | dismissed 9 |
+| [research.0e](hoods/research.0e/README.md) | 5 | 0 | completed 5 |
+| [research.0f](hoods/research.0f/README.md) | 8 | 0 | dismissed 8 |
+| [research.0g](hoods/research.0g/README.md) | 8 | 0 | dismissed 8 |
+| [research.0h](hoods/research.0h/README.md) | 9 | 0 | dismissed 9 |
+| [research.0i](hoods/research.0i/README.md) | 9 | 0 | dismissed 9 |
+| [research.0j](hoods/research.0j/README.md) | 9 | 0 | dismissed 9 |
+| [research.0k](hoods/research.0k/README.md) | 4 | 0 | completed 4 |
+| [research.0l](hoods/research.0l/README.md) | 8 | 0 | dismissed 8 |
+| [research.0m](hoods/research.0m/README.md) | 9 | 0 | dismissed 9 |
+| [research.0n](hoods/research.0n/README.md) | 12 | 1 | completed 1, dismissed 9, failed 2 |
+| [research.0o](hoods/research.0o/README.md) | 10 | 0 | completed 1, dismissed 9 |
+| [research.0p](hoods/research.0p/README.md) | 4 | 0 | completed 4 |
+| [research.0q](hoods/research.0q/README.md) | 4 | 0 | completed 4 |
+| [research.0r](hoods/research.0r/README.md) | 15 | 1 | completed 4, dismissed 8, failed 3 |
+| [research.0s](hoods/research.0s/README.md) | 9 | 0 | dismissed 9 |
+| [research.0t](hoods/research.0t/README.md) | 8 | 0 | dismissed 8 |
+| [research.0u](hoods/research.0u/README.md) | 4 | 0 | completed 4 |
+| [research.0v](hoods/research.0v/README.md) | 8 | 0 | dismissed 8 |
+| [research.1](hoods/research.1/README.md) | 5 | 0 | completed 1, dismissed 4 |
+| [research.13](hoods/research.13/README.md) | 11 | 1 | dismissed 9, failed 2 |
+| [research.1a](hoods/research.1a/README.md) | 7 | 0 | dismissed 7 |
+| [research.1d](hoods/research.1d/README.md) | 8 | 0 | dismissed 8 |
+| [research.1e](hoods/research.1e/README.md) | 8 | 0 | dismissed 8 |
+| [research.1f](hoods/research.1f/README.md) | 7 | 0 | dismissed 7 |
+| [research.1g](hoods/research.1g/README.md) | 7 | 0 | dismissed 7 |
+| [research.1l](hoods/research.1l/README.md) | 7 | 0 | dismissed 7 |
+| [research.1q](hoods/research.1q/README.md) | 8 | 0 | dismissed 8 |
+| [research.1r](hoods/research.1r/README.md) | 8 | 0 | dismissed 8 |
+| [research.1s](hoods/research.1s/README.md) | 11 | 1 | dismissed 9, failed 2 |
+| [research.1t](hoods/research.1t/README.md) | 8 | 0 | active 2, dismissed 6 |
+| [research.1u](hoods/research.1u/README.md) | 8 | 0 | dismissed 8 |
+| [research.1v](hoods/research.1v/README.md) | 8 | 0 | dismissed 8 |
+| [research.1w](hoods/research.1w/README.md) | 8 | 0 | dismissed 8 |
+| [research.1x](hoods/research.1x/README.md) | 8 | 0 | dismissed 8 |
+| [research.1y](hoods/research.1y/README.md) | 7 | 0 | dismissed 7 |
+| [research.1z](hoods/research.1z/README.md) | 7 | 0 | dismissed 7 |
+| [research.2](hoods/research.2/README.md) | 4 | 0 | dismissed 4 |
+| [research.20](hoods/research.20/README.md) | 7 | 0 | dismissed 7 |
+| [research.21](hoods/research.21/README.md) | 10 | 1 | dismissed 8, failed 2 |
+| [research.22](hoods/research.22/README.md) | 10 | 1 | completed 1, dismissed 8, failed 1 |
+| [research.2a](hoods/research.2a/README.md) | 8 | 0 | dismissed 8 |
+| [research.2b](hoods/research.2b/README.md) | 8 | 0 | dismissed 8 |
+| [research.2h](hoods/research.2h/README.md) | 8 | 0 | dismissed 8 |
+| [research.2i](hoods/research.2i/README.md) | 11 | 1 | completed 8, failed 3 |
+| [research.2k](hoods/research.2k/README.md) | 8 | 0 | completed 6, dismissed 2 |
+| [research.2p](hoods/research.2p/README.md) | 8 | 0 | dismissed 8 |
+| [research.3](hoods/research.3/README.md) | 4 | 0 | completed 1, dismissed 3 |
+| [research.30](hoods/research.30/README.md) | 8 | 0 | active 8 |
+| [research.33](hoods/research.33/README.md) | 11 | 1 | active 9, completed 2 |
+| [research.39](hoods/research.39/README.md) | 8 | 0 | dismissed 8 |
+| [research.3a](hoods/research.3a/README.md) | 8 | 0 | dismissed 8 |
+| [research.3k](hoods/research.3k/README.md) | 8 | 0 | completed 8 |
+| [research.3l](hoods/research.3l/README.md) | 8 | 0 | completed 8 |
+| [research.3n](hoods/research.3n/README.md) | 8 | 0 | completed 8 |
+| [research.4](hoods/research.4/README.md) | 4 | 0 | completed 1, dismissed 3 |
+| [research.4a](hoods/research.4a/README.md) | 8 | 0 | completed 8 |
+| [research.4k](hoods/research.4k/README.md) | 8 | 0 | completed 8 |
+| [research.4u](hoods/research.4u/README.md) | 8 | 0 | completed 8 |
+| [research.5](hoods/research.5/README.md) | 5 | 0 | completed 2, dismissed 3 |
+| [research.54](hoods/research.54/README.md) | 8 | 0 | completed 8 |
+| [research.5e](hoods/research.5e/README.md) | 8 | 0 | completed 8 |
+| [research.5s](hoods/research.5s/README.md) | 8 | 0 | completed 7, dismissed 1 |
+| [research.6](hoods/research.6/README.md) | 4 | 0 | completed 1, dismissed 3 |
+| [research.6e](hoods/research.6e/README.md) | 8 | 0 | completed 8 |
+| [research.6g](hoods/research.6g/README.md) | 8 | 0 | completed 8 |
+| [research.6j](hoods/research.6j/README.md) | 8 | 0 | completed 8 |
+| [research.6s](hoods/research.6s/README.md) | 8 | 0 | completed 8 |
+| [research.7](hoods/research.7/README.md) | 4 | 0 | completed 1, dismissed 3 |
+| [research.74](hoods/research.74/README.md) | 8 | 0 | completed 8 |
+| [research.78](hoods/research.78/README.md) | 8 | 0 | completed 8 |
+| [research.79](hoods/research.79/README.md) | 8 | 0 | completed 8 |
+| [research.7h](hoods/research.7h/README.md) | 8 | 0 | completed 8 |
+| [research.7i](hoods/research.7i/README.md) | 8 | 0 | completed 8 |
+| [research.7k](hoods/research.7k/README.md) | 8 | 0 | completed 8 |
+| [research.7l](hoods/research.7l/README.md) | 8 | 0 | completed 8 |
+| [research.7m](hoods/research.7m/README.md) | 8 | 0 | completed 8 |
+| [research.7n](hoods/research.7n/README.md) | 8 | 0 | completed 8 |
+| [research.7p](hoods/research.7p/README.md) | 8 | 0 | completed 8 |
+| [research.7q](hoods/research.7q/README.md) | 8 | 0 | completed 8 |
+| [research.7s](hoods/research.7s/README.md) | 8 | 0 | completed 7, dismissed 1 |
+| [research.7u](hoods/research.7u/README.md) | 7 | 0 | completed 7 |
+| [research.7v](hoods/research.7v/README.md) | 7 | 0 | completed 7 |
+| [research.7w](hoods/research.7w/README.md) | 7 | 0 | completed 7 |
+| [research.7x](hoods/research.7x/README.md) | 7 | 0 | completed 7 |
+| [research.8](hoods/research.8/README.md) | 6 | 0 | dismissed 6 |
+| [research.83](hoods/research.83/README.md) | 8 | 0 | completed 8 |
+| [research.8i](hoods/research.8i/README.md) | 8 | 0 | completed 8 |
+| [research.8m](hoods/research.8m/README.md) | 8 | 0 | completed 8 |
+| [research.8p](hoods/research.8p/README.md) | 11 | 1 | completed 10, dismissed 1 |
+| [research.8v](hoods/research.8v/README.md) | 10 | 1 | completed 10 |
+| [research.8z](hoods/research.8z/README.md) | 12 | 1 | completed 12 |
+| [research.9](hoods/research.9/README.md) | 5 | 0 | dismissed 5 |
+| [research.90](hoods/research.90/README.md) | 12 | 1 | completed 12 |
+| [research.92](hoods/research.92/README.md) | 7 | 0 | completed 7 |
+| [research.93](hoods/research.93/README.md) | 7 | 0 | completed 7 |
+| [research.94](hoods/research.94/README.md) | 11 | 1 | completed 11 |
+| [research.95](hoods/research.95/README.md) | 10 | 1 | completed 9, dismissed 1 |
+| [research.96](hoods/research.96/README.md) | 11 | 1 | completed 11 |
+| [research.98](hoods/research.98/README.md) | 11 | 1 | completed 10, dismissed 1 |
+| [research.9a](hoods/research.9a/README.md) | 11 | 1 | completed 11 |
+| [research.9b](hoods/research.9b/README.md) | 11 | 1 | completed 11 |
+| [research.9c](hoods/research.9c/README.md) | 10 | 1 | completed 10 |
+| [research.9m](hoods/research.9m/README.md) | 6 | 0 | completed 6 |
+| [research.9p](hoods/research.9p/README.md) | 7 | 0 | completed 4, waiting 3 |
+| [research.a](hoods/research.a/README.md) | 6 | 0 | dismissed 6 |
+| [research.b](hoods/research.b/README.md) | 8 | 0 | completed 1, dismissed 7 |
+| [research.c](hoods/research.c/README.md) | 6 | 0 | dismissed 6 |
+| [research.cdx-11](hoods/research.cdx-11/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-13](hoods/research.cdx-13/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-14](hoods/research.cdx-14/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-15](hoods/research.cdx-15/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-16](hoods/research.cdx-16/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-17](hoods/research.cdx-17/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-19](hoods/research.cdx-19/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-8](hoods/research.cdx-8/README.md) | 1 | 0 | completed 1 |
+| [research.cdx-9](hoods/research.cdx-9/README.md) | 1 | 0 | completed 1 |
+| [research.cld-1](hoods/research.cld-1/README.md) | 1 | 0 | completed 1 |
+| [research.cld-11](hoods/research.cld-11/README.md) | 1 | 0 | completed 1 |
+| [research.cld-13](hoods/research.cld-13/README.md) | 1 | 0 | completed 1 |
+| [research.cld-14](hoods/research.cld-14/README.md) | 1 | 0 | completed 1 |
+| [research.cld-15](hoods/research.cld-15/README.md) | 1 | 0 | completed 1 |
+| [research.cld-16](hoods/research.cld-16/README.md) | 1 | 0 | completed 1 |
+| [research.cld-17](hoods/research.cld-17/README.md) | 1 | 0 | completed 1 |
+| [research.cld-19](hoods/research.cld-19/README.md) | 1 | 0 | completed 1 |
+| [research.cld-8](hoods/research.cld-8/README.md) | 1 | 0 | completed 1 |
+| [research.cld-9](hoods/research.cld-9/README.md) | 1 | 0 | completed 1 |
+| [research.d](hoods/research.d/README.md) | 7 | 0 | completed 1, dismissed 6 |
+| [research.e](hoods/research.e/README.md) | 9 | 0 | completed 2, dismissed 7 |
+| [research.f](hoods/research.f/README.md) | 7 | 0 | completed 1, dismissed 6 |
+| [research.final-1](hoods/research.final-1/README.md) | 1 | 0 | completed 1 |
+| [research.final-11](hoods/research.final-11/README.md) | 1 | 0 | completed 1 |
+| [research.final-13](hoods/research.final-13/README.md) | 1 | 0 | completed 1 |
+| [research.final-14](hoods/research.final-14/README.md) | 1 | 0 | completed 1 |
+| [research.final-15](hoods/research.final-15/README.md) | 1 | 0 | completed 1 |
+| [research.final-16](hoods/research.final-16/README.md) | 1 | 0 | completed 1 |
+| [research.final-17](hoods/research.final-17/README.md) | 1 | 0 | completed 1 |
+| [research.final-19](hoods/research.final-19/README.md) | 2 | 0 | completed 2 |
+| [research.final-8](hoods/research.final-8/README.md) | 1 | 0 | completed 1 |
+| [research.final-9](hoods/research.final-9/README.md) | 1 | 0 | completed 1 |
+| [research.g](hoods/research.g/README.md) | 8 | 0 | completed 2, dismissed 6 |
+| [research.h](hoods/research.h/README.md) | 7 | 0 | dismissed 7 |
+| [research.image-1](hoods/research.image-1/README.md) | 1 | 0 | completed 1 |
+| [research.image-11](hoods/research.image-11/README.md) | 1 | 0 | completed 1 |
+| [research.image-13](hoods/research.image-13/README.md) | 1 | 0 | completed 1 |
+| [research.image-14](hoods/research.image-14/README.md) | 1 | 0 | completed 1 |
+| [research.image-15](hoods/research.image-15/README.md) | 1 | 0 | completed 1 |
+| [research.image-16](hoods/research.image-16/README.md) | 1 | 0 | completed 1 |
+| [research.image-17](hoods/research.image-17/README.md) | 1 | 0 | completed 1 |
+| [research.image-19](hoods/research.image-19/README.md) | 1 | 0 | completed 1 |
+| [research.image-8](hoods/research.image-8/README.md) | 1 | 0 | completed 1 |
+| [research.image-9](hoods/research.image-9/README.md) | 1 | 0 | completed 1 |
+| [research.k](hoods/research.k/README.md) | 7 | 0 | dismissed 7 |
+| [research.l](hoods/research.l/README.md) | 7 | 0 | dismissed 7 |
+| [research.m](hoods/research.m/README.md) | 7 | 0 | dismissed 7 |
+| [research.n](hoods/research.n/README.md) | 7 | 0 | dismissed 7 |
+| [research.o](hoods/research.o/README.md) | 7 | 0 | dismissed 7 |
+| [research.p](hoods/research.p/README.md) | 4 | 0 | completed 4 |
+| [research.q](hoods/research.q/README.md) | 7 | 0 | dismissed 7 |
+| [research.r](hoods/research.r/README.md) | 4 | 0 | completed 4 |
+| [research.s](hoods/research.s/README.md) | 5 | 0 | completed 5 |
+| [research.t](hoods/research.t/README.md) | 9 | 0 | completed 1, dismissed 8 |
+| [research.u](hoods/research.u/README.md) | 4 | 0 | completed 4 |
+| [research.v](hoods/research.v/README.md) | 4 | 0 | completed 4 |
+| [research.w](hoods/research.w/README.md) | 9 | 0 | completed 1, dismissed 8 |
+| [research.x](hoods/research.x/README.md) | 1 | 0 | completed 1 |
+| [research.y](hoods/research.y/README.md) | 8 | 0 | dismissed 8 |
+| [research.z](hoods/research.z/README.md) | 9 | 0 | completed 1, dismissed 8 |
 | [sase-100](hoods/sase-100/README.md) | 23 | 2 | completed 13, dismissed 1, failed 9 |
 | [sase-10j](hoods/sase-10j/README.md) | 4 | 0 | completed 2, dismissed 2 |
 | [sase-12o](hoods/sase-12o/README.md) | 8 | 1 | completed 5, dismissed 1, failed 2 |
