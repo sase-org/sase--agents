@@ -29,7 +29,7 @@
 | [sase-1yx.8.1.8.1.4](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.1.4.md) (session · 2) | sase-1yx.8.1.8.1 hood | completed 2 |
 | [sase-1yx.8.1.8.1.5](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.1.5.md) (session · 3) | sase-1yx.8.1.8.1 hood | completed 2, failed 1 |
 | [sase-1yx.8.1.8.1.6](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.1.6.md) (session · 3) | sase-1yx.8.1.8.1 hood | completed 2, failed 1 |
-| [sase-1yx.8.1.8.1.land](../bbugyi200.athena.sase-1yx.8.1.8.1.land/README.md) | sase-1yx.8.1.8.1 hood | waiting |
+| [sase-1yx.8.1.8.1.land](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.1.land.md) (session · 5) | sase-1yx.8.1.8.1 hood | active 2, completed 2, failed 1 |
 | [sase-1yx.8.1.1](../bbugyi200.athena.sase-1yx.8.1.1/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.2](../bbugyi200.athena.sase-1yx.8.1.2/README.md) | sase-1yx.8.1 hood | completed |
 | [sase-1yx.8.1.3](../bbugyi200.athena.sase-1yx.8.1.3/README.md) | sase-1yx.8.1 hood | completed |
