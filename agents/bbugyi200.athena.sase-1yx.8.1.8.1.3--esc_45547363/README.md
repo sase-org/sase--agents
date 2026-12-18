@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.8.1.8.1.3](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.1.3.md) / sase-1yx.8.1.8.1.3--esc\_45547363
 
-**Global name:** `bbugyi200.athena.sase-1yx.8.1.8.1.3--esc_45547363` · **State:** active · **Source run:** `run-48b309f79e787274b7917f1568f00b12`
+**Global name:** `bbugyi200.athena.sase-1yx.8.1.8.1.3--esc_45547363` · **State:** completed · **Source run:** `run-48b309f79e787274b7917f1568f00b12`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -11,12 +11,12 @@
 - Bead: [sase-1yx.8.1.8.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.8.1.8.1.3.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-18T06:27:43.111794+00:00
+- Timing: 2026-12-18T06:27:43.111794+00:00 → 2026-12-18T06:52:00.659948+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
