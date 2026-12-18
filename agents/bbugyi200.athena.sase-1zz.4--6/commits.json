@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797569557,"sha":"5854e7dcd15db87c1a32792be1e80658375fcefc","subject":"fix(release): wait for prompt artifacts before agent wait and list in exercise_release"}],"schema_version":2,"source_run_id":"run-f0793eb2684678fdb20bc144cac2d33b"}
