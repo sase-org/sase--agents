@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797560067,"sha":"27fb4546e337836fad4257441ae5f3c32baf915f","subject":"fix(release): skip release-run attempt check for abandoned and veto observations"}],"schema_version":2,"source_run_id":"run-d9998a34516dac4ba2e2cc251f89d8d2"}
