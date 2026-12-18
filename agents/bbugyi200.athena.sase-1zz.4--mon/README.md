@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zz](../../users/bbugyi200/machines/athena/hoods/sase-1zz/README.md) / [sase-1zz.4](../../sessions/bbugyi200.athena.sase-1zz.4.md) / sase-1zz.4--mon
 
-**Global name:** `bbugyi200.athena.sase-1zz.4--mon` · **State:** active · **Source run:** `run-dee1b8ae8e7dc43e70453002df313a9b`
+**Global name:** `bbugyi200.athena.sase-1zz.4--mon` · **State:** failed · **Source run:** `run-dee1b8ae8e7dc43e70453002df313a9b`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zz
 
@@ -11,8 +11,12 @@
 - Bead: [sase-1zz.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zz/sase-1zz.4.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-18T00:34:25.084545+00:00
+- Timing: 2026-12-18T00:34:25.084545+00:00 → 2026-12-18T00:47:58.486683+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 

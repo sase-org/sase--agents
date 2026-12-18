@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797555771,"sha":"473691b10aba4234f62a323d787efb8f86cfcb00","subject":"fix(release): accept refs/tags/ prefix in sealed manifest abandonment check"}],"schema_version":2,"source_run_id":"run-2c18947a01321b68c9ae736ca78f8c7d"}

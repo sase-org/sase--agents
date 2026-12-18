@@ -31,7 +31,7 @@
 |---|---|---|
 | [sase-1zz.1](../bbugyi200.athena.sase-1zz.1/README.md) | sase-1zz hood | completed |
 | [sase-1zz.2](../bbugyi200.athena.sase-1zz.2/README.md) | sase-1zz hood | completed |
-| [sase-1zz.4](../../sessions/bbugyi200.athena.sase-1zz.4.md) (session · 2) | sase-1zz hood | active 1, completed 1 |
+| [sase-1zz.4](../../sessions/bbugyi200.athena.sase-1zz.4.md) (session · 4) | sase-1zz hood | active 1, completed 2, failed 1 |
 | [sase-1zz.4](../bbugyi200.athena.sase-1zz.4/README.md) | sase-1zz hood | waiting |
 | [sase-1zz.5](../bbugyi200.athena.sase-1zz.5/README.md) | sase-1zz hood | waiting |
 | [sase-1zz.land](../bbugyi200.athena.sase-1zz.land/README.md) | sase-1zz hood | waiting |
