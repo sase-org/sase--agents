@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1163a08c3bb12dc88a4f069b5fb66725"}
+{"commits":[{"committed_at":1797633911,"sha":"b1080e1bd6ce44d2eadae7796c2ded378d630b9a","subject":"fix(agents-sync): make legacy lookup order-independent and verify linked recovery"}],"schema_version":2,"source_run_id":"run-1163a08c3bb12dc88a4f069b5fb66725"}

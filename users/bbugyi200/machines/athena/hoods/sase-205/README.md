@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-205
 
-**Global hood:** `bbugyi200.athena.sase-205` · **Runs:** 11 · **Sessions:** 2 · **States:** active 1, completed 7, failed 1, waiting 2
+**Global hood:** `bbugyi200.athena.sase-205` · **Runs:** 11 · **Sessions:** 2 · **States:** active 1, completed 8, failed 1, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-205.3.2--1](../../../../../../sessions/bbugyi200.athena.sase-205.3.2.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-18T21:15:18.729183+00:00 → 2026-12-18T21:18:27.223706+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-205.3.2--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-205.3.2--1/chat.md) |
-| [sase-205.3.3](../../../../../../agents/bbugyi200.athena.sase-205.3.3/README.md) | waiting | gemini-4-hydrogen-xhigh / agy | 20261218134320 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-205.3.3/prompt.md) |
+| [sase-205.3.3](../../../../../../agents/bbugyi200.athena.sase-205.3.3/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-18T21:47:51.895659+00:00 → 2026-12-18T22:46:22.038352+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-205.3.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-205.3.3/chat.md) |
 | [sase-205.3.1](../../../../../../agents/bbugyi200.athena.sase-205.3.1/README.md) | completed | gpt-6-luna / codex | 2026-12-18T19:26:45.516106+00:00 → 2026-12-18T21:19:21.580012+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-205.3.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-205.3.1/chat.md) |
 | [sase-205.3.land](../../../../../../agents/bbugyi200.athena.sase-205.3.land/README.md) | waiting | gemini-4-neon-high / agy | 20261218134321 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-205.3.land/prompt.md) |
 | [sase-205.land--mon](../../../../../../sessions/bbugyi200.athena.sase-205.land.md#member-mon) | completed | gpt-6.3-astra / codex | 2026-12-18T18:38:02.293712+00:00 → 2026-12-18T18:45:28.167376+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-205.land--mon/chat.md) |
