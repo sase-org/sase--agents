@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research](../../users/bbugyi200/machines/athena/hoods/research/README.md) / research.77.image
 
-**Global name:** `bbugyi200.athena.research.77.image` · **State:** waiting · **Source run:** `run-ddd91d281e0c70df58bff938e5a6251c`
+**Global name:** `bbugyi200.athena.research.77.image` · **State:** completed · **Source run:** `run-ddd91d281e0c70df58bff938e5a6251c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research
 
@@ -10,12 +10,42 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261218075716
+- Timing: 2026-12-18T13:29:34.614853+00:00 → 2026-12-18T13:36:54.150169+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/tale\_coder\_model\_routing\_and\_sizes/tale\_coder\_model\_routing\_and\_sizes.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261218075716/t… |
+| `diagrams` | {considered: 14, count: 3, manifest: 202612/tale\_coder\_model\_routing\_and\_sizes/tale\_coder\_model\_routing\_and\_sizes.diagrams.md, source\_ref: file:explicit:6d50257f8fd0ef4d042bb283, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/tale_coder_model_routing_and_sizes/tale_coder_model_routing_and_sizes.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261218075716/tale_coder_model_routing_and_sizes.diagrams-36a7ce8bf499.md
+  ref: file:explicit:768ca241104f0337a5d93209
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_25/sase/repos/research/202612/tale_coder_model_routing_and_sizes/tale_coder_model_routing_and_sizes.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 14
+count: 3
+manifest: 202612/tale_coder_model_routing_and_sizes/tale_coder_model_routing_and_sizes.diagrams.md
+source_ref: file:explicit:6d50257f8fd0ef4d042bb283
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

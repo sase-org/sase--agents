@@ -12,10 +12,29 @@
 - Provider: agy
 - Timing: 20261218074845
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/usage\_stats\_view/usage\_stats\_view.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261218074845/usage\_stats\_view-f0eaa4d55d78.md, ref: file:ex… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/usage_stats_view/usage_stats_view.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261218074845/usage_stats_view-f0eaa4d55d78.md
+  ref: file:explicit:794b38c5f154d3cc6eb862fc
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_23/sase/repos/research/202612/usage_stats_view/usage_stats_view.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -26,7 +45,7 @@
 | [research.76.gem](../bbugyi200.athena.research.76.gem/README.md) | research.76 hood | completed |
 | [research.76.grk](../bbugyi200.athena.research.76.grk/README.md) | research.76 hood | completed |
 | [research.76.image](../bbugyi200.athena.research.76.image/README.md) | research.76 hood | completed |
-| [research.76.plan](../bbugyi200.athena.research.76.plan/README.md) | research.76 hood | waiting |
+| [research.76.plan](../../sessions/bbugyi200.athena.research.76.plan.md) (session · 2) | research.76 hood | active 1, completed 1 |
 | [research.0.cdx](../bbugyi200.athena.research.0.cdx/README.md) | research hood | dismissed |
 | [research.0.cld](../bbugyi200.athena.research.0.cld/README.md) | research hood | dismissed |
 | [research.0.final](../bbugyi200.athena.research.0.final/README.md) | research hood | dismissed |
