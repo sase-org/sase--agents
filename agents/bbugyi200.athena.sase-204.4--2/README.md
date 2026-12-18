@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-204](../../users/bbugyi200/machines/athena/hoods/sase-204/README.md) / [sase-204.4](../../sessions/bbugyi200.athena.sase-204.4.md) / sase-204.4--2
 
-**Global name:** `bbugyi200.athena.sase-204.4--2` · **State:** waiting · **Source run:** `run-e1486dd84b1cc3ab842ff004a8686e74`
+**Global name:** `bbugyi200.athena.sase-204.4--2` · **State:** completed · **Source run:** `run-e1486dd84b1cc3ab842ff004a8686e74`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-204
 
@@ -11,12 +11,18 @@
 - Bead: [sase-204.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-204/sase-204.4.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261218161240
-- Commits: 0
+- Timing: 2026-12-18T21:43:02.025414+00:00 → 2026-12-18T21:54:20.243125+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`6bc5963`](https://github.com/sase-org/sase/commit/6bc596313dc5eb99a38fee1b0d778a4c013dbd1b) | docs(plan): document tale model routing in explain, reference, skill, and sizes | 2026-12-18 16:52:05 EST |
 
 ## Neighbors
 

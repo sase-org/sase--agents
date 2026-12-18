@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-204
 
-**Global hood:** `bbugyi200.athena.sase-204` · **Runs:** 18 · **Sessions:** 4 · **States:** completed 10, failed 6, waiting 2
+**Global hood:** `bbugyi200.athena.sase-204` · **Runs:** 18 · **Sessions:** 4 · **States:** completed 11, failed 6, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -21,6 +21,6 @@
 | [sase-204.1--plan](../../../../../../sessions/bbugyi200.athena.sase-204.1.md#member-plan) | completed | grok-4.6 / grok | 2026-12-18T13:51:44.574725+00:00 → 2026-12-18T14:04:00.469273+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-204.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-204.1--plan/chat.md) |
 | [sase-204.4--mon-0](../../../../../../sessions/bbugyi200.athena.sase-204.4.md#member-mon-0) | failed | grok-4.6 / grok | 2026-12-18T19:51:07.033293+00:00 → 2026-12-18T21:15:40.209248+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-204.4--mon-0/chat.md) |
 | [sase-204.1--mon](../../../../../../sessions/bbugyi200.athena.sase-204.1.md#member-mon) | failed | grok-4.6 / grok | 2026-12-18T14:02:59.248850+00:00 → 2026-12-18T14:11:02.246671+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-204.1--mon/chat.md) |
-| [sase-204.4--2](../../../../../../sessions/bbugyi200.athena.sase-204.4.md#member-2) | waiting | grok-4.6 / grok | 20261218161240 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-204.4--2/prompt.md) |
+| [sase-204.4--2](../../../../../../sessions/bbugyi200.athena.sase-204.4.md#member-2) | completed | grok-4.6 / grok | 2026-12-18T21:43:02.025414+00:00 → 2026-12-18T21:54:20.243125+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-204.4--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-204.4--2/chat.md) |
 | [sase-204.1--1](../../../../../../sessions/bbugyi200.athena.sase-204.1.md#member-1) | completed | grok-4.6 / grok | 2026-12-18T14:11:08.599747+00:00 → 2026-12-18T14:20:07.194846+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-204.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-204.1--1/chat.md) |
 | [sase-204.4--plan](../../../../../../sessions/bbugyi200.athena.sase-204.4.md#member-plan) | completed | grok-4.6 / grok | 2026-12-18T18:31:49.859093+00:00 → 2026-12-18T18:42:14.382757+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-204.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-204.4--plan/chat.md) |

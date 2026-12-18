@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["sase-204.4--mon-0 [failed]"]
   n0 --> n2
-  n3["sase-204.4--2 [waiting]"]
+  n3["sase-204.4--2 [completed]"]
   n0 --> n3
   n4["sase-204.4--plan [completed]"]
   n0 --> n4
@@ -26,8 +26,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-1"></a>1 | sase-204.4--1 | completed | grok-4.6 / grok | 2026-12-18T19:43:44.378262+00:00 → 2026-12-18T19:52:26.199048+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-204.4--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-204.4--1/chat.md) |
 | <a id="member-mon"></a>mon | sase-204.4--mon | failed | grok-4.6 / grok | 2026-12-18T18:40:56.667305+00:00 → 2026-12-18T19:43:44.758543+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-204.4--mon/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | sase-204.4--mon-0 | failed | grok-4.6 / grok | 2026-12-18T19:51:07.033293+00:00 → 2026-12-18T21:15:40.209248+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-204.4--mon-0/chat.md) |
-| <a id="member-2"></a>2 | sase-204.4--2 | waiting | grok-4.6 / grok | 20261218161240 | 0 | [Prompt](../agents/bbugyi200.athena.sase-204.4--2/prompt.md) | — |
+| <a id="member-2"></a>2 | sase-204.4--2 | completed | grok-4.6 / grok | 2026-12-18T21:43:02.025414+00:00 → 2026-12-18T21:54:20.243125+00:00 | [1](../agents/bbugyi200.athena.sase-204.4--2/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-204.4--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-204.4--2/chat.md) |
 | <a id="member-plan"></a>plan | sase-204.4--plan | completed | grok-4.6 / grok | 2026-12-18T18:31:49.859093+00:00 → 2026-12-18T18:42:14.382757+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-204.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-204.4--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 2 | sase | [`6bc5963`](https://github.com/sase-org/sase/commit/6bc596313dc5eb99a38fee1b0d778a4c013dbd1b) | docs(plan): document tale model routing in explain, reference, skill, and sizes | 2026-12-18 16:52:05 EST |
 
 ## Neighbors
 

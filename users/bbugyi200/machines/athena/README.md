@@ -1739,7 +1739,7 @@
 | [sase-1zy](hoods/sase-1zy/README.md) | 6 | 1 | active 1, completed 5 |
 | [sase-1zz](hoods/sase-1zz/README.md) | 20 | 1 | active 1, completed 12, failed 4, waiting 3 |
 | [sase-203](hoods/sase-203/README.md) | 6 | 0 | completed 3, waiting 3 |
-| [sase-204](hoods/sase-204/README.md) | 18 | 4 | completed 10, failed 6, waiting 2 |
+| [sase-204](hoods/sase-204/README.md) | 18 | 4 | completed 11, failed 6, waiting 1 |
 | [sase-205](hoods/sase-205/README.md) | 11 | 2 | active 1, completed 7, failed 1, waiting 2 |
 | [sase-208](hoods/sase-208/README.md) | 9 | 0 | completed 3, waiting 6 |
 | [sase-209](hoods/sase-209/README.md) | 6 | 1 | completed 2, failed 1, waiting 3 |
