@@ -27,7 +27,7 @@
 | [sase-208.3](../bbugyi200.athena.sase-208.3/README.md) | sase-208 hood | completed |
 | [sase-208.4](../bbugyi200.athena.sase-208.4/README.md) | sase-208 hood | waiting |
 | [sase-208.5](../bbugyi200.athena.sase-208.5/README.md) | sase-208 hood | completed |
-| [sase-208.6](../bbugyi200.athena.sase-208.6/README.md) | sase-208 hood | waiting |
+| [sase-208.6](../bbugyi200.athena.sase-208.6/README.md) | sase-208 hood | completed |
 | [sase-208.7](../../sessions/bbugyi200.athena.sase-208.7.md) (session · 3) | sase-208 hood | completed 1, failed 1, waiting 1 |
 | [sase-208.8](../bbugyi200.athena.sase-208.8/README.md) | sase-208 hood | waiting |
 | [sase-208.land](../bbugyi200.athena.sase-208.land/README.md) | sase-208 hood | waiting |
