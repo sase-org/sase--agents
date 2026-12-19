@@ -25,4 +25,4 @@
 |---|---|---|
 | [sase-209.2](../../sessions/bbugyi200.athena.sase-209.2.md) (session · 3) | sase-209 hood | completed 2, failed 1 |
 | [sase-209.3](../bbugyi200.athena.sase-209.3/README.md) | sase-209 hood | completed |
-| [sase-209.land](../bbugyi200.athena.sase-209.land/README.md) | sase-209 hood | waiting |
+| [sase-209.land](../../sessions/bbugyi200.athena.sase-209.land.md) (session · 9) | sase-209 hood | completed 5, failed 4 |

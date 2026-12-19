@@ -35,4 +35,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-209.1](../agents/bbugyi200.athena.sase-209.1/README.md) | sase-209 hood | completed |
 | [sase-209.3](../agents/bbugyi200.athena.sase-209.3/README.md) | sase-209 hood | completed |
-| [sase-209.land](../agents/bbugyi200.athena.sase-209.land/README.md) | sase-209 hood | waiting |
+| [sase-209.land](bbugyi200.athena.sase-209.land.md) (session · 9) | sase-209 hood | completed 5, failed 4 |
