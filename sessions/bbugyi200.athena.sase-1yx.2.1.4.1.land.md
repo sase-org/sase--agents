@@ -77,7 +77,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-1yx.10.1.2](../agents/bbugyi200.athena.sase-1yx.10.1.2/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10.1.3](../agents/bbugyi200.athena.sase-1yx.10.1.3/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.10.1.4](../agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | sase-1yx hood | waiting |
-| [sase-1yx.10.1.5](../agents/bbugyi200.athena.sase-1yx.10.1.5/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.10.1.5](../agents/bbugyi200.athena.sase-1yx.10.1.5/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10.1.6](../agents/bbugyi200.athena.sase-1yx.10.1.6/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.10.1.7](../agents/bbugyi200.athena.sase-1yx.10.1.7/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.10.1.land](../agents/bbugyi200.athena.sase-1yx.10.1.land/README.md) | sase-1yx hood | waiting |
