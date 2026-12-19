@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.10](../../sessions/bbugyi200.athena.sase-1yx.10.md) / sase-1yx.10--mon
 
-**Global name:** `bbugyi200.athena.sase-1yx.10--mon` · **State:** active · **Source run:** `run-094c6d019156e2277227f6d61830f79a`
+**Global name:** `bbugyi200.athena.sase-1yx.10--mon` · **State:** completed · **Source run:** `run-094c6d019156e2277227f6d61830f79a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
@@ -12,13 +12,25 @@
 - Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-19T05:45:41.801803+00:00
+- Timing: 2026-12-19T05:45:41.801803+00:00 → 2026-12-19T05:49:04.238068+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-1yx.10.1.1](../bbugyi200.athena.sase-1yx.10.1.1/README.md) | descendant | active |
+| [sase-1yx.10.1.2](../bbugyi200.athena.sase-1yx.10.1.2/README.md) | descendant | active |
+| [sase-1yx.10.1.3](../bbugyi200.athena.sase-1yx.10.1.3/README.md) | descendant | waiting |
+| [sase-1yx.10.1.4](../bbugyi200.athena.sase-1yx.10.1.4/README.md) | descendant | waiting |
+| [sase-1yx.10.1.5](../bbugyi200.athena.sase-1yx.10.1.5/README.md) | descendant | waiting |
+| [sase-1yx.10.1.6](../bbugyi200.athena.sase-1yx.10.1.6/README.md) | descendant | waiting |
+| [sase-1yx.10.1.7](../bbugyi200.athena.sase-1yx.10.1.7/README.md) | descendant | waiting |
+| [sase-1yx.10.1.land](../bbugyi200.athena.sase-1yx.10.1.land/README.md) | descendant | waiting |
 | [sase-1yx.1](../bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.11](../bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.2](../../sessions/bbugyi200.athena.sase-1yx.2.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
