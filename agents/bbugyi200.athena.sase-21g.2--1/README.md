@@ -23,5 +23,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-21g.1](../bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
-| [sase-21g.3](../../sessions/bbugyi200.athena.sase-21g.3.md) (session · 3) | sase-21g hood | active 1, completed 1, failed 1 |
-| [sase-21g.land](../bbugyi200.athena.sase-21g.land/README.md) | sase-21g hood | waiting |
+| [sase-21g.3](../../sessions/bbugyi200.athena.sase-21g.3.md) (session · 3) | sase-21g hood | completed 2, failed 1 |
+| [sase-21g.land](../../sessions/bbugyi200.athena.sase-21g.land.md) (session · 3) | sase-21g hood | active 2, completed 1 |

@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-21g.3--plan [completed]"]
   n1["sase-21g.3--mon [failed]"]
   n0 --> n1
-  n2["sase-21g.3--1 [active]"]
+  n2["sase-21g.3--1 [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-21g.3--plan | completed | gpt-6-luna / codex | 2026-12-19T17:30:38.697743+00:00 → 2026-12-19T18:23:39.143707+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21g.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21g.3--plan/chat.md) |
 | <a id="member-mon"></a>mon | sase-21g.3--mon | failed | gpt-6-luna / codex | 2026-12-19T18:21:17.684680+00:00 → 2026-12-19T18:26:28.616696+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21g.3--mon/chat.md) |
-| <a id="member-1"></a>1 | sase-21g.3--1 | active | gpt-6-luna / codex | 2026-12-19T18:26:28.550785+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21g.3--1/prompt.md) | — |
+| <a id="member-1"></a>1 | sase-21g.3--1 | completed | gpt-6-luna / codex | 2026-12-19T18:26:28.550785+00:00 → 2026-12-19T18:32:50.672710+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21g.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21g.3--1/chat.md) |
 
 ## Neighbors
 
@@ -29,4 +29,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-21g.1](../agents/bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
 | [sase-21g.2](bbugyi200.athena.sase-21g.2.md) (session · 4) | sase-21g hood | completed 3, failed 1 |
-| [sase-21g.land](../agents/bbugyi200.athena.sase-21g.land/README.md) | sase-21g hood | waiting |
+| [sase-21g.land](bbugyi200.athena.sase-21g.land.md) (session · 3) | sase-21g hood | active 2, completed 1 |
