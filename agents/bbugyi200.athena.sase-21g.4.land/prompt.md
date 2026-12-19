@@ -1,7 +1,7 @@
+%auto
 #gh:gh_sase-org__sase
 %id(land, clan=sase-21g.4, bead=sase-21g.4)
 %model:@large
-%auto
 %w(sase-21g.4.1,sase-21g.4.2,sase-21g.4.3,sase-21g.4.4, for_epic=false)
 %w(bead=sase-21g.4.1)
 %w(bead=sase-21g.4.2)
