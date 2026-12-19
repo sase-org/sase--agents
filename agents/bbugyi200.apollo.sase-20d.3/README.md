@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-20d](../../users/bbugyi200/machines/apollo/hoods/sase-20d/README.md) / sase-20d.3
 
-**Global name:** `bbugyi200.apollo.sase-20d.3` · **State:** waiting · **Source run:** `run-d25d552d230d589abbaa4816ec56f771`
+**Global name:** `bbugyi200.apollo.sase-20d.3` · **State:** completed · **Source run:** `run-d25d552d230d589abbaa4816ec56f771`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-20d
 
@@ -12,12 +12,12 @@
 - Epic: [sase-20d](https://github.com/sase-org/sase--beads/blob/main/pages/sase-20d/README.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 20261218135337
+- Timing: 2026-12-19T13:43:56.851425+00:00 → 2026-12-19T14:10:00.493228+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-20d
 
-**Global hood:** `bbugyi200.apollo.sase-20d` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 3, failed 1, waiting 5
+**Global hood:** `bbugyi200.apollo.sase-20d` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 4, failed 1, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -14,5 +14,5 @@
 | [sase-20d.land](../../../../../../agents/bbugyi200.apollo.sase-20d.land/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218135341 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.land/prompt.md) |
 | [sase-20d.2](../../../../../../agents/bbugyi200.apollo.sase-20d.2/README.md) | active | muse-spark-1.3-contributor / muse | 2026-12-19T00:39:19.985836+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.2/prompt.md) |
 | [sase-20d.1](../../../../../../agents/bbugyi200.apollo.sase-20d.1/README.md) | completed | gpt-6-luna / codex | 2026-12-18T18:57:21.134365+00:00 → 2026-12-19T00:38:53.577454+00:00 | 2 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.1/chat.md) |
-| [sase-20d.3](../../../../../../agents/bbugyi200.apollo.sase-20d.3/README.md) | waiting | gemini-4-hydrogen-xhigh / agy | 20261218135337 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.3/prompt.md) |
+| [sase-20d.3](../../../../../../agents/bbugyi200.apollo.sase-20d.3/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T13:43:56.851425+00:00 → 2026-12-19T14:10:00.493228+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.3/chat.md) |
 | [sase-20d.2--1](../../../../../../sessions/bbugyi200.apollo.sase-20d.2.md#member-1) | completed | gpt-6.3-astra / codex | 2026-12-19T13:28:21.007343+00:00 → 2026-12-19T13:43:35.449653+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.2--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.2--1/chat.md) |

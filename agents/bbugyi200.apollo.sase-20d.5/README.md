@@ -26,7 +26,7 @@
 | [sase-20d.1](../bbugyi200.apollo.sase-20d.1/README.md) | sase-20d hood | completed |
 | [sase-20d.2](../../sessions/bbugyi200.apollo.sase-20d.2.md) (session · 3) | sase-20d hood | completed 2, failed 1 |
 | [sase-20d.2](../bbugyi200.apollo.sase-20d.2/README.md) | sase-20d hood | active |
-| [sase-20d.3](../bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | waiting |
+| [sase-20d.3](../bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | completed |
 | [sase-20d.4](../bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | waiting |
 | [sase-20d.6](../bbugyi200.apollo.sase-20d.6/README.md) | sase-20d hood | waiting |
 | [sase-20d.land](../bbugyi200.apollo.sase-20d.land/README.md) | sase-20d hood | waiting |
