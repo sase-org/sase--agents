@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-21g` · Members: 3 · Bead: [sase-21g](
 ```mermaid
 flowchart TD
   n0["sase-21g.land--gate [completed]"]
-  n1["sase-21g.land--mon [active]"]
+  n1["sase-21g.land--mon [completed]"]
   n0 --> n1
   n2["sase-21g.land--plan [active]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-21g.land--gate | completed | gpt-6.3-astra / codex | 2026-12-19T18:43:59.555086+00:00 → 2026-12-19T18:44:29.497612+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21g.land--gate/chat.md) |
-| <a id="member-mon"></a>mon | sase-21g.land--mon | active | gpt-6.3-astra / codex | 2026-12-19T18:44:27.693734+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-21g.land--mon | completed | gpt-6.3-astra / codex | 2026-12-19T18:44:27.693734+00:00 → 2026-12-19T18:48:26.321456+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21g.land--mon/chat.md) |
 | <a id="member-plan"></a>plan | sase-21g.land--plan | active | gpt-6.3-astra / codex | 2026-12-19T18:33:33.268376+00:00 → 2026-12-19T18:44:37.138097+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21g.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21g.land--plan/chat.md) |
 
 ## Neighbors
@@ -30,3 +30,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-21g.1](../agents/bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
 | [sase-21g.2](bbugyi200.athena.sase-21g.2.md) (session · 4) | sase-21g hood | completed 3, failed 1 |
 | [sase-21g.3](bbugyi200.athena.sase-21g.3.md) (session · 3) | sase-21g hood | completed 2, failed 1 |
+| [sase-21g.4.1](../agents/bbugyi200.athena.sase-21g.4.1/README.md) | sase-21g hood | active |
+| [sase-21g.4.2](../agents/bbugyi200.athena.sase-21g.4.2/README.md) | sase-21g hood | completed |
+| [sase-21g.4.3](../agents/bbugyi200.athena.sase-21g.4.3/README.md) | sase-21g hood | waiting |
+| [sase-21g.4.4](../agents/bbugyi200.athena.sase-21g.4.4/README.md) | sase-21g hood | waiting |
+| [sase-21g.4.land](../agents/bbugyi200.athena.sase-21g.4.land/README.md) | sase-21g hood | waiting |

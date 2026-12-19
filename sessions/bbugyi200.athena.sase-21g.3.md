@@ -29,4 +29,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-21g.1](../agents/bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
 | [sase-21g.2](bbugyi200.athena.sase-21g.2.md) (session · 4) | sase-21g hood | completed 3, failed 1 |
-| [sase-21g.land](bbugyi200.athena.sase-21g.land.md) (session · 3) | sase-21g hood | active 2, completed 1 |
+| [sase-21g.4.1](../agents/bbugyi200.athena.sase-21g.4.1/README.md) | sase-21g hood | active |
+| [sase-21g.4.2](../agents/bbugyi200.athena.sase-21g.4.2/README.md) | sase-21g hood | completed |
+| [sase-21g.4.3](../agents/bbugyi200.athena.sase-21g.4.3/README.md) | sase-21g hood | waiting |
+| [sase-21g.4.4](../agents/bbugyi200.athena.sase-21g.4.4/README.md) | sase-21g hood | waiting |
+| [sase-21g.4.land](../agents/bbugyi200.athena.sase-21g.4.land/README.md) | sase-21g hood | waiting |
+| [sase-21g.land](bbugyi200.athena.sase-21g.land.md) (session · 3) | sase-21g hood | active 1, completed 2 |
