@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-cae68b56f40ce7450609e7d5220209de"}
+{"commits":[{"committed_at":1797666273,"sha":"07be5c23492af34396b445e14c57e8aceec7607a","subject":"feat(gateway): validate gate identity in mobile actions"}],"schema_version":2,"source_run_id":"run-cae68b56f40ce7450609e7d5220209de"}
