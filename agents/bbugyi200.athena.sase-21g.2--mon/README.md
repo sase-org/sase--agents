@@ -1,0 +1,28 @@
+# Agent: sase-21g.2--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21g](../../users/bbugyi200/machines/athena/hoods/sase-21g/README.md) / [sase-21g.2](../../sessions/bbugyi200.athena.sase-21g.2.md) / sase-21g.2--mon
+
+**Global name:** `bbugyi200.athena.sase-21g.2--mon` · **State:** failed · **Source run:** `run-8a09dfdeb86d0ca2b5238a78da9593a9`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21g
+
+## Summary
+
+- Bead: [sase-21g.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/sase-21g.2.md)
+- Epic: [sase-21g](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/README.md)
+- Model: grok-4.6
+- Provider: grok
+- Timing: 2026-12-19T16:38:22.310398+00:00 → 2026-12-19T16:46:57.099715+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-21g.1](../bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
+| [sase-21g.3](../bbugyi200.athena.sase-21g.3/README.md) | sase-21g hood | waiting |
+| [sase-21g.land](../bbugyi200.athena.sase-21g.land/README.md) | sase-21g hood | waiting |

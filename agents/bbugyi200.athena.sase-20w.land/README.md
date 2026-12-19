@@ -24,4 +24,5 @@
 |---|---|---|
 | [sase-20w.1](../bbugyi200.athena.sase-20w.1/README.md) | sase-20w hood | completed |
 | [sase-20w.2](../bbugyi200.athena.sase-20w.2/README.md) | sase-20w hood | completed |
+| [sase-20w.3](../../sessions/bbugyi200.athena.sase-20w.3.md) (session · 2) | sase-20w hood | active 1, completed 1 |
 | [sase-20w.3](../bbugyi200.athena.sase-20w.3/README.md) | sase-20w hood | completed |
