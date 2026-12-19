@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-1yx.8.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1yx_8_1_land__plan-261218_194332.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_1yx_8_1_land__code-261218_194332.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_bob_real_mix.md
 
 

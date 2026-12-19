@@ -1733,12 +1733,12 @@
 | [sase-1xe](hoods/sase-1xe/README.md) | 18 | 4 | completed 18 |
 | [sase-1xx](hoods/sase-1xx/README.md) | 11 | 1 | completed 11 |
 | [sase-1yu](hoods/sase-1yu/README.md) | 12 | 1 | completed 12 |
-| [sase-1yx](hoods/sase-1yx/README.md) | 199 | 32 | active 17, completed 156, failed 17, waiting 9 |
+| [sase-1yx](hoods/sase-1yx/README.md) | 199 | 32 | active 15, completed 158, failed 17, waiting 9 |
 | [sase-1zk](hoods/sase-1zk/README.md) | 27 | 6 | completed 24, failed 3 |
 | [sase-1zt](hoods/sase-1zt/README.md) | 11 | 2 | completed 9, failed 2 |
 | [sase-1zv](hoods/sase-1zv/README.md) | 13 | 4 | active 1, completed 12 |
 | [sase-1zy](hoods/sase-1zy/README.md) | 6 | 1 | active 1, completed 5 |
-| [sase-1zz](hoods/sase-1zz/README.md) | 52 | 5 | active 3, completed 36, failed 9, waiting 4 |
+| [sase-1zz](hoods/sase-1zz/README.md) | 52 | 5 | active 2, completed 37, failed 9, waiting 4 |
 | [sase-203](hoods/sase-203/README.md) | 6 | 0 | completed 3, waiting 3 |
 | [sase-204](hoods/sase-204/README.md) | 18 | 4 | completed 11, failed 6, waiting 1 |
 | [sase-205](hoods/sase-205/README.md) | 13 | 3 | active 1, completed 11, failed 1 |

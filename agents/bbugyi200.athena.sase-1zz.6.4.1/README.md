@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zz](../../users/bbugyi200/machines/athena/hoods/sase-1zz/README.md) / sase-1zz.6.4.1
 
-**Global name:** `bbugyi200.athena.sase-1zz.6.4.1` · **State:** active · **Source run:** `run-7a07de8c8ee4408b34e3ec5c326dc81b`
+**Global name:** `bbugyi200.athena.sase-1zz.6.4.1` · **State:** completed · **Source run:** `run-7a07de8c8ee4408b34e3ec5c326dc81b`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zz
 
@@ -12,12 +12,18 @@
 - Epic: [sase-1zz.6.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zz/sase-1zz.6.4.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 2026-12-19T05:29:38.630544+00:00
-- Commits: 0
+- Timing: 2026-12-19T05:29:38.630544+00:00 → 2026-12-19T05:54:59.461200+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`33088cb`](https://github.com/sase-org/sase/commit/33088cb5ba6871b3f98389f0d5ba46778badb3e4) | fix(tests,tui): register snippet.apply\_retry and split oversized tests | 2026-12-19 00:53:38 EST |
 
 ## Neighbors
 

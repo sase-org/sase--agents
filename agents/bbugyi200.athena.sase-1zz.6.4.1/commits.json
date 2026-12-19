@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7a07de8c8ee4408b34e3ec5c326dc81b"}
+{"commits":[{"committed_at":1797659618,"sha":"33088cb5ba6871b3f98389f0d5ba46778badb3e4","subject":"fix(tests,tui): register snippet.apply_retry and split oversized tests"}],"schema_version":2,"source_run_id":"run-7a07de8c8ee4408b34e3ec5c326dc81b"}

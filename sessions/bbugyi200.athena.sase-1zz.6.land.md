@@ -51,7 +51,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-1zz.6.1](bbugyi200.athena.sase-1zz.6.1.md) (session · 7) | sase-1zz.6 hood | completed 5, failed 2 |
 | [sase-1zz.6.2](bbugyi200.athena.sase-1zz.6.2.md) (session · 4) | sase-1zz.6 hood | completed 3, failed 1 |
 | [sase-1zz.6.3](../agents/bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz.6 hood | completed |
-| [sase-1zz.6.4.1](../agents/bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz.6 hood | active |
+| [sase-1zz.6.4.1](../agents/bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz.6 hood | completed |
 | [sase-1zz.6.4.2](../agents/bbugyi200.athena.sase-1zz.6.4.2/README.md) | sase-1zz.6 hood | waiting |
 | [sase-1zz.6.4.3](../agents/bbugyi200.athena.sase-1zz.6.4.3/README.md) | sase-1zz.6 hood | waiting |
 | [sase-1zz.6.4.land](../agents/bbugyi200.athena.sase-1zz.6.4.land/README.md) | sase-1zz.6 hood | waiting |

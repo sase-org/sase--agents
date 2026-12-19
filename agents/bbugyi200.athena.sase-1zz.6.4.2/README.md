@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1zz.6.4.1](../bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz.6.4 hood | active |
+| [sase-1zz.6.4.1](../bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz.6.4 hood | completed |
 | [sase-1zz.6.4.3](../bbugyi200.athena.sase-1zz.6.4.3/README.md) | sase-1zz.6.4 hood | waiting |
 | [sase-1zz.6.4.land](../bbugyi200.athena.sase-1zz.6.4.land/README.md) | sase-1zz.6.4 hood | waiting |
 | [sase-1zz.6.1](../../sessions/bbugyi200.athena.sase-1zz.6.1.md) (session · 7) | sase-1zz.6 hood | completed 5, failed 2 |
