@@ -13,7 +13,7 @@
 - Model: gpt-6-luna
 - Provider: codex
 - Timing: 2026-12-18T18:57:21.134365+00:00 → 2026-12-19T00:38:53.577454+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,11 +24,13 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | sase | [`3393e5f`](https://github.com/sase-org/sase/commit/3393e5f06ff6d5215924b9d2dcd9e59f31013b62) | feat(legend): implement legend proposal gates, research checks, and gate transport | 2026-12-18 18:43:13 EST |
+| sase | [`3916f0c`](https://github.com/sase-org/sase/commit/3916f0cf329303a19a20fe74e076f9754a79864d) | feat(beads): bind assigned bead work to turns | 2026-12-18 19:36:48 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-20d.2](../../sessions/bbugyi200.apollo.sase-20d.2.md) (session · 3) | sase-20d hood | completed 2, failed 1 |
 | [sase-20d.2](../bbugyi200.apollo.sase-20d.2/README.md) | sase-20d hood | active |
 | [sase-20d.3](../bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | waiting |
 | [sase-20d.4](../bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | waiting |
