@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-20v](../../users/bbugyi200/machines/athena/hoods/sase-20v/README.md) / sase-20v.1.1
 
-**Global name:** `bbugyi200.athena.sase-20v.1.1` · **State:** active · **Source run:** `run-97a124d5e9f5e6241807588b33ea9dcc`
+**Global name:** `bbugyi200.athena.sase-20v.1.1` · **State:** completed · **Source run:** `run-97a124d5e9f5e6241807588b33ea9dcc`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-20v
 
@@ -12,12 +12,12 @@
 - Epic: [sase-20v.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-20v/sase-20v.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-19T13:41:01.076441+00:00
+- Timing: 2026-12-19T13:41:01.076441+00:00 → 2026-12-19T14:51:55.851989+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
