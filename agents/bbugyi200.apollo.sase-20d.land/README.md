@@ -28,4 +28,4 @@
 | [sase-20d.3](../bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | completed |
 | [sase-20d.4](../bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | completed |
 | [sase-20d.5](../bbugyi200.apollo.sase-20d.5/README.md) | sase-20d hood | completed |
-| [sase-20d.6](../bbugyi200.apollo.sase-20d.6/README.md) | sase-20d hood | waiting |
+| [sase-20d.6](../../sessions/bbugyi200.apollo.sase-20d.6.md) (session · 2) | sase-20d hood | active 1, completed 1 |
