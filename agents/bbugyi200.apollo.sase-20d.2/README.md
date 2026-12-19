@@ -25,7 +25,7 @@
 |---|---|---|
 | [sase-20d.1](../bbugyi200.apollo.sase-20d.1/README.md) | sase-20d hood | completed |
 | [sase-20d.3](../bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | completed |
-| [sase-20d.4](../bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | waiting |
-| [sase-20d.5](../bbugyi200.apollo.sase-20d.5/README.md) | sase-20d hood | waiting |
+| [sase-20d.4](../bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | completed |
+| [sase-20d.5](../bbugyi200.apollo.sase-20d.5/README.md) | sase-20d hood | completed |
 | [sase-20d.6](../bbugyi200.apollo.sase-20d.6/README.md) | sase-20d hood | waiting |
 | [sase-20d.land](../bbugyi200.apollo.sase-20d.land/README.md) | sase-20d hood | waiting |

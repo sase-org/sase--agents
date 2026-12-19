@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-20d.1](../agents/bbugyi200.apollo.sase-20d.1/README.md) | sase-20d hood | completed |
 | [sase-20d.3](../agents/bbugyi200.apollo.sase-20d.3/README.md) | sase-20d hood | completed |
-| [sase-20d.4](../agents/bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | waiting |
-| [sase-20d.5](../agents/bbugyi200.apollo.sase-20d.5/README.md) | sase-20d hood | waiting |
+| [sase-20d.4](../agents/bbugyi200.apollo.sase-20d.4/README.md) | sase-20d hood | completed |
+| [sase-20d.5](../agents/bbugyi200.apollo.sase-20d.5/README.md) | sase-20d hood | completed |
 | [sase-20d.6](../agents/bbugyi200.apollo.sase-20d.6/README.md) | sase-20d hood | waiting |
 | [sase-20d.land](../agents/bbugyi200.apollo.sase-20d.land/README.md) | sase-20d hood | waiting |

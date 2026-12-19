@@ -2,15 +2,15 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-20d
 
-**Global hood:** `bbugyi200.apollo.sase-20d` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 4, failed 1, waiting 4
+**Global hood:** `bbugyi200.apollo.sase-20d` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 6, failed 1, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-20d.2--mon](../../../../../../sessions/bbugyi200.apollo.sase-20d.2.md#member-mon) | failed | gpt-6.3-astra / codex | 2026-12-19T11:26:11.122437+00:00 → 2026-12-19T13:28:21.508369+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.2--mon/chat.md) |
 | [sase-20d.2--plan](../../../../../../sessions/bbugyi200.apollo.sase-20d.2.md#member-plan) | completed | gpt-6.3-astra / codex | 2026-12-19T11:10:20.449783+00:00 → 2026-12-19T11:27:09.107814+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.2--plan/chat.md) |
-| [sase-20d.5](../../../../../../agents/bbugyi200.apollo.sase-20d.5/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261218135339 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.5/prompt.md) |
+| [sase-20d.5](../../../../../../agents/bbugyi200.apollo.sase-20d.5/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-19T14:40:25.996220+00:00 → 2026-12-19T15:04:40.030084+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.5/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.5/chat.md) |
 | [sase-20d.6](../../../../../../agents/bbugyi200.apollo.sase-20d.6/README.md) | waiting | gpt-6-luna / codex | 20261218135340 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.6/prompt.md) |
-| [sase-20d.4](../../../../../../agents/bbugyi200.apollo.sase-20d.4/README.md) | waiting | grok-4.6 / grok | 20261218135338 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.4/prompt.md) |
+| [sase-20d.4](../../../../../../agents/bbugyi200.apollo.sase-20d.4/README.md) | completed | grok-4.6 / grok | 2026-12-19T14:10:27.792601+00:00 → 2026-12-19T14:38:23.652751+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.4/chat.md) |
 | [sase-20d.land](../../../../../../agents/bbugyi200.apollo.sase-20d.land/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218135341 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.land/prompt.md) |
 | [sase-20d.2](../../../../../../agents/bbugyi200.apollo.sase-20d.2/README.md) | active | muse-spark-1.3-contributor / muse | 2026-12-19T00:39:19.985836+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.2/prompt.md) |
 | [sase-20d.1](../../../../../../agents/bbugyi200.apollo.sase-20d.1/README.md) | completed | gpt-6-luna / codex | 2026-12-18T18:57:21.134365+00:00 → 2026-12-19T00:38:53.577454+00:00 | 2 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-20d.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-20d.1/chat.md) |
