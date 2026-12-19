@@ -1,0 +1,10 @@
+%model:@small
+#gh:gh_sase-org__sase @plan:202612/telegram_receiver_recovery.md
+
+The above plan has been reviewed and approved. Implement it now.
+
+%macros_enabled:false
+Reviewer decisions for this plan (final · reviewer via ACE):
+- recover_receiver = restart (planner default: restart). Implement the "recover_receiver = restart" branch; ignore "recover_receiver = defer". Context: "Restart Athena's receiver if still stuck, allowing queued Telegram taps on open gates to take effect?".
+Implement only the branches selected above.
+%macros_enabled:true
