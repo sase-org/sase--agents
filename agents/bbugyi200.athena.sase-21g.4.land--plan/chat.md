@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-21g.4.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_21g_4_land__plan-261219_134636.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_21g_4_land__code-261219_134636.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/preserve_worker_questions.md
 
 

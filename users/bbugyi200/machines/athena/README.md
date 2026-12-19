@@ -2013,7 +2013,7 @@
 | [sase-20s](hoods/sase-20s/README.md) | 7 | 2 | completed 7 |
 | [sase-20v](hoods/sase-20v/README.md) | 12 | 2 | completed 12 |
 | [sase-20w](hoods/sase-20w/README.md) | 8 | 2 | active 1, completed 7 |
-| [sase-21g](hoods/sase-21g/README.md) | 19 | 5 | active 3, completed 14, failed 2 |
+| [sase-21g](hoods/sase-21g/README.md) | 19 | 5 | active 1, completed 16, failed 2 |
 | [sase-21n](hoods/sase-21n/README.md) | 4 | 0 | active 1, completed 1, waiting 2 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
