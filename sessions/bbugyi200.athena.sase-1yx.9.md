@@ -2,15 +2,23 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.9
 
-Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 2 · Bead: [sase-1yx.9](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.9.md)
+Owner: `bbugyi200.athena` · Hood: `sase-1yx` · Members: 6 · Bead: [sase-1yx.9](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.9.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["sase-1yx.9--plan [completed]"]
-  n1["sase-1yx.9--gate [active]"]
+  n1["sase-1yx.9--esc [completed]"]
   n0 --> n1
+  n2["sase-1yx.9--1 [completed]"]
+  n0 --> n2
+  n3["sase-1yx.9--gate [completed]"]
+  n0 --> n3
+  n4["sase-1yx.9--2 [active]"]
+  n0 --> n4
+  n5["sase-1yx.9--gate-0 [completed]"]
+  n0 --> n5
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +26,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-1yx.9--plan | completed | gpt-6-luna / codex | 2026-12-19T05:29:22.540173+00:00 → 2026-12-19T05:32:50.898599+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.9--plan/chat.md) |
-| <a id="member-gate"></a>gate | sase-1yx.9--gate | active | gpt-6-luna / codex | 2026-12-19T05:32:43.545499+00:00 | 0 | — | — |
+| <a id="member-esc"></a>esc | sase-1yx.9--esc | completed | gpt-6.3-astra / codex | 2026-12-19T11:24:50.863645+00:00 → 2026-12-19T11:31:00.123545+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--esc/chat.md) |
+| <a id="member-1"></a>1 | sase-1yx.9--1 | completed | gpt-6-luna / codex | 2026-12-19T11:01:02.161587+00:00 → 2026-12-19T11:31:00.123545+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.9--1/chat.md) |
+| <a id="member-gate"></a>gate | sase-1yx.9--gate | completed | gpt-6-luna / codex | 2026-12-19T10:56:23.667333+00:00 → 2026-12-19T10:59:58.016334+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--gate/chat.md) |
+| <a id="member-2"></a>2 | sase-1yx.9--2 | active | gpt-6.3-astra / codex | 2026-12-19T11:36:21.057445+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--2/prompt.md) | — |
+| <a id="member-gate-0"></a>gate-0 | sase-1yx.9--gate-0 | completed | gpt-6.3-astra / codex | 2026-12-19T11:33:45.996675+00:00 → 2026-12-19T11:35:24.660763+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--gate-0/chat.md) |
 
 ## Neighbors
 
@@ -35,7 +47,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.10.1.7](bbugyi200.athena.sase-1yx.10.1.7.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.10.1.7.1.1](../agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10.1.7.1.2](../agents/bbugyi200.athena.sase-1yx.10.1.7.1.2/README.md) | sase-1yx hood | completed |
-| [sase-1yx.10.1.7.1.3](../agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.10.1.7.1.3](../agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10.1.7.1.land](../agents/bbugyi200.athena.sase-1yx.10.1.7.1.land/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.10.1.land](../agents/bbugyi200.athena.sase-1yx.10.1.land/README.md) | sase-1yx hood | waiting |
 | [sase-1yx.11](../agents/bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |

@@ -2,22 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / sase-1yx.10.1.7.1.3
 
-**Global name:** `bbugyi200.athena.sase-1yx.10.1.7.1.3` · **State:** waiting · **Source run:** `run-40cb0645327eb51bcaeeaf2116105ff9`
+**Global name:** `bbugyi200.athena.sase-1yx.10.1.7.1.3` · **State:** completed · **Source run:** `run-12c78390a4aa5a816626731a5f755319`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
 
 ## Summary
 
 - Bead: [sase-1yx.10.1.7.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.10.1.7.1.3.md)
-- Epic: [sase-1yx.10.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.10.1.7.1.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 20261219034930
-- Commits: 0
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-19T10:58:55.722301+00:00 → 2026-12-19T11:43:05.282444+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`dc989f5`](https://github.com/sase-org/sase/commit/dc989f54aeebf6e4e04d3e60f6a0ce6a7c6a835c) | build(deps): advance sase-core for v3 gateway questions and pending actions | 2026-12-19 06:38:02 EST |
 
 ## Neighbors
 
