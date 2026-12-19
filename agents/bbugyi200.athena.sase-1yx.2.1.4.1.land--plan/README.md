@@ -73,7 +73,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-1yx.10.1.7.1.3](../bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | sase-1yx hood | completed |
 | [sase-1yx.10.1.7.1.land](../../sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md) (session · 3) | sase-1yx hood | completed 3 |
 | [sase-1yx.10.1.land](../bbugyi200.athena.sase-1yx.10.1.land/README.md) | sase-1yx hood | completed |
-| [sase-1yx.11](../../sessions/bbugyi200.athena.sase-1yx.11.md) (session · 1) | sase-1yx hood | active 1 |
+| [sase-1yx.11](../../sessions/bbugyi200.athena.sase-1yx.11.md) (session · 3) | sase-1yx hood | completed 3 |
 | [sase-1yx.3](../../sessions/bbugyi200.athena.sase-1yx.3.md) (session · 3) | sase-1yx hood | completed 3 |
 | [sase-1yx.4](../../sessions/bbugyi200.athena.sase-1yx.4.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.4.1.1](../bbugyi200.athena.sase-1yx.4.1.1/README.md) | sase-1yx hood | completed |
