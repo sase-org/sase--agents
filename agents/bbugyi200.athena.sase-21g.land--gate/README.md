@@ -29,4 +29,4 @@
 | [sase-21g.4.2](../bbugyi200.athena.sase-21g.4.2/README.md) | sase-21g hood | completed |
 | [sase-21g.4.3](../../sessions/bbugyi200.athena.sase-21g.4.3.md) (session · 2) | sase-21g hood | completed 2 |
 | [sase-21g.4.4](../bbugyi200.athena.sase-21g.4.4/README.md) | sase-21g hood | completed |
-| [sase-21g.4.land](../bbugyi200.athena.sase-21g.4.land/README.md) | sase-21g hood | waiting |
+| [sase-21g.4.land](../../sessions/bbugyi200.athena.sase-21g.4.land.md) (session · 3) | sase-21g hood | active 2, completed 1 |
