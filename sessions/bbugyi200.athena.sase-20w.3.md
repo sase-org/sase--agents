@@ -32,4 +32,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-20w.1](../agents/bbugyi200.athena.sase-20w.1/README.md) | sase-20w hood | completed |
 | [sase-20w.2](../agents/bbugyi200.athena.sase-20w.2/README.md) | sase-20w hood | completed |
-| [sase-20w.land](../agents/bbugyi200.athena.sase-20w.land/README.md) | sase-20w hood | waiting |
+| [sase-20w.land](bbugyi200.athena.sase-20w.land.md) (session · 3) | sase-20w hood | completed 3 |
