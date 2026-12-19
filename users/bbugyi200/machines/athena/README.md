@@ -1747,7 +1747,7 @@
 | [sase-208](hoods/sase-208/README.md) | 13 | 2 | completed 12, failed 1 |
 | [sase-209](hoods/sase-209/README.md) | 14 | 2 | completed 9, failed 5 |
 | [sase-20s](hoods/sase-20s/README.md) | 7 | 2 | completed 7 |
-| [sase-20v](hoods/sase-20v/README.md) | 10 | 1 | completed 6, waiting 4 |
+| [sase-20v](hoods/sase-20v/README.md) | 10 | 1 | completed 7, waiting 3 |
 | [sase-20w](hoods/sase-20w/README.md) | 4 | 0 | completed 2, waiting 2 |
 | [sase-21g](hoods/sase-21g/README.md) | 4 | 0 | active 1, completed 1, waiting 2 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |

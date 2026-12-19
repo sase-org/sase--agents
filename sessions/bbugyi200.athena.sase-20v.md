@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-20v.1.1](../agents/bbugyi200.athena.sase-20v.1.1/README.md) | descendant | completed |
 | [sase-20v.1.2](../agents/bbugyi200.athena.sase-20v.1.2/README.md) | descendant | completed |
-| [sase-20v.1.3](../agents/bbugyi200.athena.sase-20v.1.3/README.md) | descendant | waiting |
+| [sase-20v.1.3](../agents/bbugyi200.athena.sase-20v.1.3/README.md) | descendant | completed |
 | [sase-20v.1.4](../agents/bbugyi200.athena.sase-20v.1.4/README.md) | descendant | completed |
 | [sase-20v.1.5](../agents/bbugyi200.athena.sase-20v.1.5/README.md) | descendant | waiting |
 | [sase-20v.1.6](../agents/bbugyi200.athena.sase-20v.1.6/README.md) | descendant | waiting |
