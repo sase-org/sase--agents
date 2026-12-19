@@ -35,5 +35,5 @@
 | [sase-208.4](../bbugyi200.athena.sase-208.4/README.md) | sase-208 hood | completed |
 | [sase-208.6](../bbugyi200.athena.sase-208.6/README.md) | sase-208 hood | completed |
 | [sase-208.7](../../sessions/bbugyi200.athena.sase-208.7.md) (session · 3) | sase-208 hood | completed 2, failed 1 |
-| [sase-208.8](../bbugyi200.athena.sase-208.8/README.md) | sase-208 hood | waiting |
+| [sase-208.8](../bbugyi200.athena.sase-208.8/README.md) | sase-208 hood | completed |
 | [sase-208.land](../bbugyi200.athena.sase-208.land/README.md) | sase-208 hood | waiting |

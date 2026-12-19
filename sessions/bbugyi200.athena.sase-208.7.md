@@ -39,5 +39,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-208.4](../agents/bbugyi200.athena.sase-208.4/README.md) | sase-208 hood | completed |
 | [sase-208.5](../agents/bbugyi200.athena.sase-208.5/README.md) | sase-208 hood | completed |
 | [sase-208.6](../agents/bbugyi200.athena.sase-208.6/README.md) | sase-208 hood | completed |
-| [sase-208.8](../agents/bbugyi200.athena.sase-208.8/README.md) | sase-208 hood | waiting |
+| [sase-208.8](../agents/bbugyi200.athena.sase-208.8/README.md) | sase-208 hood | completed |
 | [sase-208.land](../agents/bbugyi200.athena.sase-208.land/README.md) | sase-208 hood | waiting |
