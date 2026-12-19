@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8617b0d379cd0f5ed99a2e16e48c413b"}
+{"commits":[{"committed_at":1797692168,"sha":"3cf35ac9b51e2e783de3286c261d9d495335784f","subject":"fix(plan): refresh tale coder model on toggle and align approval previews"}],"schema_version":2,"source_run_id":"run-8617b0d379cd0f5ed99a2e16e48c413b"}

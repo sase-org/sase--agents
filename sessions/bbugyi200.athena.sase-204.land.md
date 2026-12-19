@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-204` · Members: 3 · Bead: [sase-204](
 
 ```mermaid
 flowchart TD
-  n0["sase-204.land--plan [active]"]
-  n1["sase-204.land--code [active]"]
+  n0["sase-204.land--plan [completed]"]
+  n1["sase-204.land--code [completed]"]
   n0 --> n1
   n2["sase-204.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-204.land--plan | active | gpt-6.3-astra / codex | 2026-12-19T13:27:18.541877+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-204.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-204.land--plan/chat.md) |
-| <a id="member-code"></a>code | sase-204.land--code | active | grok-4.6 / grok | 2026-12-19T13:38:31.094742+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-204.land--plan | completed | gpt-6.3-astra / codex | 2026-12-19T13:27:18.541877+00:00 → 2026-12-19T14:58:50.196441+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-204.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-204.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-204.land--code | completed | grok-4.6 / grok | 2026-12-19T13:38:31.094742+00:00 → 2026-12-19T14:58:50.196441+00:00 | [1](../agents/bbugyi200.athena.sase-204.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-204.land--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-204.land--gate | completed | gpt-6.3-astra / codex | 2026-12-19T13:37:53.177961+00:00 → 2026-12-19T13:38:02.245483+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-204.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`3cf35ac`](https://github.com/sase-org/sase/commit/3cf35ac9b51e2e783de3286c261d9d495335784f) | fix(plan): refresh tale coder model on toggle and align approval previews | 2026-12-19 09:56:08 EST |
 
 ## Neighbors
 
