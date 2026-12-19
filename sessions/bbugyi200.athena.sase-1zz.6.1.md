@@ -46,9 +46,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-1zz.6.2](../agents/bbugyi200.athena.sase-1zz.6.2/README.md) | sase-1zz.6 hood | waiting |
-| [sase-1zz.6.3](../agents/bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz.6 hood | waiting |
-| [sase-1zz.6.land](../agents/bbugyi200.athena.sase-1zz.6.land/README.md) | sase-1zz.6 hood | waiting |
+| [sase-1zz.6.2](bbugyi200.athena.sase-1zz.6.2.md) (session · 4) | sase-1zz.6 hood | completed 3, failed 1 |
+| [sase-1zz.6.3](../agents/bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz.6 hood | completed |
+| [sase-1zz.6.4.1](../agents/bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz.6 hood | active |
+| [sase-1zz.6.4.2](../agents/bbugyi200.athena.sase-1zz.6.4.2/README.md) | sase-1zz.6 hood | waiting |
+| [sase-1zz.6.4.3](../agents/bbugyi200.athena.sase-1zz.6.4.3/README.md) | sase-1zz.6 hood | waiting |
+| [sase-1zz.6.4.land](../agents/bbugyi200.athena.sase-1zz.6.4.land/README.md) | sase-1zz.6 hood | waiting |
+| [sase-1zz.6.land](bbugyi200.athena.sase-1zz.6.land.md) (session · 3) | sase-1zz.6 hood | active 1, completed 2 |
 | [sase-1zz.1](../agents/bbugyi200.athena.sase-1zz.1/README.md) | sase-1zz hood | completed |
 | [sase-1zz.2](../agents/bbugyi200.athena.sase-1zz.2/README.md) | sase-1zz hood | completed |
 | [sase-1zz.3](../agents/bbugyi200.athena.sase-1zz.3/README.md) | sase-1zz hood | completed |

@@ -27,7 +27,11 @@
 | [sase-1zz.3](../bbugyi200.athena.sase-1zz.3/README.md) | sase-1zz hood | completed |
 | [sase-1zz.5](../bbugyi200.athena.sase-1zz.5/README.md) | sase-1zz hood | completed |
 | [sase-1zz.6.1](../../sessions/bbugyi200.athena.sase-1zz.6.1.md) (session · 7) | sase-1zz hood | completed 5, failed 2 |
-| [sase-1zz.6.2](../bbugyi200.athena.sase-1zz.6.2/README.md) | sase-1zz hood | waiting |
-| [sase-1zz.6.3](../bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz hood | waiting |
-| [sase-1zz.6.land](../bbugyi200.athena.sase-1zz.6.land/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.2](../../sessions/bbugyi200.athena.sase-1zz.6.2.md) (session · 4) | sase-1zz hood | completed 3, failed 1 |
+| [sase-1zz.6.3](../bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz hood | completed |
+| [sase-1zz.6.4.1](../bbugyi200.athena.sase-1zz.6.4.1/README.md) | sase-1zz hood | active |
+| [sase-1zz.6.4.2](../bbugyi200.athena.sase-1zz.6.4.2/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.4.3](../bbugyi200.athena.sase-1zz.6.4.3/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.4.land](../bbugyi200.athena.sase-1zz.6.4.land/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.land](../../sessions/bbugyi200.athena.sase-1zz.6.land.md) (session · 3) | sase-1zz hood | active 1, completed 2 |
 | [sase-1zz.land](../../sessions/bbugyi200.athena.sase-1zz.land.md) (session · 3) | sase-1zz hood | active 1, completed 2 |
