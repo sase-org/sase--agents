@@ -90,4 +90,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1yx.6.1.7](bbugyi200.athena.sase-1yx.6.1.7.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.6.1.7.1.1](bbugyi200.athena.sase-1yx.6.1.7.1.1.md) (session · 3) | sase-1yx hood | completed 3 |
 | [sase-1yx.6.1.7.1.2](bbugyi200.athena.sase-1yx.6.1.7.1.2.md) (session · 8) | sase-1yx hood | completed 6, failed 2 |
-| … and 28 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
+| … and 29 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |

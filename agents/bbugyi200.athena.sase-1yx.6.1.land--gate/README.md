@@ -103,4 +103,4 @@
 | [sase-1yx.8.1.7](../bbugyi200.athena.sase-1yx.8.1.7/README.md) | sase-1yx hood | completed |
 | [sase-1yx.8.1.8](../../sessions/bbugyi200.athena.sase-1yx.8.1.8.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
 | [sase-1yx.8.1.8.1.1](../bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md) | sase-1yx hood | completed |
-| … and 9 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
+| … and 10 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
