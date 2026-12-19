@@ -15,7 +15,7 @@ flowchart TD
   n0 --> n2
   n3["sase-1yx.9--gate [completed]"]
   n0 --> n3
-  n4["sase-1yx.9--2 [active]"]
+  n4["sase-1yx.9--2 [completed]"]
   n0 --> n4
   n5["sase-1yx.9--gate-0 [completed]"]
   n0 --> n5
@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-esc"></a>esc | sase-1yx.9--esc | completed | gpt-6.3-astra / codex | 2026-12-19T11:24:50.863645+00:00 → 2026-12-19T11:31:00.123545+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--esc/chat.md) |
 | <a id="member-1"></a>1 | sase-1yx.9--1 | completed | gpt-6-luna / codex | 2026-12-19T11:01:02.161587+00:00 → 2026-12-19T11:31:00.123545+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.9--1/chat.md) |
 | <a id="member-gate"></a>gate | sase-1yx.9--gate | completed | gpt-6-luna / codex | 2026-12-19T10:56:23.667333+00:00 → 2026-12-19T10:59:58.016334+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--gate/chat.md) |
-| <a id="member-2"></a>2 | sase-1yx.9--2 | active | gpt-6.3-astra / codex | 2026-12-19T11:36:21.057445+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--2/prompt.md) | — |
+| <a id="member-2"></a>2 | sase-1yx.9--2 | completed | gpt-6.3-astra / codex | 2026-12-19T11:36:21.057445+00:00 → 2026-12-19T11:48:13.387635+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1yx.9--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1yx.9--2/chat.md) |
 | <a id="member-gate-0"></a>gate-0 | sase-1yx.9--gate-0 | completed | gpt-6.3-astra / codex | 2026-12-19T11:33:45.996675+00:00 → 2026-12-19T11:35:24.660763+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1yx.9--gate-0/chat.md) |
 
 ## Neighbors
