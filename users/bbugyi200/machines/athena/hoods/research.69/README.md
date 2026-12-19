@@ -1,0 +1,18 @@
+# Hood: research.69
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.69
+
+**Global hood:** `bbugyi200.athena.research.69` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 8, waiting 1
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.69.plan--gate](../../../../../../sessions/bbugyi200.athena.research.69.plan.md#member-gate) | completed | opus / claude | 2026-12-08T19:38:10.114150+00:00 → 2026-12-08T19:38:23.658443+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.plan--gate/chat.md) |
+| [research.69.grk](../../../../../../agents/bbugyi200.athena.research.69.grk/README.md) | completed | grok-4.6 / grok | 2026-12-08T18:51:24.551138+00:00 → 2026-12-08T19:12:47.242439+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.grk/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.grk/prompt.md) |
+| [research.69.mus](../../../../../../agents/bbugyi200.athena.research.69.mus/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-08T18:51:32.285421+00:00 → 2026-12-08T18:57:16.002793+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.mus/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.mus/prompt.md) |
+| [research.69.linker](../../../../../../agents/bbugyi200.athena.research.69.linker/README.md) | waiting | opus / claude | 20261208134928 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.69.linker/prompt.md) |
+| [research.69.gem](../../../../../../agents/bbugyi200.athena.research.69.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-08T18:52:26.481001+00:00 → 2026-12-08T19:07:18.013125+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.gem/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.gem/prompt.md) |
+| [research.69.plan--plan](../../../../../../sessions/bbugyi200.athena.research.69.plan.md#member-plan) | active | opus / claude | 2026-12-08T19:25:32.349403+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.plan--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.plan--plan/prompt.md) |
+| [research.69.cld](../../../../../../agents/bbugyi200.athena.research.69.cld/README.md) | completed | opus / claude | 2026-12-08T18:50:33.572067+00:00 → 2026-12-08T19:08:03.873561+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.cld/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.cld/prompt.md) |
+| [research.69.image](../../../../../../agents/bbugyi200.athena.research.69.image/README.md) | completed | gpt-6-astra / codex | 2026-12-08T19:25:41.477285+00:00 → 2026-12-08T19:33:35.551678+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.image/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.image/prompt.md) |
+| [research.69.cdx](../../../../../../agents/bbugyi200.athena.research.69.cdx/README.md) | completed | gpt-6-astra / codex | 2026-12-08T18:50:25.832213+00:00 → 2026-12-08T18:59:18.843037+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.cdx/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.cdx/prompt.md) |
+| [research.69.final](../../../../../../agents/bbugyi200.athena.research.69.final/README.md) | completed | claude-fable-5 / claude | 2026-12-08T19:13:20.294797+00:00 → 2026-12-08T19:25:05.680798+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.69.final/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.69.final/prompt.md) |

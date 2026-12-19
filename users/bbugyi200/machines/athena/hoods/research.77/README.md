@@ -1,0 +1,17 @@
+# Hood: research.77
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.77
+
+**Global hood:** `bbugyi200.athena.research.77` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 9
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.77.plan--plan](../../../../../../sessions/bbugyi200.athena.research.77.plan.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:29:41.201060+00:00 → 2026-12-18T13:43:07.463651+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.plan--plan/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.plan--plan/prompt.md) |
+| [research.77.plan--mon](../../../../../../sessions/bbugyi200.athena.research.77.plan.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:46:48.949859+00:00 → 2026-12-18T13:52:18.079450+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.plan--mon/chat.md) |
+| [research.77.gem](../../../../../../agents/bbugyi200.athena.research.77.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T12:59:43.350063+00:00 → 2026-12-18T13:12:54.960428+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.gem/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.gem/prompt.md) |
+| [research.77.cdx](../../../../../../agents/bbugyi200.athena.research.77.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-18T12:58:31.292299+00:00 → 2026-12-18T13:07:20.387101+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.cdx/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.cdx/prompt.md) |
+| [research.77.final](../../../../../../agents/bbugyi200.athena.research.77.final/README.md) | completed | gemini-4-carbon-high / agy | 2026-12-18T13:13:55.016816+00:00 → 2026-12-18T13:29:11.804602+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.final/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.final/prompt.md) |
+| [research.77.grk](../../../../../../agents/bbugyi200.athena.research.77.grk/README.md) | completed | grok-4.7 / grok | 2026-12-18T12:58:40.645362+00:00 → 2026-12-18T13:08:40.579489+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.grk/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.grk/prompt.md) |
+| [research.77.image](../../../../../../agents/bbugyi200.athena.research.77.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-18T13:29:34.614853+00:00 → 2026-12-18T13:36:54.150169+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.image/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.image/prompt.md) |
+| [research.77.plan--gate](../../../../../../sessions/bbugyi200.athena.research.77.plan.md#member-gate) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:45:40.981315+00:00 → 2026-12-18T13:47:01.712502+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.plan--gate/chat.md) |
+| [research.77.linker](../../../../../../agents/bbugyi200.athena.research.77.linker/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-18T13:37:46.732005+00:00 → 2026-12-18T13:48:21.044227+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.77.linker/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.research.77.linker/prompt.md) |
