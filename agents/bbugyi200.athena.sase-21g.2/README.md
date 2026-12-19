@@ -1,0 +1,28 @@
+# Agent: sase-21g.2
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21g](../../users/bbugyi200/machines/athena/hoods/sase-21g/README.md) / sase-21g.2
+
+**Global name:** `bbugyi200.athena.sase-21g.2` · **State:** active · **Source run:** `run-11f812d89bff21208d831560daa79a68`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21g
+
+## Summary
+
+- Bead: [sase-21g.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/sase-21g.2.md)
+- Epic: [sase-21g](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/README.md)
+- Model: grok-4.6
+- Provider: grok
+- Timing: 2026-12-19T16:09:30.876106+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-21g.1](../bbugyi200.athena.sase-21g.1/README.md) | sase-21g hood | completed |
+| [sase-21g.3](../bbugyi200.athena.sase-21g.3/README.md) | sase-21g hood | waiting |
+| [sase-21g.land](../bbugyi200.athena.sase-21g.land/README.md) | sase-21g hood | waiting |

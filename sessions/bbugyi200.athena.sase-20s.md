@@ -33,4 +33,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-20s.w0](../agents/bbugyi200.athena.sase-20s.w0/README.md) | descendant | active |
+| [sase-20s.w0](bbugyi200.athena.sase-20s.w0.md) (session · 4) | descendant | completed 4 |

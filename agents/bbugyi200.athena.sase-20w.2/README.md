@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-20w](../../users/bbugyi200/machines/athena/hoods/sase-20w/README.md) / sase-20w.2
 
-**Global name:** `bbugyi200.athena.sase-20w.2` · **State:** waiting · **Source run:** `run-af9d993a15a11d2f4b383dd0a75c0c42`
+**Global name:** `bbugyi200.athena.sase-20w.2` · **State:** completed · **Source run:** `run-af9d993a15a11d2f4b383dd0a75c0c42`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-20w
 
@@ -12,12 +12,18 @@
 - Epic: [sase-20w](https://github.com/sase-org/sase--beads/blob/main/pages/sase-20w/README.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 20261219084411
-- Commits: 0
+- Timing: 2026-12-19T14:41:34.679077+00:00 → 2026-12-19T16:08:27.422468+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`23e1983`](https://github.com/sase-org/sase/commit/23e1983f94240011f9f7c2a6012900ecd3a76cff) | feat(bead): ratchet sase-core, refine launch proofs, and add launch\_proc\_status | 2026-12-19 11:07:32 EST |
 
 ## Neighbors
 

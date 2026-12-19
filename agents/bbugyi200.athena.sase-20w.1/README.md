@@ -23,6 +23,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-20w.2](../bbugyi200.athena.sase-20w.2/README.md) | sase-20w hood | waiting |
+| [sase-20w.2](../bbugyi200.athena.sase-20w.2/README.md) | sase-20w hood | completed |
 | [sase-20w.3](../bbugyi200.athena.sase-20w.3/README.md) | sase-20w hood | waiting |
 | [sase-20w.land](../bbugyi200.athena.sase-20w.land/README.md) | sase-20w hood | waiting |

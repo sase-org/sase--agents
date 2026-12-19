@@ -1,0 +1,28 @@
+# Agent: sase-21g.1
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21g](../../users/bbugyi200/machines/athena/hoods/sase-21g/README.md) / sase-21g.1
+
+**Global name:** `bbugyi200.athena.sase-21g.1` · **State:** completed · **Source run:** `run-40997ff711bda665ef7fbffa05d54c1f`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21g
+
+## Summary
+
+- Bead: [sase-21g.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/sase-21g.1.md)
+- Epic: [sase-21g](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21g/README.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-12-19T15:18:33.853863+00:00 → 2026-12-19T16:08:52.927173+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-21g.2](../bbugyi200.athena.sase-21g.2/README.md) | sase-21g hood | active |
+| [sase-21g.3](../bbugyi200.athena.sase-21g.3/README.md) | sase-21g hood | waiting |
+| [sase-21g.land](../bbugyi200.athena.sase-21g.land/README.md) | sase-21g hood | waiting |

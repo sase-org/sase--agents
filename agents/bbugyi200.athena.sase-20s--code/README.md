@@ -28,4 +28,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-20s.w0](../bbugyi200.athena.sase-20s.w0/README.md) | descendant | active |
+| [sase-20s.w0](../../sessions/bbugyi200.athena.sase-20s.w0.md) (session · 4) | descendant | completed 4 |
