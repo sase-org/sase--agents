@@ -1,0 +1,30 @@
+# Agent: sase-1zz.land--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1zz](../../users/bbugyi200/machines/athena/hoods/sase-1zz/README.md) / [sase-1zz.land](../../sessions/bbugyi200.athena.sase-1zz.land.md) / sase-1zz.land--gate
+
+**Global name:** `bbugyi200.athena.sase-1zz.land--gate` · **State:** completed · **Source run:** `run-4eac7b989d193daa7af6f090cfa21d88`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1zz
+
+## Summary
+
+- Bead: [sase-1zz](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zz/README.md)
+- Model: gemini-4-neon-xhigh
+- Provider: agy
+- Timing: 2026-12-19T01:55:46.410237+00:00 → 2026-12-19T01:56:17.817239+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1zz.1](../bbugyi200.athena.sase-1zz.1/README.md) | sase-1zz hood | completed |
+| [sase-1zz.2](../bbugyi200.athena.sase-1zz.2/README.md) | sase-1zz hood | completed |
+| [sase-1zz.3](../bbugyi200.athena.sase-1zz.3/README.md) | sase-1zz hood | completed |
+| [sase-1zz.4](../../sessions/bbugyi200.athena.sase-1zz.4.md) (session · 25) | sase-1zz hood | completed 19, failed 6 |
+| [sase-1zz.4](../bbugyi200.athena.sase-1zz.4/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.5](../bbugyi200.athena.sase-1zz.5/README.md) | sase-1zz hood | completed |

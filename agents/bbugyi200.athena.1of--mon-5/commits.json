@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797645024,"sha":"23b70bcb1c21b04d2db15beca871f7b6bd57ab31","subject":"feat(monitor): honor live follow-up receipts in wait, stranded, and escalation checks"}],"schema_version":2,"source_run_id":"run-598ca7b04fc6f64b07a1ccdda919a982"}
