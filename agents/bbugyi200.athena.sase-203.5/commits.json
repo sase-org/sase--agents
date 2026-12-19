@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-dde84b9be153927c85c4f8bbaceb47e6"}
+{"commits":[{"committed_at":1797674272,"sha":"ecc5a0d152efc3dbe7e34bd63e8f8fbe0b35263a","subject":"feat(stats,tui): add Usage Statistics view, visual snapshots, and docs"}],"schema_version":2,"source_run_id":"run-dde84b9be153927c85c4f8bbaceb47e6"}

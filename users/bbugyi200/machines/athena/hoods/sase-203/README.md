@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-203
 
-**Global hood:** `bbugyi200.athena.sase-203` · **Runs:** 20 · **Sessions:** 1 · **States:** completed 11, failed 7, waiting 2
+**Global hood:** `bbugyi200.athena.sase-203` · **Runs:** 20 · **Sessions:** 1 · **States:** completed 12, failed 7, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -24,5 +24,5 @@
 | [sase-203.4--2](../../../../../../sessions/bbugyi200.athena.sase-203.4.md#member-2) | completed | gpt-6-luna / codex | 2026-12-18T19:39:57.318702+00:00 → 2026-12-18T19:46:34.995788+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-203.4--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-203.4--2/chat.md) |
 | [sase-203.4--mon-5](../../../../../../sessions/bbugyi200.athena.sase-203.4.md#member-mon-5) | failed | gpt-6-luna / codex | 2026-12-18T23:57:24.354773+00:00 → 2026-12-19T00:40:08.507366+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-203.4--mon-5/chat.md) |
 | [sase-203.3](../../../../../../agents/bbugyi200.athena.sase-203.3/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-18T15:25:08.047744+00:00 → 2026-12-18T17:37:11.946594+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-203.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-203.3/chat.md) |
-| [sase-203.5](../../../../../../agents/bbugyi200.athena.sase-203.5/README.md) | waiting | gemini-4-hydrogen-xhigh / agy | 20261218084504 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-203.5/prompt.md) |
+| [sase-203.5](../../../../../../agents/bbugyi200.athena.sase-203.5/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T08:06:47.574101+00:00 → 2026-12-19T10:00:28.685050+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-203.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-203.5/chat.md) |
 | [sase-203.4--mon-2](../../../../../../sessions/bbugyi200.athena.sase-203.4.md#member-mon-2) | failed | gpt-6-luna / codex | 2026-12-18T21:20:29.124168+00:00 → 2026-12-18T21:23:43.797460+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-203.4--mon-2/chat.md) |

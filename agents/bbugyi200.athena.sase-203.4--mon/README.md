@@ -26,5 +26,5 @@
 | [sase-203.1](../bbugyi200.athena.sase-203.1/README.md) | sase-203 hood | completed |
 | [sase-203.2](../bbugyi200.athena.sase-203.2/README.md) | sase-203 hood | completed |
 | [sase-203.3](../bbugyi200.athena.sase-203.3/README.md) | sase-203 hood | completed |
-| [sase-203.5](../bbugyi200.athena.sase-203.5/README.md) | sase-203 hood | waiting |
+| [sase-203.5](../bbugyi200.athena.sase-203.5/README.md) | sase-203 hood | completed |
 | [sase-203.land](../bbugyi200.athena.sase-203.land/README.md) | sase-203 hood | waiting |
