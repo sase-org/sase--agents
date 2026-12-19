@@ -33,4 +33,4 @@
 | [sase-203.2](../bbugyi200.athena.sase-203.2/README.md) | sase-203 hood | completed |
 | [sase-203.3](../bbugyi200.athena.sase-203.3/README.md) | sase-203 hood | completed |
 | [sase-203.4](../../sessions/bbugyi200.athena.sase-203.4.md) (session · 15) | sase-203 hood | completed 8, failed 7 |
-| [sase-203.land](../../sessions/bbugyi200.athena.sase-203.land.md) (session · 3) | sase-203 hood | active 2, completed 1 |
+| [sase-203.land](../../sessions/bbugyi200.athena.sase-203.land.md) (session · 3) | sase-203 hood | completed 3 |

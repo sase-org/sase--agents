@@ -65,6 +65,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|
 | 7 | sase | [`cf62396`](https://github.com/sase-org/sase/commit/cf62396637eb98719611dbc3c1e060b8f809d23d) | feat(tui): add snippet Scope toggle, badges, and conflict/retry UX | 2026-12-18 23:12:16 EST |
 | 7 | sase | [`786a2ad`](https://github.com/sase-org/sase/commit/786a2ad4b1162e21599c64a12dbe5adb1aa06373) | fix(snippets): ratchet sase-core, wire digest guards, and prove parity | 2026-12-19 02:28:03 EST |
+| — | sase | [`f772da4`](https://github.com/sase-org/sase/commit/f772da448e55ecc4b768b3a158eed811a8a52a46) | feat(stats): add usage renderers and CLI | 2026-12-19 03:03:36 EST |
 
 ## Neighbors
 
@@ -74,4 +75,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-203.2](../agents/bbugyi200.athena.sase-203.2/README.md) | sase-203 hood | completed |
 | [sase-203.3](../agents/bbugyi200.athena.sase-203.3/README.md) | sase-203 hood | completed |
 | [sase-203.5](../agents/bbugyi200.athena.sase-203.5/README.md) | sase-203 hood | completed |
-| [sase-203.land](bbugyi200.athena.sase-203.land.md) (session · 3) | sase-203 hood | active 2, completed 1 |
+| [sase-203.land](bbugyi200.athena.sase-203.land.md) (session · 3) | sase-203 hood | completed 3 |
