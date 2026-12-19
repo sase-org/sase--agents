@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-1zz.land--gate [completed]"]
   n1["sase-1zz.land--plan [active]"]
   n0 --> n1
-  n2["sase-1zz.land--mon [active]"]
+  n2["sase-1zz.land--mon [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-1zz.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-19T01:55:46.410237+00:00 → 2026-12-19T01:56:17.817239+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zz.land--gate/chat.md) |
 | <a id="member-plan"></a>plan | sase-1zz.land--plan | active | gemini-4-neon-xhigh / agy | 2026-12-19T01:37:15.538596+00:00 → 2026-12-19T01:56:26.682129+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-1zz.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-1zz.land--plan/chat.md) |
-| <a id="member-mon"></a>mon | sase-1zz.land--mon | active | gemini-4-neon-xhigh / agy | 2026-12-19T01:56:15.972881+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-1zz.land--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-19T01:56:15.972881+00:00 → 2026-12-19T02:01:00.429424+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-1zz.land--mon/chat.md) |
 
 ## Neighbors
 
@@ -33,3 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-1zz.4](bbugyi200.athena.sase-1zz.4.md) (session · 25) | sase-1zz hood | completed 19, failed 6 |
 | [sase-1zz.4](../agents/bbugyi200.athena.sase-1zz.4/README.md) | sase-1zz hood | waiting |
 | [sase-1zz.5](../agents/bbugyi200.athena.sase-1zz.5/README.md) | sase-1zz hood | completed |
+| [sase-1zz.6.1](bbugyi200.athena.sase-1zz.6.1.md) (session · 7) | sase-1zz hood | completed 5, failed 2 |
+| [sase-1zz.6.2](../agents/bbugyi200.athena.sase-1zz.6.2/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.3](../agents/bbugyi200.athena.sase-1zz.6.3/README.md) | sase-1zz hood | waiting |
+| [sase-1zz.6.land](../agents/bbugyi200.athena.sase-1zz.6.land/README.md) | sase-1zz hood | waiting |
