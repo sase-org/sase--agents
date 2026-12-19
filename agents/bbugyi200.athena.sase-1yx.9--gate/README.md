@@ -1,0 +1,72 @@
+# Agent: sase-1yx.9--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-1yx](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) / [sase-1yx.9](../../sessions/bbugyi200.athena.sase-1yx.9.md) / sase-1yx.9--gate
+
+**Global name:** `bbugyi200.athena.sase-1yx.9--gate` · **State:** active · **Source run:** `run-4cb5a517e57ace7f97bdfbd2196feec0`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-1yx
+
+## Summary
+
+- Bead: [sase-1yx.9](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/sase-1yx.9.md)
+- Epic: [sase-1yx](https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yx/README.md)
+- Model: gpt-6-luna
+- Provider: codex
+- Timing: 2026-12-19T05:32:43.545499+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-1yx.1](../bbugyi200.athena.sase-1yx.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.10](../../sessions/bbugyi200.athena.sase-1yx.10.md) (session · 3) | sase-1yx hood | active 2, completed 1 |
+| [sase-1yx.11](../bbugyi200.athena.sase-1yx.11/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2](../../sessions/bbugyi200.athena.sase-1yx.2.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.2.1.1](../../sessions/bbugyi200.athena.sase-1yx.2.1.1.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.2.1.1](../bbugyi200.athena.sase-1yx.2.1.1/README.md) | sase-1yx hood | waiting |
+| [sase-1yx.2.1.1.1.1](../bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.1.1.2](../bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.1.1.3](../bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.1.1.4](../bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.1.1.land](../bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.2](../bbugyi200.athena.sase-1yx.2.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.3](../bbugyi200.athena.sase-1yx.2.1.3/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.4](../../sessions/bbugyi200.athena.sase-1yx.2.1.4.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.2.1.4.1.1](../bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.4.1.2](../bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.4.1.3](../bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.4.1.land](../../sessions/bbugyi200.athena.sase-1yx.2.1.4.1.land.md) (session · 3) | sase-1yx hood | completed 3 |
+| [sase-1yx.2.1.5](../bbugyi200.athena.sase-1yx.2.1.5/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.6](../bbugyi200.athena.sase-1yx.2.1.6/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.7](../bbugyi200.athena.sase-1yx.2.1.7/README.md) | sase-1yx hood | completed |
+| [sase-1yx.2.1.8](../../sessions/bbugyi200.athena.sase-1yx.2.1.8.md) (session · 3) | sase-1yx hood | completed 3 |
+| [sase-1yx.2.1.land](../bbugyi200.athena.sase-1yx.2.1.land/README.md) | sase-1yx hood | completed |
+| [sase-1yx.3](../../sessions/bbugyi200.athena.sase-1yx.3.md) (session · 3) | sase-1yx hood | completed 3 |
+| [sase-1yx.4](../../sessions/bbugyi200.athena.sase-1yx.4.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.4.1.1](../bbugyi200.athena.sase-1yx.4.1.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.10](../bbugyi200.athena.sase-1yx.4.1.10/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.11](../bbugyi200.athena.sase-1yx.4.1.11/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.12](../../sessions/bbugyi200.athena.sase-1yx.4.1.12.md) (session · 3) | sase-1yx hood | completed 3 |
+| [sase-1yx.4.1.2](../bbugyi200.athena.sase-1yx.4.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.3](../bbugyi200.athena.sase-1yx.4.1.3/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.4](../bbugyi200.athena.sase-1yx.4.1.4/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.5](../bbugyi200.athena.sase-1yx.4.1.5/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.6](../bbugyi200.athena.sase-1yx.4.1.6/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.7](../bbugyi200.athena.sase-1yx.4.1.7/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.8](../bbugyi200.athena.sase-1yx.4.1.8/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.9](../bbugyi200.athena.sase-1yx.4.1.9/README.md) | sase-1yx hood | completed |
+| [sase-1yx.4.1.land](../bbugyi200.athena.sase-1yx.4.1.land/README.md) | sase-1yx hood | completed |
+| [sase-1yx.5](../../sessions/bbugyi200.athena.sase-1yx.5.md) (session · 7) | sase-1yx hood | completed 7 |
+| [sase-1yx.6](../../sessions/bbugyi200.athena.sase-1yx.6.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.6.1.1](../bbugyi200.athena.sase-1yx.6.1.1/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.10](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.6.1.10.1.1](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.1.1.md) (session · 3) | sase-1yx hood | completed 2, failed 1 |
+| [sase-1yx.6.1.10.1.2](../bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.10.1.3](../bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.10.1.4](../bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.10.1.land](../../sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) (session · 3) | sase-1yx hood | completed 3 |
+| [sase-1yx.6.1.11](../bbugyi200.athena.sase-1yx.6.1.11/README.md) | sase-1yx hood | completed |
+| [sase-1yx.6.1.12](../../sessions/bbugyi200.athena.sase-1yx.6.1.12.md) (session · 3) | sase-1yx hood | active 1, completed 2 |
+| [sase-1yx.6.1.12.1.1](../bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | sase-1yx hood | completed |
+| … and 42 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/sase-1yx/README.md) | sase-1yx hood | — |
