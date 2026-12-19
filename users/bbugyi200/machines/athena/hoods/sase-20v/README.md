@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-20v
 
-**Global hood:** `bbugyi200.athena.sase-20v` · **Runs:** 10 · **Sessions:** 1 · **States:** completed 8, waiting 2
+**Global hood:** `bbugyi200.athena.sase-20v` · **Runs:** 10 · **Sessions:** 1 · **States:** completed 9, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-20v.1.5](../../../../../../agents/bbugyi200.athena.sase-20v.1.5/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-19T16:34:30.179078+00:00 → 2026-12-19T16:51:01.086619+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-20v.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-20v.1.5/chat.md) |
-| [sase-20v.1.6](../../../../../../agents/bbugyi200.athena.sase-20v.1.6/README.md) | waiting | gpt-6-luna / codex | 20261219083940 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-20v.1.6/prompt.md) |
+| [sase-20v.1.6](../../../../../../agents/bbugyi200.athena.sase-20v.1.6/README.md) | completed | gpt-6-luna / codex | 2026-12-19T16:51:40.892841+00:00 → 2026-12-19T18:35:45.349452+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-20v.1.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-20v.1.6/chat.md) |
 | [sase-20v--mon](../../../../../../sessions/bbugyi200.athena.sase-20v.md#member-mon) | completed | gpt-6.3-astra / codex | 2026-12-19T13:37:32.589301+00:00 → 2026-12-19T13:41:54.474307+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-20v--mon/chat.md) |
 | [sase-20v--gate](../../../../../../sessions/bbugyi200.athena.sase-20v.md#member-gate) | completed | gpt-6.3-astra / codex | 2026-12-19T13:37:05.416512+00:00 → 2026-12-19T13:37:48.177373+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-20v--gate/chat.md) |
 | [sase-20v.1.4](../../../../../../agents/bbugyi200.athena.sase-20v.1.4/README.md) | completed | grok-4.6 / grok | 2026-12-19T14:53:00.354319+00:00 → 2026-12-19T15:32:11.075400+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-20v.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-20v.1.4/chat.md) |
