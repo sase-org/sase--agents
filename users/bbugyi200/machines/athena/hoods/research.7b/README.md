@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.7b
 
-**Global hood:** `bbugyi200.athena.research.7b` · **Runs:** 7 · **Sessions:** 0 · **States:** completed 3, waiting 4
+**Global hood:** `bbugyi200.athena.research.7b` · **Runs:** 7 · **Sessions:** 0 · **States:** completed 4, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.7b.final](../../../../../../agents/bbugyi200.athena.research.7b.final/README.md) | waiting | gemini-4-carbon-high / agy | 20261219140025 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7b.final/prompt.md) |
+| [research.7b.final](../../../../../../agents/bbugyi200.athena.research.7b.final/README.md) | completed | gemini-4-carbon-high / agy | 2026-12-19T19:31:03.618175+00:00 → 2026-12-19T19:45:29.672523+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7b.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.7b.final/chat.md) |
 | [research.7b.plan](../../../../../../agents/bbugyi200.athena.research.7b.plan/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261219140028 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7b.plan/prompt.md) |
 | [research.7b.image](../../../../../../agents/bbugyi200.athena.research.7b.image/README.md) | waiting | gpt-6.3-astra / codex | 20261219140026 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7b.image/prompt.md) |
 | [research.7b.cdx](../../../../../../agents/bbugyi200.athena.research.7b.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-19T19:01:48.001731+00:00 → 2026-12-19T19:17:14.166938+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7b.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.7b.cdx/chat.md) |
