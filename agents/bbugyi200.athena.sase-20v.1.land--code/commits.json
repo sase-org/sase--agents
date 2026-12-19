@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b72d010934b0572362f26a3a6b865a44"}
+{"commits":[{"committed_at":1797712212,"sha":"411b27cac684c97748d3778d62738e1f41e76179","subject":"feat(bead): expose confirm_prepared_task_image for host uploads"}],"schema_version":2,"source_run_id":"run-b72d010934b0572362f26a3a6b865a44"}

@@ -4,6 +4,11 @@
 - **MODEL:** agy/gemini-4-neon-xhigh
 - **AGENT:** sase-20v.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_20v_1_land__plan-261219_083941.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_20v_1_land__code-261219_083941.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/bob_bead_notes_landing.md
 
 
