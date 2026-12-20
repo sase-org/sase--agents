@@ -9,8 +9,8 @@
 ## Summary
 
 - Bead: [sase-21n](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21n/README.md)
-- Model: gemini-4-neon-high
-- Provider: agy
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261219150345
 - Commits: 0
 
@@ -24,4 +24,4 @@
 |---|---|---|
 | [sase-21n.1](../bbugyi200.athena.sase-21n.1/README.md) | sase-21n hood | completed |
 | [sase-21n.2](../bbugyi200.athena.sase-21n.2/README.md) | sase-21n hood | completed |
-| [sase-21n.3](../bbugyi200.athena.sase-21n.3/README.md) | sase-21n hood | waiting |
+| [sase-21n.3](../bbugyi200.athena.sase-21n.3/README.md) | sase-21n hood | completed |
