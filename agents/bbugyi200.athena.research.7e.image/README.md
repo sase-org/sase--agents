@@ -24,7 +24,7 @@
 | [research.7e.cdx](../bbugyi200.athena.research.7e.cdx/README.md) | research.7e hood | completed |
 | [research.7e.cld](../bbugyi200.athena.research.7e.cld/README.md) | research.7e hood | completed |
 | [research.7e.final](../bbugyi200.athena.research.7e.final/README.md) | research.7e hood | waiting |
-| [research.7e.gem](../bbugyi200.athena.research.7e.gem/README.md) | research.7e hood | active |
+| [research.7e.gem](../bbugyi200.athena.research.7e.gem/README.md) | research.7e hood | completed |
 | [research.7e.grk](../bbugyi200.athena.research.7e.grk/README.md) | research.7e hood | completed |
 | [research.7e.linker](../bbugyi200.athena.research.7e.linker/README.md) | research.7e hood | waiting |
 | [research.7e.plan](../bbugyi200.athena.research.7e.plan/README.md) | research.7e hood | waiting |

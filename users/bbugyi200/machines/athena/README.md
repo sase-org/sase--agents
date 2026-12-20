@@ -1746,7 +1746,7 @@
 | [research.77](hoods/research.77/README.md) | 9 | 1 | completed 9 |
 | [research.78](hoods/research.78/README.md) | 8 | 1 | active 1, completed 7 |
 | [research.7b](hoods/research.7b/README.md) | 9 | 1 | completed 9 |
-| [research.7e](hoods/research.7e/README.md) | 8 | 0 | active 1, completed 3, waiting 4 |
+| [research.7e](hoods/research.7e/README.md) | 8 | 0 | completed 4, waiting 4 |
 | [research.8](hoods/research.8/README.md) | 4 | 0 | dismissed 4 |
 | [research.9](hoods/research.9/README.md) | 4 | 0 | dismissed 4 |
 | [research.a](hoods/research.a/README.md) | 4 | 0 | dismissed 4 |
