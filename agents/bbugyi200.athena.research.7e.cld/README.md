@@ -1,0 +1,50 @@
+# Agent: research.7e.cld
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.7e](../../users/bbugyi200/machines/athena/hoods/research.7e/README.md) / research.7e.cld
+
+**Global name:** `bbugyi200.athena.research.7e.cld` · **State:** active · **Source run:** `run-75c723f9fd017e94d5184303500ee9c9`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.7e
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-20T19:53:54.627498+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/cached\_repo\_open\_mirror\_hardlinks\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261220145134/cached\_repo\_open\_mirror\_hardlinks\_\_cld-84… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/cached_repo_open_mirror_hardlinks__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261220145134/cached_repo_open_mirror_hardlinks__cld-842f766c5209.md
+  ref: file:explicit:731fbfd67c72641488cc7345
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_17/sase/repos/research/202612/cached_repo_open_mirror_hardlinks__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [research.7e.cdx](../bbugyi200.athena.research.7e.cdx/README.md) | research.7e hood | completed |
+| [research.7e.final](../bbugyi200.athena.research.7e.final/README.md) | research.7e hood | waiting |
+| [research.7e.gem](../bbugyi200.athena.research.7e.gem/README.md) | research.7e hood | active |
+| [research.7e.grk](../bbugyi200.athena.research.7e.grk/README.md) | research.7e hood | completed |
+| [research.7e.image](../bbugyi200.athena.research.7e.image/README.md) | research.7e hood | waiting |
+| [research.7e.linker](../bbugyi200.athena.research.7e.linker/README.md) | research.7e hood | waiting |
+| [research.7e.plan](../bbugyi200.athena.research.7e.plan/README.md) | research.7e hood | waiting |
+| [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
