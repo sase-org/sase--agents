@@ -12,10 +12,40 @@
 - Provider: codex
 - Timing: 20261220111949
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/sase\_vs\_paperclip\_and\_peer\_orchestrators/sase\_vs\_paperclip\_and\_peer\_orchestrators.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/2026… |
+| `diagrams` | {considered: 14, count: 3, manifest: 202612/sase\_vs\_paperclip\_and\_peer\_orchestrators/sase\_vs\_paperclip\_and\_peer\_orchestrators.diagrams.md, source\_ref: file:explicit:031ecfc7f6179a7ac983dd97, status:… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/sase_vs_paperclip_and_peer_orchestrators/sase_vs_paperclip_and_peer_orchestrators.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261220111949/sase_vs_paperclip_and_peer_orchestrators.diagrams-2e38af8a595e.md
+  ref: file:explicit:4fcce014db5a37fc63fa281c
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/sase_vs_paperclip_and_peer_orchestrators/sase_vs_paperclip_and_peer_orchestrators.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 14
+count: 3
+manifest: 202612/sase_vs_paperclip_and_peer_orchestrators/sase_vs_paperclip_and_peer_orchestrators.diagrams.md
+source_ref: file:explicit:031ecfc7f6179a7ac983dd97
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +53,7 @@
 |---|---|---|
 | [research.9w.cdx](../bbugyi200.apollo.research.9w.cdx/README.md) | research.9w hood | completed |
 | [research.9w.cld](../bbugyi200.apollo.research.9w.cld/README.md) | research.9w hood | completed |
-| [research.9w.final](../bbugyi200.apollo.research.9w.final/README.md) | research.9w hood | waiting |
+| [research.9w.final](../bbugyi200.apollo.research.9w.final/README.md) | research.9w hood | completed |
 | [research.9w.final.f0](../bbugyi200.apollo.research.9w.final.f0/README.md) | research.9w hood | waiting |
 | [research.9w.gem](../bbugyi200.apollo.research.9w.gem/README.md) | research.9w hood | completed |
 | [research.9w.grk](../bbugyi200.apollo.research.9w.grk/README.md) | research.9w hood | completed |

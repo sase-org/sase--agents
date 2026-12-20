@@ -21,6 +21,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.9w.final](../bbugyi200.apollo.research.9w.final/README.md) | ancestor | waiting |
+| [research.9w.final](../bbugyi200.apollo.research.9w.final/README.md) | ancestor | completed |
 | [research.9w.](../../users/bbugyi200/machines/apollo/hoods/research.9w/README.md) | ancestor hood | — |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
