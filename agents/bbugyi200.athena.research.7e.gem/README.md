@@ -12,17 +12,36 @@
 - Provider: agy
 - Timing: 2026-12-20T19:55:30.731905+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/cached\_repo\_open\_tailnet\_3a\_4\_1\_critique\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261220145136/cached\_repo\_open\_tailnet\_3a\_4\_1\_cr… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/cached_repo_open_tailnet_3a_4_1_critique__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261220145136/cached_repo_open_tailnet_3a_4_1_critique__gem-104b7944e6c8.md
+  ref: file:explicit:fae5fb04412dbe26f8365bb4
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/research/202612/cached_repo_open_tailnet_3a_4_1_critique__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [research.7e.cdx](../bbugyi200.athena.research.7e.cdx/README.md) | research.7e hood | completed |
-| [research.7e.cld](../bbugyi200.athena.research.7e.cld/README.md) | research.7e hood | active |
+| [research.7e.cld](../bbugyi200.athena.research.7e.cld/README.md) | research.7e hood | completed |
 | [research.7e.final](../bbugyi200.athena.research.7e.final/README.md) | research.7e hood | waiting |
 | [research.7e.grk](../bbugyi200.athena.research.7e.grk/README.md) | research.7e hood | completed |
 | [research.7e.image](../bbugyi200.athena.research.7e.image/README.md) | research.7e hood | waiting |
