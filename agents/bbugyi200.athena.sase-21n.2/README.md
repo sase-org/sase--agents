@@ -31,4 +31,4 @@
 |---|---|---|
 | [sase-21n.1](../bbugyi200.athena.sase-21n.1/README.md) | sase-21n hood | completed |
 | [sase-21n.3](../bbugyi200.athena.sase-21n.3/README.md) | sase-21n hood | completed |
-| [sase-21n.land](../bbugyi200.athena.sase-21n.land/README.md) | sase-21n hood | waiting |
+| [sase-21n.land](../../sessions/bbugyi200.athena.sase-21n.land.md) (session · 3) | sase-21n hood | active 2, completed 1 |
