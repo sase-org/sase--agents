@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-221` · Members: 2 · Bead: [sase-221.3
 
 ```mermaid
 flowchart TD
-  n0["sase-221.3--plan [active]"]
+  n0["sase-221.3--plan [completed]"]
   n1["sase-221.3--mon [active]"]
   n0 --> n1
 ```
@@ -17,8 +17,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-221.3--plan | active | muse-spark-1.3-contributor / muse | 2026-12-21T17:31:22.458619+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-221.3--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | sase-221.3--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-21T17:31:22.458619+00:00 → 2026-12-21T17:45:57.201780+00:00 | [1](../agents/bbugyi200.athena.sase-221.3--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-221.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-221.3--plan/chat.md) |
 | <a id="member-mon"></a>mon | sase-221.3--mon | active | muse-spark-1.3-contributor / muse | 2026-12-21T17:41:57.552046+00:00 | 0 | — | — |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| plan | sase | [`f533b0b`](https://github.com/sase-org/sase/commit/f533b0bd820cf9634feba1e4b20abf68c69b9297) | feat(axe): add batch list/cancel commands and fix recovery backfill timestamps | 2026-12-21 12:45:08 EST |
 
 ## Neighbors
 
