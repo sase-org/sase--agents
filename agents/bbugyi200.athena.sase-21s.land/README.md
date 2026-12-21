@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21s](../../users/bbugyi200/machines/athena/hoods/sase-21s/README.md) / sase-21s.land
 
-**Global name:** `bbugyi200.athena.sase-21s.land` · **State:** waiting · **Source run:** `run-6a7d2867aa4f828a4a35666a66519a29`
+**Global name:** `bbugyi200.athena.sase-21s.land` · **State:** completed · **Source run:** `run-6a7d2867aa4f828a4a35666a66519a29`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21s
 
@@ -11,12 +11,12 @@
 - Bead: [sase-21s](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21s/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221091757
+- Timing: 2026-12-21T19:47:49.159354+00:00 → 2026-12-21T20:09:21.818057+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -30,4 +30,4 @@
 | [sase-21s.6](../../sessions/bbugyi200.athena.sase-21s.6.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
 | [sase-21s.7](../../sessions/bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.7](../bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
-| [sase-21s.8](../../sessions/bbugyi200.athena.sase-21s.8.md) (session · 5) | sase-21s hood | completed 3, failed 1, waiting 1 |
+| [sase-21s.8](../../sessions/bbugyi200.athena.sase-21s.8.md) (session · 5) | sase-21s hood | completed 4, failed 1 |

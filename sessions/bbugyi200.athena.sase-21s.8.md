@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-21s` · Members: 5 · Bead: [sase-21s.8
 
 ```mermaid
 flowchart TD
-  n0["sase-21s.8--2 [waiting]"]
+  n0["sase-21s.8--2 [completed]"]
   n1["sase-21s.8--plan [completed]"]
   n0 --> n1
   n2["sase-21s.8--mon-0 [failed]"]
@@ -23,7 +23,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-2"></a>2 | sase-21s.8--2 | waiting | grok-4.6 / grok | 20261221142520 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21s.8--2/prompt.md) | — |
+| <a id="member-2"></a>2 | sase-21s.8--2 | completed | grok-4.6 / grok | 2026-12-21T19:36:06.009937+00:00 → 2026-12-21T19:38:12.582856+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21s.8--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21s.8--2/chat.md) |
 | <a id="member-plan"></a>plan | sase-21s.8--plan | completed | grok-4.6 / grok | 2026-12-21T18:46:02.983635+00:00 → 2026-12-21T19:08:55.283163+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21s.8--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21s.8--plan/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | sase-21s.8--mon-0 | failed | grok-4.6 / grok | 2026-12-21T19:21:39.367502+00:00 → 2026-12-21T19:26:20.591525+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21s.8--mon-0/chat.md) |
 | <a id="member-mon"></a>mon | sase-21s.8--mon | completed | grok-4.6 / grok | 2026-12-21T19:07:11.693388+00:00 → 2026-12-21T19:12:06.712032+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21s.8--mon/chat.md) |
@@ -41,4 +41,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-21s.6](bbugyi200.athena.sase-21s.6.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
 | [sase-21s.7](bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.7](../agents/bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
-| [sase-21s.land](../agents/bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |
+| [sase-21s.land](../agents/bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | completed |
