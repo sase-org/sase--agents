@@ -23,9 +23,9 @@
 |---|---|---|
 | [research.a0.cdx](../bbugyi200.apollo.research.a0.cdx/README.md) | research.a0 hood | completed |
 | [research.a0.cld](../bbugyi200.apollo.research.a0.cld/README.md) | research.a0 hood | completed |
-| [research.a0.final](../bbugyi200.apollo.research.a0.final/README.md) | research.a0 hood | waiting |
+| [research.a0.final](../bbugyi200.apollo.research.a0.final/README.md) | research.a0 hood | completed |
 | [research.a0.gem](../bbugyi200.apollo.research.a0.gem/README.md) | research.a0 hood | completed |
 | [research.a0.grk](../bbugyi200.apollo.research.a0.grk/README.md) | research.a0 hood | completed |
-| [research.a0.image](../bbugyi200.apollo.research.a0.image/README.md) | research.a0 hood | waiting |
+| [research.a0.image](../bbugyi200.apollo.research.a0.image/README.md) | research.a0 hood | failed |
 | [research.a0.plan](../bbugyi200.apollo.research.a0.plan/README.md) | research.a0 hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
