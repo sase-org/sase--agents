@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-221](../../users/bbugyi200/machines/athena/hoods/sase-221/README.md) / sase-221.2
 
-**Global name:** `bbugyi200.athena.sase-221.2` · **State:** active · **Source run:** `run-15751268eb7daa7a25ce23c136b5bce6`
+**Global name:** `bbugyi200.athena.sase-221.2` · **State:** completed · **Source run:** `run-15751268eb7daa7a25ce23c136b5bce6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-221
 
@@ -12,12 +12,18 @@
 - Epic: [sase-221](https://github.com/sase-org/sase--beads/blob/main/pages/sase-221/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-21T17:06:24.020816+00:00
-- Commits: 0
+- Timing: 2026-12-21T17:06:24.020816+00:00 → 2026-12-21T17:25:33.860033+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`1e0a539`](https://github.com/sase-org/sase/commit/1e0a539e6d4faf64605e76d34f17b98dee44ccc5) | feat(coordinator): make launch-admission coordinator swap-aware and schema-safe | 2026-12-21 12:24:38 EST |
 
 ## Neighbors
 

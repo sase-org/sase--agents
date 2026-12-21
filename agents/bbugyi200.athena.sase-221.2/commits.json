@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-15751268eb7daa7a25ce23c136b5bce6"}
+{"commits":[{"committed_at":1797873878,"sha":"1e0a539e6d4faf64605e76d34f17b98dee44ccc5","subject":"feat(coordinator): make launch-admission coordinator swap-aware and schema-safe"}],"schema_version":2,"source_run_id":"run-15751268eb7daa7a25ce23c136b5bce6"}
