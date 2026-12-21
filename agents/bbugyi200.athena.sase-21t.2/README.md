@@ -2,22 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21t](../../users/bbugyi200/machines/athena/hoods/sase-21t/README.md) / sase-21t.2
 
-**Global name:** `bbugyi200.athena.sase-21t.2` · **State:** active · **Source run:** `run-f4ce4f9eddc008d912a1d8f332896ef5`
+**Global name:** `bbugyi200.athena.sase-21t.2` · **State:** completed · **Source run:** `run-2ffd413b60e8dddcc2b8b4e525998056`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21t
 
 ## Summary
 
 - Bead: [sase-21t.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21t/sase-21t.2.md)
-- Epic: [sase-21t](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21t/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 2026-12-20T22:53:51.596058+00:00
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-21T02:01:50.719504+00:00 → 2026-12-21T03:24:39.429384+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ff4ca2e`](https://github.com/sase-org/sase/commit/ff4ca2e262da8603fb1d517b008c7b9d28da9830) | fix(tui): repair Full CI visual-test and keep named procs off pending SASE CONTEXT lanes | 2026-12-20 22:20:52 EST |
 
 ## Neighbors
 

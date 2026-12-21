@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-f4ce4f9eddc008d912a1d8f332896ef5"}
+{"commits":[{"committed_at":1797823252,"sha":"ff4ca2e262da8603fb1d517b008c7b9d28da9830","subject":"fix(tui): repair Full CI visual-test and keep named procs off pending SASE CONTEXT lanes"}],"schema_version":2,"source_run_id":"run-2ffd413b60e8dddcc2b8b4e525998056"}
