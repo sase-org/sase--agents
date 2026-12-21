@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-229](../../users/bbugyi200/machines/apollo/hoods/sase-229/README.md) / sase-229.2
 
-**Global name:** `bbugyi200.apollo.sase-229.2` · **State:** waiting · **Source run:** `run-8a87632efa207da3c0da6d9c406bb22f`
+**Global name:** `bbugyi200.apollo.sase-229.2` · **State:** completed · **Source run:** `run-8a87632efa207da3c0da6d9c406bb22f`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-229
 
@@ -12,12 +12,18 @@
 - Epic: [sase-229](https://github.com/sase-org/sase--beads/blob/main/pages/sase-229/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261221154217
-- Commits: 0
+- Timing: 2026-12-21T23:03:28.703079+00:00 → 2026-12-21T23:44:57.155182+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`40e4faf`](https://github.com/sase-org/sase/commit/40e4faf16f679fba47d5eef7aa7b0e99d735bd5c) | feat(beads): render task-type sections in CLI, reads, swarm and protection | 2026-12-21 18:44:03 EST |
 
 ## Neighbors
 
@@ -25,7 +31,7 @@
 |---|---|---|
 | [sase-229.1](../bbugyi200.apollo.sase-229.1/README.md) | sase-229 hood | completed |
 | [sase-229.3](../bbugyi200.apollo.sase-229.3/README.md) | sase-229 hood | waiting |
-| [sase-229.4](../bbugyi200.apollo.sase-229.4/README.md) | sase-229 hood | waiting |
+| [sase-229.4](../bbugyi200.apollo.sase-229.4/README.md) | sase-229 hood | active |
 | [sase-229.5](../bbugyi200.apollo.sase-229.5/README.md) | sase-229 hood | completed |
 | [sase-229.6](../bbugyi200.apollo.sase-229.6/README.md) | sase-229 hood | waiting |
 | [sase-229.land](../bbugyi200.apollo.sase-229.land/README.md) | sase-229 hood | waiting |

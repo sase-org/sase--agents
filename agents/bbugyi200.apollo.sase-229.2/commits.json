@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8a87632efa207da3c0da6d9c406bb22f"}
+{"commits":[{"committed_at":1797896643,"sha":"40e4faf16f679fba47d5eef7aa7b0e99d735bd5c","subject":"feat(beads): render task-type sections in CLI, reads, swarm and protection"}],"schema_version":2,"source_run_id":"run-8a87632efa207da3c0da6d9c406bb22f"}
