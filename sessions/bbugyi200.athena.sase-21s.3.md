@@ -38,10 +38,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-21s.1](../agents/bbugyi200.athena.sase-21s.1/README.md) | sase-21s hood | completed |
 | [sase-21s.2](bbugyi200.athena.sase-21s.2.md) (session · 3) | sase-21s hood | completed 3 |
-| [sase-21s.4](../agents/bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | active |
-| [sase-21s.5](../agents/bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | waiting |
+| [sase-21s.4](bbugyi200.athena.sase-21s.4.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
+| [sase-21s.5](../agents/bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | failed |
 | [sase-21s.6](../agents/bbugyi200.athena.sase-21s.6/README.md) | sase-21s hood | waiting |
-| [sase-21s.7](bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | active 1, completed 1, failed 1 |
+| [sase-21s.7](bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.7](../agents/bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
 | [sase-21s.8](../agents/bbugyi200.athena.sase-21s.8/README.md) | sase-21s hood | waiting |
 | [sase-21s.land](../agents/bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |

@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-21z.1--plan [completed]"]
   n1["sase-21z.1--mon [failed]"]
   n0 --> n1
-  n2["sase-21z.1--1 [active]"]
+  n2["sase-21z.1--1 [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-21z.1--plan | completed | grok-4.6 / grok | 2026-12-21T13:54:59.079023+00:00 → 2026-12-21T14:18:03.816937+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21z.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21z.1--plan/chat.md) |
 | <a id="member-mon"></a>mon | sase-21z.1--mon | failed | grok-4.6 / grok | 2026-12-21T14:16:47.171044+00:00 → 2026-12-21T14:24:46.545562+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21z.1--mon/chat.md) |
-| <a id="member-1"></a>1 | sase-21z.1--1 | active | grok-4.6 / grok | 2026-12-21T14:24:46.423513+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21z.1--1/prompt.md) | — |
+| <a id="member-1"></a>1 | sase-21z.1--1 | completed | grok-4.6 / grok | 2026-12-21T14:24:46.423513+00:00 → 2026-12-21T15:31:27.811759+00:00 | [1](../agents/bbugyi200.athena.sase-21z.1--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-21z.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21z.1--1/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | sase | [`0a1e023`](https://github.com/sase-org/sase/commit/0a1e0236c33ee5c6df73aec48378cef4ec6b6f00) | feat(ace): record Agents-tab rows a manual refresh has to fix | 2026-12-21 10:30:24 EST |
 
 ## Neighbors
 
