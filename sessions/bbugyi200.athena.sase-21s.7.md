@@ -33,5 +33,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-21s.4](bbugyi200.athena.sase-21s.4.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.5](../agents/bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | completed |
 | [sase-21s.6](bbugyi200.athena.sase-21s.6.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
-| [sase-21s.8](bbugyi200.athena.sase-21s.8.md) (session · 2) | sase-21s hood | active 1, completed 1 |
+| [sase-21s.8](bbugyi200.athena.sase-21s.8.md) (session · 5) | sase-21s hood | completed 3, failed 1, waiting 1 |
 | [sase-21s.land](../agents/bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |
