@@ -28,6 +28,6 @@
 | [sase-21s.3](../../sessions/bbugyi200.athena.sase-21s.3.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
 | [sase-21s.4](../../sessions/bbugyi200.athena.sase-21s.4.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.5](../bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | active |
-| [sase-21s.6](../../sessions/bbugyi200.athena.sase-21s.6.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
+| [sase-21s.6](../../sessions/bbugyi200.athena.sase-21s.6.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
 | [sase-21s.8](../bbugyi200.athena.sase-21s.8/README.md) | sase-21s hood | waiting |
 | [sase-21s.land](../bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |
