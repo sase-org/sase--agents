@@ -2,13 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-22l
 
-**Global hood:** `bbugyi200.athena.sase-22l` · **Runs:** 7 · **Sessions:** 1 · **States:** active 3, waiting 4
+**Global hood:** `bbugyi200.athena.sase-22l` · **Runs:** 7 · **Sessions:** 1 · **States:** active 2, completed 1, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-22l.5](../../../../../../agents/bbugyi200.athena.sase-22l.5/README.md) | waiting | gpt-6-luna / codex | 20261221175744 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.5/prompt.md) |
 | [sase-22l.1--esc\_ca5ff8d0](../../../../../../sessions/bbugyi200.athena.sase-22l.1.md#member-esc_ca5ff8d0) | active | gpt-6.3-astra / codex | 2026-12-21T23:10:44.603869+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.1--esc_ca5ff8d0/prompt.md) |
-| [sase-22l.2](../../../../../../agents/bbugyi200.athena.sase-22l.2/README.md) | active | grok-4.6 / grok | 2026-12-21T22:58:29.033703+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.2/prompt.md) |
+| [sase-22l.2](../../../../../../agents/bbugyi200.athena.sase-22l.2/README.md) | completed | grok-4.6 / grok | 2026-12-21T22:58:29.033703+00:00 → 2026-12-21T23:13:48.697893+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-22l.2/chat.md) |
 | [sase-22l.1--plan](../../../../../../sessions/bbugyi200.athena.sase-22l.1.md#member-plan) | active | gpt-6-luna / codex | 2026-12-21T22:58:38.518503+00:00 → 2026-12-21T23:02:51.005602+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-22l.1--plan/chat.md) |
 | [sase-22l.4](../../../../../../agents/bbugyi200.athena.sase-22l.4/README.md) | waiting | grok-4.6 / grok | 20261221175743 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.4/prompt.md) |
 | [sase-22l.3](../../../../../../agents/bbugyi200.athena.sase-22l.3/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261221175742 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.3/prompt.md) |
