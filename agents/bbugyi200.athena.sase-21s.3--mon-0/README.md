@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21s](../../users/bbugyi200/machines/athena/hoods/sase-21s/README.md) / [sase-21s.3](../../sessions/bbugyi200.athena.sase-21s.3.md) / sase-21s.3--mon-0
 
-**Global name:** `bbugyi200.athena.sase-21s.3--mon-0` · **State:** active · **Source run:** `run-97b1ae54ec7cc0cd95ec39093a83506c`
+**Global name:** `bbugyi200.athena.sase-21s.3--mon-0` · **State:** completed · **Source run:** `run-97b1ae54ec7cc0cd95ec39093a83506c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21s
 
@@ -11,8 +11,12 @@
 - Bead: [sase-21s.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21s/sase-21s.3.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-20T23:31:34.765171+00:00
+- Timing: 2026-12-20T23:31:34.765171+00:00 → 2026-12-21T01:23:24.240736+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -20,9 +24,10 @@
 |---|---|---|
 | [sase-21s.1](../bbugyi200.athena.sase-21s.1/README.md) | sase-21s hood | completed |
 | [sase-21s.2](../../sessions/bbugyi200.athena.sase-21s.2.md) (session · 3) | sase-21s hood | completed 3 |
-| [sase-21s.4](../bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | waiting |
+| [sase-21s.4](../bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | active |
 | [sase-21s.5](../bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | waiting |
 | [sase-21s.6](../bbugyi200.athena.sase-21s.6/README.md) | sase-21s hood | waiting |
+| [sase-21s.7](../../sessions/bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | active 1, completed 1, failed 1 |
 | [sase-21s.7](../bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
 | [sase-21s.8](../bbugyi200.athena.sase-21s.8/README.md) | sase-21s hood | waiting |
 | [sase-21s.land](../bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |

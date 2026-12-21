@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21s](../../users/bbugyi200/machines/athena/hoods/sase-21s/README.md) / sase-21s.8
 
-**Global name:** `bbugyi200.athena.sase-21s.8` · **State:** waiting · **Source run:** `run-e77d65fe31e8e8879a33ef846a63d35c`
+**Global name:** `bbugyi200.athena.sase-21s.8` · **State:** waiting · **Source run:** `run-8934e7992252841bbe64c49c6ead405e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21s
 
@@ -10,9 +10,9 @@
 
 - Bead: [sase-21s.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21s/sase-21s.8.md)
 - Epic: [sase-21s](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21s/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261220162013
+- Model: grok-4.6
+- Provider: grok
+- Timing: 20261221091756
 - Commits: 0
 
 ## Files
@@ -25,9 +25,10 @@
 |---|---|---|
 | [sase-21s.1](../bbugyi200.athena.sase-21s.1/README.md) | sase-21s hood | completed |
 | [sase-21s.2](../../sessions/bbugyi200.athena.sase-21s.2.md) (session · 3) | sase-21s hood | completed 3 |
-| [sase-21s.3](../../sessions/bbugyi200.athena.sase-21s.3.md) (session · 4) | sase-21s hood | active 1, completed 2, failed 1 |
-| [sase-21s.4](../bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | waiting |
+| [sase-21s.3](../../sessions/bbugyi200.athena.sase-21s.3.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
+| [sase-21s.4](../bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | active |
 | [sase-21s.5](../bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | waiting |
 | [sase-21s.6](../bbugyi200.athena.sase-21s.6/README.md) | sase-21s hood | waiting |
+| [sase-21s.7](../../sessions/bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | active 1, completed 1, failed 1 |
 | [sase-21s.7](../bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
 | [sase-21s.land](../bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |

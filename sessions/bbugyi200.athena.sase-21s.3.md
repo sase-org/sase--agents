@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["sase-21s.3--mon [completed]"]
   n0 --> n2
-  n3["sase-21s.3--mon-0 [active]"]
+  n3["sase-21s.3--mon-0 [completed]"]
   n0 --> n3
 ```
 
@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-plan"></a>plan | sase-21s.3--plan | completed | gpt-6.3-astra / codex | 2026-12-20T21:23:27.611462+00:00 → 2026-12-20T21:27:13.838847+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21s.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21s.3--plan/chat.md) |
 | <a id="member-1"></a>1 | sase-21s.3--1 | failed | gpt-6.3-astra / codex | 2026-12-20T22:11:43.263209+00:00 → 2026-12-20T23:33:53.075744+00:00 | [1](../agents/bbugyi200.athena.sase-21s.3--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-21s.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21s.3--1/chat.md) |
 | <a id="member-mon"></a>mon | sase-21s.3--mon | completed | gpt-6.3-astra / codex | 2026-12-20T21:26:31.523315+00:00 → 2026-12-20T22:11:43.811096+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21s.3--mon/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | sase-21s.3--mon-0 | active | gpt-6.3-astra / codex | 2026-12-20T23:31:34.765171+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | sase-21s.3--mon-0 | completed | gpt-6.3-astra / codex | 2026-12-20T23:31:34.765171+00:00 → 2026-12-21T01:23:24.240736+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21s.3--mon-0/chat.md) |
 
 ## Commits
 
@@ -38,9 +38,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-21s.1](../agents/bbugyi200.athena.sase-21s.1/README.md) | sase-21s hood | completed |
 | [sase-21s.2](bbugyi200.athena.sase-21s.2.md) (session · 3) | sase-21s hood | completed 3 |
-| [sase-21s.4](../agents/bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | waiting |
+| [sase-21s.4](../agents/bbugyi200.athena.sase-21s.4/README.md) | sase-21s hood | active |
 | [sase-21s.5](../agents/bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | waiting |
 | [sase-21s.6](../agents/bbugyi200.athena.sase-21s.6/README.md) | sase-21s hood | waiting |
+| [sase-21s.7](bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | active 1, completed 1, failed 1 |
 | [sase-21s.7](../agents/bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
 | [sase-21s.8](../agents/bbugyi200.athena.sase-21s.8/README.md) | sase-21s hood | waiting |
 | [sase-21s.land](../agents/bbugyi200.athena.sase-21s.land/README.md) | sase-21s hood | waiting |
