@@ -2036,7 +2036,7 @@
 | [sase-21s](hoods/sase-21s/README.md) | 26 | 6 | completed 18, failed 5, waiting 3 |
 | [sase-21t](hoods/sase-21t/README.md) | 4 | 0 | completed 2, waiting 2 |
 | [sase-21w](hoods/sase-21w/README.md) | 7 | 1 | active 1, completed 5, failed 1 |
-| [sase-21z](hoods/sase-21z/README.md) | 15 | 2 | completed 10, failed 2, waiting 3 |
+| [sase-21z](hoods/sase-21z/README.md) | 15 | 2 | completed 11, failed 2, waiting 2 |
 | [sase-221](hoods/sase-221/README.md) | 9 | 1 | completed 6, failed 1, waiting 2 |
 | [sase-223](hoods/sase-223/README.md) | 1 | 0 | completed 1 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |

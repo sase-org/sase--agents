@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21z](../../users/bbugyi200/machines/athena/hoods/sase-21z/README.md) / sase-21z.9
 
-**Global name:** `bbugyi200.athena.sase-21z.9` · **State:** waiting · **Source run:** `run-88f83f0c884fc51c0a433357bffd8321`
+**Global name:** `bbugyi200.athena.sase-21z.9` · **State:** completed · **Source run:** `run-88f83f0c884fc51c0a433357bffd8321`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21z
 
@@ -12,12 +12,18 @@
 - Epic: [sase-21z](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21z/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261221085410
-- Commits: 0
+- Timing: 2026-12-21T18:43:05.722304+00:00 → 2026-12-21T19:36:02.649716+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`e5749d1`](https://github.com/sase-org/sase/commit/e5749d15ae01bc3abe136f24128b5abcffbefd2d) | feat(ace): route agent index drift through change cursor | 2026-12-21 14:35:05 EST |
 
 ## Neighbors
 
