@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-221](../../users/bbugyi200/machines/athena/hoods/sase-221/README.md) / sase-221.5
 
-**Global name:** `bbugyi200.athena.sase-221.5` · **State:** active · **Source run:** `run-01c767077b91e5127cbecca6c341c58e`
+**Global name:** `bbugyi200.athena.sase-221.5` · **State:** completed · **Source run:** `run-01c767077b91e5127cbecca6c341c58e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-221
 
@@ -12,20 +12,20 @@
 - Epic: [sase-221](https://github.com/sase-org/sase--beads/blob/main/pages/sase-221/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-21T17:18:29.774621+00:00
+- Timing: 2026-12-21T17:18:29.774621+00:00 → 2026-12-21T17:41:19.026858+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-221.1](../bbugyi200.athena.sase-221.1/README.md) | sase-221 hood | active |
+| [sase-221.1](../bbugyi200.athena.sase-221.1/README.md) | sase-221 hood | completed |
 | [sase-221.2](../bbugyi200.athena.sase-221.2/README.md) | sase-221 hood | completed |
-| [sase-221.3](../bbugyi200.athena.sase-221.3/README.md) | sase-221 hood | waiting |
+| [sase-221.3](../../sessions/bbugyi200.athena.sase-221.3.md) (session · 2) | sase-221 hood | active 2 |
 | [sase-221.4](../bbugyi200.athena.sase-221.4/README.md) | sase-221 hood | completed |
 | [sase-221.6](../bbugyi200.athena.sase-221.6/README.md) | sase-221 hood | waiting |
 | [sase-221.land](../bbugyi200.athena.sase-221.land/README.md) | sase-221 hood | waiting |

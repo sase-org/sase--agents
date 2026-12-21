@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-2c82ad999abb513d18d1e917c110d49c"}
+{"commits":[{"committed_at":1797874774,"sha":"36def9cf363d0628c21e09801016b66bcf97d117","subject":"fix(axe): fail fast on failed typed waits"}],"schema_version":2,"source_run_id":"run-2c82ad999abb513d18d1e917c110d49c"}
