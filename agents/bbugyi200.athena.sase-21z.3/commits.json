@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-0a9a8fe8e82c07a1e611c51657b09f55"}
+{"commits":[{"committed_at":1797871907,"sha":"da64d5dc43377b67a99a0c25a8f28fb1f35879e4","subject":"fix(ace): preserve pending agents refresh work"}],"schema_version":2,"source_run_id":"run-0a9a8fe8e82c07a1e611c51657b09f55"}
