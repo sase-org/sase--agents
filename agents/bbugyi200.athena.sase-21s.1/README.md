@@ -26,8 +26,8 @@
 | [sase-21s.2](../../sessions/bbugyi200.athena.sase-21s.2.md) (session · 3) | sase-21s hood | completed 3 |
 | [sase-21s.3](../../sessions/bbugyi200.athena.sase-21s.3.md) (session · 4) | sase-21s hood | completed 3, failed 1 |
 | [sase-21s.4](../../sessions/bbugyi200.athena.sase-21s.4.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
-| [sase-21s.5](../bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | failed |
-| [sase-21s.6](../bbugyi200.athena.sase-21s.6/README.md) | sase-21s hood | waiting |
+| [sase-21s.5](../bbugyi200.athena.sase-21s.5/README.md) | sase-21s hood | active |
+| [sase-21s.6](../../sessions/bbugyi200.athena.sase-21s.6.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.7](../../sessions/bbugyi200.athena.sase-21s.7.md) (session · 3) | sase-21s hood | completed 2, failed 1 |
 | [sase-21s.7](../bbugyi200.athena.sase-21s.7/README.md) | sase-21s hood | waiting |
 | [sase-21s.8](../bbugyi200.athena.sase-21s.8/README.md) | sase-21s hood | waiting |

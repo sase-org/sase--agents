@@ -26,6 +26,6 @@
 | [research.7h.final](../bbugyi200.athena.research.7h.final/README.md) | research.7h hood | completed |
 | [research.7h.gem](../bbugyi200.athena.research.7h.gem/README.md) | research.7h hood | completed |
 | [research.7h.grk](../bbugyi200.athena.research.7h.grk/README.md) | research.7h hood | completed |
-| [research.7h.image](../bbugyi200.athena.research.7h.image/README.md) | research.7h hood | waiting |
+| [research.7h.image](../bbugyi200.athena.research.7h.image/README.md) | research.7h hood | completed |
 | [research.7h.plan](../bbugyi200.athena.research.7h.plan/README.md) | research.7h hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
