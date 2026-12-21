@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-9e53da861a98dd231c9002c9cdc68ca8"}
+{"commits":[{"committed_at":1797878422,"sha":"a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0","subject":"feat(ace): feed self-heal sources into agent artifact delta queue"}],"schema_version":2,"source_run_id":"run-9e53da861a98dd231c9002c9cdc68ca8"}

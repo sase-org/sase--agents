@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-21z](../../users/bbugyi200/machines/athena/hoods/sase-21z/README.md) / sase-21z.7
 
-**Global name:** `bbugyi200.athena.sase-21z.7` · **State:** waiting · **Source run:** `run-9e53da861a98dd231c9002c9cdc68ca8`
+**Global name:** `bbugyi200.athena.sase-21z.7` · **State:** completed · **Source run:** `run-9e53da861a98dd231c9002c9cdc68ca8`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-21z
 
@@ -12,12 +12,18 @@
 - Epic: [sase-21z](https://github.com/sase-org/sase--beads/blob/main/pages/sase-21z/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261221085409
-- Commits: 0
+- Timing: 2026-12-21T18:19:36.713995+00:00 → 2026-12-21T18:41:17.953457+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`a16fe2a`](https://github.com/sase-org/sase/commit/a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0) | feat(ace): feed self-heal sources into agent artifact delta queue | 2026-12-21 13:40:22 EST |
 
 ## Neighbors
 
