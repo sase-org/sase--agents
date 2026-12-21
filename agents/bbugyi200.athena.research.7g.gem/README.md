@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.7g.cld](../bbugyi200.athena.research.7g.cld/README.md) | research.7g hood | completed |
 | [research.7g.final](../bbugyi200.athena.research.7g.final/README.md) | research.7g hood | completed |
 | [research.7g.grk](../bbugyi200.athena.research.7g.grk/README.md) | research.7g hood | completed |
-| [research.7g.image](../bbugyi200.athena.research.7g.image/README.md) | research.7g hood | waiting |
+| [research.7g.image](../bbugyi200.athena.research.7g.image/README.md) | research.7g hood | completed |
 | [research.7g.linker](../bbugyi200.athena.research.7g.linker/README.md) | research.7g hood | waiting |
 | [research.7g.plan](../bbugyi200.athena.research.7g.plan/README.md) | research.7g hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
