@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.7h](../../users/bbugyi200/machines/athena/hoods/research.7h/README.md) / research.7h.gem
 
-**Global name:** `bbugyi200.athena.research.7h.gem` · **State:** active · **Source run:** `run-d3c9ce9baebc565728e921e5b6e65320`
+**Global name:** `bbugyi200.athena.research.7h.gem` · **State:** completed · **Source run:** `run-d3c9ce9baebc565728e921e5b6e65320`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.7h
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-21T15:50:08.055689+00:00
+- Timing: 2026-12-21T15:50:08.055689+00:00 → 2026-12-21T16:04:09.920405+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 

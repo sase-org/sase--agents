@@ -1753,7 +1753,7 @@
 | [research.7b](hoods/research.7b/README.md) | 9 | 1 | completed 9 |
 | [research.7e](hoods/research.7e/README.md) | 9 | 1 | active 1, completed 8 |
 | [research.7g](hoods/research.7g/README.md) | 10 | 1 | completed 10 |
-| [research.7h](hoods/research.7h/README.md) | 8 | 0 | active 3, completed 1, waiting 4 |
+| [research.7h](hoods/research.7h/README.md) | 8 | 0 | active 2, completed 2, waiting 4 |
 | [research.8](hoods/research.8/README.md) | 4 | 0 | dismissed 4 |
 | [research.9](hoods/research.9/README.md) | 4 | 0 | dismissed 4 |
 | [research.a](hoods/research.a/README.md) | 4 | 0 | dismissed 4 |
