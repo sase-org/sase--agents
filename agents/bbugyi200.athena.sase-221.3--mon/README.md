@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-221](../../users/bbugyi200/machines/athena/hoods/sase-221/README.md) / [sase-221.3](../../sessions/bbugyi200.athena.sase-221.3.md) / sase-221.3--mon
 
-**Global name:** `bbugyi200.athena.sase-221.3--mon` · **State:** active · **Source run:** `run-fb1f427f89ea1e6d71d9daaa7131dd35`
+**Global name:** `bbugyi200.athena.sase-221.3--mon` · **State:** failed · **Source run:** `run-fb1f427f89ea1e6d71d9daaa7131dd35`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-221
 
@@ -12,8 +12,12 @@
 - Epic: [sase-221](https://github.com/sase-org/sase--beads/blob/main/pages/sase-221/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-21T17:41:57.552046+00:00
+- Timing: 2026-12-21T17:41:57.552046+00:00 → 2026-12-21T17:52:28.678156+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
