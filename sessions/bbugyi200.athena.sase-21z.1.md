@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-21z.3](../agents/bbugyi200.athena.sase-21z.3/README.md) | sase-21z hood | completed |
 | [sase-21z.4](../agents/bbugyi200.athena.sase-21z.4/README.md) | sase-21z hood | completed |
 | [sase-21z.5](../agents/bbugyi200.athena.sase-21z.5/README.md) | sase-21z hood | completed |
-| [sase-21z.6](../agents/bbugyi200.athena.sase-21z.6/README.md) | sase-21z hood | waiting |
+| [sase-21z.6](bbugyi200.athena.sase-21z.6.md) (session · 3) | sase-21z hood | completed 2, failed 1 |
 | [sase-21z.7](../agents/bbugyi200.athena.sase-21z.7/README.md) | sase-21z hood | waiting |
 | [sase-21z.8](../agents/bbugyi200.athena.sase-21z.8/README.md) | sase-21z hood | completed |
 | [sase-21z.9](../agents/bbugyi200.athena.sase-21z.9/README.md) | sase-21z hood | waiting |
