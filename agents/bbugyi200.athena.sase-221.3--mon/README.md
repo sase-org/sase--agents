@@ -28,4 +28,4 @@
 | [sase-221.4](../bbugyi200.athena.sase-221.4/README.md) | sase-221 hood | completed |
 | [sase-221.5](../bbugyi200.athena.sase-221.5/README.md) | sase-221 hood | completed |
 | [sase-221.6](../../sessions/bbugyi200.athena.sase-221.6.md) (session · 5) | sase-221 hood | completed 4, failed 1 |
-| [sase-221.land](../../sessions/bbugyi200.athena.sase-221.land.md) (session · 3) | sase-221 hood | active 2, completed 1 |
+| [sase-221.land](../../sessions/bbugyi200.athena.sase-221.land.md) (session · 3) | sase-221 hood | completed 3 |
