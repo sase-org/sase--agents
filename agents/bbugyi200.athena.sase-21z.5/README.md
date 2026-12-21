@@ -27,7 +27,7 @@
 | [sase-21z.10](../bbugyi200.athena.sase-21z.10/README.md) | sase-21z hood | waiting |
 | [sase-21z.2](../bbugyi200.athena.sase-21z.2/README.md) | sase-21z hood | completed |
 | [sase-21z.3](../bbugyi200.athena.sase-21z.3/README.md) | sase-21z hood | completed |
-| [sase-21z.4](../bbugyi200.athena.sase-21z.4/README.md) | sase-21z hood | waiting |
+| [sase-21z.4](../bbugyi200.athena.sase-21z.4/README.md) | sase-21z hood | completed |
 | [sase-21z.6](../bbugyi200.athena.sase-21z.6/README.md) | sase-21z hood | waiting |
 | [sase-21z.7](../bbugyi200.athena.sase-21z.7/README.md) | sase-21z hood | waiting |
 | [sase-21z.8](../bbugyi200.athena.sase-21z.8/README.md) | sase-21z hood | completed |
