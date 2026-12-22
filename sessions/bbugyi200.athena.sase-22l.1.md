@@ -34,5 +34,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-22l.2](../agents/bbugyi200.athena.sase-22l.2/README.md) | sase-22l hood | completed |
 | [sase-22l.3](../agents/bbugyi200.athena.sase-22l.3/README.md) | sase-22l hood | completed |
 | [sase-22l.4](../agents/bbugyi200.athena.sase-22l.4/README.md) | sase-22l hood | completed |
-| [sase-22l.5](../agents/bbugyi200.athena.sase-22l.5/README.md) | sase-22l hood | waiting |
+| [sase-22l.5](../agents/bbugyi200.athena.sase-22l.5/README.md) | sase-22l hood | completed |
 | [sase-22l.land](../agents/bbugyi200.athena.sase-22l.land/README.md) | sase-22l hood | waiting |
