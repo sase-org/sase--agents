@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5267d68b20ad275a6d6727adf659b79a"}
+{"commits":[{"committed_at":1797930515,"sha":"af69263d679bd049e85a97a0b4d16c46b4c5fdaf","subject":"test(beads): cover task-type sections in CLI, search, and swarm output"}],"schema_version":2,"source_run_id":"run-5267d68b20ad275a6d6727adf659b79a"}
