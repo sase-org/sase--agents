@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-229](../../users/bbugyi200/machines/apollo/hoods/sase-229/README.md) / sase-229.6
 
-**Global name:** `bbugyi200.apollo.sase-229.6` · **State:** waiting · **Source run:** `run-0604a6554adce070f1d488c388590311`
+**Global name:** `bbugyi200.apollo.sase-229.6` · **State:** completed · **Source run:** `run-0604a6554adce070f1d488c388590311`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-229
 
@@ -12,12 +12,12 @@
 - Epic: [sase-229](https://github.com/sase-org/sase--beads/blob/main/pages/sase-229/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221182616
+- Timing: 2026-12-22T04:26:45.841269+00:00 → 2026-12-22T05:40:01.767046+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

@@ -312,7 +312,7 @@
 | [sase-1wv](hoods/sase-1wv/README.md) | 11 | 0 | completed 11 |
 | [sase-1x0](hoods/sase-1x0/README.md) | 3 | 0 | completed 3 |
 | [sase-20d](hoods/sase-20d/README.md) | 14 | 3 | active 1, completed 11, failed 2 |
-| [sase-229](hoods/sase-229/README.md) | 7 | 0 | completed 5, waiting 2 |
+| [sase-229](hoods/sase-229/README.md) | 7 | 0 | completed 6, waiting 1 |
 | [sase-w3](hoods/sase-w3/README.md) | 15 | 5 | active 1, completed 8, dismissed 2, failed 4 |
 | [sase-w8](hoods/sase-w8/README.md) | 8 | 1 | completed 5, failed 3 |
 | [sase-wm](hoods/sase-wm/README.md) | 8 | 2 | completed 7, failed 1 |
