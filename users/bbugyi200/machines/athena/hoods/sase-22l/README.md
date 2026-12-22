@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-22l
 
-**Global hood:** `bbugyi200.athena.sase-22l` · **Runs:** 7 · **Sessions:** 1 · **States:** active 1, completed 2, waiting 4
+**Global hood:** `bbugyi200.athena.sase-22l` · **Runs:** 7 · **Sessions:** 1 · **States:** active 1, completed 3, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -11,5 +11,5 @@
 | [sase-22l.2](../../../../../../agents/bbugyi200.athena.sase-22l.2/README.md) | completed | grok-4.6 / grok | 2026-12-21T22:58:29.033703+00:00 → 2026-12-21T23:13:48.697893+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-22l.2/chat.md) |
 | [sase-22l.1--plan](../../../../../../sessions/bbugyi200.athena.sase-22l.1.md#member-plan) | active | gpt-6-luna / codex | 2026-12-21T22:58:38.518503+00:00 → 2026-12-21T23:02:51.005602+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-22l.1--plan/chat.md) |
 | [sase-22l.4](../../../../../../agents/bbugyi200.athena.sase-22l.4/README.md) | waiting | opus / claude | 20261221175743 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.4/prompt.md) |
-| [sase-22l.3](../../../../../../agents/bbugyi200.athena.sase-22l.3/README.md) | waiting | opus / claude | 20261221175742 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.3/prompt.md) |
+| [sase-22l.3](../../../../../../agents/bbugyi200.athena.sase-22l.3/README.md) | completed | opus / claude | 2026-12-21T23:48:58.686106+00:00 → 2026-12-22T00:23:22.767774+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-22l.3/chat.md) |
 | [sase-22l.land](../../../../../../agents/bbugyi200.athena.sase-22l.land/README.md) | waiting | opus / claude | 20261221175745 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-22l.land/prompt.md) |

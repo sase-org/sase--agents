@@ -29,7 +29,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-22l.2](../bbugyi200.athena.sase-22l.2/README.md) | sase-22l hood | completed |
-| [sase-22l.3](../bbugyi200.athena.sase-22l.3/README.md) | sase-22l hood | waiting |
+| [sase-22l.3](../bbugyi200.athena.sase-22l.3/README.md) | sase-22l hood | completed |
 | [sase-22l.4](../bbugyi200.athena.sase-22l.4/README.md) | sase-22l hood | waiting |
 | [sase-22l.5](../bbugyi200.athena.sase-22l.5/README.md) | sase-22l hood | waiting |
 | [sase-22l.land](../bbugyi200.athena.sase-22l.land/README.md) | sase-22l hood | waiting |
