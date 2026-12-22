@@ -25,7 +25,7 @@
 |---|---|---|
 | [sase-229.1](../bbugyi200.apollo.sase-229.1/README.md) | sase-229 hood | completed |
 | [sase-229.2](../bbugyi200.apollo.sase-229.2/README.md) | sase-229 hood | completed |
-| [sase-229.3](../bbugyi200.apollo.sase-229.3/README.md) | sase-229 hood | waiting |
+| [sase-229.3](../bbugyi200.apollo.sase-229.3/README.md) | sase-229 hood | completed |
 | [sase-229.4](../bbugyi200.apollo.sase-229.4/README.md) | sase-229 hood | completed |
 | [sase-229.5](../bbugyi200.apollo.sase-229.5/README.md) | sase-229 hood | completed |
 | [sase-229.land](../bbugyi200.apollo.sase-229.land/README.md) | sase-229 hood | waiting |

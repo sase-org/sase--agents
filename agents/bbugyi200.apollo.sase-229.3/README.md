@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-229](../../users/bbugyi200/machines/apollo/hoods/sase-229/README.md) / sase-229.3
 
-**Global name:** `bbugyi200.apollo.sase-229.3` · **State:** waiting · **Source run:** `run-e2e520187d4021df87974624cbffdab3`
+**Global name:** `bbugyi200.apollo.sase-229.3` · **State:** completed · **Source run:** `run-e2e520187d4021df87974624cbffdab3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-229
 
@@ -12,12 +12,18 @@
 - Epic: [sase-229](https://github.com/sase-org/sase--beads/blob/main/pages/sase-229/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221182614
-- Commits: 0
+- Timing: 2026-12-22T00:22:19.795362+00:00 → 2026-12-22T04:26:00.516890+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`d61dfaa`](https://github.com/sase-org/sase/commit/d61dfaa04a02987e22a40e16ab1f600e0e79ffa3) | feat(ace): lead the Agents BEAD lane with task-type sections | 2026-12-21 23:24:50 EST |
 
 ## Neighbors
 
