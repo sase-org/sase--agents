@@ -1,0 +1,19 @@
+# Agent: sase-22p--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-22p](../../users/bbugyi200/machines/athena/hoods/sase-22p/README.md) / [sase-22p](../../sessions/bbugyi200.athena.sase-22p.md) / sase-22p--gate
+
+**Global name:** `bbugyi200.athena.sase-22p--gate` · **State:** completed · **Source run:** `run-eac8950fc354f72b5bed1192d874fcfc`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-22p
+
+## Summary
+
+- Bead: [sase-22p](https://github.com/sase-org/sase--beads/blob/main/pages/sase-22p/README.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-22T03:29:51.724107+00:00 → 2026-12-22T03:31:38.881765+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
