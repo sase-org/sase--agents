@@ -27,4 +27,4 @@
 | [sase-22l.3](../bbugyi200.athena.sase-22l.3/README.md) | sase-22l hood | completed |
 | [sase-22l.4](../bbugyi200.athena.sase-22l.4/README.md) | sase-22l hood | completed |
 | [sase-22l.5](../bbugyi200.athena.sase-22l.5/README.md) | sase-22l hood | completed |
-| [sase-22l.land](../bbugyi200.athena.sase-22l.land/README.md) | sase-22l hood | waiting |
+| [sase-22l.land](../../sessions/bbugyi200.athena.sase-22l.land.md) (session · 2) | sase-22l hood | active 1, completed 1 |
