@@ -25,4 +25,4 @@
 |---|---|---|
 | [sase-21t.1](../bbugyi200.athena.sase-21t.1/README.md) | sase-21t hood | completed |
 | [sase-21t.2](../bbugyi200.athena.sase-21t.2/README.md) | sase-21t hood | completed |
-| [sase-21t.land](../../sessions/bbugyi200.athena.sase-21t.land.md) (session · 3) | sase-21t hood | active 2, completed 1 |
+| [sase-21t.land](../../sessions/bbugyi200.athena.sase-21t.land.md) (session · 3) | sase-21t hood | completed 3 |

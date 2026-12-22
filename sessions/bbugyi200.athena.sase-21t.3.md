@@ -74,4 +74,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-21t.1](../agents/bbugyi200.athena.sase-21t.1/README.md) | sase-21t hood | completed |
 | [sase-21t.2](../agents/bbugyi200.athena.sase-21t.2/README.md) | sase-21t hood | completed |
-| [sase-21t.land](bbugyi200.athena.sase-21t.land.md) (session · 3) | sase-21t hood | active 2, completed 1 |
+| [sase-21t.land](bbugyi200.athena.sase-21t.land.md) (session · 3) | sase-21t hood | completed 3 |

@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-21t` · Members: 3 · Bead: [sase-21t](
 
 ```mermaid
 flowchart TD
-  n0["sase-21t.land--code [active]"]
-  n1["sase-21t.land--plan [active]"]
+  n0["sase-21t.land--code [completed]"]
+  n1["sase-21t.land--plan [completed]"]
   n0 --> n1
   n2["sase-21t.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-21t.land--code | active | opus / claude | 2026-12-22T17:51:00.390378+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-21t.land--plan | active | gpt-6.3-astra / codex | 2026-12-22T17:13:19.082721+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21t.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21t.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-21t.land--code | completed | opus / claude | 2026-12-22T17:51:00.390378+00:00 → 2026-12-22T19:06:21.021400+00:00 | [1](../agents/bbugyi200.athena.sase-21t.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-21t.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-21t.land--plan | completed | gpt-6.3-astra / codex | 2026-12-22T17:13:19.082721+00:00 → 2026-12-22T19:06:21.021400+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-21t.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-21t.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-21t.land--gate | completed | gpt-6.3-astra / codex | 2026-12-22T17:49:38.376606+00:00 → 2026-12-22T17:49:53.752641+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-21t.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`3247772`](https://github.com/sase-org/sase/commit/3247772d76da4cb81902ae3e949f44b179427f5a) | test(ace): capture a settled retry session and current Archive help | 2026-12-22 14:04:17 EST |
 
 ## Variables
 
