@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6d54d5d7343517ab45de340e751565fc"}
+{"commits":[{"committed_at":1797899389,"sha":"f8bfe724cd8445aa4db68b28ba1c412781fe0bdc","subject":"fix(update): find just and cargo when updating over non-login SSH"}],"schema_version":2,"source_run_id":"run-6d54d5d7343517ab45de340e751565fc"}
