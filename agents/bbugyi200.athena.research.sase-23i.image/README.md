@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.sase-23i.cdx](../bbugyi200.athena.research.sase-23i.cdx/README.md) | research.sase-23i hood | completed |
 | [research.sase-23i.cld](../bbugyi200.athena.research.sase-23i.cld/README.md) | research.sase-23i hood | completed |
-| [research.sase-23i.final](../bbugyi200.athena.research.sase-23i.final/README.md) | research.sase-23i hood | waiting |
+| [research.sase-23i.final](../bbugyi200.athena.research.sase-23i.final/README.md) | research.sase-23i hood | completed |
 | [research.sase-23i.gem](../bbugyi200.athena.research.sase-23i.gem/README.md) | research.sase-23i hood | completed |
 | [research.sase-23i.grk](../bbugyi200.athena.research.sase-23i.grk/README.md) | research.sase-23i hood | completed |
 | [research.sase-23i.linker](../bbugyi200.athena.research.sase-23i.linker/README.md) | research.sase-23i hood | waiting |

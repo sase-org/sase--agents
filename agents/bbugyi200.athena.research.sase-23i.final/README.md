@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-23i](../../users/bbugyi200/machines/athena/hoods/research.sase-23i/README.md) / research.sase-23i.final
 
-**Global name:** `bbugyi200.athena.research.sase-23i.final` · **State:** waiting · **Source run:** `run-4c418e9a280097af44ad6bbf60940b56`
+**Global name:** `bbugyi200.athena.research.sase-23i.final` · **State:** completed · **Source run:** `run-4c418e9a280097af44ad6bbf60940b56`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-23i
 
@@ -11,12 +11,31 @@
 - Bead: [sase-23i](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23i/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222182753
+- Timing: 2026-12-22T23:44:36.453255+00:00 → 2026-12-22T23:55:09.293957+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/talking\_to\_running\_agents\_through\_beads/talking\_to\_running\_agents\_through\_beads\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261222… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/talking_to_running_agents_through_beads/talking_to_running_agents_through_beads__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261222182753/talking_to_running_agents_through_beads__final-dccce89fb447.md
+  ref: file:explicit:808f26fda4332cce56fa2e0f
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13/sase/repos/research/202612/talking_to_running_agents_through_beads/talking_to_running_agents_through_beads__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
