@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.sase-241
 
-**Global hood:** `bbugyi200.athena.research.sase-241` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
+**Global hood:** `bbugyi200.athena.research.sase-241` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 9
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -11,6 +11,8 @@
 | [research.sase-241.cdx](../../../../../../agents/bbugyi200.athena.research.sase-241.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T17:06:14.433268+00:00 → 2026-12-23T17:19:11.735955+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.cdx/chat.md) |
 | [research.sase-241.gem](../../../../../../agents/bbugyi200.athena.research.sase-241.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-23T17:06:38.056001+00:00 → 2026-12-23T17:21:28.583531+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.gem/chat.md) |
 | [research.sase-241.grk](../../../../../../agents/bbugyi200.athena.research.sase-241.grk/README.md) | completed | grok-4.7 / grok | 2026-12-23T17:06:30.393538+00:00 → 2026-12-23T17:22:51.055724+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.grk/chat.md) |
-| [research.sase-241.linker](../../../../../../agents/bbugyi200.athena.research.sase-241.linker/README.md) | waiting | opus / claude | 20261223120453 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.linker/prompt.md) |
-| [research.sase-241.plan](../../../../../../agents/bbugyi200.athena.research.sase-241.plan/README.md) | waiting | opus / claude | 20261223120454 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.plan/prompt.md) |
+| [research.sase-241.plan--gate](../../../../../../sessions/bbugyi200.athena.research.sase-241.plan.md#member-gate) | completed | opus / claude | 2026-12-23T17:55:05.831665+00:00 → 2026-12-23T17:55:09.831452+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.plan--gate/chat.md) |
+| [research.sase-241.linker](../../../../../../agents/bbugyi200.athena.research.sase-241.linker/README.md) | completed | opus / claude | 2026-12-23T17:46:21.480026+00:00 → 2026-12-23T17:53:21.846857+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.linker/chat.md) |
+| [research.sase-241.plan--mon](../../../../../../sessions/bbugyi200.athena.research.sase-241.plan.md#member-mon) | active | opus / claude | 2026-12-23T17:55:50.743696+00:00 | 0 | — |
+| [research.sase-241.plan--plan](../../../../../../sessions/bbugyi200.athena.research.sase-241.plan.md#member-plan) | completed | opus / claude | 2026-12-23T17:36:05.056758+00:00 → 2026-12-23T17:50:12.388554+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.plan--plan/chat.md) |
 | [research.sase-241.cld](../../../../../../agents/bbugyi200.athena.research.sase-241.cld/README.md) | completed | opus / claude | 2026-12-23T17:06:20.649060+00:00 → 2026-12-23T17:15:36.019605+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-241.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-241.cld/chat.md) |
