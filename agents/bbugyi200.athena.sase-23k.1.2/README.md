@@ -31,7 +31,7 @@
 |---|---|---|
 | [sase-23k.1.1](../bbugyi200.athena.sase-23k.1.1/README.md) | sase-23k.1 hood | completed |
 | [sase-23k.1.3](../bbugyi200.athena.sase-23k.1.3/README.md) | sase-23k.1 hood | completed |
-| [sase-23k.1.4](../bbugyi200.athena.sase-23k.1.4/README.md) | sase-23k.1 hood | waiting |
+| [sase-23k.1.4](../bbugyi200.athena.sase-23k.1.4/README.md) | sase-23k.1 hood | completed |
 | [sase-23k.1.5](../bbugyi200.athena.sase-23k.1.5/README.md) | sase-23k.1 hood | completed |
 | [sase-23k.1.6](../bbugyi200.athena.sase-23k.1.6/README.md) | sase-23k.1 hood | waiting |
 | [sase-23k.1.land](../bbugyi200.athena.sase-23k.1.land/README.md) | sase-23k.1 hood | waiting |
