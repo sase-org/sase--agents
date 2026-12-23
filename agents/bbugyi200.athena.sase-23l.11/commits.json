@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-2edf008abb55674a0e9bb0719b32268e"}
+{"commits":[{"committed_at":1798040964,"sha":"eccef815c9c5eddedb07c84b799b0a612ba8e76d","subject":"fix(bead): find the agent a person interrupts, and prove the whole flow"}],"schema_version":2,"source_run_id":"run-2edf008abb55674a0e9bb0719b32268e"}
