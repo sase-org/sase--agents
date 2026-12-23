@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-23k](../../users/bbugyi200/machines/athena/hoods/research.sase-23k/README.md) / research.sase-23k.cdx
 
-**Global name:** `bbugyi200.athena.research.sase-23k.cdx` · **State:** active · **Source run:** `run-65afc1688dcec0557301e144ed0143a4`
+**Global name:** `bbugyi200.athena.research.sase-23k.cdx` · **State:** completed · **Source run:** `run-65afc1688dcec0557301e144ed0143a4`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-23k
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-23T00:03:21.210015+00:00
+- Timing: 2026-12-23T00:03:21.210015+00:00 → 2026-12-23T00:16:28.534073+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.sase-23k.cld](../bbugyi200.athena.research.sase-23k.cld/README.md) | research.sase-23k hood | completed |
 | [research.sase-23k.final](../bbugyi200.athena.research.sase-23k.final/README.md) | research.sase-23k hood | waiting |
 | [research.sase-23k.gem](../bbugyi200.athena.research.sase-23k.gem/README.md) | research.sase-23k hood | active |
-| [research.sase-23k.grk](../bbugyi200.athena.research.sase-23k.grk/README.md) | research.sase-23k hood | active |
+| [research.sase-23k.grk](../bbugyi200.athena.research.sase-23k.grk/README.md) | research.sase-23k hood | completed |
 | [research.sase-23k.image](../bbugyi200.athena.research.sase-23k.image/README.md) | research.sase-23k hood | waiting |
 | [research.sase-23k.linker](../bbugyi200.athena.research.sase-23k.linker/README.md) | research.sase-23k hood | waiting |
 | [research.sase-23k.plan](../bbugyi200.athena.research.sase-23k.plan/README.md) | research.sase-23k hood | waiting |
