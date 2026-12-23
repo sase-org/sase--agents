@@ -26,6 +26,6 @@
 | [research.sase-241.final](../bbugyi200.athena.research.sase-241.final/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.gem](../bbugyi200.athena.research.sase-241.gem/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.grk](../bbugyi200.athena.research.sase-241.grk/README.md) | research.sase-241 hood | completed |
-| [research.sase-241.image](../bbugyi200.athena.research.sase-241.image/README.md) | research.sase-241 hood | waiting |
+| [research.sase-241.image](../bbugyi200.athena.research.sase-241.image/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.plan](../bbugyi200.athena.research.sase-241.plan/README.md) | research.sase-241 hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
