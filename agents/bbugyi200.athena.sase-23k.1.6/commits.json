@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-a91f5545f6f7576f77a12e632be393e0"}
+{"commits":[{"committed_at":1798019282,"sha":"779580b90678438f7a1684c24080eb6d09896eaa","subject":"feat(stats): show when the allowance burned in the Usage Drilldown"}],"schema_version":2,"source_run_id":"run-a91f5545f6f7576f77a12e632be393e0"}
