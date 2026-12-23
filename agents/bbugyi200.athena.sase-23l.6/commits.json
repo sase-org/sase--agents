@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c7fe134ebd83dab7ea43dd320d6a18b3"}
+{"commits":[{"committed_at":1798026982,"sha":"44b706e1fa42e27703fdc529f2a929adf95ff5db","subject":"feat(bead): tell the author whether a bead change was seen"}],"schema_version":2,"source_run_id":"run-c7fe134ebd83dab7ea43dd320d6a18b3"}
