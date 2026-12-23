@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8b95cd40f103b035e039f34ef51a9400"}
+{"commits":[{"committed_at":1798006979,"sha":"f95441ebd9ab2a9cc16765984c08679d8af8e306","subject":"feat(bead): refuse to finish while bead changes are unread"}],"schema_version":2,"source_run_id":"run-8b95cd40f103b035e039f34ef51a9400"}

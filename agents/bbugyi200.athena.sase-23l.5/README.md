@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23l](../../users/bbugyi200/machines/athena/hoods/sase-23l/README.md) / sase-23l.5
 
-**Global name:** `bbugyi200.athena.sase-23l.5` · **State:** waiting · **Source run:** `run-8b95cd40f103b035e039f34ef51a9400`
+**Global name:** `bbugyi200.athena.sase-23l.5` · **State:** completed · **Source run:** `run-8b95cd40f103b035e039f34ef51a9400`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23l
 
@@ -12,12 +12,18 @@
 - Epic: [sase-23l](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23l/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222191643
-- Commits: 0
+- Timing: 2026-12-23T05:08:34.766297+00:00 → 2026-12-23T06:25:00.557832+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`f95441e`](https://github.com/sase-org/sase/commit/f95441ebd9ab2a9cc16765984c08679d8af8e306) | feat(bead): refuse to finish while bead changes are unread | 2026-12-23 01:22:59 EST |
 
 ## Neighbors
 
