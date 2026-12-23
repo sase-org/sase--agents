@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-23l
 
-**Global hood:** `bbugyi200.athena.sase-23l` · **Runs:** 12 · **Sessions:** 0 · **States:** completed 11, waiting 1
+**Global hood:** `bbugyi200.athena.sase-23l` · **Runs:** 12 · **Sessions:** 0 · **States:** completed 12
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [sase-23l.land](../../../../../../agents/bbugyi200.athena.sase-23l.land/README.md) | waiting | opus / claude | 20261222191650 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-23l.land/prompt.md) |
+| [sase-23l.land](../../../../../../agents/bbugyi200.athena.sase-23l.land/README.md) | completed | opus / claude | 2026-12-23T15:51:03.322624+00:00 → 2026-12-23T18:52:50.325796+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-23l.land/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-23l.land/chat.md) |
 | [sase-23l.2](../../../../../../agents/bbugyi200.athena.sase-23l.2/README.md) | completed | opus / claude | 2026-12-23T00:17:54.554635+00:00 → 2026-12-23T00:51:29.130123+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-23l.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-23l.2/chat.md) |
 | [sase-23l.11](../../../../../../agents/bbugyi200.athena.sase-23l.11/README.md) | completed | opus / claude | 2026-12-23T14:16:44.787576+00:00 → 2026-12-23T15:50:22.336247+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-23l.11/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-23l.11/chat.md) |
 | [sase-23l.8](../../../../../../agents/bbugyi200.athena.sase-23l.8/README.md) | completed | opus / claude | 2026-12-23T09:51:20.807903+00:00 → 2026-12-23T11:06:34.693134+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-23l.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-23l.8/chat.md) |
