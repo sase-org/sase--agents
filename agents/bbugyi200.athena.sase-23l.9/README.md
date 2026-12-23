@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23l](../../users/bbugyi200/machines/athena/hoods/sase-23l/README.md) / sase-23l.9
 
-**Global name:** `bbugyi200.athena.sase-23l.9` · **State:** waiting · **Source run:** `run-567ac704f5b1e1d557086ee57a04d989`
+**Global name:** `bbugyi200.athena.sase-23l.9` · **State:** completed · **Source run:** `run-567ac704f5b1e1d557086ee57a04d989`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23l
 
@@ -12,12 +12,18 @@
 - Epic: [sase-23l](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23l/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222191647
-- Commits: 0
+- Timing: 2026-12-23T10:22:40.861301+00:00 → 2026-12-23T13:07:33.364534+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`6e1d134`](https://github.com/sase-org/sase/commit/6e1d134fc66dbffb7be97d751d80cd2d17ad52fc) | feat(bead): stop a monitor and restart its agent with a note | 2026-12-23 08:06:37 EST |
 
 ## Neighbors
 

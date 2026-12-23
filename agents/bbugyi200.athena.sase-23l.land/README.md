@@ -32,4 +32,4 @@
 | [sase-23l.6](../bbugyi200.athena.sase-23l.6/README.md) | sase-23l hood | completed |
 | [sase-23l.7](../bbugyi200.athena.sase-23l.7/README.md) | sase-23l hood | completed |
 | [sase-23l.8](../bbugyi200.athena.sase-23l.8/README.md) | sase-23l hood | completed |
-| [sase-23l.9](../bbugyi200.athena.sase-23l.9/README.md) | sase-23l hood | waiting |
+| [sase-23l.9](../bbugyi200.athena.sase-23l.9/README.md) | sase-23l hood | completed |

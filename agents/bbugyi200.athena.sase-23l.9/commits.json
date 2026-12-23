@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-567ac704f5b1e1d557086ee57a04d989"}
+{"commits":[{"committed_at":1798031197,"sha":"6e1d134fc66dbffb7be97d751d80cd2d17ad52fc","subject":"feat(bead): stop a monitor and restart its agent with a note"}],"schema_version":2,"source_run_id":"run-567ac704f5b1e1d557086ee57a04d989"}
