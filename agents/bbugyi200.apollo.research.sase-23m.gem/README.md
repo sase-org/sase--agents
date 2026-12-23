@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.sase-23m](../../users/bbugyi200/machines/apollo/hoods/research.sase-23m/README.md) / research.sase-23m.gem
 
-**Global name:** `bbugyi200.apollo.research.sase-23m.gem` · **State:** active · **Source run:** `run-8c92d12b232bbcbd7cb5bde751b5fba7`
+**Global name:** `bbugyi200.apollo.research.sase-23m.gem` · **State:** completed · **Source run:** `run-8c92d12b232bbcbd7cb5bde751b5fba7`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research.sase-23m
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-23T00:48:40.366601+00:00
+- Timing: 2026-12-23T00:48:40.366601+00:00 → 2026-12-23T01:02:22.872481+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.sase-23m.cdx](../bbugyi200.apollo.research.sase-23m.cdx/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.cld](../bbugyi200.apollo.research.sase-23m.cld/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.final](../bbugyi200.apollo.research.sase-23m.final/README.md) | research.sase-23m hood | waiting |
-| [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | active |
+| [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.image](../bbugyi200.apollo.research.sase-23m.image/README.md) | research.sase-23m hood | waiting |
 | [research.sase-23m.linker](../bbugyi200.apollo.research.sase-23m.linker/README.md) | research.sase-23m hood | waiting |
 | [research.sase-23m.plan](../bbugyi200.apollo.research.sase-23m.plan/README.md) | research.sase-23m hood | waiting |

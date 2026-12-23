@@ -25,8 +25,8 @@
 | [research.sase-23m.cdx](../bbugyi200.apollo.research.sase-23m.cdx/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.cld](../bbugyi200.apollo.research.sase-23m.cld/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.final](../bbugyi200.apollo.research.sase-23m.final/README.md) | research.sase-23m hood | waiting |
-| [research.sase-23m.gem](../bbugyi200.apollo.research.sase-23m.gem/README.md) | research.sase-23m hood | active |
-| [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | active |
+| [research.sase-23m.gem](../bbugyi200.apollo.research.sase-23m.gem/README.md) | research.sase-23m hood | completed |
+| [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.image](../bbugyi200.apollo.research.sase-23m.image/README.md) | research.sase-23m hood | waiting |
 | [research.sase-23m.linker](../bbugyi200.apollo.research.sase-23m.linker/README.md) | research.sase-23m hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
