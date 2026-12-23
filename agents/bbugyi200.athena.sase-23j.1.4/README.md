@@ -26,6 +26,6 @@
 | [sase-23j](../../sessions/bbugyi200.athena.sase-23j.md) (session · 5) | ancestor | active 1, completed 4 |
 | [sase-23j.1.1](../bbugyi200.athena.sase-23j.1.1/README.md) | sase-23j.1 hood | completed |
 | [sase-23j.1.2](../../sessions/bbugyi200.athena.sase-23j.1.2.md) (session · 5) | sase-23j.1 hood | completed 4, failed 1 |
-| [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) (session · 12) | sase-23j.1 hood | active 1, completed 8, failed 3 |
+| [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) (session · 18) | sase-23j.1 hood | active 1, completed 11, failed 6 |
 | [sase-23j.1.land](../bbugyi200.athena.sase-23j.1.land/README.md) | sase-23j.1 hood | waiting |
 | [sase-23j.](../../users/bbugyi200/machines/athena/hoods/sase-23j/README.md) | ancestor hood | — |
