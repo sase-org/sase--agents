@@ -1,7 +1,7 @@
+%auto
 #gh:gh_sase-org__sase
 %id(8, clan=sase-23l, bead=sase-23l.8)
 %model:@small
-%auto
 %w(sase-23l.4, for_epic=false)
 %w(bead=sase-23l.4)
 #bd/work_phase_bead:sase-23l.8

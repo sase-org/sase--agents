@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-72868cbcba2d6de9b9c5ed7c8926822f"}
+{"commits":[{"committed_at":1798016378,"sha":"f62ea162644e6b0aa90b8bb76932c3fe123671d7","subject":"feat(bead): remind the agent of bead changes after every sase command"}],"schema_version":2,"source_run_id":"run-72868cbcba2d6de9b9c5ed7c8926822f"}
