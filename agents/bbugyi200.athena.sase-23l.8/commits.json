@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-55bfef4861db6591414ff4ced7128489"}
+{"commits":[{"committed_at":1798023906,"sha":"ddb110f6956bbad42c8e94844a36406c9e536601","subject":"feat(bead): remind Claude agents of bead changes after any tool call"}],"schema_version":2,"source_run_id":"run-55bfef4861db6591414ff4ced7128489"}

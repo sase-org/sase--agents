@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23l](../../users/bbugyi200/machines/athena/hoods/sase-23l/README.md) / sase-23l.8
 
-**Global name:** `bbugyi200.athena.sase-23l.8` · **State:** waiting · **Source run:** `run-55bfef4861db6591414ff4ced7128489`
+**Global name:** `bbugyi200.athena.sase-23l.8` · **State:** completed · **Source run:** `run-55bfef4861db6591414ff4ced7128489`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23l
 
@@ -12,12 +12,18 @@
 - Epic: [sase-23l](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23l/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222191646
-- Commits: 0
+- Timing: 2026-12-23T09:51:20.807903+00:00 → 2026-12-23T11:06:34.693134+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ddb110f`](https://github.com/sase-org/sase/commit/ddb110f6956bbad42c8e94844a36406c9e536601) | feat(bead): remind Claude agents of bead changes after any tool call | 2026-12-23 06:05:06 EST |
 
 ## Neighbors
 
