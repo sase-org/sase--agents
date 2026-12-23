@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-57cc656e753b99664e8d2e5a4bc01bd2"}
+{"commits":[{"committed_at":1797996149,"sha":"738104663e4055d4c69743cf59bf08ea6aa64ee1","subject":"test(bead): keep event fields an older sase does not know"}],"schema_version":2,"source_run_id":"run-57cc656e753b99664e8d2e5a4bc01bd2"}
