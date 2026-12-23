@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5d566516987ed88b469a65ab494c545a"}
+{"commits":[{"committed_at":1798053884,"sha":"ef744258fc9603596fa3a7faf65b30b022929524","subject":"fix(claude): block the claude.ai Gmail connector in SASE agents"}],"schema_version":2,"source_run_id":"run-5d566516987ed88b469a65ab494c545a"}
