@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-241](../../users/bbugyi200/machines/athena/hoods/research.sase-241/README.md) / research.sase-241.cdx
 
-**Global name:** `bbugyi200.athena.research.sase-241.cdx` · **State:** active · **Source run:** `run-5fdba9cec8af2a3304561fd523cced17`
+**Global name:** `bbugyi200.athena.research.sase-241.cdx` · **State:** completed · **Source run:** `run-5fdba9cec8af2a3304561fd523cced17`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-241
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-23T17:06:14.433268+00:00
+- Timing: 2026-12-23T17:06:14.433268+00:00 → 2026-12-23T17:19:11.735955+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/gmail\_task\_delegation\_and\_review\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261223120447/gmail\_task\_delegation\_and\_review\_\_cdx-fd5b… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/gmail_task_delegation_and_review__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261223120447/gmail_task_delegation_and_review__cdx-fd5bb7d68dc4.md
+  ref: file:explicit:e5803344417103dd463a5bc7
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/research/202612/gmail_task_delegation_and_review__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

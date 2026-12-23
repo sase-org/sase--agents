@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.sase-241.cdx](../bbugyi200.athena.research.sase-241.cdx/README.md) | research.sase-241 hood | active |
+| [research.sase-241.cdx](../bbugyi200.athena.research.sase-241.cdx/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.final](../bbugyi200.athena.research.sase-241.final/README.md) | research.sase-241 hood | waiting |
 | [research.sase-241.gem](../bbugyi200.athena.research.sase-241.gem/README.md) | research.sase-241 hood | active |
 | [research.sase-241.grk](../bbugyi200.athena.research.sase-241.grk/README.md) | research.sase-241 hood | active |
