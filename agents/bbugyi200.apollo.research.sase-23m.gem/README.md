@@ -12,16 +12,35 @@
 - Provider: agy
 - Timing: 2026-12-23T00:48:40.366601+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/better\_grill\_macro\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261222194508/better\_grill\_macro\_\_gem-e17c5391a9e6.md, ref: file:expli… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/better_grill_macro__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261222194508/better_grill_macro__gem-e17c5391a9e6.md
+  ref: file:explicit:ff1fa818dd689d1946d82ca8
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_14/sase/repos/research/202612/better_grill_macro__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.sase-23m.cdx](../bbugyi200.apollo.research.sase-23m.cdx/README.md) | research.sase-23m hood | active |
+| [research.sase-23m.cdx](../bbugyi200.apollo.research.sase-23m.cdx/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.cld](../bbugyi200.apollo.research.sase-23m.cld/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.final](../bbugyi200.apollo.research.sase-23m.final/README.md) | research.sase-23m hood | waiting |
 | [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | active |
