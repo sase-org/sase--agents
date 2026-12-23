@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23l](../../users/bbugyi200/machines/athena/hoods/sase-23l/README.md) / sase-23l.7
 
-**Global name:** `bbugyi200.athena.sase-23l.7` · **State:** waiting · **Source run:** `run-ed75a5b4c777ecf2d148ba130878b91d`
+**Global name:** `bbugyi200.athena.sase-23l.7` · **State:** completed · **Source run:** `run-ed75a5b4c777ecf2d148ba130878b91d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23l
 
@@ -12,12 +12,18 @@
 - Epic: [sase-23l](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23l/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222191645
-- Commits: 0
+- Timing: 2026-12-23T06:28:05.667647+00:00 → 2026-12-23T09:55:02.629716+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`45b09b8`](https://github.com/sase-org/sase/commit/45b09b890e47f2364e789cf505fe1dfbac8d47cc) | feat(finalizers): give an agent one more turn to read bead changes | 2026-12-23 04:53:16 EST |
 
 ## Neighbors
 

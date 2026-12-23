@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ed75a5b4c777ecf2d148ba130878b91d"}
+{"commits":[{"committed_at":1798019596,"sha":"45b09b890e47f2364e789cf505fe1dfbac8d47cc","subject":"feat(finalizers): give an agent one more turn to read bead changes"}],"schema_version":2,"source_run_id":"run-ed75a5b4c777ecf2d148ba130878b91d"}
