@@ -28,5 +28,5 @@
 | [research.sase-23m.gem](../bbugyi200.apollo.research.sase-23m.gem/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.grk](../bbugyi200.apollo.research.sase-23m.grk/README.md) | research.sase-23m hood | completed |
 | [research.sase-23m.image](../bbugyi200.apollo.research.sase-23m.image/README.md) | research.sase-23m hood | completed |
-| [research.sase-23m.linker](../bbugyi200.apollo.research.sase-23m.linker/README.md) | research.sase-23m hood | waiting |
+| [research.sase-23m.linker](../bbugyi200.apollo.research.sase-23m.linker/README.md) | research.sase-23m hood | completed |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

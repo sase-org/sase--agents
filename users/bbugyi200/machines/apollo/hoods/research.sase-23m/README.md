@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.sase-23m
 
-**Global hood:** `bbugyi200.apollo.research.sase-23m` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 7, waiting 1
+**Global hood:** `bbugyi200.apollo.research.sase-23m` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.sase-23m.linker](../../../../../../agents/bbugyi200.apollo.research.sase-23m.linker/README.md) | waiting | opus / claude | 20261222194511 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-23m.linker/prompt.md) |
+| [research.sase-23m.linker](../../../../../../agents/bbugyi200.apollo.research.sase-23m.linker/README.md) | completed | opus / claude | 2026-12-23T01:31:59.292709+00:00 → 2026-12-23T01:35:59.279864+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-23m.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-23m.linker/chat.md) |
 | [research.sase-23m.plan--plan](../../../../../../sessions/bbugyi200.apollo.research.sase-23m.plan.md#member-plan) | completed | opus / claude | 2026-12-23T01:22:30.996933+00:00 → 2026-12-23T01:29:44.095956+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-23m.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-23m.plan--plan/chat.md) |
 | [research.sase-23m.cdx](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T00:46:35.617045+00:00 → 2026-12-23T00:59:20.844280+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cdx/chat.md) |
 | [research.sase-23m.cld](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cld/README.md) | completed | opus / claude | 2026-12-23T00:46:39.686981+00:00 → 2026-12-23T00:57:24.296948+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-23m.cld/chat.md) |
