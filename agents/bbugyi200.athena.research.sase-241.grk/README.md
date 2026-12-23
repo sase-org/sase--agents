@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-241](../../users/bbugyi200/machines/athena/hoods/research.sase-241/README.md) / research.sase-241.grk
 
-**Global name:** `bbugyi200.athena.research.sase-241.grk` · **State:** active · **Source run:** `run-8c66e7f03e9dc3b261184663b7408780`
+**Global name:** `bbugyi200.athena.research.sase-241.grk` · **State:** completed · **Source run:** `run-8c66e7f03e9dc3b261184663b7408780`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-241
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2026-12-23T17:06:30.393538+00:00
+- Timing: 2026-12-23T17:06:30.393538+00:00 → 2026-12-23T17:22:51.055724+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
