@@ -12,10 +12,29 @@
 - Provider: grok
 - Timing: 2026-12-23T17:06:30.393538+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/gmail\_tasks\_agent\_dispatch\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261223120449/gmail\_tasks\_agent\_dispatch\_\_grk-46e8d81cc82d.md,… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/gmail_tasks_agent_dispatch__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261223120449/gmail_tasks_agent_dispatch__grk-46e8d81cc82d.md
+  ref: file:explicit:262feccf6c6b283a64fe9dcd
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_23/sase/repos/research/202612/gmail_tasks_agent_dispatch__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -24,7 +43,7 @@
 | [research.sase-241.cdx](../bbugyi200.athena.research.sase-241.cdx/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.cld](../bbugyi200.athena.research.sase-241.cld/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.final](../bbugyi200.athena.research.sase-241.final/README.md) | research.sase-241 hood | waiting |
-| [research.sase-241.gem](../bbugyi200.athena.research.sase-241.gem/README.md) | research.sase-241 hood | active |
+| [research.sase-241.gem](../bbugyi200.athena.research.sase-241.gem/README.md) | research.sase-241 hood | completed |
 | [research.sase-241.image](../bbugyi200.athena.research.sase-241.image/README.md) | research.sase-241 hood | waiting |
 | [research.sase-241.linker](../bbugyi200.athena.research.sase-241.linker/README.md) | research.sase-241 hood | waiting |
 | [research.sase-241.plan](../bbugyi200.athena.research.sase-241.plan/README.md) | research.sase-241 hood | waiting |
