@@ -32,5 +32,5 @@
 | [sase-24c.1.1](../bbugyi200.athena.sase-24c.1.1/README.md) | sase-24c.1 hood | completed |
 | [sase-24c.1.3](../bbugyi200.athena.sase-24c.1.3/README.md) | sase-24c.1 hood | completed |
 | [sase-24c.1.4](../bbugyi200.athena.sase-24c.1.4/README.md) | sase-24c.1 hood | completed |
-| [sase-24c.1.land](../bbugyi200.athena.sase-24c.1.land/README.md) | sase-24c.1 hood | waiting |
+| [sase-24c.1.land](../../sessions/bbugyi200.athena.sase-24c.1.land.md) (session · 3) | sase-24c.1 hood | active 2, completed 1 |
 | [sase-24c.](../../users/bbugyi200/machines/athena/hoods/sase-24c/README.md) | ancestor hood | — |
