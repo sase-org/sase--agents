@@ -30,5 +30,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.sase-24c.gem](../agents/bbugyi200.athena.research.sase-24c.gem/README.md) | research.sase-24c hood | completed |
 | [research.sase-24c.grk](../agents/bbugyi200.athena.research.sase-24c.grk/README.md) | research.sase-24c hood | completed |
 | [research.sase-24c.image](../agents/bbugyi200.athena.research.sase-24c.image/README.md) | research.sase-24c hood | completed |
-| [research.sase-24c.linker](../agents/bbugyi200.athena.research.sase-24c.linker/README.md) | research.sase-24c hood | waiting |
+| [research.sase-24c.linker](../agents/bbugyi200.athena.research.sase-24c.linker/README.md) | research.sase-24c hood | completed |
 | [research.](../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
