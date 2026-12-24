@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-24e
 
-**Global hood:** `bbugyi200.apollo.sase-24e` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.sase-24e` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [sase-24e.1.3](../../../../../../agents/bbugyi200.apollo.sase-24e.1.3/README.md) | completed | opus / claude | 2026-12-24T02:59:27.704082+00:00 → 2026-12-24T03:47:49.827221+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-24e.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-24e.1.3/chat.md) |
 | [sase-24e.1.2](../../../../../../agents/bbugyi200.apollo.sase-24e.1.2/README.md) | completed | opus / claude | 2026-12-24T02:57:50.145561+00:00 → 2026-12-24T05:28:19.971370+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-24e.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-24e.1.2/chat.md) |
 | [sase-24e.1.7](../../../../../../agents/bbugyi200.apollo.sase-24e.1.7/README.md) | waiting | opus / claude | 20261223215620 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-24e.1.7/prompt.md) |
-| [sase-24e.1.4](../../../../../../agents/bbugyi200.apollo.sase-24e.1.4/README.md) | waiting | opus / claude | 20261223215617 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-24e.1.4/prompt.md) |
+| [sase-24e.1.4](../../../../../../agents/bbugyi200.apollo.sase-24e.1.4/README.md) | completed | opus / claude | 2026-12-24T05:28:40.105121+00:00 → 2026-12-24T07:36:15.738884+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-24e.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-24e.1.4/chat.md) |
