@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-24k` · Members: 3 · Bead: [sase-24k.1
 
 ```mermaid
 flowchart TD
-  n0["sase-24k.1.land--code [active]"]
-  n1["sase-24k.1.land--plan [active]"]
+  n0["sase-24k.1.land--code [completed]"]
+  n1["sase-24k.1.land--plan [completed]"]
   n0 --> n1
   n2["sase-24k.1.land--gate [completed]"]
   n0 --> n2
@@ -19,8 +19,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-24k.1.land--code | active | opus / claude | 2026-12-24T22:11:13.330392+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-24k.1.land--plan | active | opus / claude | 2026-12-24T21:18:40.751483+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-24k.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-24k.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-24k.1.land--code | completed | opus / claude | 2026-12-24T22:11:13.330392+00:00 → 2026-12-24T22:49:30.604578+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-24k.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-24k.1.land--plan | completed | opus / claude | 2026-12-24T21:18:40.751483+00:00 → 2026-12-24T22:49:30.604578+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-24k.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-24k.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-24k.1.land--gate | completed | opus / claude | 2026-12-24T22:10:18.439402+00:00 → 2026-12-24T22:10:26.828321+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-24k.1.land--gate/chat.md) |
 
 ## Neighbors
