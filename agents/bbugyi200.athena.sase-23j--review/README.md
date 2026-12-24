@@ -25,6 +25,6 @@
 |---|---|---|
 | [sase-23j.1.1](../bbugyi200.athena.sase-23j.1.1/README.md) | descendant | completed |
 | [sase-23j.1.2](../../sessions/bbugyi200.athena.sase-23j.1.2.md) (session · 5) | descendant | completed 4, failed 1 |
-| [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) (session · 28) | descendant | active 1, completed 18, failed 9 |
+| [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) (session · 30) | descendant | active 1, completed 19, failed 10 |
 | [sase-23j.1.4](../bbugyi200.athena.sase-23j.1.4/README.md) | descendant | waiting |
 | [sase-23j.1.land](../bbugyi200.athena.sase-23j.1.land/README.md) | descendant | waiting |
