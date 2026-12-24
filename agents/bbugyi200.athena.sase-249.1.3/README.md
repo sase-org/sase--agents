@@ -1,32 +1,6 @@
-# Agent: sase-249.1.3
+# Moved to sessions/bbugyi200.athena.sase-249.1.3.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / sase-249.1.3
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.sase-249.1.3` · **State:** waiting · **Source run:** `run-d774dbab4d7c7fe876f8d758a6f5a3d8`
-
-**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
-
-## Summary
-
-- Bead: [sase-249.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.3.md)
-- Epic: [sase-249.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261223191634
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [sase-249.1.1](../bbugyi200.athena.sase-249.1.1/README.md) | sase-249.1 hood | completed |
-| [sase-249.1.2](../bbugyi200.athena.sase-249.1.2/README.md) | sase-249.1 hood | completed |
-| [sase-249.1.4](../bbugyi200.athena.sase-249.1.4/README.md) | sase-249.1 hood | waiting |
-| [sase-249.1.5](../bbugyi200.athena.sase-249.1.5/README.md) | sase-249.1 hood | waiting |
-| [sase-249.1.6](../bbugyi200.athena.sase-249.1.6/README.md) | sase-249.1 hood | waiting |
-| [sase-249.1.land](../bbugyi200.athena.sase-249.1.land/README.md) | sase-249.1 hood | waiting |
-| [sase-249.](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.sase-249.1.3.md`](../../sessions/bbugyi200.athena.sase-249.1.3.md).
+First turn: [`agents/bbugyi200.athena.sase-249.1.3--plan/README.md`](../bbugyi200.athena.sase-249.1.3--plan/README.md).
