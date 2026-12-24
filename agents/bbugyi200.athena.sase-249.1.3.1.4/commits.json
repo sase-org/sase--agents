@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1fe809e4d49d834eaedbaa0609d79b34"}
+{"commits":[{"committed_at":1798127815,"sha":"6dc3dd8bca980bb4cdfc5052e7baa504ae6212aa","subject":"feat(bead): stop a canceled bead's agents without interrupting a commit"}],"schema_version":2,"source_run_id":"run-1fe809e4d49d834eaedbaa0609d79b34"}
