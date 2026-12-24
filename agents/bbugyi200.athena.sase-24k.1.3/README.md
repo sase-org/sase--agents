@@ -26,7 +26,7 @@
 | [sase-24k.1.1](../bbugyi200.athena.sase-24k.1.1/README.md) | sase-24k.1 hood | completed |
 | [sase-24k.1.2](../bbugyi200.athena.sase-24k.1.2/README.md) | sase-24k.1 hood | completed |
 | [sase-24k.1.4](../bbugyi200.athena.sase-24k.1.4/README.md) | sase-24k.1 hood | completed |
-| [sase-24k.1.5](../bbugyi200.athena.sase-24k.1.5/README.md) | sase-24k.1 hood | waiting |
+| [sase-24k.1.5](../bbugyi200.athena.sase-24k.1.5/README.md) | sase-24k.1 hood | completed |
 | [sase-24k.1.6](../bbugyi200.athena.sase-24k.1.6/README.md) | sase-24k.1 hood | waiting |
 | [sase-24k.1.land](../bbugyi200.athena.sase-24k.1.land/README.md) | sase-24k.1 hood | waiting |
 | [sase-24k.](../../users/bbugyi200/machines/athena/hoods/sase-24k/README.md) | ancestor hood | — |
