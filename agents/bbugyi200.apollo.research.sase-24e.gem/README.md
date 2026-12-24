@@ -45,6 +45,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.sase-24e.final](../bbugyi200.apollo.research.sase-24e.final/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.grk](../bbugyi200.apollo.research.sase-24e.grk/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.image](../bbugyi200.apollo.research.sase-24e.image/README.md) | research.sase-24e hood | completed |
-| [research.sase-24e.linker](../bbugyi200.apollo.research.sase-24e.linker/README.md) | research.sase-24e hood | waiting |
-| [research.sase-24e.plan](../../sessions/bbugyi200.apollo.research.sase-24e.plan.md) (session · 2) | research.sase-24e hood | active 2 |
+| [research.sase-24e.linker](../bbugyi200.apollo.research.sase-24e.linker/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.plan](../../sessions/bbugyi200.apollo.research.sase-24e.plan.md) (session · 3) | research.sase-24e hood | completed 3 |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
