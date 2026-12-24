@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ea2e64e08c95dd85f35ffc2e47711358"}
+{"commits":[{"committed_at":1798146018,"sha":"a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5","subject":"feat(bead): stop a bead's agents when a person cancels it"}],"schema_version":2,"source_run_id":"run-ea2e64e08c95dd85f35ffc2e47711358"}

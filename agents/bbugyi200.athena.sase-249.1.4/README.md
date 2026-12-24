@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / sase-249.1.4
 
-**Global name:** `bbugyi200.athena.sase-249.1.4` · **State:** waiting · **Source run:** `run-ea2e64e08c95dd85f35ffc2e47711358`
+**Global name:** `bbugyi200.athena.sase-249.1.4` · **State:** completed · **Source run:** `run-ea2e64e08c95dd85f35ffc2e47711358`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
@@ -12,12 +12,18 @@
 - Epic: [sase-249.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261223191635
-- Commits: 0
+- Timing: 2026-12-24T19:32:45.023193+00:00 → 2026-12-24T21:01:37.501845+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`a729927`](https://github.com/sase-org/sase/commit/a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5) | feat(bead): stop a bead's agents when a person cancels it | 2026-12-24 16:00:18 EST |
 
 ## Neighbors
 
