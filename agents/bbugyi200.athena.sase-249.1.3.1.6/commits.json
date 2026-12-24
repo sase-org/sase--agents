@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e87faffb3f0a11a2863e3568d91baf25"}
+{"commits":[{"committed_at":1798135477,"sha":"7ea9854cdf4aa37fe975af61accefba1e1337806","subject":"feat(bead): stop everybody behind a canceled bead in one repeatable call"}],"schema_version":2,"source_run_id":"run-e87faffb3f0a11a2863e3568d91baf25"}

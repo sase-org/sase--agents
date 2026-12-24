@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / sase-249.1.3.1.6
 
-**Global name:** `bbugyi200.athena.sase-249.1.3.1.6` · **State:** waiting · **Source run:** `run-e87faffb3f0a11a2863e3568d91baf25`
+**Global name:** `bbugyi200.athena.sase-249.1.3.1.6` · **State:** completed · **Source run:** `run-e87faffb3f0a11a2863e3568d91baf25`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
@@ -12,12 +12,18 @@
 - Epic: [sase-249.1.3.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.3.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261224035916
-- Commits: 0
+- Timing: 2026-12-24T16:13:27.317475+00:00 → 2026-12-24T18:05:47.751292+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7ea9854`](https://github.com/sase-org/sase/commit/7ea9854cdf4aa37fe975af61accefba1e1337806) | feat(bead): stop everybody behind a canceled bead in one repeatable call | 2026-12-24 13:04:37 EST |
 
 ## Neighbors
 
