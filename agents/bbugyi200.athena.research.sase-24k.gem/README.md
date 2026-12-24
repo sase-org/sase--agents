@@ -45,6 +45,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.sase-24k.final](../bbugyi200.athena.research.sase-24k.final/README.md) | research.sase-24k hood | completed |
 | [research.sase-24k.grk](../bbugyi200.athena.research.sase-24k.grk/README.md) | research.sase-24k hood | completed |
 | [research.sase-24k.image](../bbugyi200.athena.research.sase-24k.image/README.md) | research.sase-24k hood | completed |
-| [research.sase-24k.linker](../bbugyi200.athena.research.sase-24k.linker/README.md) | research.sase-24k hood | waiting |
-| [research.sase-24k.plan](../bbugyi200.athena.research.sase-24k.plan/README.md) | research.sase-24k hood | waiting |
+| [research.sase-24k.linker](../bbugyi200.athena.research.sase-24k.linker/README.md) | research.sase-24k hood | completed |
+| [research.sase-24k.plan](../../sessions/bbugyi200.athena.research.sase-24k.plan.md) (session · 1) | research.sase-24k hood | active 1 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
