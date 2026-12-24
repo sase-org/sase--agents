@@ -1,0 +1,13 @@
+# Hood: sase-24c
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-24c
+
+**Global hood:** `bbugyi200.athena.sase-24c` · **Runs:** 5 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 2
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [sase-24c.1.2](../../../../../../agents/bbugyi200.athena.sase-24c.1.2/README.md) | active | opus / claude | 2026-12-24T02:19:58.368152+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-24c.1.2/prompt.md) |
+| [sase-24c.1.land](../../../../../../agents/bbugyi200.athena.sase-24c.1.land/README.md) | waiting | gpt-6.3-astra / codex | 20261223194525 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-24c.1.land/prompt.md) |
+| [sase-24c.1.3](../../../../../../agents/bbugyi200.athena.sase-24c.1.3/README.md) | active | opus / claude | 2026-12-24T02:23:16.988154+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-24c.1.3/prompt.md) |
+| [sase-24c.1.4](../../../../../../agents/bbugyi200.athena.sase-24c.1.4/README.md) | waiting | opus / claude | 20261223194524 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-24c.1.4/prompt.md) |
+| [sase-24c.1.1](../../../../../../agents/bbugyi200.athena.sase-24c.1.1/README.md) | completed | opus / claude | 2026-12-24T00:46:23.191108+00:00 → 2026-12-24T02:19:27.340417+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-24c.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-24c.1.1/chat.md) |
