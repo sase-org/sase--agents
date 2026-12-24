@@ -34,6 +34,6 @@
 | [sase-249.1.3.1.6](../bbugyi200.athena.sase-249.1.3.1.6/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.3.1.land](../../sessions/bbugyi200.athena.sase-249.1.3.1.land.md) (session · 3) | sase-249.1 hood | completed 3 |
 | [sase-249.1.4](../bbugyi200.athena.sase-249.1.4/README.md) | sase-249.1 hood | completed |
-| [sase-249.1.5](../bbugyi200.athena.sase-249.1.5/README.md) | sase-249.1 hood | waiting |
+| [sase-249.1.5](../bbugyi200.athena.sase-249.1.5/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.land](../bbugyi200.athena.sase-249.1.land/README.md) | sase-249.1 hood | waiting |
 | [sase-249.](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) | ancestor hood | — |
