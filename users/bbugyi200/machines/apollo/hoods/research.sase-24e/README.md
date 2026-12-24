@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.sase-24e
 
-**Global hood:** `bbugyi200.apollo.research.sase-24e` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.research.sase-24e` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [research.sase-24e.grk](../../../../../../agents/bbugyi200.apollo.research.sase-24e.grk/README.md) | completed | grok-4.7 / grok | 2026-12-24T02:11:30.696794+00:00 → 2026-12-24T02:25:47.064067+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-24e.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-24e.grk/chat.md) |
 | [research.sase-24e.image](../../../../../../agents/bbugyi200.apollo.research.sase-24e.image/README.md) | waiting | gpt-6.3-astra / codex | 20261223210823 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-24e.image/prompt.md) |
 | [research.sase-24e.plan](../../../../../../agents/bbugyi200.apollo.research.sase-24e.plan/README.md) | waiting | opus / claude | 20261223210825 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-24e.plan/prompt.md) |
-| [research.sase-24e.final](../../../../../../agents/bbugyi200.apollo.research.sase-24e.final/README.md) | waiting | opus / claude | 20261223210822 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-24e.final/prompt.md) |
+| [research.sase-24e.final](../../../../../../agents/bbugyi200.apollo.research.sase-24e.final/README.md) | completed | opus / claude | 2026-12-24T02:27:18.324173+00:00 → 2026-12-24T02:36:50.743867+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.sase-24e.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.sase-24e.final/chat.md) |

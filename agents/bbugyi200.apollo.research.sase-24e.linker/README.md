@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.sase-24e.cdx](../bbugyi200.apollo.research.sase-24e.cdx/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.cld](../bbugyi200.apollo.research.sase-24e.cld/README.md) | research.sase-24e hood | completed |
-| [research.sase-24e.final](../bbugyi200.apollo.research.sase-24e.final/README.md) | research.sase-24e hood | waiting |
+| [research.sase-24e.final](../bbugyi200.apollo.research.sase-24e.final/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.gem](../bbugyi200.apollo.research.sase-24e.gem/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.grk](../bbugyi200.apollo.research.sase-24e.grk/README.md) | research.sase-24e hood | completed |
 | [research.sase-24e.image](../bbugyi200.apollo.research.sase-24e.image/README.md) | research.sase-24e hood | waiting |
