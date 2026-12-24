@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / sase-249.1.3.1.2
 
-**Global name:** `bbugyi200.athena.sase-249.1.3.1.2` · **State:** waiting · **Source run:** `run-498dc5960efa4febd29831a995db10b6`
+**Global name:** `bbugyi200.athena.sase-249.1.3.1.2` · **State:** completed · **Source run:** `run-498dc5960efa4febd29831a995db10b6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
@@ -12,12 +12,18 @@
 - Epic: [sase-249.1.3.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.3.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261224035912
-- Commits: 0
+- Timing: 2026-12-24T11:05:34.129834+00:00 → 2026-12-24T13:13:05.610680+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`a1c6dd9`](https://github.com/sase-org/sase/commit/a1c6dd9a2e3e22aa9ca687906654280b45487c47) | feat(bead): save a stopped agent's work before its workspace is reused | 2026-12-24 08:10:15 EST |
 
 ## Neighbors
 
