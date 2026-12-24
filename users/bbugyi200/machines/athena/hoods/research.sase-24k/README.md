@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.sase-24k
 
-**Global hood:** `bbugyi200.athena.research.sase-24k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.athena.research.sase-24k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.sase-24k.final](../../../../../../agents/bbugyi200.athena.research.sase-24k.final/README.md) | waiting | opus / claude | 20261224090327 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-24k.final/prompt.md) |
+| [research.sase-24k.final](../../../../../../agents/bbugyi200.athena.research.sase-24k.final/README.md) | completed | opus / claude | 2026-12-24T14:43:59.653160+00:00 → 2026-12-24T14:57:16.709228+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-24k.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-24k.final/chat.md) |
 | [research.sase-24k.linker](../../../../../../agents/bbugyi200.athena.research.sase-24k.linker/README.md) | waiting | opus / claude | 20261224090329 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-24k.linker/prompt.md) |
 | [research.sase-24k.image](../../../../../../agents/bbugyi200.athena.research.sase-24k.image/README.md) | waiting | gpt-6.3-astra / codex | 20261224090328 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-24k.image/prompt.md) |
 | [research.sase-24k.gem](../../../../../../agents/bbugyi200.athena.research.sase-24k.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-24T14:26:02.416088+00:00 → 2026-12-24T14:42:39.796896+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-24k.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-24k.gem/chat.md) |
