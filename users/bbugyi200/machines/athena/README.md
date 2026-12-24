@@ -2067,7 +2067,7 @@
 | [sase-243](hoods/sase-243/README.md) | 4 | 1 | completed 4 |
 | [sase-246](hoods/sase-246/README.md) | 4 | 1 | completed 4 |
 | [sase-249](hoods/sase-249/README.md) | 16 | 1 | active 2, completed 5, waiting 9 |
-| [sase-24c](hoods/sase-24c/README.md) | 7 | 1 | active 2, completed 5 |
+| [sase-24c](hoods/sase-24c/README.md) | 7 | 1 | completed 7 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |

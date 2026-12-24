@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-24c.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_24c_1_land__plan-261223_194525.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_24c_1_land__code-261223_194525.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/finish_agents_bead_notes.md
 
 

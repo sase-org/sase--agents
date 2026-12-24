@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-343637b8817cd22ef71ab31850b44831"}
+{"commits":[{"committed_at":1798110863,"sha":"8168a066050df36eb9c625801e23812f8aac8eae","subject":"fix(ace): send an Agents-tab note only to the row's own bead"}],"schema_version":2,"source_run_id":"run-343637b8817cd22ef71ab31850b44831"}
