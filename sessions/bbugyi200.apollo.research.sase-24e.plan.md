@@ -1,0 +1,34 @@
+# Session: research.sase-24e.plan
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [research.sase-24e](../users/bbugyi200/machines/apollo/hoods/research.sase-24e/README.md) / research.sase-24e.plan
+
+Owner: `bbugyi200.apollo` · Hood: `research.sase-24e` · Members: 2 · Bead: [sase-24e](https://github.com/sase-org/sase--beads/blob/main/pages/sase-24e/README.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["research.sase-24e.plan--gate [active]"]
+  n1["research.sase-24e.plan--plan [active]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-gate"></a>gate | research.sase-24e.plan--gate | active | opus / claude | 2026-12-24T02:47:26.471262+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | research.sase-24e.plan--plan | active | opus / claude | 2026-12-24T02:37:44.011749+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.sase-24e.plan--plan/prompt.md) | — |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [research.sase-24e.cdx](../agents/bbugyi200.apollo.research.sase-24e.cdx/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.cld](../agents/bbugyi200.apollo.research.sase-24e.cld/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.final](../agents/bbugyi200.apollo.research.sase-24e.final/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.gem](../agents/bbugyi200.apollo.research.sase-24e.gem/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.grk](../agents/bbugyi200.apollo.research.sase-24e.grk/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.image](../agents/bbugyi200.apollo.research.sase-24e.image/README.md) | research.sase-24e hood | completed |
+| [research.sase-24e.linker](../agents/bbugyi200.apollo.research.sase-24e.linker/README.md) | research.sase-24e hood | waiting |
+| [research.](../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
