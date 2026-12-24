@@ -24,8 +24,8 @@
 | [research.sase-24k.cdx](../bbugyi200.athena.research.sase-24k.cdx/README.md) | research.sase-24k hood | completed |
 | [research.sase-24k.cld](../bbugyi200.athena.research.sase-24k.cld/README.md) | research.sase-24k hood | completed |
 | [research.sase-24k.final](../bbugyi200.athena.research.sase-24k.final/README.md) | research.sase-24k hood | waiting |
-| [research.sase-24k.gem](../bbugyi200.athena.research.sase-24k.gem/README.md) | research.sase-24k hood | active |
-| [research.sase-24k.grk](../bbugyi200.athena.research.sase-24k.grk/README.md) | research.sase-24k hood | active |
+| [research.sase-24k.gem](../bbugyi200.athena.research.sase-24k.gem/README.md) | research.sase-24k hood | completed |
+| [research.sase-24k.grk](../bbugyi200.athena.research.sase-24k.grk/README.md) | research.sase-24k hood | completed |
 | [research.sase-24k.image](../bbugyi200.athena.research.sase-24k.image/README.md) | research.sase-24k hood | waiting |
 | [research.sase-24k.plan](../bbugyi200.athena.research.sase-24k.plan/README.md) | research.sase-24k hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
