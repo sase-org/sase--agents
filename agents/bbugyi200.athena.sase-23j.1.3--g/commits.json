@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798139204,"sha":"f36653c33ee42cc00cf4af409995b1f8135af961","subject":"fix(llm-provider): keep agent invocation out of TUI startup"}],"schema_version":2,"source_run_id":"run-ac888f445498a44b0e5e21aacc0d0e88"}

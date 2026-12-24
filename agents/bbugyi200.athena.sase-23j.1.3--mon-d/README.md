@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23j](../../users/bbugyi200/machines/athena/hoods/sase-23j/README.md) / [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) / sase-23j.1.3--mon-d
 
-**Global name:** `bbugyi200.athena.sase-23j.1.3--mon-d` · **State:** active · **Source run:** `run-02b005e2b0a1b913c8e2f1e5fb889ad1`
+**Global name:** `bbugyi200.athena.sase-23j.1.3--mon-d` · **State:** failed · **Source run:** `run-02b005e2b0a1b913c8e2f1e5fb889ad1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23j
 
@@ -12,8 +12,12 @@
 - Epic: [sase-23j.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23j/sase-23j.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-24T09:16:41.966999+00:00
+- Timing: 2026-12-24T09:16:41.966999+00:00 → 2026-12-24T13:32:13.504292+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
