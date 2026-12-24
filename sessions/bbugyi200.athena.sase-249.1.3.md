@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-249` · Members: 3 · Bead: [sase-249.1
 ```mermaid
 flowchart TD
   n0["sase-249.1.3--gate [completed]"]
-  n1["sase-249.1.3--mon [active]"]
+  n1["sase-249.1.3--mon [completed]"]
   n0 --> n1
   n2["sase-249.1.3--plan [active]"]
   n0 --> n2
@@ -20,14 +20,20 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-249.1.3--gate | completed | gpt-6.3-astra / codex | 2026-12-24T08:55:30.780488+00:00 → 2026-12-24T08:56:06.790379+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-249.1.3--gate/chat.md) |
-| <a id="member-mon"></a>mon | sase-249.1.3--mon | active | gpt-6.3-astra / codex | 2026-12-24T08:56:05.366649+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-249.1.3--mon | completed | gpt-6.3-astra / codex | 2026-12-24T08:56:05.366649+00:00 → 2026-12-24T09:03:15.536608+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-249.1.3--mon/chat.md) |
 | <a id="member-plan"></a>plan | sase-249.1.3--plan | active | gpt-6.3-astra / codex | 2026-12-24T08:46:32.734112+00:00 → 2026-12-24T08:56:14.297698+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-249.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-249.1.3--plan/chat.md) |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-249.1.3.1.1](../agents/bbugyi200.athena.sase-249.1.3.1.1/README.md) | descendant | completed |
 | [sase-249.1.3.1.2](../agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | descendant | waiting |
+| [sase-249.1.3.1.3](../agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | descendant | active |
+| [sase-249.1.3.1.4](../agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | descendant | waiting |
+| [sase-249.1.3.1.5](../agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | descendant | waiting |
+| [sase-249.1.3.1.6](../agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | descendant | waiting |
+| [sase-249.1.3.1.land](../agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | descendant | waiting |
 | [sase-249.1.1](../agents/bbugyi200.athena.sase-249.1.1/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.2](../agents/bbugyi200.athena.sase-249.1.2/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.4](../agents/bbugyi200.athena.sase-249.1.4/README.md) | sase-249.1 hood | waiting |
