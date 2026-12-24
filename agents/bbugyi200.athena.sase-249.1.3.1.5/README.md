@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / sase-249.1.3.1.5
 
-**Global name:** `bbugyi200.athena.sase-249.1.3.1.5` · **State:** waiting · **Source run:** `run-fdf65f6af1cda95f0b153e5cb2d52ee0`
+**Global name:** `bbugyi200.athena.sase-249.1.3.1.5` · **State:** completed · **Source run:** `run-fdf65f6af1cda95f0b153e5cb2d52ee0`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
@@ -12,12 +12,18 @@
 - Epic: [sase-249.1.3.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.3.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261224035915
-- Commits: 0
+- Timing: 2026-12-24T13:13:40.383987+00:00 → 2026-12-24T14:11:59.807174+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`fca90e5`](https://github.com/sase-org/sase/commit/fca90e5a91182f68ee6e568ceb26883f3c76cff1) | feat(bead): stop the gates and monitors of a canceled bead | 2026-12-24 09:10:51 EST |
 
 ## Neighbors
 

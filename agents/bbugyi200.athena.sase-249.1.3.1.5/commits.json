@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-fdf65f6af1cda95f0b153e5cb2d52ee0"}
+{"commits":[{"committed_at":1798121451,"sha":"fca90e5a91182f68ee6e568ceb26883f3c76cff1","subject":"feat(bead): stop the gates and monitors of a canceled bead"}],"schema_version":2,"source_run_id":"run-fdf65f6af1cda95f0b153e5cb2d52ee0"}
