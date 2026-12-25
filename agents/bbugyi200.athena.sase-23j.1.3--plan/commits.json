@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e5759d9cfe8c27b0634223f14f4833d0"}
+{"commits":[{"committed_at":1798207730,"sha":"b3c5a940274e33f669dd68cf36a7bd2c9f1f2922","subject":"test: point staged custody consumers at the renamed helper"}],"schema_version":2,"source_run_id":"run-a41765b56e9ffcb1bf9bbc0c5a264425"}

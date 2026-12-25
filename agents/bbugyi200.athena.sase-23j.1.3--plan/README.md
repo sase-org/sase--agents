@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23j](../../users/bbugyi200/machines/athena/hoods/sase-23j/README.md) / [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) / sase-23j.1.3--plan
 
-**Global name:** `bbugyi200.athena.sase-23j.1.3--plan` · **State:** completed · **Source run:** `run-e5759d9cfe8c27b0634223f14f4833d0`
+**Global name:** `bbugyi200.athena.sase-23j.1.3--plan` · **State:** completed · **Source run:** `run-a41765b56e9ffcb1bf9bbc0c5a264425`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23j
 
@@ -12,12 +12,18 @@
 - Epic: [sase-23j.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23j/sase-23j.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T04:59:07.848472+00:00 → 2026-12-23T05:08:47.897794+00:00
-- Commits: 0
+- Timing: 2026-12-25T13:42:13.116883+00:00 → 2026-12-25T14:09:45.698698+00:00
+- Commits: [1](#commits)
 
 ## Files
 
 [Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | 2026-12-25 09:08:50 EST |
 
 ## Neighbors
 

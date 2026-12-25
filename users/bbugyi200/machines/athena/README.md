@@ -2060,7 +2060,7 @@
 | [sase-23e](hoods/sase-23e/README.md) | 4 | 1 | completed 4 |
 | [sase-23f](hoods/sase-23f/README.md) | 4 | 1 | completed 4 |
 | [sase-23g](hoods/sase-23g/README.md) | 4 | 1 | completed 4 |
-| [sase-23j](hoods/sase-23j/README.md) | 47 | 3 | active 2, completed 30, failed 13, waiting 2 |
+| [sase-23j](hoods/sase-23j/README.md) | 47 | 3 | active 3, completed 30, failed 12, waiting 2 |
 | [sase-23k](hoods/sase-23k/README.md) | 7 | 0 | completed 7 |
 | [sase-23l](hoods/sase-23l/README.md) | 12 | 0 | completed 12 |
 | [sase-241](hoods/sase-241/README.md) | 7 | 0 | completed 7 |
