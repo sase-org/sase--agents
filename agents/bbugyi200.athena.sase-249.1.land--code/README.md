@@ -2,17 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / [sase-249.1.land](../../sessions/bbugyi200.athena.sase-249.1.land.md) / sase-249.1.land--code
 
-**Global name:** `bbugyi200.athena.sase-249.1.land--code` · **State:** active · **Source run:** `run-5ebf6798ae90a2b8d4b384103ab2cfde`
+**Global name:** `bbugyi200.athena.sase-249.1.land--code` · **State:** completed · **Source run:** `run-ed40a36b9fb04d3bf0fca34a34604663`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
 ## Summary
 
 - Bead: [sase-249.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
-- Timing: 2026-12-25T12:49:03.462416+00:00
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-25T13:37:10.792445+00:00 → 2026-12-25T14:35:38.551490+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`87312d3`](https://github.com/sase-org/sase/commit/87312d38169c699d415a46d2402b379aa03813a6) | fix(bead): stop an agent that a person relaunched when its bead is canceled | 2026-12-25 09:32:14 EST |
 
 ## Neighbors
 

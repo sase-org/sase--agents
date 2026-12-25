@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-249](../../users/bbugyi200/machines/athena/hoods/sase-249/README.md) / [sase-249.1.land](../../sessions/bbugyi200.athena.sase-249.1.land.md) / sase-249.1.land--plan
 
-**Global name:** `bbugyi200.athena.sase-249.1.land--plan` · **State:** active · **Source run:** `run-d01123da015f4c9acb1a400649e123ac`
+**Global name:** `bbugyi200.athena.sase-249.1.land--plan` · **State:** failed · **Source run:** `run-d01123da015f4c9acb1a400649e123ac`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-249
 
@@ -11,7 +11,7 @@
 - Bead: [sase-249.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-249/sase-249.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T12:28:37.875602+00:00
+- Timing: 2026-12-25T12:28:37.875602+00:00 → 2026-12-25T13:32:04.866919+00:00
 - Commits: 0
 
 ## Files

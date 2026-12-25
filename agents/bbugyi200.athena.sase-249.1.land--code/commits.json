@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5ebf6798ae90a2b8d4b384103ab2cfde"}
+{"commits":[{"committed_at":1798209134,"sha":"87312d38169c699d415a46d2402b379aa03813a6","subject":"fix(bead): stop an agent that a person relaunched when its bead is canceled"}],"schema_version":2,"source_run_id":"run-ed40a36b9fb04d3bf0fca34a34604663"}
