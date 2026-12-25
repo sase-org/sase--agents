@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-f23fd28d56c2bc1f1348fb290fe0bc35"}
+{"commits":[{"committed_at":1798161010,"sha":"df21b4350a22d0d13c693b3e869ee7652697a4e7","subject":"docs: clarify bead launch order, cancellation scope and artifact lookup"}],"schema_version":2,"source_run_id":"run-f23fd28d56c2bc1f1348fb290fe0bc35"}
