@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8ebd33cba38e83ab2a28eb9193029618"}
+{"commits":[{"committed_at":1798213662,"sha":"191388f33f80419d1c198f8fe5d3374a568235d4","subject":"fix(commit): keep agent metadata readable while a commit updates it"}],"schema_version":2,"source_run_id":"run-8d58c6582210bd606148d54601182f61"}
