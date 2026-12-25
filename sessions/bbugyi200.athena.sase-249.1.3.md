@@ -39,5 +39,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-249.1.4](../agents/bbugyi200.athena.sase-249.1.4/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.5](../agents/bbugyi200.athena.sase-249.1.5/README.md) | sase-249.1 hood | completed |
 | [sase-249.1.6](../agents/bbugyi200.athena.sase-249.1.6/README.md) | sase-249.1 hood | completed |
+| [sase-249.1.land](bbugyi200.athena.sase-249.1.land.md) (session · 3) | sase-249.1 hood | active 2, completed 1 |
 | [sase-249.1.land](../agents/bbugyi200.athena.sase-249.1.land/README.md) | sase-249.1 hood | failed |
 | [sase-249.](../users/bbugyi200/machines/athena/hoods/sase-249/README.md) | ancestor hood | — |
