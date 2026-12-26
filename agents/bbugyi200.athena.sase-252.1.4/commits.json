@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-30626503756865cb40bdf2d53b0a92ce"}
+{"commits":[{"committed_at":1798321769,"sha":"6e73fa58e3f7529df5d207499969b6235dfc868b","subject":"feat(agent): keep the records of agents that a shutdown cuts off"}],"schema_version":2,"source_run_id":"run-30626503756865cb40bdf2d53b0a92ce"}

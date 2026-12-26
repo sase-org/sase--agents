@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.4
 
-**Global name:** `bbugyi200.athena.sase-252.1.4` · **State:** waiting · **Source run:** `run-30626503756865cb40bdf2d53b0a92ce`
+**Global name:** `bbugyi200.athena.sase-252.1.4` · **State:** completed · **Source run:** `run-30626503756865cb40bdf2d53b0a92ce`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226113950
-- Commits: 0
+- Timing: 2026-12-26T19:12:42.144066+00:00 → 2026-12-26T21:50:52.773245+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`6e73fa5`](https://github.com/sase-org/sase/commit/6e73fa58e3f7529df5d207499969b6235dfc868b) | feat(agent): keep the records of agents that a shutdown cuts off | 2026-12-26 16:49:29 EST |
 
 ## Neighbors
 
