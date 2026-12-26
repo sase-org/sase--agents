@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798293414,"sha":"f770381dacd2308e39d2e003f8b837e52e6e17fe","subject":"fix(tui): show DONE for sessions that end on a custom gate"}],"schema_version":2,"source_run_id":"run-a29aabb79a7d5a9346ccd0e5f5ba23da"}
