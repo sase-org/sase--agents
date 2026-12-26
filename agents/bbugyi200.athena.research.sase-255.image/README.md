@@ -56,6 +56,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.sase-255.final](../bbugyi200.athena.research.sase-255.final/README.md) | research.sase-255 hood | completed |
 | [research.sase-255.gem](../bbugyi200.athena.research.sase-255.gem/README.md) | research.sase-255 hood | completed |
 | [research.sase-255.grk](../bbugyi200.athena.research.sase-255.grk/README.md) | research.sase-255 hood | completed |
-| [research.sase-255.linker](../bbugyi200.athena.research.sase-255.linker/README.md) | research.sase-255 hood | waiting |
-| [research.sase-255.plan](../bbugyi200.athena.research.sase-255.plan/README.md) | research.sase-255 hood | waiting |
+| [research.sase-255.linker](../bbugyi200.athena.research.sase-255.linker/README.md) | research.sase-255 hood | completed |
+| [research.sase-255.plan](../../sessions/bbugyi200.athena.research.sase-255.plan.md) (session · 2) | research.sase-255 hood | active 1, completed 1 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
