@@ -9,49 +9,49 @@ Owner: `bbugyi200.athena` · Hood: `sase-23j` · Members: 36 · Bead: [sase-23j.
 ```mermaid
 flowchart TD
   n0["sase-23j.1.3--mon-d [failed]"]
-  n1["sase-23j.1.3--mon [completed]"]
+  n1["sase-23j.1.3--mon-2 [completed]"]
   n0 --> n1
-  n2["sase-23j.1.3--mon-2 [completed]"]
+  n2["sase-23j.1.3--3 [completed]"]
   n0 --> n2
-  n3["sase-23j.1.3--3 [completed]"]
+  n3["sase-23j.1.3--mon-5 [completed]"]
   n0 --> n3
-  n4["sase-23j.1.3--mon-5 [completed]"]
+  n4["sase-23j.1.3--6 [completed]"]
   n0 --> n4
-  n5["sase-23j.1.3--1 [completed]"]
+  n5["sase-23j.1.3--mon-e [failed]"]
   n0 --> n5
-  n6["sase-23j.1.3--6 [completed]"]
+  n6["sase-23j.1.3--7 [completed]"]
   n0 --> n6
-  n7["sase-23j.1.3--mon-e [failed]"]
+  n7["sase-23j.1.3--gate-1 [completed]"]
   n0 --> n7
-  n8["sase-23j.1.3--7 [completed]"]
+  n8["sase-23j.1.3--gate-0 [completed]"]
   n0 --> n8
-  n9["sase-23j.1.3--gate-1 [completed]"]
+  n9["sase-23j.1.3--mon-b [failed]"]
   n0 --> n9
-  n10["sase-23j.1.3--gate-0 [completed]"]
+  n10["sase-23j.1.3--d [completed]"]
   n0 --> n10
-  n11["sase-23j.1.3--mon-b [failed]"]
+  n11["sase-23j.1.3--mon-3 [completed]"]
   n0 --> n11
-  n12["sase-23j.1.3--d [completed]"]
+  n12["sase-23j.1.3--a [completed]"]
   n0 --> n12
-  n13["sase-23j.1.3--mon-3 [completed]"]
+  n13["sase-23j.1.3--mon-7 [completed]"]
   n0 --> n13
-  n14["sase-23j.1.3--a [completed]"]
+  n14["sase-23j.1.3--e [completed]"]
   n0 --> n14
-  n15["sase-23j.1.3--mon-7 [completed]"]
+  n15["sase-23j.1.3--mon-1 [completed]"]
   n0 --> n15
-  n16["sase-23j.1.3--e [completed]"]
+  n16["sase-23j.1.3--c [completed]"]
   n0 --> n16
-  n17["sase-23j.1.3--mon-1 [completed]"]
+  n17["sase-23j.1.3--5 [completed]"]
   n0 --> n17
-  n18["sase-23j.1.3--c [completed]"]
+  n18["sase-23j.1.3--mon-6 [completed]"]
   n0 --> n18
-  n19["sase-23j.1.3--5 [completed]"]
+  n19["sase-23j.1.3--mon [completed]"]
   n0 --> n19
-  n20["sase-23j.1.3--mon-6 [completed]"]
+  n20["sase-23j.1.3--b [completed]"]
   n0 --> n20
-  n21["sase-23j.1.3--b [completed]"]
+  n21["sase-23j.1.3--9 [completed]"]
   n0 --> n21
-  n22["sase-23j.1.3--9 [completed]"]
+  n22["sase-23j.1.3--1 [completed]"]
   n0 --> n22
   n23["sase-23j.1.3--mon-4 [completed]"]
   n0 --> n23
@@ -63,21 +63,21 @@ flowchart TD
   n0 --> n26
   n27["sase-23j.1.3--8 [completed]"]
   n0 --> n27
-  n28["sase-23j.1.3--plan [completed]"]
+  n28["sase-23j.1.3--g [completed]"]
   n0 --> n28
-  n29["sase-23j.1.3--g [completed]"]
+  n29["sase-23j.1.3--mon-0 [active]"]
   n0 --> n29
   n30["sase-23j.1.3--mon-c [failed]"]
   n0 --> n30
   n31["sase-23j.1.3--4 [completed]"]
   n0 --> n31
-  n32["sase-23j.1.3--gate [completed]"]
+  n32["sase-23j.1.3--plan [completed]"]
   n0 --> n32
-  n33["sase-23j.1.3--f [completed]"]
+  n33["sase-23j.1.3--gate [completed]"]
   n0 --> n33
-  n34["sase-23j.1.3--mon-8 [completed]"]
+  n34["sase-23j.1.3--f [completed]"]
   n0 --> n34
-  n35["sase-23j.1.3--mon-0 [completed]"]
+  n35["sase-23j.1.3--mon-8 [completed]"]
   n0 --> n35
 ```
 
@@ -86,11 +86,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon-d"></a>mon-d | sase-23j.1.3--mon-d | failed | opus / claude | 2026-12-24T09:16:41.966999+00:00 → 2026-12-24T13:32:13.504292+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-d/chat.md) |
-| <a id="member-mon"></a>mon | sase-23j.1.3--mon | completed | opus / claude | 2026-12-25T14:07:25.902262+00:00 → 2026-12-25T14:32:47.766150+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | sase-23j.1.3--mon-2 | completed | opus / claude | 2026-12-25T16:23:34.592038+00:00 → 2026-12-25T18:29:44.188405+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-2/chat.md) |
 | <a id="member-3"></a>3 | sase-23j.1.3--3 | completed | opus / claude | 2026-12-25T16:20:32.395784+00:00 → 2026-12-25T16:24:49.557141+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--3/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--3/chat.md) |
 | <a id="member-mon-5"></a>mon-5 | sase-23j.1.3--mon-5 | completed | opus / claude | 2026-12-25T21:20:31.185576+00:00 → 2026-12-25T21:44:39.629230+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-5/chat.md) |
-| <a id="member-1"></a>1 | sase-23j.1.3--1 | completed | opus / claude | 2026-12-25T14:32:47.576819+00:00 → 2026-12-25T14:37:21.517877+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--1/chat.md) |
 | <a id="member-6"></a>6 | sase-23j.1.3--6 | completed | opus / claude | 2026-12-25T20:55:20.874858+00:00 → 2026-12-25T21:22:21.376404+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--6/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--6/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--6/chat.md) |
 | <a id="member-mon-e"></a>mon-e | sase-23j.1.3--mon-e | failed | opus / claude | 2026-12-24T13:39:15.706220+00:00 → 2026-12-24T16:31:10.175045+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-e/chat.md) |
 | <a id="member-7"></a>7 | sase-23j.1.3--7 | completed | opus / claude | 2026-12-25T21:44:43.303730+00:00 → 2026-12-25T21:50:06.061568+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--7/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--7/chat.md) |
@@ -106,21 +104,23 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-c"></a>c | sase-23j.1.3--c | completed | opus / claude | 2026-12-26T14:07:04.688692+00:00 → 2026-12-26T14:11:12.673339+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--c/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--c/chat.md) |
 | <a id="member-5"></a>5 | sase-23j.1.3--5 | completed | opus / claude | 2026-12-25T20:04:30.650913+00:00 → 2026-12-25T20:12:34.727708+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--5/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--5/chat.md) |
 | <a id="member-mon-6"></a>mon-6 | sase-23j.1.3--mon-6 | completed | opus / claude | 2026-12-25T21:49:30.856978+00:00 → 2026-12-26T05:32:58.903993+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-6/chat.md) |
+| <a id="member-mon"></a>mon | sase-23j.1.3--mon | completed | opus / claude | 2026-12-26T15:54:02.641695+00:00 → 2026-12-26T16:37:13.418841+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon/chat.md) |
 | <a id="member-b"></a>b | sase-23j.1.3--b | completed | opus / claude | 2026-12-26T13:49:47.974566+00:00 → 2026-12-26T13:55:39.644669+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--b/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--b/chat.md) |
 | <a id="member-9"></a>9 | sase-23j.1.3--9 | completed | opus / claude | 2026-12-26T08:26:21.565938+00:00 → 2026-12-26T08:30:57.316432+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--9/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--9/chat.md) |
+| <a id="member-1"></a>1 | sase-23j.1.3--1 | completed | opus / claude | 2026-12-26T16:37:25.587358+00:00 → 2026-12-26T17:29:28.244679+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--1/chat.md) |
 | <a id="member-mon-4"></a>mon-4 | sase-23j.1.3--mon-4 | completed | opus / claude | 2026-12-25T20:12:00.728999+00:00 → 2026-12-25T20:55:21.115467+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-4/chat.md) |
 | <a id="member-2"></a>2 | sase-23j.1.3--2 | completed | opus / claude | 2026-12-25T14:49:37.479433+00:00 → 2026-12-25T15:48:36.469248+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--2/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--2/chat.md) |
 | <a id="member-mon-9"></a>mon-9 | sase-23j.1.3--mon-9 | active | opus / claude | 2026-12-26T14:59:08.867839+00:00 | 0 | — | — |
 | <a id="member-mon-a"></a>mon-a | sase-23j.1.3--mon-a | completed | opus / claude | 2026-12-24T00:15:14.773634+00:00 → 2026-12-24T00:28:09.678380+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-a/chat.md) |
 | <a id="member-8"></a>8 | sase-23j.1.3--8 | completed | opus / claude | 2026-12-26T05:33:08.054346+00:00 → 2026-12-26T05:39:29.029732+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--8/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--8/chat.md) |
-| <a id="member-plan"></a>plan | sase-23j.1.3--plan | completed | opus / claude | 2026-12-25T13:42:13.116883+00:00 → 2026-12-25T14:09:45.698698+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--plan/chat.md) |
 | <a id="member-g"></a>g | sase-23j.1.3--g | completed | opus / claude | 2026-12-24T16:31:09.139247+00:00 → 2026-12-24T19:07:45.674038+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--g/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--g/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--g/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | sase-23j.1.3--mon-0 | active | opus / claude | 2026-12-26T17:27:42.188338+00:00 | 0 | — | — |
 | <a id="member-mon-c"></a>mon-c | sase-23j.1.3--mon-c | failed | opus / claude | 2026-12-24T05:32:10.355354+00:00 → 2026-12-24T07:27:09.977917+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-c/chat.md) |
 | <a id="member-4"></a>4 | sase-23j.1.3--4 | completed | opus / claude | 2026-12-25T18:29:47.593463+00:00 → 2026-12-25T19:42:13.090150+00:00 | [1](../agents/bbugyi200.athena.sase-23j.1.3--4/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--4/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--4/chat.md) |
+| <a id="member-plan"></a>plan | sase-23j.1.3--plan | completed | opus / claude | 2026-12-26T15:49:40.790919+00:00 → 2026-12-26T15:54:33.959735+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-23j.1.3--gate | completed | opus / claude | 2026-12-26T08:24:38.384864+00:00 → 2026-12-26T08:25:15.522656+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--gate/chat.md) |
 | <a id="member-f"></a>f | sase-23j.1.3--f | completed | opus / claude | 2026-12-24T13:32:16.620052+00:00 → 2026-12-24T13:39:55.972413+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-23j.1.3--f/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--f/chat.md) |
 | <a id="member-mon-8"></a>mon-8 | sase-23j.1.3--mon-8 | completed | opus / claude | 2026-12-26T14:10:36.801337+00:00 → 2026-12-26T14:23:44.293948+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-8/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | sase-23j.1.3--mon-0 | completed | opus / claude | 2026-12-25T14:36:48.602307+00:00 → 2026-12-25T14:49:37.838363+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-23j.1.3--mon-0/chat.md) |
 
 ## Commits
 
@@ -132,11 +132,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | — | sase | [`9c31608`](https://github.com/sase-org/sase/commit/9c316084a6ca58395954c5b4ee17e7b6a0605d1b) | ci(master-gate): build the core wheel with the dev-update profile | 2026-12-24 00:33:24 EST |
 | e | sase | [`4f1f90a`](https://github.com/sase-org/sase/commit/4f1f90a2c75256062cebf24c40f76fea94a89ff0) | test(ace): wait for bead rows before following a link | 2026-12-24 04:17:39 EST |
 | g | sase | [`f36653c`](https://github.com/sase-org/sase/commit/f36653c33ee42cc00cf4af409995b1f8135af961) | fix(llm-provider): keep agent invocation out of TUI startup | 2026-12-24 14:06:44 EST |
-| plan | sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | 2026-12-25 09:08:50 EST |
+| — | sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | 2026-12-25 09:08:50 EST |
 | 2 | sase | [`191388f`](https://github.com/sase-org/sase/commit/191388f33f80419d1c198f8fe5d3374a568235d4) | fix(commit): keep agent metadata readable while a commit updates it | 2026-12-25 10:47:42 EST |
 | 4 | sase | [`f9e5d30`](https://github.com/sase-org/sase/commit/f9e5d30496036dd7091a8c963fbb729119af6ce8) | test(mobile): stop patched helpers from leaking into other tests | 2026-12-25 14:41:07 EST |
 | 6 | sase | [`033ee5e`](https://github.com/sase-org/sase/commit/033ee5e0109aa41886e87c6ea80c88a32fefa37f) | test(tui): pin the range clock in the late Statistics worker tests | 2026-12-25 16:21:27 EST |
 | d | sase | [`dd52ad9`](https://github.com/sase-org/sase/commit/dd52ad9cb39a6d9613433153e0faf476b04eb6a5) | test(tui): keep the refresh panel usage worker waiting under load | 2026-12-26 10:01:03 EST |
+| 1 | sase | [`6c25a9a`](https://github.com/sase-org/sase/commit/6c25a9a6befe4997b69e0ce8afb6317a517b923e) | test: stop the footprint flush thread between tests | 2026-12-26 12:28:37 EST |
 
 ## Neighbors
 
