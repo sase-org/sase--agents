@@ -1,1 +1,1 @@
-{"commits":[{"committed_at":1798213662,"sha":"191388f33f80419d1c198f8fe5d3374a568235d4","subject":"fix(commit): keep agent metadata readable while a commit updates it"}],"schema_version":2,"source_run_id":"run-8d58c6582210bd606148d54601182f61"}
+{"commits":[{"committed_at":1798308817,"sha":"3ffc167ab4810b9548340e2258ca1765540357b2","subject":"test: give command substitution tests a fresh command cache"}],"schema_version":2,"source_run_id":"run-c1568ba992048acf451d2cc3d243393d"}
