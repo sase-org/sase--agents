@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.sase-254
 
-**Global hood:** `bbugyi200.athena.research.sase-254` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 4, waiting 3
+**Global hood:** `bbugyi200.athena.research.sase-254` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [research.sase-254.image](../../../../../../agents/bbugyi200.athena.research.sase-254.image/README.md) | waiting | gpt-6.3-astra / codex | 20261226142359 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-254.image/prompt.md) |
 | [research.sase-254.cld](../../../../../../agents/bbugyi200.athena.research.sase-254.cld/README.md) | completed | opus / claude | 2026-12-26T19:26:35.283006+00:00 → 2026-12-26T19:37:28.535973+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-254.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-254.cld/chat.md) |
 | [research.sase-254.cdx](../../../../../../agents/bbugyi200.athena.research.sase-254.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-26T19:26:44.140637+00:00 → 2026-12-26T19:39:20.470943+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-254.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-254.cdx/chat.md) |
-| [research.sase-254.final](../../../../../../agents/bbugyi200.athena.research.sase-254.final/README.md) | active | opus / claude | 2026-12-26T19:41:51.633255+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-254.final/prompt.md) |
+| [research.sase-254.final](../../../../../../agents/bbugyi200.athena.research.sase-254.final/README.md) | completed | opus / claude | 2026-12-26T19:41:51.633255+00:00 → 2026-12-26T19:51:33.478775+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.sase-254.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.sase-254.final/chat.md) |
