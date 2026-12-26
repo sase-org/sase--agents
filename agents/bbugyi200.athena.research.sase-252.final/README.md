@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.sase-252.cdx](../bbugyi200.athena.research.sase-252.cdx/README.md) | research.sase-252 hood | active |
+| [research.sase-252.cdx](../bbugyi200.athena.research.sase-252.cdx/README.md) | research.sase-252 hood | completed |
 | [research.sase-252.cld](../bbugyi200.athena.research.sase-252.cld/README.md) | research.sase-252 hood | completed |
 | [research.sase-252.gem](../bbugyi200.athena.research.sase-252.gem/README.md) | research.sase-252 hood | completed |
 | [research.sase-252.grk](../bbugyi200.athena.research.sase-252.grk/README.md) | research.sase-252 hood | completed |

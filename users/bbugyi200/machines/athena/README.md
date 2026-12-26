@@ -1823,7 +1823,7 @@
 | [research.sase-249](hoods/research.sase-249/README.md) | 9 | 1 | active 1, completed 8 |
 | [research.sase-24c](hoods/research.sase-24c/README.md) | 9 | 1 | active 1, completed 8 |
 | [research.sase-24k](hoods/research.sase-24k/README.md) | 8 | 1 | active 1, completed 7 |
-| [research.sase-252](hoods/research.sase-252/README.md) | 8 | 0 | active 1, completed 3, waiting 4 |
+| [research.sase-252](hoods/research.sase-252/README.md) | 8 | 0 | completed 4, waiting 4 |
 | [research.t](hoods/research.t/README.md) | 5 | 0 | completed 1, dismissed 4 |
 | [research.u](hoods/research.u/README.md) | 4 | 0 | dismissed 4 |
 | [research.v](hoods/research.v/README.md) | 4 | 0 | dismissed 4 |
