@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.sase-255.cdx](../bbugyi200.athena.research.sase-255.cdx/README.md) | research.sase-255 hood | completed |
 | [research.sase-255.cld](../bbugyi200.athena.research.sase-255.cld/README.md) | research.sase-255 hood | completed |
-| [research.sase-255.final](../bbugyi200.athena.research.sase-255.final/README.md) | research.sase-255 hood | waiting |
+| [research.sase-255.final](../bbugyi200.athena.research.sase-255.final/README.md) | research.sase-255 hood | completed |
 | [research.sase-255.gem](../bbugyi200.athena.research.sase-255.gem/README.md) | research.sase-255 hood | completed |
 | [research.sase-255.image](../bbugyi200.athena.research.sase-255.image/README.md) | research.sase-255 hood | waiting |
 | [research.sase-255.linker](../bbugyi200.athena.research.sase-255.linker/README.md) | research.sase-255 hood | waiting |
