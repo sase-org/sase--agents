@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1cd9c4f929799fc72e307589b9731745"}
+{"commits":[{"committed_at":1798309409,"sha":"35f95fcafb71ae138062d1b5dc1114d41ad7d265","subject":"feat(core): add the machine-restart facade"}],"schema_version":2,"source_run_id":"run-1cd9c4f929799fc72e307589b9731745"}

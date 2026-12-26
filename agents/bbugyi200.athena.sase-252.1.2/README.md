@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.2
 
-**Global name:** `bbugyi200.athena.sase-252.1.2` · **State:** active · **Source run:** `run-1cd9c4f929799fc72e307589b9731745`
+**Global name:** `bbugyi200.athena.sase-252.1.2` · **State:** completed · **Source run:** `run-1cd9c4f929799fc72e307589b9731745`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-26T16:40:50.479871+00:00
-- Commits: 0
+- Timing: 2026-12-26T16:40:50.479871+00:00 → 2026-12-26T18:24:27.971095+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | 2026-12-26 13:23:29 EST |
 
 ## Neighbors
 
