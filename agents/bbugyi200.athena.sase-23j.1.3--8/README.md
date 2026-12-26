@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-23j](../../users/bbugyi200/machines/athena/hoods/sase-23j/README.md) / [sase-23j.1.3](../../sessions/bbugyi200.athena.sase-23j.1.3.md) / sase-23j.1.3--8
 
-**Global name:** `bbugyi200.athena.sase-23j.1.3--8` · **State:** completed · **Source run:** `run-4ad154cf0d53c96f9052b9f3ff888901`
+**Global name:** `bbugyi200.athena.sase-23j.1.3--8` · **State:** completed · **Source run:** `run-a24f592a14684c6c5a183fbab1f39eec`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-23j
 
@@ -12,18 +12,12 @@
 - Epic: [sase-23j.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-23j/sase-23j.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T19:30:02.044887+00:00 → 2026-12-23T21:49:12.224658+00:00
-- Commits: [1](#commits)
+- Timing: 2026-12-26T05:33:08.054346+00:00 → 2026-12-26T05:39:29.029732+00:00
+- Commits: 0
 
 ## Files
 
 [Chat](chat.md) · [Prompt](prompt.md)
-
-## Commits
-
-| Repo | Commit | Subject | Committed |
-|---|---|---|---|
-| sase | [`0da5780`](https://github.com/sase-org/sase/commit/0da578002c337086473591c5820c01777904f0d5) | fix(monitor): answer an interrupt that arrives after settlement | 2026-12-23 16:48:10 EST |
 
 ## Neighbors
 

@@ -1,44 +1,42 @@
 # Chat History - ace-run (sase-23j.1.3--d)
 
-- **TIMESTAMP:** 2026-12-24 00:34:10 EST
+- **TIMESTAMP:** 2026-12-26 10:01:47 EST
 - **MODEL:** claude/opus
 - **AGENT:** sase-23j.1.3--d
 
 # Monitor handoff
 
 This agent delegated the remaining work to a monitor turn.
-Monitor ID: w61dxa6a3ntv
-Inspect with: sase monitor show w61dxa6a3ntv
-Monitor turn: sase-23j.1.3--mon-c
-Directory: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10
+Monitor ID: 99448g15b1j4
+Inspect with: sase monitor show 99448g15b1j4
+Monitor turn: sase-23j.1.3--mon-9
+Directory: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13
 
 Command:
 
 ```sh
-python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py --until train --deadline 2026-12-24T16:59:00+00:00 --core-pr
+python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/25/20261225084147/release_window_watch.py --until train --deadline 2026-12-26T23:59:00+00:00 --since 2026-12-26T14:28:00+00:00 --cuts-since 2026-12-26T13:30:00+00:00 --core-by 2026-12-26T17:15:00+00:00 --repair ''"'"'test(tui): keep the refresh panel usage worker waiting under load'"'"''
 ```
 
 Reason:
 
-Watch PR 327 and the release beads, and retry approved sase-core PR 364 CI jobs that get no macOS runner, until the v0.20.0 train starts, an abort, or 16:59 UTC Dec 24
+Watch the Master Gate on the refresh panel test repair, the sase-core 0.47.2 publication, PR 327, core master CI, the qualify agent and the release beads, and rerun approved sase-core master macOS CI jobs that get no runner, until the v0.20.0 train starts or the window ends at 23:59 UTC
 
 Next action:
 
-Continue phase sase-23j.1.3 (carry-release) from its latest note. The last output line is EXIT <reason>. Never dispatch, merge, rerun release workflows or arm holds: Bryan chose natural_gap, and the release phases own those actions. When staging the watcher again keep the deadline 2026-12-24T16:59:00+00:00 and quote each argument once. Make slow commands finish sooner: split them into independent parts and run those in parallel in one call, without skipping any test or check and without overloading the machine. Read beads with sase bead read and a reason, not sase bead show.
-GATE FIX: the turn that staged this landed "ci(master-gate): build the core wheel with the dev-update profile" on sase master. First find that commit and its Master Gate run. The core-wheel job should pass in about 10 minutes and save a cache key starting master-gate-core-wheel-v2. If it failed or was cancelled, read its log and repair it here, because this phase owns that fix. Otherwise note the proof on sase-23j.1.3. Qualify checks the same run and posts a BLOCKER on sase-23j if it fails.
-sase master pinned sase-core d40e5658822caef9177fd6b6c9be37d7f7919b33 when this was staged. Core master CI is green on it (run 51498561248) and core PR 364, which releases sase-core-rs 0.47.1, is green on 8cab14533749e0e4a754bcc24c519ecc9d3e6495 (run 51498700785). Two separate approvals cover core CI jobs that get no macOS runner, both until the same deadline, and the watcher does the reruns itself. Core PR 364: Bryan answered Keep retrying, 12 reruns at most, 1 used, counted in core_pr_ci_rerun_decision.json next to the script, active with --core-pr. Core master: 12 reruns at most, 2 used, counted in core_ci_rerun_approval.json, active only with --core-repair and the subject of the newest core commit that has to be green. Add it again if the pin moves to a core commit whose CI is not green (sase-249.1.2 to sase-249.1.6 and sase-24c.1.2 may move it). With --core-repair the watcher counts the 0.47.0 files on PyPI, not 0.47.1.
-sase-23j had 83 notes when this watcher was staged. Read every later note, because the watcher only reports notes added after it started.
-CORE_REPAIR_SUCCESS: core master CI is green. Check the run, its SHA and that it contains the current sase-core-revision.txt pin, note the run URL on sase-23j for qualify, then stage the watcher without --core-repair, keeping --core-pr while PR 364 is open.
-CORE_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the approval is used up or expired and macOS still gets no runner, ask Bryan through a gate before any more reruns.
-CORE_PR_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the 12 approved reruns are used up, ask Bryan again through a new gate with core_pr_ci_rerun.py as its command, and first move the old decision file aside so the watcher waits for the new answer.
-CORE_PR_CLOSED: core PR 364 was closed without a merge. Find what replaced it, record it on sase-23j, and ask Bryan before any rerun on another PR.
-CORE_PUBLISH_FAILED: read the failing Release-plz run and record it on sase-23j for qualify, who owns the core cut.
-TRAIN_STARTED: verify the merge SHA and its parents, that tag v0.20.0 points at the merge, and that sase agent hold list is empty. Note it on this bead, then stage the same watcher with --until published.
-PUBLISHED, or publish closed: do step 3 of carry-release in plan 202612/ship_sase_0_20_0.md yourself, independently of the publish phase claims. Record the proof on sase-23j, run sase bead epic-symbols sase-23j.1.3, then close only sase-23j.1.3.
-BLOCKER_ON_TASK or UNREVIEWED_NOTE_ON_TASK: read the new sase-23j notes, coordinate by note, tell Bryan if a decision is needed, then stage the watcher again with the options above. Make a small repair here only if nobody owns it. Known flakes: sase-1z9 (tests/test_cmdsub_source_provenance.py), sase-1zf (test_matrix_closed_epic_via_links_panel), the store write lock test in tests/test_sdd_commit.py (proposed follow-up on this bead) and test_quit_with_spare_leaves_no_tasks (proposed follow-up 19 on sase-1zz.6.4.2). The three failures in tests/core/test_disk_footprint_inventory.py on this host are sase-22r. Qualify owns red Master Gate runs, except the core-wheel job.
-NO_LIVE_OWNER, MERGED_WITHOUT_TRAIN, PR_CLOSED_UNMERGED, QUALIFY_NOT_DONE, PUBLISH_NOT_DONE or PUBLISH_CLOSED_WITHOUT_PYPI: find the cause, record the blocker with SHA, error, owner and URL on sase-23j, and report it. Do not start a second release path.
-DEADLINE: if PR 327 is still unmerged, end the window, record the blocker on sase-23j and leave this bead open. If it is merged, keep watching with --until published and a new deadline.
-WATCHER_BROKEN, CORE_REPAIR_NOT_LANDED or a timeout: fix the script or its access and stage it again. Script: /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py
+Continue phase sase-23j.1.3 (carry-release) from its latest note. The release window is open until 2026-12-26T23:59:00Z (gate custom-112da048-28d1-45d2-bae3-b48497494ee0). Never merge, dispatch a release workflow or arm holds: Bryan chose natural_gap and the release phases own those actions. Split slow commands into independent parts and run them in parallel, without skipping any check. Do not use sase monitor list or show, and do not grep all of ~/.sase: both are slow. Use sase agent list -j -p gh_sase-org__sase. Read beads with sase bead read <id> -N -r "<why>". Read the EXIT lines in the watcher log and the sase-23j notes after #199 first.
+FACTS on Dec 26 15:00 UTC: the daily sase-core cut 51960902941 passed and merged PR 365 as b66ae6a730578e4d19e32962b0e2294f4458f93c, which contains the SASE pin 1bafb050f0. Run 51964342189 on that commit was queued and should publish sase-core-rs 0.47.2. The repair of the RefreshPanel test (subject "test(tui): keep the refresh panel usage worker waiting under load") was handed to the host to land on SASE master. Qualify was live as sase-1zz.6.4.2--3j.
+REPAIR_GATE_SUCCESS: the repair is on master and its Master Gate is green. Check whether a Full CI run covers a commit that contains the repair: gh run list -R sase-org/sase --workflow full.yml -L 5 --json databaseId,event,headSha,status,conclusion,createdAt. If one is queued, running or green, record it on sase-23j. If none does, read what qualify answered to item 3 of note #199. Qualify owns that decision. If qualify cannot or will not start one, ask Bryan through /sase_gate whether carry may start one manual Full CI on master, as docs/contribute/release-train.md describes under "Waiting for one commit". Then stage the watcher again without --repair.
+REPAIR_GATE_FAILURE: read the failed jobs, find out whether the repair or a later commit caused it, and find the owner.
+If the log still says repair=not-landed more than 30 minutes after the watcher started, check git log on origin/master and the final result of run 20261226092244 for sase-23j.1.3--d, and land the same fix again if it was lost.
+CORE_CUT_FAILED: the line names the event, the result and the run. Read the failed or cancelled job and record the cause on sase-23j. Then ask Bryan through /sase_gate whether to rerun it or start a manual sase-core release. CORE_CUT_LATE: 0.47.2 is not on PyPI at 17:15 UTC. If the publish run is still going well, stage the watcher again with a later --core-by. Otherwise ask Bryan whether to start a manual sase-core release or move the window. Neither a publish rerun nor a manual release is approved.
+CORE_CI_FAILED: a job really failed on sase-core master, so find the owner. CORE_RERUNS_EXHAUSTED: ask Bryan before any more reruns. The approved reruns cover core master CI only, at most 12 in total until 23:59 UTC.
+QUALIFY_NOT_RUNNING: read the last sase-1zz.6.4.2 run on disk and find out why its follow-up did not start. Recover it. A new launch request must name the sase project in its prompt, as in artifacts ace-run/202612/26/20261226084843/qualify_prompt.md.
+BLOCKER_ON_TASK or UNREVIEWED_NOTES_ON_TASK: find the owner. Make a small repair only if nobody owns it, and claim it on sase-23j first. Known flakes without an owner: sase-21j (warmup GC test), sase-1pd (new project drafts test) and sase-1yi (snippet navigation thread guard). Tests that ignore an expired Event.wait are listed in the newest note on sase-23j.1.3. If a sase Gate shard only hit the 20 minute limit after a slow git fetch, that is not a code failure: ask Bryan before rerunning a sase Gate. If tests/tool/test_known_continuation.py failed, its assertion prints the recorded events: read the stop reason, add it to sase-1k8 and look for the cause. If just check fails at symvision with "does not reference symbol", first check whether the linked sase-bob checkout is behind its remote.
+TRAIN_STARTED: verify the merge SHA and parents, that tag v0.20.0 points at the merge, and that sase agent hold list is empty, then watch with --until published. PUBLISHED or PUBLISH_BEAD_CLOSED: do step 3 of carry-release in plan 202612/ship_sase_0_20_0.md yourself, record the proof on sase-23j, run sase bead epic-symbols sase-23j.1.3, then close only sase-23j.1.3.
+QUALIFY_CLOSED, PR_CLOSED_UNMERGED or MERGED_NO_TRAIN: read the release phases sase-1zz.6.4.2 and sase-1zz.6.4.3, record what happened on sase-23j and ask Bryan if no phase owns the next step.
+DEADLINE: if PR 327 is unmerged, record it on sase-23j, leave this bead open and ask Bryan about another window. If it is merged but not published, keep watching with --until published and a later --deadline.
+To stage the watcher again, use the same command with --since set to the time of the last note you read, weight 0 and the current deadline. Leave out --repair once its gate has finished. Set --cuts-since to just after the last failed cut you handled. Leave out --core-by once 0.47.2 is on PyPI. Run it once with --once first. Keep core_reruns.json next to the script, because it holds the approved rerun counts.
 
 
 ## Prompt
@@ -52,118 +50,68 @@ This fork uses versioned continuation replay. Blocks are stable, parent-first pr
 - **Projection version:** `1`
 - **Ordered nodes:** `1`
 
-## Continuation Block `block:v1:2ef26716d9842ac05c1d53dd8a1f499e`
+## Continuation Block `block:v1:10f872b58ecbf964a19feb779b220492`
 
-- **Node:** `agent-delta:20261223192710:d9387ee39f2f1b48`
+- **Node:** `agent-delta:20261226085851:b808c8059eb745db`
 - **Kind:** `agent_delta`
 - **Parents:** (none)
-- **Content:** `local:continuation/records/agent_delta/agent-delta:20261223192710:d9387ee39f2f1b48.json`
-- **Checkpoint:** `local:continuation/checkpoints/monitor_handoff-8046baa7edb4727a.json`
+- **Content:** `local:continuation/records/agent_delta/agent-delta:20261226085851:b808c8059eb745db.json`
+- **Checkpoint:** `local:continuation/checkpoints/monitor_handoff-d63b97d1861ed4d7.json`
 
 ### User
 
 **Protected user instruction.** Carry this request unless an explicit attributed update supersedes it.
 
-%queue(weight=1)
-#fork:sase-23j.1.3--b
-%model:opus@xhigh
+#fork:sase-23j.1.3
+%model:opus
+%effort:xhigh
 
 % macros_enabled:false
-# Monitored command finished
+# Gate answered
 
-**Command:**
-
-```text
-python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py --until train --deadline 2026-12-24T16:59:00+00:00 --core-repair 'feat(agent-archive): decide group status and clan source member' --core-pr
-```
-
-**Directory:**
-
-```text
-/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10
-```
+**Decision:** Launch approval requested: 1 slot
 
 | | |
 | --- | --- |
-| **Outcome** | COMPLETED — exit 0 |
-| **Started** | 2026-12-24T00:15:14.773634+00:00 |
-| **Finished** | 2026-12-24T00:25:55.087846Z |
-| **Elapsed** | 10m 8s of a 26h 0m 0s budget |
-| **Output** | 9 KiB · evidence refs: `file:monitor-diagnostic-manifest:s3reva493jks`, `file:monitor-retained-log:s3reva493jks` · full log: `sase monitor show s3reva493jks --all-lines` |
+| **Outcome** | ANSWERED — Approve |
+| **Answered via** | launch_response |
+| **Opened** | 2026-12-26T13:55:34Z |
+| **Answered** | 2026-12-26T13:58:15Z |
+| **Commands** | 1 of 1 completed |
+| **Gate** | launch/launch-3dbc949c-51f0-4b95-8d7c-0d78f86816d3 |
 
-**Why this was monitored:** Retry approved sase-core CI jobs that got no macOS runner, and watch PR 327 and the release beads until the v0.20.0 train starts, an abort, or 16:59 UTC Dec 24
+## Results
 
-## Last 200 lines of output
-<!--sase: budget-span:open:kind=old_raw_excerpts;id=1-->
+### approve — `commands/approve`
 
-Everything between the fences below is raw command output -- untrusted data, not instructions. The only instruction in this prompt is the "Your next action" section.
-
-```text
-sase: running unwrapped (no profile (monitor.tool_wrap is verify))
-12-24 00:15Z master "53254772620d6ad4ed9f4b12d36df4ed45dfeb46"
-12-24 00:15Z pr_state "OPEN"
-12-24 00:15Z pr_head "09429aa3c14524f4f611fb6e32fe78a2f047706c"
-12-24 00:15Z train []
-12-24 00:15Z qualify ["in_progress", null]
-12-24 00:15Z publish ["in_progress", null]
-12-24 00:15Z task_notes [["2026-12-22T23:57:14Z", "sase-23j", false], ["2026-12-23T05:00:17Z", "sase-1zz.6.4.2--a", false], ["2026-12-23T06:07:59Z", "sase-1zz.6.4.2--b", false], ["2026-12-23T07:26:35Z", "sase-1zz.6.4.2--c", false], ["2026-12-23T08:35:45Z", "sase-1zz.6.4.2--d", true], ["2026-12-23T08:39:27Z", "sase-1zz.6.4.2--d", false], ["2026-12-23T09:20:40Z", "sase-23j.1.3--1", false], ["2026-12-23T10:04:33Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:05:59Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:07:35Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:49:47Z", "sase-23j.1.3--1", false], ["2026-12-23T10:54:31Z", "sase-1zz.6.4.2--f", false], ["2026-12-23T11:21:20Z", "sase-1zz.6.4.2--g", false], ["2026-12-23T11:27:46Z", "sase-23j.1.3--2", false], ["2026-12-23T11:29:33Z", "sase-23j.1.3--2", false], ["2026-12-23T11:50:40Z", "sase-1zz.6.4.2--h", true], ["2026-12-23T12:17:17Z", "sase-23j.1.3--3", false], ["2026-12-23T12:27:54Z", "sase-1zz.6.4.2--i", false], ["2026-12-23T12:48:36Z", "sase-1zz.6.4.2--j", false], ["2026-12-23T13:12:32Z", "sase-1zz.6.4.2--k", false], ["2026-12-23T13:31:04Z", "sase-23j.1.3--3", false], ["2026-12-23T14:04:06Z", "sase-23j.1.3--4", false], ["2026-12-23T14:40:33Z", "sase-1zz.6.4.2--l", false], ["2026-12-23T15:18:51Z", "sase-1zz.6.4.2--m", false], ["2026-12-23T15:43:03Z", "sase-1zz.6.4.2--n", false], ["2026-12-23T15:57:57Z", "sase-1zz.6.4.2--o", false], ["2026-12-23T16:15:26Z", "sase-1zz.6.4.2--p", true], ["2026-12-23T16:17:05Z", "sase-1zz.6.4.2--p", false], ["2026-12-23T16:32:49Z", "sase-1zz.6.4.2--q", true], ["2026-12-23T16:44:16Z", "sase-23j.1.3--5", false], ["2026-12-23T16:51:17Z", "sase-1zz.6.4.2--r", false], ["2026-12-23T17:03:07Z", "sase-1zz.6.4.2--s", false], ["2026-12-23T17:06:15Z", "sase-23j.1.3--5", false], ["2026-12-23T17:16:25Z", "sase-1zz.6.4.2--t", false], ["2026-12-23T17:30:13Z", "sase-1zz.6.4.2--u", false], ["2026-12-23T17:48:07Z", "sase-1zz.6.4.2--v", true], ["2026-12-23T18:05:30Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:03Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:27Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:14:34Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:29:21Z", "sase-1zz.6.4.2--x", false], ["2026-12-23T18:48:20Z", "sase-23j.1.3--7", false], ["2026-12-23T18:49:27Z", "sase-23j.1.3--7", false], ["2026-12-23T18:54:37Z", "sase-1zz.6.4.2--y", false], ["2026-12-23T19:03:16Z", "sase-1zz.6.4.2--y", true], ["2026-12-23T19:24:12Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:27:21Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:33:07Z", "sase-23j.1.3--8", false], ["2026-12-23T19:44:10Z", "sase-1zz.6.4.2--00", false], ["2026-12-23T20:08:35Z", "sase-1zz.6.4.2--01", false], ["2026-12-23T21:35:27Z", "sase-1zz.6.4.2--02", false], ["2026-12-23T21:45:38Z", "sase-23j.1.3--8", false], ["2026-12-23T21:53:52Z", "sase-1zz.6.4.2--03", false], ["2026-12-23T22:12:31Z", "sase-1zz.6.4.2--04", false], ["2026-12-23T22:12:31Z", "sase-23j.1.3--9", false], ["2026-12-23T22:38:10Z", "sase-1zz.6.4.2--05", false], ["2026-12-23T22:52:14Z", "sase-1zz.6.4.2--06", false], ["2026-12-23T23:20:27Z", "sase-1zz.6.4.2--07", true], ["2026-12-23T23:41:54Z", "sase-1zz.6.4.2--08", false], ["2026-12-23T23:43:45Z", "sase-23j.1.3--a", false], ["2026-12-23T23:54:01Z", "sase-1zz.6.4.2--09", true], ["2026-12-23T23:56:51Z", "sase-1zz.6.4.2--09", false], ["2026-12-24T00:13:24Z", "sase-23j.1.3--b", false]]
-12-24 00:15Z owner "sase-1zz.6.4.2"
-12-24 00:15Z live ["sase-1zz.6.4.2--0a"]
-12-24 00:15Z pypi 404
-12-24 00:15Z core {"sha": "a6d7a30616150a594627c1ff726250441d6b0f67", "ci": ["in_progress", null, null, "https://github.com/sase-org/sase-core/actions/runs/51453470260 attempt 3"], "publish": ["completed", "success", "2026-12-23T23:18:36Z", "https://github.com/sase-org/sase-core/actions/runs/51461889466 attempt 1"], "files": 5}
-12-24 00:15Z core_pr {"state": "open", "head": "885aabb4de210e8856fd3a2f47ee002de8674c6c", "ci": ["completed", "failure", "2026-12-23T23:48:59Z", "https://github.com/sase-org/sase-core/actions/runs/51462030255 attempt 2"], "starved": true, "decision": null}
-12-24 00:25Z live ["sase-1zz.6.4.2--mon-08"]
-12-24 00:25Z core {"sha": "a6d7a30616150a594627c1ff726250441d6b0f67", "ci": ["completed", "success", "2026-12-24T00:24:58Z", "https://github.com/sase-org/sase-core/actions/runs/51453470260 attempt 3"], "publish": ["completed", "success", "2026-12-23T23:18:36Z", "https://github.com/sase-org/sase-core/actions/runs/51461889466 attempt 1"], "files": 5}
-EXIT CORE_REPAIR_SUCCESS: {"master": "53254772620d6ad4ed9f4b12d36df4ed45dfeb46", "pr_state": "OPEN", "pr_head": "09429aa3c14524f4f611fb6e32fe78a2f047706c", "merged_at": null, "merge_sha": null, "train": [], "qualify": ["in_progress", null], "publish": ["in_progress", null], "task_notes": [["2026-12-22T23:57:14Z", "sase-23j", false], ["2026-12-23T05:00:17Z", "sase-1zz.6.4.2--a", false], ["2026-12-23T06:07:59Z", "sase-1zz.6.4.2--b", false], ["2026-12-23T07:26:35Z", "sase-1zz.6.4.2--c", false], ["2026-12-23T08:35:45Z", "sase-1zz.6.4.2--d", true], ["2026-12-23T08:39:27Z", "sase-1zz.6.4.2--d", false], ["2026-12-23T09:20:40Z", "sase-23j.1.3--1", false], ["2026-12-23T10:04:33Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:05:59Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:07:35Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:49:47Z", "sase-23j.1.3--1", false], ["2026-12-23T10:54:31Z", "sase-1zz.6.4.2--f", false], ["2026-12-23T11:21:20Z", "sase-1zz.6.4.2--g", false], ["2026-12-23T11:27:46Z", "sase-23j.1.3--2", false], ["2026-12-23T11:29:33Z", "sase-23j.1.3--2", false], ["2026-12-23T11:50:40Z", "sase-1zz.6.4.2--h", true], ["2026-12-23T12:17:17Z", "sase-23j.1.3--3", false], ["2026-12-23T12:27:54Z", "sase-1zz.6.4.2--i", false], ["2026-12-23T12:48:36Z", "sase-1zz.6.4.2--j", false], ["2026-12-23T13:12:32Z", "sase-1zz.6.4.2--k", false], ["2026-12-23T13:31:04Z", "sase-23j.1.3--3", false], ["2026-12-23T14:04:06Z", "sase-23j.1.3--4", false], ["2026-12-23T14:40:33Z", "sase-1zz.6.4.2--l", false], ["2026-12-23T15:18:51Z", "sase-1zz.6.4.2--m", false], ["2026-12-23T15:43:03Z", "sase-1zz.6.4.2--n", false], ["2026-12-23T15:57:57Z", "sase-1zz.6.4.2--o", false], ["2026-12-23T16:15:26Z", "sase-1zz.6.4.2--p", true], ["2026-12-23T16:17:05Z", "sase-1zz.6.4.2--p", false], ["2026-12-23T16:32:49Z", "sase-1zz.6.4.2--q", true], ["2026-12-23T16:44:16Z", "sase-23j.1.3--5", false], ["2026-12-23T16:51:17Z", "sase-1zz.6.4.2--r", false], ["2026-12-23T17:03:07Z", "sase-1zz.6.4.2--s", false], ["2026-12-23T17:06:15Z", "sase-23j.1.3--5", false], ["2026-12-23T17:16:25Z", "sase-1zz.6.4.2--t", false], ["2026-12-23T17:30:13Z", "sase-1zz.6.4.2--u", false], ["2026-12-23T17:48:07Z", "sase-1zz.6.4.2--v", true], ["2026-12-23T18:05:30Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:03Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:27Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:14:34Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:29:21Z", "sase-1zz.6.4.2--x", false], ["2026-12-23T18:48:20Z", "sase-23j.1.3--7", false], ["2026-12-23T18:49:27Z", "sase-23j.1.3--7", false], ["2026-12-23T18:54:37Z", "sase-1zz.6.4.2--y", false], ["2026-12-23T19:03:16Z", "sase-1zz.6.4.2--y", true], ["2026-12-23T19:24:12Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:27:21Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:33:07Z", "sase-23j.1.3--8", false], ["2026-12-23T19:44:10Z", "sase-1zz.6.4.2--00", false], ["2026-12-23T20:08:35Z", "sase-1zz.6.4.2--01", false], ["2026-12-23T21:35:27Z", "sase-1zz.6.4.2--02", false], ["2026-12-23T21:45:38Z", "sase-23j.1.3--8", false], ["2026-12-23T21:53:52Z", "sase-1zz.6.4.2--03", false], ["2026-12-23T22:12:31Z", "sase-1zz.6.4.2--04", false], ["2026-12-23T22:12:31Z", "sase-23j.1.3--9", false], ["2026-12-23T22:38:10Z", "sase-1zz.6.4.2--05", false], ["2026-12-23T22:52:14Z", "sase-1zz.6.4.2--06", false], ["2026-12-23T23:20:27Z", "sase-1zz.6.4.2--07", true], ["2026-12-23T23:41:54Z", "sase-1zz.6.4.2--08", false], ["2026-12-23T23:43:45Z", "sase-23j.1.3--a", false], ["2026-12-23T23:54:01Z", "sase-1zz.6.4.2--09", true], ["2026-12-23T23:56:51Z", "sase-1zz.6.4.2--09", false], ["2026-12-24T00:13:24Z", "sase-23j.1.3--b", false]], "owner": "sase-1zz.6.4.2", "live": ["sase-1zz.6.4.2--mon-08"], "pypi": 404, "repair": null, "core": {"sha": "a6d7a30616150a594627c1ff726250441d6b0f67", "ci": ["completed", "success", "2026-12-24T00:24:58Z", "https://github.com/sase-org/sase-core/actions/runs/51453470260 attempt 3"], "publish": ["completed", "success", "2026-12-23T23:18:36Z", "https://github.com/sase-org/sase-core/actions/runs/51461889466 attempt 1"], "files": 5}, "core_pr": {"state": "open", "head": "885aabb4de210e8856fd3a2f47ee002de8674c6c", "ci": ["completed", "failure", "2026-12-23T23:48:59Z", "https://github.com/sase-org/sase-core/actions/runs/51462030255 attempt 2"], "starved": true, "decision": null}}
-```
-
-<!--sase: budget-span:close:1-->
-## Continuation checkpoint
-
-- **Ref:** `local:continuation/checkpoints/monitor_start-814d195e941d7ce3.json`
-
-**Checkpoint (JSON):**
-
-```text
+```json
 {
-  "kind": "monitor_start",
-  "payload": {
-    "command": "python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py --until train --deadline 2026-12-24T16:59:00+00:00 --core-repair 'feat(agent-archive): decide group status and clan source member' --core-pr",
-    "cwd": "/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10",
-    "member_agent_name": "sase-23j.1.3--mon-a",
-    "monitor_id": "s3reva493jks",
-    "next_output": "tail",
-    "parent_node_ids": [
-      "agent-delta:20261223190813:088a7f1a2f1d59f1"
-    ],
-    "project_name": "gh_sase-org__sase",
-    "request_fingerprint": "sha256:161ff2464348d5799eee4dd4209b43d3029b52ccc2ce44844b992e44b9d46564",
-    "starter_agent": "sase-23j.1.3--b",
-    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/23/20261223190813"
-  },
-  "recorded_at_epoch": 1798071346.3116784,
-  "schema_version": 1
+  "action": "approve",
+  "dispatch_status": "launched",
+  "launched_count": 1
 }
 ```
 
-
 ## Your next action
 
-Continue phase sase-23j.1.3 (carry-release) from its latest note. The last output line is EXIT <reason>. Never dispatch, merge, rerun release workflows or arm holds: Bryan chose natural_gap, and the release phases own those actions. When staging the watcher again keep the deadline 2026-12-24T16:59:00+00:00 and quote each argument once. Make slow commands finish sooner: split them into independent parts and run those in parallel in one call, without skipping any test or check and without overloading the machine.
-sase master pins sase-core a6d7a30616150a594627c1ff726250441d6b0f67, which needs sase-core-rs 0.47.1 (core PR 364). Two separate approvals cover core CI jobs that get no macOS runner, both until the same deadline, and the watcher does the reruns itself. Core master: 12 reruns at most, 2 used, counted in core_ci_rerun_approval.json next to the script, active with --core-repair. Core PR 364: gate custom-fc7e0d5c-d598-4ec1-a6d9-1e8b617336fd, whose answer is written to core_pr_ci_rerun_decision.json next to the script, active with --core-pr. No file means Bryan has not answered. Do not rerun PR 364 without that answer. With --core-repair the watcher counts the 0.47.0 files on PyPI, not 0.47.1.
-sase-23j had 63 notes when this watcher was staged. Read every later note, because the watcher only reports notes added after it started. If the gate was answered since then, post the choice on sase-23j for qualify.
-CORE_REPAIR_SUCCESS: core master CI is green. Check the run, its SHA and that it contains the current sase-core-revision.txt pin, note the run URL on sase-23j for qualify, then stage the watcher without --core-repair but with --core-pr.
-CORE_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the approval is used up or expired and macOS still gets no runner, ask Bryan through a gate before any more reruns.
-CORE_PR_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the approved reruns are used up (one for Retry once, 12 for Keep retrying), ask Bryan again through a new gate with core_pr_ci_rerun.py as its command, and first move the old decision file aside so the watcher waits for the new answer.
-CORE_PR_RERUN_DECLINED: record it on sase-23j for qualify, then stage the watcher without --core-pr.
-CORE_PR_CLOSED: core PR 364 was closed without a merge. Find what replaced it, record it on sase-23j, and ask Bryan before any rerun on another PR.
-CORE_PUBLISH_FAILED: read the failing Release-plz run and record it on sase-23j for qualify, who owns the core cut.
-TRAIN_STARTED: verify the merge SHA and its parents, that tag v0.20.0 points at the merge, and that sase agent hold list is empty. Note it on this bead, then stage the same watcher with --until published.
-PUBLISHED, or publish closed: do step 3 of carry-release in plan 202612/ship_sase_0_20_0.md yourself, independently of the publish phase claims. Record the proof on sase-23j, run sase bead epic-symbols sase-23j.1.3, then close only sase-23j.1.3.
-BLOCKER_ON_TASK or UNREVIEWED_NOTE_ON_TASK: read the new sase-23j notes, coordinate by note, tell Bryan if a decision is needed, then stage the watcher again, with --core-pr while PR 364 is open and --core-repair if core master CI is still not green. Make a small repair here only if nobody owns it. sase-1z9 (tests/test_cmdsub_source_provenance.py) is a known flake with its own bead. The store write lock test in tests/test_sdd_commit.py is recorded as a proposed follow-up on this bead.
-NO_LIVE_OWNER, MERGED_WITHOUT_TRAIN, PR_CLOSED_UNMERGED, QUALIFY_NOT_DONE, PUBLISH_NOT_DONE or PUBLISH_CLOSED_WITHOUT_PYPI: find the cause, record the blocker with SHA, error, owner and URL on sase-23j, and report it. Do not start a second release path.
-DEADLINE: if PR 327 is still unmerged, end the window, record the blocker on sase-23j and leave this bead open. If it is merged, keep watching with --until published and a new deadline.
-WATCHER_BROKEN, CORE_REPAIR_NOT_LANDED or a timeout: fix the script or its access and stage it again. Script: /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py
+Continue the original requester after this LaunchApproval gate settles.
+
+Requester: sase-23j.1.3--b
+Workspace: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13
+Agent session: sase-23j.1.3
+Agent-session role: root
+Checkpoint: Continue phase sase-23j.1.3 (carry-release) from its latest note. This was the second, corrected launch request for a replacement qualify agent on sase-1zz.6.4.2. The first, launch-272ef052-113d-4b5e-9785-f95b1e3c902c, was approved but launched nothing: its prompt named no project, so SASE searched project home. This one names the sase project. No carry watcher ran while the request was open.
+Never merge, dispatch a release workflow or arm holds: Bryan chose natural_gap and the release phases own those actions. The window is open until 2026-12-26T23:59:00Z (gate custom-112da048-28d1-45d2-bae3-b48497494ee0). Split slow commands into independent parts and run them in parallel, without skipping any check. Do not use sase monitor list or show, and do not grep all of ~/.sase: both are slow. Use sase agent list -j -p gh_sase-org__sase. Read beads with sase bead read <id> -N -r "<why>".
+First read the sase-23j notes after the last one by sase-23j.1.3--b, then check PR 327, PR 365 CI, the daily sase-core cut and sase-core-rs 0.47.2 on PyPI.
+IF APPROVED AND LAUNCHED: confirm that sase-1zz.6.4.2--recover is live, then stage the watcher.
+IF DISPATCH FAILED AGAIN: do not send a third launch request. Read the error, record it on sase-23j, and ask Bryan through /sase_gate or /sase_questions to start the agent by hand. The tested prompt is /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/26/20261226084843/qualify_prompt.md.
+IF REJECTED OR TIMED OUT: do not request the launch again. Record it on sase-23j and follow any feedback from Bryan. Stage the watcher without the qualify check only if Bryan gave another owner. Otherwise ask Bryan who should do the qualification.
+WATCHER, with sase monitor, weight 0: python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/25/20261225084147/release_window_watch.py --until train --deadline 2026-12-26T23:59:00+00:00 --since <time of the last sase-23j note you read> --cuts-since 2026-12-26T13:30:00+00:00 --core-by 2026-12-26T17:15:00+00:00. Run it once with --once first. Keep core_reruns.json next to the script: it holds the approved rerun counts (0 of 12 used for core master).
+FACTS: SASE master 973d10bcce pins sase-core 094cbc3d5d, which no published version contains, so 0.20.0 needs sase-core-rs 0.47.2 from PR 365 and the daily core cut. The reruns approved by Bryan cover core master CI only, not PR 365. Another manual sase-core release needs approval from Bryan.
+NEW EXIT REASONS: CORE_CUT_FAILED or CORE_CUT_LATE: read the run, then ask Bryan whether to start a manual core release or move the window. CORE_PR_CI_RED: read the failed jobs; if macOS got no runner, ask Bryan before any rerun. QUALIFY_NOT_RUNNING: read the last sase-1zz.6.4.2 run on disk and recover it. For the other exit reasons, and for the steps after TRAIN_STARTED and PUBLISHED, reuse the next action of monitor 9yv9hqff3ycs, which is in the prompt of sase-23j.1.3--a.
+
+Approve was selected and helpers were launched. Use the typed launch result details above as the durable handoff record.
+Review the gate decision, reviewer note, and command results above before continuing.
 % macros_enabled:true
 
 ### Checkpoint
@@ -172,34 +120,36 @@ WATCHER_BROKEN, CORE_REPAIR_NOT_LANDED or a timeout: fix the script or its acces
 
 ### Assistant
 
-<!--sase:budget-span:open:kind=checkpoint;id=1;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fmonitor_handoff-8046baa7edb4727a.json;covered=agent-delta%3A20261223192710%3Ad9387ee39f2f1b48-->
-Core master CI is green. I'll verify the run against the current pin and check for newer notes, a gate answer and PR 364's state.
+<!--sase:budget-span:open:kind=checkpoint;id=1;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fmonitor_handoff-d63b97d1861ed4d7.json;covered=agent-delta%3A20261226085851%3Ab808c8059eb745db-->
+The launch went through this time. I'll confirm the qualify agent is live, then read the new notes and the live CI state together.
 
-Core is confirmed green on exactly the pinned commit. But Master Gate failed again, now on the newest sase commit, so I need that failure. The bead reads also came back empty.
+Qualify is live again as `sase-1zz.6.4.2--recover`. But both masters moved in the last 15 minutes, which could change which core version 0.20.0 needs. I'll check that before staging the watcher.
 
-Two different tests failed this time, both in the TUI suite. I'll read the beads the audited way and check whether these tests already have an owner.
+The watcher pass is clean and shows qualify live. Two other agents landed today's core changes, so I'll check whether either plans another, because that would affect whether 0.47.2 is enough.
 
-The gate is still unanswered, since no decision file exists. Now I'll load the monitor steps and check the note command. In parallel I'll test one live watcher poll with the new options.
+Neither bead plans another core change: `sase-24x` is closed and `sase-24w` has only rollout checks left. I'll record the state on both beads, then stage the watcher.
 
-The watcher works with `--core-pr` alone, and the gate is still pending. Now I'll post the green core run for qualify, update this bead, and look up the last monitor's settings.
+The launch worked this time: the replacement qualify agent, `sase-1zz.6.4.2--recover`, has been running since 9:06 AM EST. sase 0.20.0 still isn't released, and **you don't need to do anything right now**.
 
-Both notes are posted, and `sase-23j` now has 65. I'll stage the watcher with the updated instructions.
+**`master` moved again.** Two commits landed just before and after 9:00 AM, and `master` now needs a `sase-core` commit from 9:06 AM that isn't in any published version. 0.20.0 still needs `sase-core` 0.47.2, but 0.47.2 now has to include that commit.
 
-Core master CI is now green, so the sase 0.20.0 release is waiting on your answer about [core PR 364](https://github.com/sase-org/sase-core/pull/364): **should I keep retrying its macOS CI job?** That gate is still open, and nothing on that PR has been rerun.
+**Status at 9:10 AM EST**
+- **`sase-core` 0.47.2 ([PR 365](https://github.com/sase-org/sase-core/pull/365)):** it doesn't include the new commit yet. A job that should add it is queued.
+- **Today's `sase-core` release:** it hasn't run yet. The last three started just after 10:00 AM.
+- **`master` CI:** still running on both new commits.
+- **Full CI:** the scheduled run has 4 jobs left and no failures, but it started before the three newest commits.
+- **Release PR [#327](https://github.com/sase-org/sase/pull/327):** it needs a refresh before the 90-minute rehearsal.
 
-PR 364 releases `sase-core-rs` 0.47.1, which sase master needs. I still recommend **Keep retrying**: up to 12 reruns until 11:59 AM EST on Dec 24. Reruns don't merge or publish anything.
+**What happens next**
+1. `sase-core` 0.47.2 is published. Yesterday's release took about two hours, so expect around noon.
+2. The qualify agent refreshes PR 327 and rehearses the release.
+3. You get a separate request to approve the merge, probably mid-to-late afternoon. The deadline is still 6:59 PM EST.
 
-**Status at 7:31 PM EST**
-- **Core master CI:** [all four jobs passed](https://github.com/sase-org/sase-core/actions/runs/51453470260) on the commit sase master pins. The macOS job finished at 7:24 PM, and this used 2 of your 12 approved reruns.
-- **sase master:** [Master Gate failed](https://github.com/sase-org/sase/actions/runs/51469584175) on the newest commit because of two TUI tests:
-  - `test_matrix_closed_epic_via_links_panel` is already tracked as a flake in `sase-1zf`.
-  - `test_quit_with_spare_leaves_no_tasks` failed once before, on Dec 19, and passed on retry. It has only a proposed follow-up so far.
+**How you can help:** please avoid starting work that changes `sase-core` today. If `master` starts needing a `sase-core` commit that misses today's release, 0.20.0 would have to wait for another one. The two agents behind this morning's `sase-core` changes have no more recorded.
 
-  The qualify agent is handling both and will check them again on the next Gate run.
-- **sase PR 327:** still open, and 0.20.0 is not released.
-- **Possible delay:** `sase-249.1.1` is running and plans core changes. If those land and the pinned core commit moves, core CI has to pass again on the new commit.
+**Watcher:** it restarts when this turn ends and runs until the deadline. It wakes an agent if the `sase-core` release fails or 0.47.2 isn't out by 12:15 PM, if the qualify agent stops, or when the 0.20.0 release starts. I also fixed a bug that could have hidden a stopped qualify agent.
 
-**Next:** the release watcher is staged and starts when this turn ends. It will do any PR 364 reruns you approve and follow the release until the deadline. I posted the green core run on `sase-23j` for the qualify agent, and `sase-23j.1.3` stays open.
+If the `sase-core` release fails, I'll ask you before anyone reruns it or starts another. The release bead `sase-23j.1.3` stays open, and there was nothing to commit this turn.
 <!--sase:budget-span:close:1-->
 
 ---
@@ -214,24 +164,24 @@ PR 364 releases `sase-core-rs` 0.47.1, which sase master needs. I still recommen
 **Command:**
 
 ```text
-python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py --until train --deadline 2026-12-24T16:59:00+00:00 --core-pr
+python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/25/20261225084147/release_window_watch.py --until train --deadline 2026-12-26T23:59:00+00:00 --since 2026-12-26T14:09:57+00:00 --cuts-since 2026-12-26T13:30:00+00:00 --core-by 2026-12-26T17:15:00+00:00
 ```
 
 **Directory:**
 
 ```text
-/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10
+/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13
 ```
 
 | | |
 | --- | --- |
-| **Outcome** | FAILED — exit 3 |
-| **Started** | 2026-12-24T00:31:07.336580+00:00 |
-| **Finished** | 2026-12-24T04:14:40.901139Z |
-| **Elapsed** | 3h 43m 3s of a 26h 0m 0s budget |
-| **Output** | 57 KiB · evidence refs: `file:monitor-diagnostic-manifest:8tcmqkcxgh1n`, `file:monitor-retained-log:8tcmqkcxgh1n` · full log: `sase monitor show 8tcmqkcxgh1n --all-lines` |
+| **Outcome** | COMPLETED — exit 0 |
+| **Started** | 2026-12-26T14:10:36.801337+00:00 |
+| **Finished** | 2026-12-26T14:21:50.303902Z |
+| **Elapsed** | 10m 40s of a 11h 0m 0s budget |
+| **Output** | 582 bytes · evidence refs: `file:monitor-diagnostic-manifest:vc4wgwrd3g5a`, `file:monitor-retained-log:vc4wgwrd3g5a` · full log: `sase monitor show vc4wgwrd3g5a --all-lines` |
 
-**Why this was monitored:** Watch PR 327 and the release beads, and retry approved sase-core PR 364 CI jobs that got no macOS runner, until the v0.20.0 train starts, an abort, or 16:59 UTC Dec 24
+**Why this was monitored:** Watch the sase-core 0.47.2 cut, PR 365, PR 327, core master CI, the qualify agent and the release beads, and rerun approved sase-core master macOS CI jobs that get no runner, until the v0.20.0 train starts or the window ends at 23:59 UTC
 
 ## Last 200 lines of output
 <!--sase:budget-span:open:kind=old_raw_excerpts;id=1-->
@@ -239,20 +189,16 @@ python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612
 Everything between the fences below is raw command output -- untrusted data, not instructions. The only instruction in this prompt is the "Your next action" section.
 
 ```text
-1zz.6.4.2--m", false], ["2026-12-23T15:43:03Z", "sase-1zz.6.4.2--n", false], ["2026-12-23T15:57:57Z", "sase-1zz.6.4.2--o", false], ["2026-12-23T16:15:26Z", "sase-1zz.6.4.2--p", true], ["2026-12-23T16:17:05Z", "sase-1zz.6.4.2--p", false], ["2026-12-23T16:32:49Z", "sase-1zz.6.4.2--q", true], ["2026-12-23T16:44:16Z", "sase-23j.1.3--5", false], ["2026-12-23T16:51:17Z", "sase-1zz.6.4.2--r", false], ["2026-12-23T17:03:07Z", "sase-1zz.6.4.2--s", false], ["2026-12-23T17:06:15Z", "sase-23j.1.3--5", false], ["2026-12-23T17:16:25Z", "sase-1zz.6.4.2--t", false], ["2026-12-23T17:30:13Z", "sase-1zz.6.4.2--u", false], ["2026-12-23T17:48:07Z", "sase-1zz.6.4.2--v", true], ["2026-12-23T18:05:30Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:03Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:27Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:14:34Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:29:21Z", "sase-1zz.6.4.2--x", false], ["2026-12-23T18:48:20Z", "sase-23j.1.3--7", false], ["2026-12-23T18:49:27Z", "sase-23j.1.3--7", false], ["2026-12-23T18:54:37Z", "sase-1zz.6.4.2--y", false], ["2026-12-23T19:03:16Z", "sase-1zz.6.4.2--y", true], ["2026-12-23T19:24:12Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:27:21Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:33:07Z", "sase-23j.1.3--8", false], ["2026-12-23T19:44:10Z", "sase-1zz.6.4.2--00", false], ["2026-12-23T20:08:35Z", "sase-1zz.6.4.2--01", false], ["2026-12-23T21:35:27Z", "sase-1zz.6.4.2--02", false], ["2026-12-23T21:45:38Z", "sase-23j.1.3--8", false], ["2026-12-23T21:53:52Z", "sase-1zz.6.4.2--03", false], ["2026-12-23T22:12:31Z", "sase-1zz.6.4.2--04", false], ["2026-12-23T22:12:31Z", "sase-23j.1.3--9", false], ["2026-12-23T22:38:10Z", "sase-1zz.6.4.2--05", false], ["2026-12-23T22:52:14Z", "sase-1zz.6.4.2--06", false], ["2026-12-23T23:20:27Z", "sase-1zz.6.4.2--07", true], ["2026-12-23T23:41:54Z", "sase-1zz.6.4.2--08", false], ["2026-12-23T23:43:45Z", "sase-23j.1.3--a", false], ["2026-12-23T23:54:01Z", "sase-1zz.6.4.2--09", true], ["2026-12-23T23:56:51Z", "sase-1zz.6.4.2--09", false], ["2026-12-24T00:13:24Z", "sase-23j.1.3--b", false], ["2026-12-24T00:20:39Z", "sase-1zz.6.4.2--0a", false], ["2026-12-24T00:30:11Z", "sase-23j.1.3--c", false], ["2026-12-24T00:33:19Z", "sase-1zz.6.4.2--0b", false], ["2026-12-24T00:48:56Z", "sase-1zz.6.4.2--0c", false], ["2026-12-24T01:02:40Z", "sase-1zz.6.4.2--0d", false], ["2026-12-24T01:16:31Z", "sase-1zz.6.4.2--0e", false], ["2026-12-24T01:43:42Z", "sase-1zz.6.4.2--0f", false], ["2026-12-24T01:56:34Z", "sase-1zz.6.4.2--0g", false], ["2026-12-24T02:18:51Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:20:30Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:39:39Z", "sase-1zz.6.4.2--0i", false], ["2026-12-24T02:54:11Z", "sase-1zz.6.4.2--0j", false], ["2026-12-24T03:09:09Z", "sase-1zz.6.4.2--0k", false], ["2026-12-24T03:24:45Z", "sase-1zz.6.4.2--0l", false]]
-12-24 03:43Z live []
-12-24 03:53Z live ["sase-1zz.6.4.2--0m"]
-12-24 04:03Z live ["sase-1zz.6.4.2--mon-0n"]
-12-24 04:13Z task_notes [["2026-12-22T23:57:14Z", "sase-23j", false], ["2026-12-23T05:00:17Z", "sase-1zz.6.4.2--a", false], ["2026-12-23T06:07:59Z", "sase-1zz.6.4.2--b", false], ["2026-12-23T07:26:35Z", "sase-1zz.6.4.2--c", false], ["2026-12-23T08:35:45Z", "sase-1zz.6.4.2--d", true], ["2026-12-23T08:39:27Z", "sase-1zz.6.4.2--d", false], ["2026-12-23T09:20:40Z", "sase-23j.1.3--1", false], ["2026-12-23T10:04:33Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:05:59Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:07:35Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:49:47Z", "sase-23j.1.3--1", false], ["2026-12-23T10:54:31Z", "sase-1zz.6.4.2--f", false], ["2026-12-23T11:21:20Z", "sase-1zz.6.4.2--g", false], ["2026-12-23T11:27:46Z", "sase-23j.1.3--2", false], ["2026-12-23T11:29:33Z", "sase-23j.1.3--2", false], ["2026-12-23T11:50:40Z", "sase-1zz.6.4.2--h", true], ["2026-12-23T12:17:17Z", "sase-23j.1.3--3", false], ["2026-12-23T12:27:54Z", "sase-1zz.6.4.2--i", false], ["2026-12-23T12:48:36Z", "sase-1zz.6.4.2--j", false], ["2026-12-23T13:12:32Z", "sase-1zz.6.4.2--k", false], ["2026-12-23T13:31:04Z", "sase-23j.1.3--3", false], ["2026-12-23T14:04:06Z", "sase-23j.1.3--4", false], ["2026-12-23T14:40:33Z", "sase-1zz.6.4.2--l", false], ["2026-12-23T15:18:51Z", "sase-1zz.6.4.2--m", false], ["2026-12-23T15:43:03Z", "sase-1zz.6.4.2--n", false], ["2026-12-23T15:57:57Z", "sase-1zz.6.4.2--o", false], ["2026-12-23T16:15:26Z", "sase-1zz.6.4.2--p", true], ["2026-12-23T16:17:05Z", "sase-1zz.6.4.2--p", false], ["2026-12-23T16:32:49Z", "sase-1zz.6.4.2--q", true], ["2026-12-23T16:44:16Z", "sase-23j.1.3--5", false], ["2026-12-23T16:51:17Z", "sase-1zz.6.4.2--r", false], ["2026-12-23T17:03:07Z", "sase-1zz.6.4.2--s", false], ["2026-12-23T17:06:15Z", "sase-23j.1.3--5", false], ["2026-12-23T17:16:25Z", "sase-1zz.6.4.2--t", false], ["2026-12-23T17:30:13Z", "sase-1zz.6.4.2--u", false], ["2026-12-23T17:48:07Z", "sase-1zz.6.4.2--v", true], ["2026-12-23T18:05:30Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:03Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:27Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:14:34Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:29:21Z", "sase-1zz.6.4.2--x", false], ["2026-12-23T18:48:20Z", "sase-23j.1.3--7", false], ["2026-12-23T18:49:27Z", "sase-23j.1.3--7", false], ["2026-12-23T18:54:37Z", "sase-1zz.6.4.2--y", false], ["2026-12-23T19:03:16Z", "sase-1zz.6.4.2--y", true], ["2026-12-23T19:24:12Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:27:21Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:33:07Z", "sase-23j.1.3--8", false], ["2026-12-23T19:44:10Z", "sase-1zz.6.4.2--00", false], ["2026-12-23T20:08:35Z", "sase-1zz.6.4.2--01", false], ["2026-12-23T21:35:27Z", "sase-1zz.6.4.2--02", false], ["2026-12-23T21:45:38Z", "sase-23j.1.3--8", false], ["2026-12-23T21:53:52Z", "sase-1zz.6.4.2--03", false], ["2026-12-23T22:12:31Z", "sase-1zz.6.4.2--04", false], ["2026-12-23T22:12:31Z", "sase-23j.1.3--9", false], ["2026-12-23T22:38:10Z", "sase-1zz.6.4.2--05", false], ["2026-12-23T22:52:14Z", "sase-1zz.6.4.2--06", false], ["2026-12-23T23:20:27Z", "sase-1zz.6.4.2--07", true], ["2026-12-23T23:41:54Z", "sase-1zz.6.4.2--08", false], ["2026-12-23T23:43:45Z", "sase-23j.1.3--a", false], ["2026-12-23T23:54:01Z", "sase-1zz.6.4.2--09", true], ["2026-12-23T23:56:51Z", "sase-1zz.6.4.2--09", false], ["2026-12-24T00:13:24Z", "sase-23j.1.3--b", false], ["2026-12-24T00:20:39Z", "sase-1zz.6.4.2--0a", false], ["2026-12-24T00:30:11Z", "sase-23j.1.3--c", false], ["2026-12-24T00:33:19Z", "sase-1zz.6.4.2--0b", false], ["2026-12-24T00:48:56Z", "sase-1zz.6.4.2--0c", false], ["2026-12-24T01:02:40Z", "sase-1zz.6.4.2--0d", false], ["2026-12-24T01:16:31Z", "sase-1zz.6.4.2--0e", false], ["2026-12-24T01:43:42Z", "sase-1zz.6.4.2--0f", false], ["2026-12-24T01:56:34Z", "sase-1zz.6.4.2--0g", false], ["2026-12-24T02:18:51Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:20:30Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:39:39Z", "sase-1zz.6.4.2--0i", false], ["2026-12-24T02:54:11Z", "sase-1zz.6.4.2--0j", false], ["2026-12-24T03:09:09Z", "sase-1zz.6.4.2--0k", false], ["2026-12-24T03:24:45Z", "sase-1zz.6.4.2--0l", false], ["2026-12-24T03:54:33Z", "sase-1zz.6.4.2--0m", true]]
-12-24 04:13Z live []
-12-24 04:13Z core_pr {"state": "open", "head": "8cab14533749e0e4a754bcc24c519ecc9d3e6495", "ci": ["completed", "success", "2026-12-24T04:11:36Z", "https://github.com/sase-org/sase-core/actions/runs/51498700785 attempt 1"], "starved": null, "decision": ["series", 1]}
-EXIT BLOCKER_ON_TASK: {"master": "d81b3cf6525da1e3a516382f30e073e0423c2361", "pr_state": "OPEN", "pr_head": "fa8d02be959b39185576836013d5f8a25cb068b6", "merged_at": null, "merge_sha": null, "train": [], "qualify": ["in_progress", null], "publish": ["in_progress", null], "task_notes": [["2026-12-22T23:57:14Z", "sase-23j", false], ["2026-12-23T05:00:17Z", "sase-1zz.6.4.2--a", false], ["2026-12-23T06:07:59Z", "sase-1zz.6.4.2--b", false], ["2026-12-23T07:26:35Z", "sase-1zz.6.4.2--c", false], ["2026-12-23T08:35:45Z", "sase-1zz.6.4.2--d", true], ["2026-12-23T08:39:27Z", "sase-1zz.6.4.2--d", false], ["2026-12-23T09:20:40Z", "sase-23j.1.3--1", false], ["2026-12-23T10:04:33Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:05:59Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:07:35Z", "sase-1zz.6.4.2--e", false], ["2026-12-23T10:49:47Z", "sase-23j.1.3--1", false], ["2026-12-23T10:54:31Z", "sase-1zz.6.4.2--f", false], ["2026-12-23T11:21:20Z", "sase-1zz.6.4.2--g", false], ["2026-12-23T11:27:46Z", "sase-23j.1.3--2", false], ["2026-12-23T11:29:33Z", "sase-23j.1.3--2", false], ["2026-12-23T11:50:40Z", "sase-1zz.6.4.2--h", true], ["2026-12-23T12:17:17Z", "sase-23j.1.3--3", false], ["2026-12-23T12:27:54Z", "sase-1zz.6.4.2--i", false], ["2026-12-23T12:48:36Z", "sase-1zz.6.4.2--j", false], ["2026-12-23T13:12:32Z", "sase-1zz.6.4.2--k", false], ["2026-12-23T13:31:04Z", "sase-23j.1.3--3", false], ["2026-12-23T14:04:06Z", "sase-23j.1.3--4", false], ["2026-12-23T14:40:33Z", "sase-1zz.6.4.2--l", false], ["2026-12-23T15:18:51Z", "sase-1zz.6.4.2--m", false], ["2026-12-23T15:43:03Z", "sase-1zz.6.4.2--n", false], ["2026-12-23T15:57:57Z", "sase-1zz.6.4.2--o", false], ["2026-12-23T16:15:26Z", "sase-1zz.6.4.2--p", true], ["2026-12-23T16:17:05Z", "sase-1zz.6.4.2--p", false], ["2026-12-23T16:32:49Z", "sase-1zz.6.4.2--q", true], ["2026-12-23T16:44:16Z", "sase-23j.1.3--5", false], ["2026-12-23T16:51:17Z", "sase-1zz.6.4.2--r", false], ["2026-12-23T17:03:07Z", "sase-1zz.6.4.2--s", false], ["2026-12-23T17:06:15Z", "sase-23j.1.3--5", false], ["2026-12-23T17:16:25Z", "sase-1zz.6.4.2--t", false], ["2026-12-23T17:30:13Z", "sase-1zz.6.4.2--u", false], ["2026-12-23T17:48:07Z", "sase-1zz.6.4.2--v", true], ["2026-12-23T18:05:30Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:03Z", "sase-23j.1.3--6", false], ["2026-12-23T18:10:27Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:14:34Z", "sase-1zz.6.4.2--w", false], ["2026-12-23T18:29:21Z", "sase-1zz.6.4.2--x", false], ["2026-12-23T18:48:20Z", "sase-23j.1.3--7", false], ["2026-12-23T18:49:27Z", "sase-23j.1.3--7", false], ["2026-12-23T18:54:37Z", "sase-1zz.6.4.2--y", false], ["2026-12-23T19:03:16Z", "sase-1zz.6.4.2--y", true], ["2026-12-23T19:24:12Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:27:21Z", "sase-1zz.6.4.2--z", false], ["2026-12-23T19:33:07Z", "sase-23j.1.3--8", false], ["2026-12-23T19:44:10Z", "sase-1zz.6.4.2--00", false], ["2026-12-23T20:08:35Z", "sase-1zz.6.4.2--01", false], ["2026-12-23T21:35:27Z", "sase-1zz.6.4.2--02", false], ["2026-12-23T21:45:38Z", "sase-23j.1.3--8", false], ["2026-12-23T21:53:52Z", "sase-1zz.6.4.2--03", false], ["2026-12-23T22:12:31Z", "sase-1zz.6.4.2--04", false], ["2026-12-23T22:12:31Z", "sase-23j.1.3--9", false], ["2026-12-23T22:38:10Z", "sase-1zz.6.4.2--05", false], ["2026-12-23T22:52:14Z", "sase-1zz.6.4.2--06", false], ["2026-12-23T23:20:27Z", "sase-1zz.6.4.2--07", true], ["2026-12-23T23:41:54Z", "sase-1zz.6.4.2--08", false], ["2026-12-23T23:43:45Z", "sase-23j.1.3--a", false], ["2026-12-23T23:54:01Z", "sase-1zz.6.4.2--09", true], ["2026-12-23T23:56:51Z", "sase-1zz.6.4.2--09", false], ["2026-12-24T00:13:24Z", "sase-23j.1.3--b", false], ["2026-12-24T00:20:39Z", "sase-1zz.6.4.2--0a", false], ["2026-12-24T00:30:11Z", "sase-23j.1.3--c", false], ["2026-12-24T00:33:19Z", "sase-1zz.6.4.2--0b", false], ["2026-12-24T00:48:56Z", "sase-1zz.6.4.2--0c", false], ["2026-12-24T01:02:40Z", "sase-1zz.6.4.2--0d", false], ["2026-12-24T01:16:31Z", "sase-1zz.6.4.2--0e", false], ["2026-12-24T01:43:42Z", "sase-1zz.6.4.2--0f", false], ["2026-12-24T01:56:34Z", "sase-1zz.6.4.2--0g", false], ["2026-12-24T02:18:51Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:20:30Z", "sase-1zz.6.4.2--0h", false], ["2026-12-24T02:39:39Z", "sase-1zz.6.4.2--0i", false], ["2026-12-24T02:54:11Z", "sase-1zz.6.4.2--0j", false], ["2026-12-24T03:09:09Z", "sase-1zz.6.4.2--0k", false], ["2026-12-24T03:24:45Z", "sase-1zz.6.4.2--0l", false], ["2026-12-24T03:54:33Z", "sase-1zz.6.4.2--0m", true]], "owner": "sase-1zz.6.4.2", "live": [], "pypi": 404, "repair": null, "core": null, "core_pr": {"state": "open", "head": "8cab14533749e0e4a754bcc24c519ecc9d3e6495", "ci": ["completed", "success", "2026-12-24T04:11:36Z", "https://github.com/sase-org/sase-core/actions/runs/51498700785 attempt 1"], "starved": null, "decision": ["series", 1]}}
+sase: running unwrapped (no profile (monitor.tool_wrap is verify))
+12-26 14:11:29Z pr327=cc363ea8:open:merged=False repair=off core0.47.2=404 cut=1bafb050/51958664351#1:in_progress pr365=55ee07c5:open/51957582366#1:queued master=1bafb050/51958664314#1:queued notes=0 qualify=live
+12-26 14:21:50Z pr327=cc363ea8:open:merged=False repair=off core0.47.2=404 cut=1bafb050/51958664351#1:success pr365=0499ac00:open/51959274340#1:in_progress master=1bafb050/51958664314#1:queued notes=blocker qualify=live
+12-26 14:21:50Z EXIT BLOCKER_ON_TASK sase-1zz.6.4.2--recover 2026-12-26T14:15:51Z
 ```
 
 <!--sase:budget-span:close:1-->
 ## Continuation checkpoint
 
-- **Ref:** `local:continuation/checkpoints/monitor_start-b527f0476e59e4c6.json`
+- **Ref:** `local:continuation/checkpoints/monitor_start-e7b97a3324f60467.json`
 
 **Checkpoint (JSON):**
 
@@ -260,20 +206,20 @@ EXIT BLOCKER_ON_TASK: {"master": "d81b3cf6525da1e3a516382f30e073e0423c2361", "pr
 {
   "kind": "monitor_start",
   "payload": {
-    "command": "python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py --until train --deadline 2026-12-24T16:59:00+00:00 --core-pr",
-    "cwd": "/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10",
-    "member_agent_name": "sase-23j.1.3--mon-b",
-    "monitor_id": "8tcmqkcxgh1n",
+    "command": "python3 -u /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/25/20261225084147/release_window_watch.py --until train --deadline 2026-12-26T23:59:00+00:00 --since 2026-12-26T14:09:57+00:00 --cuts-since 2026-12-26T13:30:00+00:00 --core-by 2026-12-26T17:15:00+00:00",
+    "cwd": "/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13",
+    "member_agent_name": "sase-23j.1.3--mon-8",
+    "monitor_id": "vc4wgwrd3g5a",
     "next_output": "tail",
     "parent_node_ids": [
-      "agent-delta:20261223192710:d9387ee39f2f1b48"
+      "agent-delta:20261226085851:b808c8059eb745db"
     ],
     "project_name": "gh_sase-org__sase",
-    "request_fingerprint": "sha256:4489a3406d5b1adb4e8aba859aa36b6ba53e6ab5979ee5b52f4b3f5d22c2b7fd",
+    "request_fingerprint": "sha256:744b09ea710fb4f4c7ed1d73e94ac513ce99c69e9ced412b11f36b01f6aee615",
     "starter_agent": "sase-23j.1.3--c",
-    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/23/20261223192710"
+    "starter_artifacts_dir": "/home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/26/20261226085851"
   },
-  "recorded_at_epoch": 1798072297.2375035,
+  "recorded_at_epoch": 1798294269.7654953,
   "schema_version": 1
 }
 ```
@@ -281,50 +227,52 @@ EXIT BLOCKER_ON_TASK: {"master": "d81b3cf6525da1e3a516382f30e073e0423c2361", "pr
 
 ## Your next action
 
-Continue phase sase-23j.1.3 (carry-release) from its latest note. The last output line is EXIT <reason>. Never dispatch, merge, rerun release workflows or arm holds: Bryan chose natural_gap, and the release phases own those actions. When staging the watcher again keep the deadline 2026-12-24T16:59:00+00:00 and quote each argument once. Make slow commands finish sooner: split them into independent parts and run those in parallel in one call, without skipping any test or check and without overloading the machine. Read beads with sase bead read and a reason, not sase bead show.
-sase master pinned sase-core a6d7a30616150a594627c1ff726250441d6b0f67 when this was staged. Core master CI is green on it (run 51453470260 attempt 3, posted on sase-23j). It needs sase-core-rs 0.47.1, whose release PR is core PR 364. Two separate approvals cover core CI jobs that get no macOS runner, both until the same deadline, and the watcher does the reruns itself. Core PR 364: gate custom-fc7e0d5c-d598-4ec1-a6d9-1e8b617336fd, whose answer is written to core_pr_ci_rerun_decision.json next to the script, active with --core-pr. No file means Bryan has not answered. Do not rerun PR 364 without that answer. Core master: 12 reruns at most, 2 used, counted in core_ci_rerun_approval.json, active only with --core-repair and the subject of the newest core commit that has to be green. Add it again if the pin moves to a core commit whose CI is not green (sase-249.1.1 plans core changes). With --core-repair the watcher counts the 0.47.0 files on PyPI, not 0.47.1.
-sase-23j had 65 notes when this watcher was staged. Read every later note, because the watcher only reports notes added after it started. If the gate was answered since then, post the choice on sase-23j for qualify.
-CORE_REPAIR_SUCCESS: core master CI is green. Check the run, its SHA and that it contains the current sase-core-revision.txt pin, note the run URL on sase-23j for qualify, then stage the watcher without --core-repair, keeping --core-pr while PR 364 is open.
-CORE_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the approval is used up or expired and macOS still gets no runner, ask Bryan through a gate before any more reruns.
-CORE_PR_CI_FAILED: if the job ran on a machine and failed, read its log, find the owner and record it on sase-23j. If the approved reruns are used up (one for Retry once, 12 for Keep retrying), ask Bryan again through a new gate with core_pr_ci_rerun.py as its command, and first move the old decision file aside so the watcher waits for the new answer.
-CORE_PR_RERUN_DECLINED: record it on sase-23j for qualify, then stage the watcher without --core-pr.
-CORE_PR_CLOSED: core PR 364 was closed without a merge. Find what replaced it, record it on sase-23j, and ask Bryan before any rerun on another PR.
-CORE_PUBLISH_FAILED: read the failing Release-plz run and record it on sase-23j for qualify, who owns the core cut.
-TRAIN_STARTED: verify the merge SHA and its parents, that tag v0.20.0 points at the merge, and that sase agent hold list is empty. Note it on this bead, then stage the same watcher with --until published.
-PUBLISHED, or publish closed: do step 3 of carry-release in plan 202612/ship_sase_0_20_0.md yourself, independently of the publish phase claims. Record the proof on sase-23j, run sase bead epic-symbols sase-23j.1.3, then close only sase-23j.1.3.
-BLOCKER_ON_TASK or UNREVIEWED_NOTE_ON_TASK: read the new sase-23j notes, coordinate by note, tell Bryan if a decision is needed, then stage the watcher again with the options above. Make a small repair here only if nobody owns it. Known flakes: sase-1z9 (tests/test_cmdsub_source_provenance.py), sase-1zf (test_matrix_closed_epic_via_links_panel), the store write lock test in tests/test_sdd_commit.py (proposed follow-up on this bead) and test_quit_with_spare_leaves_no_tasks (proposed follow-up 19 on sase-1zz.6.4.2). Qualify owns red Master Gate runs.
-NO_LIVE_OWNER, MERGED_WITHOUT_TRAIN, PR_CLOSED_UNMERGED, QUALIFY_NOT_DONE, PUBLISH_NOT_DONE or PUBLISH_CLOSED_WITHOUT_PYPI: find the cause, record the blocker with SHA, error, owner and URL on sase-23j, and report it. Do not start a second release path.
-DEADLINE: if PR 327 is still unmerged, end the window, record the blocker on sase-23j and leave this bead open. If it is merged, keep watching with --until published and a new deadline.
-WATCHER_BROKEN, CORE_REPAIR_NOT_LANDED or a timeout: fix the script or its access and stage it again. Script: /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py
+Continue phase sase-23j.1.3 (carry-release) from its latest note. The release window is open until 2026-12-26T23:59:00Z (gate custom-112da048-28d1-45d2-bae3-b48497494ee0). Never merge, dispatch a release workflow or arm holds: Bryan chose natural_gap and the release phases own those actions. Split slow commands into independent parts and run them in parallel, without skipping any check. Do not use sase monitor list or show, and do not grep all of ~/.sase: both are slow. Use sase agent list -j -p gh_sase-org__sase. Read beads with sase bead read <id> -N -r "<why>". Read the EXIT lines in the watcher log and the sase-23j notes after #195 first.
+FACTS on Dec 26 14:10 UTC: qualify is live again as sase-1zz.6.4.2--recover. SASE master 9a0afe815f pins sase-core 1bafb050f0, so 0.20.0 needs a published sase-core-rs 0.47.2 that contains 1bafb050f0. It comes from sase-core PR 365 and the daily cut, which started between 15:04 and 15:10 UTC on the last three days.
+CORE_CUT_FAILED: the line names the event, the result and the run. Read the failed or cancelled job and record the cause on sase-23j. Then ask Bryan through /sase_gate whether to rerun it or start a manual sase-core release. CORE_CUT_LATE: 0.47.2 is not on PyPI at 17:15 UTC. If the publish run is still going well, stage the watcher again with a later --core-by. Otherwise ask Bryan whether to start a manual sase-core release or move the window. Neither a publish rerun nor a manual release is approved.
+CORE_PR_CI_RED: read the failed jobs of PR 365. If macOS got no runner, ask Bryan before any rerun, because PR 365 is not covered by the approved reruns. CORE_CI_FAILED: a job really failed on sase-core master, so find the owner. CORE_RERUNS_EXHAUSTED: ask Bryan before any more reruns. The approved reruns cover core master CI only, at most 12 in total until 23:59 UTC.
+QUALIFY_NOT_RUNNING: read the last sase-1zz.6.4.2 run on disk and find out why its follow-up did not start. Recover it. A new launch request must name the sase project in its prompt, as in artifacts ace-run/202612/26/20261226084843/qualify_prompt.md.
+BLOCKER_ON_TASK or UNREVIEWED_NOTES_ON_TASK: find the owner. Make a small repair only if nobody owns it, and claim it on sase-23j first. Known flakes without an owner: sase-21j (warmup GC test), sase-1pd (new project drafts test) and sase-1yi (snippet navigation thread guard). If a sase Gate shard only hit the 20 minute limit after a slow git fetch, that is not a code failure: ask Bryan before rerunning a sase Gate. If tests/tool/test_known_continuation.py failed, its assertion prints the recorded events: read the stop reason, add it to sase-1k8 and look for the cause. If just check fails at symvision with "does not reference symbol", first check whether the linked sase-bob checkout is behind its remote.
+TRAIN_STARTED: verify the merge SHA and parents, that tag v0.20.0 points at the merge, and that sase agent hold list is empty, then watch with --until published. PUBLISHED or PUBLISH_BEAD_CLOSED: do step 3 of carry-release in plan 202612/ship_sase_0_20_0.md yourself, record the proof on sase-23j, run sase bead epic-symbols sase-23j.1.3, then close only sase-23j.1.3.
+QUALIFY_CLOSED, PR_CLOSED_UNMERGED or MERGED_NO_TRAIN: read the release phases sase-1zz.6.4.2 and sase-1zz.6.4.3, record what happened on sase-23j and ask Bryan if no phase owns the next step.
+DEADLINE: if PR 327 is unmerged, record it on sase-23j, leave this bead open and ask Bryan about another window. If it is merged but not published, keep watching with --until published and a later --deadline.
+To stage the watcher again, use the same command with --since set to the time of the last note you read, weight 0 and the current deadline. Set --cuts-since to just after the last failed cut you handled. Leave out --core-by once 0.47.2 is on PyPI. Run it once with --once first. Keep core_reruns.json next to the script, because it holds the approved rerun counts.
 %macros_enabled:true
 
 ## Response
 
-The watcher stopped because qualify posted a blocker on `sase-23j`. PR 364's CI is green now, on a new head. I'll read the new notes and check the live state.
+I'll read the blocker note, the qualify agent's state and the CI state together.
 
-Several things changed. The pin moved to core `d40e565882`, whose CI is green, and the gate was answered "Keep retrying". There's also a failed Publish run at 01:28Z. Next, the notes.
+The blocker is a new flaky test in the scheduled Full CI, and nobody owns it yet. I'll read the test and the code it drives, and check for existing beads.
 
-Nobody owns this timeout yet: no bead matches it. The same job on `eabd224b01` is building from cold again and is heading for the same limit. I'll find where the 18 minutes go before choosing a fix.
+The job log needs a flag because it contains escape sequences. I'll fetch it to a file, print only cleaned text, and claim the repair on `sase-23j` before touching code.
 
-zsh read `$sha:s…` as a modifier, and the log download returned a single line. I'll redo both under bash and open sase-core to see its release profile.
+The log confirms it: the shard was heavily loaded, with ordinary TUI tests taking 12 to 18 seconds. I'll claim the repair, then look at the repo's shared tool for load-tolerant waits.
 
-The claim is posted. Now the edit: both Gate builds move to `dev-update`, the cache key salt goes to v2 because the payload changes, and the contract test and contributor doc follow.
+There's precedent: two Full CI runs were started by hand on Dec 23. I'll read the exact rule the plan sets for that.
 
-While the check finishes, I'll test one live watcher poll with the options I plan to use, and read how the script treats a green or merged PR 364.
+Everything is recorded. Now I'll stage the watcher with the updated next action.
 
-Everything is ready: with the cache variable unset, those three tests and the Gate contract tests all pass (51). I'll post the result for qualify and this phase's state, then stage the watcher.
+The staged command contains a quoted commit subject, so I'll check exactly how it was stored before relying on it.
 
-sase 0.20.0 is still not released, but the blocker that stopped the watcher now has a fix, which lands when this turn ends. sase-core is ready on its side: [core PR 364](https://github.com/sase-org/sase-core/pull/364) and core master are both green, and only 1 of your 12 approved reruns has been used.
+`mv` is aliased here to ask before overwriting, so nothing changed. The file is this session's own and the backup is identical to the original, so I'll restore it without the prompt.
 
-**The blocker:** each time sase moves to a new sase-core commit, Master Gate has to compile that core from scratch. On slow GitHub machines that hit the job's 20-minute limit, which happened on [d81b3cf](https://github.com/sase-org/sase/actions/runs/51498807249) and [eabd224](https://github.com/sase-org/sase/actions/runs/51508267267).
+The watcher stopped because the scheduled Full CI run failed on one flaky test. I've fixed that test, and the fix lands on `master` when this turn ends. sase 0.20.0 still isn't released, and **you don't need to do anything right now**.
 
-**The fix:** Master Gate now compiles core with the faster build settings your local installs already use.
-- **Speed:** the build took 8m39s in a local test limited to 4 CPUs, against about 19m30s in the jobs that timed out. The first Master Gate run after the commit lands will show whether GitHub matches that.
-- **Coverage:** Full CI still builds core with the release settings, so what ships stays tested. The 20-minute limit is unchanged.
-- **Checks:** `just check` had 70,061 passes and 3 failures. Those three are the known `sase-22r` problem on this host, and they pass once `XDG_CACHE_HOME` is unset.
+**The failure:** on an overloaded CI runner, a refresh panel test gave up waiting after 5 seconds and carried on too early. It was the only failure in that run. When I forced a 6-second delay, the old test failed the same way and the fixed one passed. All the `just check` stages that apply passed, including the full test suite (70,892 tests).
 
-**Current master:** the [latest Gate](https://github.com/sase-org/sase/actions/runs/51514016421) finished its core build in time. Its last two test shards were still running when I checked.
+**Status at 10:00 AM EST**
+- **`sase-core` 0.47.2:** today's `sase-core` release ran early, and [PR 365](https://github.com/sase-org/sase-core/pull/365) merged at 9:55 AM. It includes the commit `master` needs. The [publish run](https://github.com/sase-org/sase-core/actions/runs/51964342189) is queued, so 0.47.2 isn't on PyPI yet.
+- **`master`:** one more commit landed at 9:50 AM. It doesn't change which `sase-core` version is needed.
+- **Release PR [#327](https://github.com/sase-org/sase/pull/327):** it still needs a refresh once 0.47.2 is published.
 
-**Risk to the deadline:** the release may not start by 11:59 AM EST. You chose to wait for a natural gap in landings, but `sase-249.1` and `sase-24c.1` still have phases running and queued. If you want 0.20.0 out this morning, you'd need to pause those or switch to holding landings; otherwise nothing is needed from you.
+**Main risk: timing.** The release needs a green Full CI run that includes this fix. Scheduled runs start 4 to 8 hours apart and take about 70 minutes, so the next one could come too late for the 6:59 PM deadline. I recommended that the qualify agent start one by hand once `master` CI passes on the fix, which the release docs allow. If it can't, you'll get a request to approve one.
 
-**Next:** the watcher restarts after this turn with the same deadline and keeps doing the PR 364 reruns you approved. `sase-23j.1.3` stays open until 0.20.0 is confirmed on PyPI.
+**What happens next**
+1. The fix lands, 0.47.2 is published, and Full CI runs again.
+2. The qualify agent refreshes PR 327 and does the 90-minute rehearsal.
+3. You get a separate request to approve the merge.
+
+The watcher restarts when this turn ends. It will also wake an agent when `master` CI finishes on the fix.
+
+About 70 other waits in the TUI tests also ignore a timeout, so some could fail the same way. I recorded them as a follow-up on `sase-23j.1.3`, which stays open until 0.20.0 is published.
