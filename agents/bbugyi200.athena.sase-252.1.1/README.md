@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.1
 
-**Global name:** `bbugyi200.athena.sase-252.1.1` · **State:** active · **Source run:** `run-be28bd6d421fc6c5f03aebcf98bf914a`
+**Global name:** `bbugyi200.athena.sase-252.1.1` · **State:** completed · **Source run:** `run-be28bd6d421fc6c5f03aebcf98bf914a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-26T16:41:09.605715+00:00
-- Commits: 0
+- Timing: 2026-12-26T16:41:09.605715+00:00 → 2026-12-26T19:11:51.459764+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | 2026-12-26 14:10:35 EST |
 
 ## Neighbors
 

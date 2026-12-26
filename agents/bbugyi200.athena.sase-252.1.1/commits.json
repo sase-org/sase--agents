@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-be28bd6d421fc6c5f03aebcf98bf914a"}
+{"commits":[{"committed_at":1798312235,"sha":"fe7f2fae5ecf6fdb80ac52efce8e088589237da8","subject":"feat(agent): record every deliberate stop before the signal"}],"schema_version":2,"source_run_id":"run-be28bd6d421fc6c5f03aebcf98bf914a"}
