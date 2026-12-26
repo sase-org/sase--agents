@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-259](../../users/bbugyi200/machines/athena/hoods/research.sase-259/README.md) / [research.sase-259.plan](../../sessions/bbugyi200.athena.research.sase-259.plan.md) / research.sase-259.plan--gate
 
-**Global name:** `bbugyi200.athena.research.sase-259.plan--gate` · **State:** active · **Source run:** `run-fff87e189e3bc08b4c9f1f152b74a490`
+**Global name:** `bbugyi200.athena.research.sase-259.plan--gate` · **State:** completed · **Source run:** `run-fff87e189e3bc08b4c9f1f152b74a490`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-259
 
@@ -11,8 +11,12 @@
 - Bead: [sase-259](https://github.com/sase-org/sase--beads/blob/main/pages/sase-259/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-26T23:08:07.047182+00:00
+- Timing: 2026-12-26T23:08:07.047182+00:00 → 2026-12-26T23:09:51.591105+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -24,5 +28,5 @@
 | [research.sase-259.gem](../bbugyi200.athena.research.sase-259.gem/README.md) | research.sase-259 hood | completed |
 | [research.sase-259.grk](../bbugyi200.athena.research.sase-259.grk/README.md) | research.sase-259 hood | completed |
 | [research.sase-259.image](../bbugyi200.athena.research.sase-259.image/README.md) | research.sase-259 hood | completed |
-| [research.sase-259.linker](../bbugyi200.athena.research.sase-259.linker/README.md) | research.sase-259 hood | waiting |
+| [research.sase-259.linker](../bbugyi200.athena.research.sase-259.linker/README.md) | research.sase-259 hood | completed |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
