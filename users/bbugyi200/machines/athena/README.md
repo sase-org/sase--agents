@@ -1825,7 +1825,7 @@
 | [research.sase-24k](hoods/research.sase-24k/README.md) | 8 | 1 | active 1, completed 7 |
 | [research.sase-252](hoods/research.sase-252/README.md) | 9 | 1 | active 1, completed 8 |
 | [research.sase-254](hoods/research.sase-254/README.md) | 9 | 1 | completed 9 |
-| [research.sase-255](hoods/research.sase-255/README.md) | 8 | 0 | active 1, completed 3, waiting 4 |
+| [research.sase-255](hoods/research.sase-255/README.md) | 8 | 0 | completed 4, waiting 4 |
 | [research.t](hoods/research.t/README.md) | 5 | 0 | completed 1, dismissed 4 |
 | [research.u](hoods/research.u/README.md) | 4 | 0 | dismissed 4 |
 | [research.v](hoods/research.v/README.md) | 4 | 0 | dismissed 4 |
@@ -2077,7 +2077,7 @@
 | [sase-24x](hoods/sase-24x/README.md) | 4 | 1 | completed 4 |
 | [sase-250](hoods/sase-250/README.md) | 4 | 1 | completed 4 |
 | [sase-252](hoods/sase-252/README.md) | 16 | 1 | active 4, completed 5, waiting 7 |
-| [sase-254](hoods/sase-254/README.md) | 6 | 0 | active 1, completed 2, waiting 3 |
+| [sase-254](hoods/sase-254/README.md) | 6 | 0 | completed 3, waiting 3 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |
