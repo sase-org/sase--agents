@@ -56,7 +56,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-25o.1.1](../agents/bbugyi200.athena.sase-25o.1.1/README.md) | descendant | active |
+| [sase-25o.1.1](../agents/bbugyi200.athena.sase-25o.1.1/README.md) | descendant | completed |
 | [sase-25o.1.2](../agents/bbugyi200.athena.sase-25o.1.2/README.md) | descendant | completed |
 | [sase-25o.1.3](../agents/bbugyi200.athena.sase-25o.1.3/README.md) | descendant | waiting |
 | [sase-25o.1.land](../agents/bbugyi200.athena.sase-25o.1.land/README.md) | descendant | waiting |

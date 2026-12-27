@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-25o](../../users/bbugyi200/machines/athena/hoods/sase-25o/README.md) / sase-25o.1.1
 
-**Global name:** `bbugyi200.athena.sase-25o.1.1` · **State:** active · **Source run:** `run-b8a699d595956677900ede72d46deb1c`
+**Global name:** `bbugyi200.athena.sase-25o.1.1` · **State:** completed · **Source run:** `run-b8a699d595956677900ede72d46deb1c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-25o
 
@@ -12,12 +12,18 @@
 - Epic: [sase-25o.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-25o/sase-25o.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T14:04:50.169427+00:00
-- Commits: 0
+- Timing: 2026-12-27T14:04:50.169427+00:00 → 2026-12-27T16:04:04.211729+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`99426f9`](https://github.com/sase-org/sase/commit/99426f979afc55d6e0b2a19af7be5f7da612e57c) | feat(bead): stop relying on the research. prefix to recognize a swarm | 2026-12-27 11:03:13 EST |
 
 ## Neighbors
 

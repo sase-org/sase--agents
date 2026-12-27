@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b8a699d595956677900ede72d46deb1c"}
+{"commits":[{"committed_at":1798387393,"sha":"99426f979afc55d6e0b2a19af7be5f7da612e57c","subject":"feat(bead): stop relying on the research. prefix to recognize a swarm"}],"schema_version":2,"source_run_id":"run-b8a699d595956677900ede72d46deb1c"}
