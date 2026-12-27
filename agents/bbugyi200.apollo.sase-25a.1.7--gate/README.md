@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-25a](../../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) / [sase-25a.1.7](../../sessions/bbugyi200.apollo.sase-25a.1.7.md) / sase-25a.1.7--gate
 
-**Global name:** `bbugyi200.apollo.sase-25a.1.7--gate` · **State:** active · **Source run:** `run-b83f2a947dd1fe61f2ae25f4efbcf868`
+**Global name:** `bbugyi200.apollo.sase-25a.1.7--gate` · **State:** completed · **Source run:** `run-b83f2a947dd1fe61f2ae25f4efbcf868`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-25a
 
@@ -12,8 +12,12 @@
 - Epic: [sase-25a.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-25a/sase-25a.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T17:49:00.000672+00:00
+- Timing: 2026-12-27T18:14:25.923906+00:00 → 2026-12-27T18:16:09.422875+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
