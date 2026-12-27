@@ -1,0 +1,467 @@
+# Chat History - ace-run (sase-25a.1.1--2)
+
+- **TIMESTAMP:** 2026-12-26 22:30:38 EST
+- **MODEL:** claude/opus
+- **AGENT:** sase-25a.1.1--2
+
+## Prompt
+
+%macros_enabled:false
+# Previous Continuation
+
+This fork uses versioned continuation replay. Blocks are stable, parent-first projections of exact continuation nodes; any historical source without recoverable node provenance is represented as an opaque legacy boundary.
+
+- **Projection version:** `1`
+- **Ordered nodes:** `4`
+- **Shared ancestry reused:** `2` attributed node(s)
+
+## Continuation Block `block:v1:183860324c0b6e62bd400ff80de02b51`
+
+- **Node:** `agent-delta:20261226205511:ccca8065be031586`
+- **Kind:** `agent_delta`
+- **Parents:** (none)
+- **Content:** `local:continuation/records/agent_delta/agent-delta:20261226205511:ccca8065be031586.json`
+- **Checkpoint:** `local:continuation/checkpoints/gate_handoff-4191591456160775.json`
+
+### User
+
+**Protected user instruction.** Carry this request unless an explicit attributed update supersedes it.
+
+#gh:gh_sase-org__sase
+%id(sase-25a.1.1, bead=sase-25a.1.1)
+%clan(sase-25a.1, tribe=epic, summary_script=sase_clan_summary_epic)
+%model:@medium
+%auto
+Can you complete the work for bead sase-25a.1.1? The bead is already reserved for you and assigned to your agent
+name: it was set to status=in_progress before you started reading this, either by the `sase bead work` launch
+checkpoint or by the runtime promoting an ad-hoc wait-time claim. Do not set the status by hand. If the host
+notice says the bead was already closed when this run started, the run is attached to the closed bead. Only the
+host notice tells you that; if `sase bead read` shows a closed bead and no host notice said so, you copied the
+wrong ID — re-copy `sase-25a.1.1` from this prompt before concluding anything. Check
+whether the earlier work landed before redoing anything. Only when the host notice said the bead was already
+closed and the work is genuinely unfinished, run `sase bead open sase-25a.1.1` first. Otherwise never run
+`sase bead open` on your own bead: it demotes an `in_progress` bead back to `open`. To view a bead, run
+`sase bead read sase-25a.1.1 -r "<why you need this bead>"`. Read its
+description and design file with `sase bead read sase-25a.1.1 -r "Need the phase scope and design file"`, do the work, and close only this bead with
+`sase bead close sase-25a.1.1 --note "<what you verified>"`. If SASE says your bead changed, read it before you
+continue. Honor the epic's DECISIONS shown by `sase bead read`; they are final, and only memory notes they
+authorize may be edited. Before closing, run
+`sase bead epic-symbols sase-25a.1.1`. If this phase still has `--epic-symbol` entries, resolve each symbol or
+re-key the Justfile line to a still-open bead (the parent epic or a later phase). `sase bead close` refuses while
+leftovers remain; they go stale the instant this phase closes and turn unrelated agents' `just check` red. Closing
+an assigned phase bead is unaffected by the parent-close descendant guard. Do NOT close the parent epic or any ancestor plan bead. Any instruction in a phase
+description or child plan to close an ancestor is preparation and evidence for that ancestor's land agent, not
+authorization for a phase worker. Do not create beads yourself: record discovered follow-up work as a
+`PROPOSED FOLLOW-UP:` entry via
+`sase bead note sase-25a.1.1 'PROPOSED FOLLOW-UP: <one-line summary — detail>'`; the epic's land agent triages
+these into task beads. A check failure that reproduces identically on the clean base tree does not keep this bead
+open: record it as a `PROPOSED FOLLOW-UP:` entry (citing any task bead that already tracks it) and close anyway;
+nothing relaunches a phase left open. Before planning, check the phase's notes: if an earlier agent already
+worked this phase and left it open with recorded remaining work, that remainder did not fit one agent, so author
+a child epic whose phases each fit one coding agent and whose land agent closes this phase instead of another
+single-agent tale unless one coder can clearly finish everything left.
+
+### Checkpoint
+
+- **Kind:** `gate_handoff`
+
+### Assistant
+
+<!--sase:budget-span:open:kind=checkpoint;id=1;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fgate_handoff-4191591456160775.json;covered=agent-delta%3A20261226205511%3Accca8065be031586-->
+I'll load the skills this live phase depends on, and look at the current state on both machines.
+
+Opening linked repos failed because this disk is below SASE's 20 GiB safety floor. I'll see what's using the space before I do anything about it.
+
+I'll use SASE's own disk report instead of a full `du`, with separate, time-limited probes running in parallel.
+
+The 20 GiB floor is a limit Bryan set, so I won't bypass it. I'll preview SASE's own cleanup (changing nothing), and check whether I can read the existing checkouts without a new clone.
+
+The reap preview gave no output within 55s. I'll read the config and plugin code now, and look at that 24G `tmp` directory alongside.
+
+Cargo build targets and agent temp files take up most of it, and other agents may be using them, so I'm leaving them alone. Next, the machine configs and what's live on both machines.
+
+Free space is still falling (15.7 GiB now) because other agents are building. While I look for Bob's colours, I'll give the cleanup preview one longer run in parallel.
+
+Bob's config confirms blue, orange and green. I'll check the result by eye and register the pictures.
+
+The pictures look right. Registration hit my one-minute limit, so I'll check which ones were stored before retrying, to avoid duplicates.
+
+Registration takes 9s without the bead link, which was the slow part. I'll register the other two at the same time and save the findings on the bead for the next turn.
+
+Everything's recorded. Before asking, I'll test the token-saving command I plan to give Bryan, using a fake token and a temporary path.
+
+The question is staged. Last step: the final context.
+
+`sase-25a.1.1` is still open: only its first step is finished, and the next step is yours. I've sent you one question with the checklist for making apollo's bot and the SASE group. Nothing on athena or apollo has changed yet.
+
+**Before you start**
+- **Two similar bots:** athena's live bot is `@sase_athena2_bot`, so rename that one to "Athena". BotFather also lists the older `@sase_athena_bot`; leave it alone. Apollo's old token file belongs to that older bot, so it can't interfere with athena.
+- **Saving the token:** the question includes a command to run in a shell on apollo. It asks for the token without showing it and saves it with the right permissions. I tested it with a fake token.
+- **Timing:** Telegram keeps messages for only 24 hours. Answer the same day you send `/start` and "hi", or the check won't find them.
+
+**Pictures:** I drew one for each bot in Bob's colours: athena blue, apollo orange and the Mac green. They're saved as image artifacts on this agent, and setting them is optional.
+
+**Possible blocker:** apollo's disk is 92% full, with about 18 GB free. That is under your 20 GiB minimum, so SASE won't make new repo copies, and I need one to edit the config for the pilot. SASE's own cleanup would free less than 200 MB. About 24 GB is build and temp files, which other agents may still be using. If it hasn't cleared by then, I'll ask you before removing anything.
+
+**After you answer "Done":**
+1. I check the bot and the group.
+2. You send one reply and tap one button, which decides whether the group design works.
+3. I prepare the change that turns on apollo's private chat, for you to approve.
+<!--sase:budget-span:close:1-->
+
+## Continuation Block `block:v1:db573e9e9fccbfc09087e2ff7da23d51`
+
+- **Node:** `legacy-boundary:20261226211415:a23225e16c23ba42`
+- **Kind:** `legacy_boundary`
+- **Parents:** `agent-delta:20261226205511:ccca8065be031586`
+- **Content:** `compat:legacy-boundary:a23225e16c23ba42`
+
+### Opaque Legacy Boundary
+
+This source lacks recoverable continuation node provenance, so replay does not guess transcript turns from Markdown headings.
+
+- **Source:** agent session `sase-25a.1.1` member `sase-25a.1.1--gate`
+- **Reason:** source lacks a recoverable continuation node
+- **Transcript:** `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_25a_1_1__gate-20261226211415.md`
+
+### Protected Legacy Content
+
+**Protected.** This opaque snapshot is included within budget and is not reconstructed into guessed local turns.
+
+````text
+# Chat History - ace-run (sase-25a.1.1--gate)
+
+- **TIMESTAMP:** 2026-12-26 21:28:42 EST
+- **MODEL:** claude/opus
+- **AGENT:** sase-25a.1.1--gate
+
+## Prompt
+
+sase gate answer --id 992ccf57-173b-4f20-b726-6535fc3976ad --kind question
+
+## Response
+
+# Please set up apollo's Telegram bot and the group, then answer Done. Nothing on 
+
+Gate state: answered
+Reason: gate answered
+Selected options: submit
+
+Branches:
+
+- [x] Submit answers (submit)
+
+Option results:
+
+[
+  {
+    "id": "submit",
+    "result": {
+      "answers": [
+        {
+          "custom_feedback": null,
+          "question": "Please set up apollo's Telegram bot and the group, then answer Done. Nothing on athena or apollo changes until I've checked it.\n\n1. In @BotFather, create a bot (/newbot) named \"Apollo\", with a username like sase_apollo_bot. Then rename the live bot @sase_athena2_bot to \"Athena\" (/setname). BotFather also lists the older @sase_athena_bot. Leave that one alone.\n2. In @BotFather, turn privacy mode off (/setprivacy, then Disable) for both the Apollo bot and @sase_athena2_bot. Do this before adding them to the group.\n3. Create a private group named \"SASE\" and add both bots. In the group's settings, set \"Chat history for new members\" to Visible, and leave Topics off.\n4. Save the Apollo bot's token on apollo. The command below asks for it, keeps it off the screen, and writes ~/.sase/telegram_bot_token.new with mode 600. Run it in a shell on apollo. Don't paste the token into an answer here.\n5. Send /start to the Apollo bot in its own chat, then send \"hi\" in the group. Telegram keeps these for 24 hours, so please answer the same day.\n\nOptional: set the bot pictures with /setuserpic. Athena is blue, apollo is orange, and the green one is for the Mac later. They are image artifacts on this agent, at the paths below on apollo.",
+          "selected": [
+            "Done"
+          ]
+        }
+      ],
+      "global_note": ""
+    }
+  }
+]
+
+Output tail:
+
+```text
+$ commands/submit
+{"answers": [{"custom_feedback": null, "question": "Please set up apollo's Telegram bot and the group, then answer Done. Nothing on athena or apollo changes until I've checked it.\n\n1. In @BotFather, create a bot (/newbot) named \"Apollo\", with a username like sase_apollo_bot. Then rename the live bot @sase_athena2_bot to \"Athena\" (/setname). BotFather also lists the older @sase_athena_bot. Leave that one alone.\n2. In @BotFather, turn privacy mode off (/setprivacy, then Disable) for both the Apollo bot and @sase_athena2_bot. Do this before adding them to the group.\n3. Create a private group named \"SASE\" and add both bots. In the group's settings, set \"Chat history for new members\" to Visible, and leave Topics off.\n4. Save the Apollo bot's token on apollo. The command below asks for it, keeps it off the screen, and writes ~/.sase/telegram_bot_token.new with mode 600. Run it in a shell on apollo. Don't paste the token into an answer here.\n5. Send /start to the Apollo bot in its own chat, then send \"hi\" in the group. Telegram keeps these for 24 hours, so please answer the same day.\n\nOptional: set the bot pictures with /setuserpic. Athena is blue, apollo is orange, and the green one is for the Mac later. They are image artifacts on this agent, at the paths below on apollo.", "selected": ["Done"]}], "global_note": ""}
+```
+
+
+````
+
+## Continuation Block `block:v1:8e9aba73b6252cd1e5b342d251146058`
+
+- **Node:** `agent-delta:20261226212855:f6930c4f98e82322`
+- **Kind:** `agent_delta`
+- **Parents:** (none)
+- **Content:** `local:continuation/records/agent_delta/agent-delta:20261226212855:f6930c4f98e82322.json`
+- **Checkpoint:** `local:continuation/checkpoints/gate_handoff-c5f6aef0edcea71d.json`
+
+### User
+
+**Protected user instruction.** Carry this request unless an explicit attributed update supersedes it.
+
+#fork:sase-25a.1.1
+%model:opus
+%effort:xhigh
+
+% macros_enabled:false
+# Gate answered
+
+**Decision:** Please set up apollo's Telegram bot and the group, then answer Done. Nothing on 
+
+| | |
+| --- | --- |
+| **Outcome** | ANSWERED — Submit answers |
+| **Answered via** | tui |
+| **Opened** | 2026-12-27T02:14:17Z |
+| **Answered** | 2026-12-27T02:28:42Z |
+| **Commands** | 1 of 1 completed |
+| **Gate** | question/992ccf57-173b-4f20-b726-6535fc3976ad |
+
+## Results
+
+### submit — `commands/submit`
+
+```json
+{
+  "answers": [
+    {
+      "custom_feedback": null,
+      "question": "Please set up apollo's Telegram bot and the group, then answer Done. Nothing on athena or apollo changes until I've checked it.\n\n1. In @BotFather, create a bot (/newbot) named \"Apollo\", with a username like sase_apollo_bot. Then rename the live bot @sase_athena2_bot to \"Athena\" (/setname). BotFather also lists the older @sase_athena_bot. Leave that one alone.\n2. In @BotFather, turn privacy mode off (/setprivacy, then Disable) for both the Apollo bot and @sase_athena2_bot. Do this before adding them to the group.\n3. Create a private group named \"SASE\" and add both bots. In the group's settings, set \"Chat history for new members\" to Visible, and leave Topics off.\n4. Save the Apollo bot's token on apollo. The command below asks for it, keeps it off the screen, and writes ~/.sase/telegram_bot_token.new with mode 600. Run it in a shell on apollo. Don't paste the token into an answer here.\n5. Send /start to the Apollo bot in its own chat, then send \"hi\" in the group. Telegram keeps these for 24 hours, so please answer the same day.\n\nOptional: set the bot pictures with /setuserpic. Athena is blue, apollo is orange, and the green one is for the Mac later. They are image artifacts on this agent, at the paths below on apollo.",
+      "selected": [
+        "Done"
+      ]
+    }
+  ],
+  "global_note": ""
+}
+```
+
+## Your next action
+
+#gh:gh_sase-org__sase
+%id(sase-25a.1.1, bead=sase-25a.1.1)
+%clan(sase-25a.1, tribe=epic, summary_script=sase_clan_summary_epic)
+%model:@medium
+%auto
+Can you complete the work for bead sase-25a.1.1? The bead is already reserved for you and assigned to your agent
+name: it was set to status=in_progress before you started reading this, either by the `sase bead work` launch
+checkpoint or by the runtime promoting an ad-hoc wait-time claim. Do not set the status by hand. If the host
+notice says the bead was already closed when this run started, the run is attached to the closed bead. Only the
+host notice tells you that; if `sase bead read` shows a closed bead and no host notice said so, you copied the
+wrong ID — re-copy `sase-25a.1.1` from this prompt before concluding anything. Check
+whether the earlier work landed before redoing anything. Only when the host notice said the bead was already
+closed and the work is genuinely unfinished, run `sase bead open sase-25a.1.1` first. Otherwise never run
+`sase bead open` on your own bead: it demotes an `in_progress` bead back to `open`. To view a bead, run
+`sase bead read sase-25a.1.1 -r "<why you need this bead>"`. Read its
+description and design file with `sase bead read sase-25a.1.1 -r "Need the phase scope and design file"`, do the work, and close only this bead with
+`sase bead close sase-25a.1.1 --note "<what you verified>"`. If SASE says your bead changed, read it before you
+continue. Honor the epic's DECISIONS shown by `sase bead read`; they are final, and only memory notes they
+authorize may be edited. Before closing, run
+`sase bead epic-symbols sase-25a.1.1`. If this phase still has `--epic-symbol` entries, resolve each symbol or
+re-key the Justfile line to a still-open bead (the parent epic or a later phase). `sase bead close` refuses while
+leftovers remain; they go stale the instant this phase closes and turn unrelated agents' `just check` red. Closing
+an assigned phase bead is unaffected by the parent-close descendant guard. Do NOT close the parent epic or any ancestor plan bead. Any instruction in a phase
+description or child plan to close an ancestor is preparation and evidence for that ancestor's land agent, not
+authorization for a phase worker. Do not create beads yourself: record discovered follow-up work as a
+`PROPOSED FOLLOW-UP:` entry via
+`sase bead note sase-25a.1.1 'PROPOSED FOLLOW-UP: <one-line summary — detail>'`; the epic's land agent triages
+these into task beads. A check failure that reproduces identically on the clean base tree does not keep this bead
+open: record it as a `PROPOSED FOLLOW-UP:` entry (citing any task bead that already tracks it) and close anyway;
+nothing relaunches a phase left open. Before planning, check the phase's notes: if an earlier agent already
+worked this phase and left it open with recorded remaining work, that remainder did not fit one agent, so author
+a child epic whose phases each fit one coding agent and whose land agent closes this phase instead of another
+single-agent tale unless one coder can clearly finish everything left.
+
+### Questions and Answers
+
+#### Q1: Telegram setup
+
+> Please set up apollo's Telegram bot and the group, then answer Done. Nothing on athena or apollo changes until I've checked it.
+>
+> 1. In @BotFather, create a bot (/newbot) named "Apollo", with a username like sase_apollo_bot. Then rename the live bot @sase_athena2_bot to "Athena" (/setname). BotFather also lists the older @sase_athena_bot. Leave that one alone.
+> 2. In @BotFather, turn privacy mode off (/setprivacy, then Disable) for both the Apollo bot and @sase_athena2_bot. Do this before adding them to the group.
+> 3. Create a private group named "SASE" and add both bots. In the group's settings, set "Chat history for new members" to Visible, and leave Topics off.
+> 4. Save the Apollo bot's token on apollo. The command below asks for it, keeps it off the screen, and writes ~/.sase/telegram_bot_token.new with mode 600. Run it in a shell on apollo. Don't paste the token into an answer here.
+> 5. Send /start to the Apollo bot in its own chat, then send "hi" in the group. Telegram keeps these for 24 hours, so please answer the same day.
+>
+> Optional: set the bot pictures with /setuserpic. Athena is blue, apollo is orange, and the green one is for the Mac later. They are image artifacts on this agent, at the paths below on apollo.
+
+- [x] **Done** — All five steps are finished. I'll check the bot and the group, then ask you for one reply and one button tap.
+- [ ] **Stuck** — Something didn't work. Say which step and what you saw.
+
+% macros_enabled:true
+
+### Checkpoint
+
+- **Kind:** `gate_handoff`
+
+### Assistant
+
+<!--sase:budget-span:open:kind=checkpoint;id=2;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fgate_handoff-c5f6aef0edcea71d.json;covered=agent-delta%3A20261226212855%3Af6930c4f98e82322-->
+I'll re-read the bead and my saved notes, then check that the token file and disk are ready.
+
+The token file is saved with mode 600, and free space is back to 25 GB, above the floor. I'll read the plan's phase and open the repos while there's room.
+
+Both repos opened. Now step 2: check the new bot and the group, never printing the token and leaving the updates unconfirmed so they can be read again.
+
+Both bots are ready: athena's is renamed and has privacy mode off too. Now the config files the pilot changes.
+
+The working directory had moved, so I'll use absolute paths.
+
+Everything I need is confirmed. Making the four config edits in chezmoi.
+
+The diff is what I wanted. Now I'll check the effective config for all three machines, before and after, using throwaway home directories so nothing real changes.
+
+The receiver stays off without the flag. The sending job didn't show the same check in that search, and that matters: apollo still has a Sep 5 cursor with a backlog behind it. Checking.
+
+The test logic gives the right answer in all eight cases, and athena's log check works in about a second. I'll save progress on the bead, then stage the gate.
+
+The gate is staged. It needs the config on `origin`, so I'll clean up my temp files and declare the chezmoi commit.
+
+Both bots are set up correctly, and the next step needs you in the SASE group for a couple of minutes. I've sent you one approval that runs the reply test, then turns on apollo's private chat only if the test passes. Telegram isn't on for apollo yet, and `sase-25a.1.1` stays open.
+
+**Checked so far**
+- **Bots:** `@sase_apollo_bot` is named "Apollo", athena's bot is now "Athena", and privacy mode is off for both.
+- **Token:** apollo's token is saved with the right permissions.
+- **Missing "hi":** athena's bot saw activity from your group, but nothing was waiting for apollo's bot when I checked. I don't know why. I need one more "hi" to read the group's ID.
+
+**What to do:** approve the request, then within 15 minutes:
+1. Send "hi" in the SASE group.
+2. The Athena bot posts a test message. Use Telegram's Reply on it and send any word.
+3. Tap its button. It may spin for a few seconds, which is expected.
+
+The Apollo bot then posts "Reply test passed", and the pilot starts by itself. If the test doesn't pass, the pilot step changes nothing and I'll follow up.
+
+**What the pilot does**
+- **On apollo:** it moves the old token aside, puts the new one in place, and restarts the scheduler and receiver. Apollo's notifications then arrive in your private chat with the Apollo bot, starting from now.
+- **On athena:** it applies the updated dotfiles and restarts the same two parts. Your athena chat stays the same, except that it stops repeating apollo's requests.
+
+**Before you approve:** the config change is committed when this turn ends, and that commit also installs it on apollo. You may get a notice that `telegram_receiver` exited there. It's harmless, because nothing is sent from apollo until you approve.
+
+Once the pilot is running, I'll ask you to answer one real apollo request and launch one agent from the Apollo chat. That finishes this phase.
+<!--sase:budget-span:close:2-->
+
+## Continuation Block `block:v1:53128a6b04f7bfd27a8fdee573a8d142`
+
+- **Node:** `legacy-boundary:20261226214129:32abe0b7d5eceea1`
+- **Kind:** `legacy_boundary`
+- **Parents:** `agent-delta:20261226212855:f6930c4f98e82322`
+- **Content:** `compat:legacy-boundary:32abe0b7d5eceea1`
+
+### Opaque Legacy Boundary
+
+This source lacks recoverable continuation node provenance, so replay does not guess transcript turns from Markdown headings.
+
+- **Source:** agent session `sase-25a.1.1` member `sase-25a.1.1--gate-0`
+- **Reason:** source lacks a recoverable continuation node
+- **Transcript:** `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_25a_1_1__gate_0-20261226214129.md`
+
+### Protected Legacy Content
+
+**Protected.** This opaque snapshot is included within budget and is not reconstructed into guessed local turns.
+
+````text
+# Chat History - ace-run (sase-25a.1.1--gate-0)
+
+- **TIMESTAMP:** 2026-12-26 22:22:21 EST
+- **MODEL:** claude/opus
+- **AGENT:** sase-25a.1.1--gate-0
+
+## Prompt
+
+sase gate answer --id custom-c7a59ac5-4d21-4be5-853e-fabd33baf444 --kind custom
+
+## Response
+
+# Test replies in the SASE group, then turn on apollo's Telegram bot
+
+Gate state: answered
+Reason: gate answered
+Selected options: reply_test, start_pilot
+
+Branches:
+
+- [x] Run the reply test (needs you in the group) + Then turn on Telegram on apollo (reply_test+start_pilot)
+- [ ] Not now (not_now)
+
+Option results:
+
+[
+  {
+    "id": "reply_test",
+    "result": {
+      "reason": "no group message from Bryan reached the Apollo bot",
+      "status": "incomplete"
+    }
+  },
+  {
+    "id": "start_pilot",
+    "result": {
+      "reason": "the reply test has not passed (result: incomplete); nothing was changed",
+      "status": "skipped",
+      "steps": []
+    }
+  }
+]
+
+Output tail:
+
+```text
+$ commands/reply_test
+! Waiting for a message from Bryan in the SASE group.
+{"status": "incomplete", "reason": "no group message from Bryan reached the Apollo bot"}
+$ commands/start_pilot
+{"status": "skipped", "reason": "the reply test has not passed (result: incomplete); nothing was changed", "steps": []}
+```
+
+
+````
+
+---
+
+%macros_enabled:true
+# New Query
+%model:opus
+%effort:xhigh
+
+%macros_enabled:false
+# Gate answered
+
+**Decision:** Test replies in the SASE group, then turn on apollo's Telegram bot
+
+| | |
+| --- | --- |
+| **Outcome** | ANSWERED — Run the reply test (needs you in the group), Then turn on Telegram on apollo |
+| **Answered via** | tui |
+| **Opened** | 2026-12-27T02:41:31Z |
+| **Answered** | 2026-12-27T03:22:20Z |
+| **Commands** | 2 of 2 completed |
+| **Gate** | custom/custom-c7a59ac5-4d21-4be5-853e-fabd33baf444 |
+
+## Results
+
+### reply_test — `commands/reply_test`
+
+```json
+{
+  "reason": "no group message from Bryan reached the Apollo bot",
+  "status": "incomplete"
+}
+```
+
+### start_pilot — `commands/start_pilot`
+
+```json
+{
+  "reason": "the reply test has not passed (result: incomplete); nothing was changed",
+  "status": "skipped",
+  "steps": []
+}
+```
+
+## Your next action
+
+Continue phase bead sase-25a.1.1 (sase-25a.1, plan phase `setup`). Read the results above, then `sase bead read sase-25a.1.1 -r "<why>"` for the saved notes. All rules from the original prompt still apply: never set the status by hand, never close the parent, create no beads, never print a token.
+
+1. Reply test. Full records are on apollo in ~/.sase/telegram/reply_test/ (result.json, updates.json). If it passed, record on the bead the group chat id and type, Bryan's user id, and the exact fields seen on the plain message and on the reply; phase `inbound` builds its test data from them. If the status is `fail`, turn on Bot-to-Bot Communication Mode for both bots with Bryan and repeat; if it still fails, finish the pilot, leave this phase open and ask Bryan how to continue. If it is `incomplete`, fix the stated reason and repeat only that part.
+2. Pilot. Check that both receivers run, that apollo's outbound job sends from now on without the old backlog, and that athena's chat and `sase config show` behave as before. Fix anything the result calls partial or failed.
+3. Then have Bryan approve or reject one real apollo gate from the Apollo bot's private chat and launch one agent there, and check both on apollo. Only then run `sase bead epic-symbols sase-25a.1.1` and close the phase with what was verified.
+%macros_enabled:true
+
+## Response
+
+
