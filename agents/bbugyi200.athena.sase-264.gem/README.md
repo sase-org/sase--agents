@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-264.cdx](../bbugyi200.athena.sase-264.cdx/README.md) | sase-264 hood | completed |
 | [sase-264.cld](../bbugyi200.athena.sase-264.cld/README.md) | sase-264 hood | completed |
 | [sase-264.final](../bbugyi200.athena.sase-264.final/README.md) | sase-264 hood | waiting |
-| [sase-264.grk](../bbugyi200.athena.sase-264.grk/README.md) | sase-264 hood | active |
+| [sase-264.grk](../bbugyi200.athena.sase-264.grk/README.md) | sase-264 hood | completed |
 | [sase-264.image](../bbugyi200.athena.sase-264.image/README.md) | sase-264 hood | waiting |
 | [sase-264.linker](../bbugyi200.athena.sase-264.linker/README.md) | sase-264 hood | waiting |
 | [sase-264.plan](../bbugyi200.athena.sase-264.plan/README.md) | sase-264 hood | waiting |
