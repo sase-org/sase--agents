@@ -1,0 +1,50 @@
+# Agent: research.sase-262.grk
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.sase-262](../../users/bbugyi200/machines/athena/hoods/research.sase-262/README.md) / research.sase-262.grk
+
+**Global name:** `bbugyi200.athena.research.sase-262.grk` · **State:** active · **Source run:** `run-5461455f96d72ead3eb11eb5a0f0dddd`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** research.sase-262
+
+## Summary
+
+- Model: grok-4.7
+- Provider: grok
+- Timing: 2026-12-27T21:02:41.446871+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/usage\_pace\_size\_aliases\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261227155951/usage\_pace\_size\_aliases\_\_grk-012a0057d62a.md, ref:… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/usage_pace_size_aliases__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261227155951/usage_pace_size_aliases__grk-012a0057d62a.md
+  ref: file:explicit:e8697f733d4ea49d9847ee30
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_25/sase/repos/research/202612/usage_pace_size_aliases__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [research.sase-262.cdx](../bbugyi200.athena.research.sase-262.cdx/README.md) | research.sase-262 hood | active |
+| [research.sase-262.cld](../bbugyi200.athena.research.sase-262.cld/README.md) | research.sase-262 hood | active |
+| [research.sase-262.final](../bbugyi200.athena.research.sase-262.final/README.md) | research.sase-262 hood | waiting |
+| [research.sase-262.gem](../bbugyi200.athena.research.sase-262.gem/README.md) | research.sase-262 hood | completed |
+| [research.sase-262.image](../bbugyi200.athena.research.sase-262.image/README.md) | research.sase-262 hood | waiting |
+| [research.sase-262.linker](../bbugyi200.athena.research.sase-262.linker/README.md) | research.sase-262 hood | waiting |
+| [research.sase-262.plan](../bbugyi200.athena.research.sase-262.plan/README.md) | research.sase-262 hood | waiting |
+| [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |

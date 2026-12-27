@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-25r.1.1](../bbugyi200.athena.sase-25r.1.1/README.md) | sase-25r.1 hood | completed |
-| [sase-25r.1.2](../bbugyi200.athena.sase-25r.1.2/README.md) | sase-25r.1 hood | active |
+| [sase-25r.1.2](../bbugyi200.athena.sase-25r.1.2/README.md) | sase-25r.1 hood | completed |
 | [sase-25r.1.3](../bbugyi200.athena.sase-25r.1.3/README.md) | sase-25r.1 hood | completed |
 | [sase-25r.1.4](../bbugyi200.athena.sase-25r.1.4/README.md) | sase-25r.1 hood | completed |
 | [sase-25r.1.5](../bbugyi200.athena.sase-25r.1.5/README.md) | sase-25r.1 hood | waiting |

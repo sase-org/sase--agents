@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e124cd9a9165676158e632fcd855975b"}
+{"commits":[{"committed_at":1798405959,"sha":"39396f25012bcf69c744453f03f0a0585413836c","subject":"feat(bead): show runs on the bead they work on, and settle every delivered bead"}],"schema_version":2,"source_run_id":"run-e124cd9a9165676158e632fcd855975b"}
