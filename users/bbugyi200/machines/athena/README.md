@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** sase · **Hoods:** 3192 · **Runs:** 19504
+**Project:** sase · **Hoods:** 3193 · **Runs:** 19514
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -2084,6 +2084,7 @@
 | [sase-25m](hoods/sase-25m/README.md) | 4 | 1 | completed 4 |
 | [sase-25o](hoods/sase-25o/README.md) | 8 | 1 | completed 6, waiting 2 |
 | [sase-25q](hoods/sase-25q/README.md) | 4 | 1 | completed 4 |
+| [sase-25r](hoods/sase-25r/README.md) | 10 | 0 | active 2, completed 2, waiting 6 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |
