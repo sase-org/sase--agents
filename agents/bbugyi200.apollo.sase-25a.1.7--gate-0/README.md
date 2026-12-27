@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-25a](../../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) / [sase-25a.1.7](../../sessions/bbugyi200.apollo.sase-25a.1.7.md) / sase-25a.1.7--gate-0
 
-**Global name:** `bbugyi200.apollo.sase-25a.1.7--gate-0` · **State:** active · **Source run:** `run-5736e20ff3d85731c998d86bea54bb80`
+**Global name:** `bbugyi200.apollo.sase-25a.1.7--gate-0` · **State:** completed · **Source run:** `run-5736e20ff3d85731c998d86bea54bb80`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-25a
 
@@ -12,8 +12,12 @@
 - Epic: [sase-25a.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-25a/sase-25a.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T18:27:22.724084+00:00
+- Timing: 2026-12-27T19:01:52.462497+00:00 → 2026-12-27T19:03:14.439620+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -25,6 +29,6 @@
 | [sase-25a.1.4](../bbugyi200.apollo.sase-25a.1.4/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.5](../bbugyi200.apollo.sase-25a.1.5/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.6](../bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | completed |
-| [sase-25a.1.8](../bbugyi200.apollo.sase-25a.1.8/README.md) | sase-25a.1 hood | waiting |
+| [sase-25a.1.8](../../sessions/bbugyi200.apollo.sase-25a.1.8.md) (session · 4) | sase-25a.1 hood | active 1, completed 3 |
 | [sase-25a.1.land](../bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | waiting |
 | [sase-25a.](../../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) | ancestor hood | — |
