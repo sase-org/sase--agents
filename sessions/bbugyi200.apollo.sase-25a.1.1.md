@@ -85,7 +85,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-25a.1.3](../agents/bbugyi200.apollo.sase-25a.1.3/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.4](../agents/bbugyi200.apollo.sase-25a.1.4/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.5](../agents/bbugyi200.apollo.sase-25a.1.5/README.md) | sase-25a.1 hood | completed |
-| [sase-25a.1.6](../agents/bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | waiting |
+| [sase-25a.1.6](../agents/bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.7](../agents/bbugyi200.apollo.sase-25a.1.7/README.md) | sase-25a.1 hood | waiting |
 | [sase-25a.1.8](../agents/bbugyi200.apollo.sase-25a.1.8/README.md) | sase-25a.1 hood | waiting |
 | [sase-25a.1.land](../agents/bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | waiting |
