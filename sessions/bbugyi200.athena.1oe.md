@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `1oe` · Members: 10
 
 ```mermaid
 flowchart TD
-  n0["1oe--mon-2 [active]"]
+  n0["1oe--mon-2 [completed]"]
   n1["1oe--mon-1 [failed]"]
   n0 --> n1
   n2["1oe--mon [failed]"]
@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon-2"></a>mon-2 | 1oe--mon-2 | active | grok-4.6 / grok | 2026-12-18T21:15:57.726079+00:00 | 0 | — | — |
+| <a id="member-mon-2"></a>mon-2 | 1oe--mon-2 | completed | grok-4.6 / grok | 2026-12-18T21:15:57.726079+00:00 → 2026-12-18T21:45:34.563668+00:00 | 0 | — | — |
 | <a id="member-mon-1"></a>mon-1 | 1oe--mon-1 | failed | grok-4.6 / grok | 2026-12-18T19:18:39.335671+00:00 → 2026-12-18T20:13:02.003282+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1oe--mon-1/chat.md) |
 | <a id="member-mon"></a>mon | 1oe--mon | failed | gpt-6-luna / codex | 2026-12-18T18:01:08.955420+00:00 → 2026-12-18T18:04:44.845642+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1oe--mon/chat.md) |
 | <a id="member-gate"></a>gate | 1oe--gate | completed | gpt-6.3-astra / codex | 2026-12-18T17:00:17.483690+00:00 → 2026-12-18T17:10:40.673416+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1oe--gate/chat.md) |
