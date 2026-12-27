@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b478058`](https://github.com/sase-org/sase/commit/b4780582fb4c0ea185a85bc6fb5124cadd8b1492) | fix(tui): keep artifact viewer failures visible | 2026-12-06 10:28:51 EST |
+| — | `b478058` | fix(tui): keep artifact viewer failures visible | 2026-12-06 10:28:51 EST |
