@@ -1828,7 +1828,7 @@
 | [research.sase-255](hoods/research.sase-255/README.md) | 10 | 1 | completed 10 |
 | [research.sase-259](hoods/research.sase-259/README.md) | 10 | 1 | active 1, completed 9 |
 | [research.sase-25r](hoods/research.sase-25r/README.md) | 8 | 0 | completed 7, waiting 1 |
-| [research.sase-262](hoods/research.sase-262/README.md) | 8 | 0 | completed 4, waiting 4 |
+| [research.sase-262](hoods/research.sase-262/README.md) | 8 | 0 | completed 5, waiting 3 |
 | [research.t](hoods/research.t/README.md) | 5 | 0 | completed 1, dismissed 4 |
 | [research.u](hoods/research.u/README.md) | 4 | 0 | dismissed 4 |
 | [research.v](hoods/research.v/README.md) | 4 | 0 | dismissed 4 |
