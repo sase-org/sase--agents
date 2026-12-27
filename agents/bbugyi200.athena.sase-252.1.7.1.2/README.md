@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.7.1.2
 
-**Global name:** `bbugyi200.athena.sase-252.1.7.1.2` · **State:** waiting · **Source run:** `run-9d5ceb5768889dd3d557d9cb82415eae`
+**Global name:** `bbugyi200.athena.sase-252.1.7.1.2` · **State:** completed · **Source run:** `run-9d5ceb5768889dd3d557d9cb82415eae`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -10,26 +10,36 @@
 
 - Bead: [sase-252.1.7.1.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.2.md)
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261227151046
-- Commits: 0
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-27T20:30:11.175732+00:00 → 2026-12-27T23:10:34.552706+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8759215`](https://github.com/sase-org/sase/commit/8759215df70a60a2e17fe4614d8eb3e864f7aa60) | feat(workspace): verify paused agents’ saved checkouts offline | 2026-12-27 18:08:36 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-252.1.7](../../sessions/bbugyi200.athena.sase-252.1.7.md) (session · 3) | ancestor | active 2, completed 1 |
+| [sase-252.1.7](../../sessions/bbugyi200.athena.sase-252.1.7.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-252.1.7.1.1](../bbugyi200.athena.sase-252.1.7.1.1/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.10](../bbugyi200.athena.sase-252.1.7.1.10/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.3](../bbugyi200.athena.sase-252.1.7.1.3/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.4](../bbugyi200.athena.sase-252.1.7.1.4/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.5](../bbugyi200.athena.sase-252.1.7.1.5/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.6](../bbugyi200.athena.sase-252.1.7.1.6/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.8](../bbugyi200.athena.sase-252.1.7.1.8/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.9](../bbugyi200.athena.sase-252.1.7.1.9/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.land](../bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) (roster for sase-252) | ancestor hood | — |
 | [sase-252.1.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) (roster for sase-252) | ancestor hood | — |
 | [sase-252.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) | ancestor hood | — |
