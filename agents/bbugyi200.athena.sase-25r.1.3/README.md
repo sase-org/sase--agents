@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-25r](../../users/bbugyi200/machines/athena/hoods/sase-25r/README.md) / sase-25r.1.3
 
-**Global name:** `bbugyi200.athena.sase-25r.1.3` · **State:** active · **Source run:** `run-0d007eb2f7c27713e3cfad5752293cb3`
+**Global name:** `bbugyi200.athena.sase-25r.1.3` · **State:** completed · **Source run:** `run-0d007eb2f7c27713e3cfad5752293cb3`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-25r
 
@@ -12,12 +12,12 @@
 - Epic: [sase-25r.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-25r/sase-25r.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T17:31:10.824471+00:00
+- Timing: 2026-12-27T17:31:10.824471+00:00 → 2026-12-27T18:59:27.216594+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
