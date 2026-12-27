@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.sase-25a.cdx](../bbugyi200.apollo.research.sase-25a.cdx/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.cld](../bbugyi200.apollo.research.sase-25a.cld/README.md) | research.sase-25a hood | completed |
-| [research.sase-25a.final](../bbugyi200.apollo.research.sase-25a.final/README.md) | research.sase-25a hood | waiting |
+| [research.sase-25a.final](../bbugyi200.apollo.research.sase-25a.final/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.gem](../bbugyi200.apollo.research.sase-25a.gem/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.image](../bbugyi200.apollo.research.sase-25a.image/README.md) | research.sase-25a hood | waiting |
 | [research.sase-25a.linker](../bbugyi200.apollo.research.sase-25a.linker/README.md) | research.sase-25a hood | waiting |
