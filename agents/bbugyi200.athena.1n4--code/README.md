@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`eca7186`](https://github.com/sase-org/sase/commit/eca7186628a781150f64c47e4853ceb120ac71db) | feat(bead-pages): seed a bead's page in the commit that creates it | 2026-12-15 15:09:17 EST |
+| — | `eca7186` | feat(bead-pages): seed a bead's page in the commit that creates it | 2026-12-15 15:09:17 EST |
