@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / [sase-252.1.5](../../sessions/bbugyi200.athena.sase-252.1.5.md) / sase-252.1.5--mon
 
-**Global name:** `bbugyi200.athena.sase-252.1.5--mon` · **State:** active · **Source run:** `run-a2b84e5fc6ef1140600f42b43dde6f91`
+**Global name:** `bbugyi200.athena.sase-252.1.5--mon` · **State:** completed · **Source run:** `run-a2b84e5fc6ef1140600f42b43dde6f91`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,8 +12,12 @@
 - Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-26T22:03:33.651818+00:00
+- Timing: 2026-12-26T22:03:33.651818+00:00 → 2026-12-26T22:10:51.009495+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -21,6 +25,13 @@
 |---|---|---|
 | [sase-252.1.5.1.1](../bbugyi200.athena.sase-252.1.5.1.1/README.md) | descendant | active |
 | [sase-252.1.5.1.2](../bbugyi200.athena.sase-252.1.5.1.2/README.md) | descendant | active |
+| [sase-252.1.5.1.3](../bbugyi200.athena.sase-252.1.5.1.3/README.md) | descendant | completed |
+| [sase-252.1.5.1.4](../bbugyi200.athena.sase-252.1.5.1.4/README.md) | descendant | waiting |
+| [sase-252.1.5.1.5](../bbugyi200.athena.sase-252.1.5.1.5/README.md) | descendant | waiting |
+| [sase-252.1.5.1.6](../bbugyi200.athena.sase-252.1.5.1.6/README.md) | descendant | waiting |
+| [sase-252.1.5.1.7](../bbugyi200.athena.sase-252.1.5.1.7/README.md) | descendant | waiting |
+| [sase-252.1.5.1.8](../bbugyi200.athena.sase-252.1.5.1.8/README.md) | descendant | waiting |
+| [sase-252.1.5.1.land](../bbugyi200.athena.sase-252.1.5.1.land/README.md) | descendant | waiting |
 | [sase-252.1.1](../bbugyi200.athena.sase-252.1.1/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.10](../bbugyi200.athena.sase-252.1.10/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.11](../bbugyi200.athena.sase-252.1.11/README.md) | sase-252.1 hood | waiting |
