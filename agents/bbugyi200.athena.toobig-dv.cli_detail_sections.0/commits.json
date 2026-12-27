@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798362801,"sha":"22cc093406930a1e9b98ea74424d825d940b47ee","subject":"refactor(bead): split cli_detail_sections into focused modules"}],"schema_version":2,"source_run_id":"run-555bf980ff14602ef3324aa041474ac1"}
