@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-356812d045a561c044fb23d6ea4cd764"}
+{"commits":[{"committed_at":1798380290,"sha":"c6265912243dca718448ed52459c1a110cdfccbe","subject":"feat(reboot): prove the whole recovery after a restart, and document it"}],"schema_version":2,"source_run_id":"run-356812d045a561c044fb23d6ea4cd764"}
