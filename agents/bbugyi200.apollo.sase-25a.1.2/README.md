@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-25a](../../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) / sase-25a.1.2
 
-**Global name:** `bbugyi200.apollo.sase-25a.1.2` · **State:** active · **Source run:** `run-5719ac0939d9ef45eaa4e9a5a04a63b8`
+**Global name:** `bbugyi200.apollo.sase-25a.1.2` · **State:** completed · **Source run:** `run-5719ac0939d9ef45eaa4e9a5a04a63b8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-25a
 
@@ -12,12 +12,18 @@
 - Epic: [sase-25a.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-25a/sase-25a.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T01:56:24.402890+00:00
-- Commits: 0
+- Timing: 2026-12-27T01:56:24.402890+00:00 → 2026-12-27T06:21:51.743310+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7b7a1b3`](https://github.com/sase-org/sase/commit/7b7a1b3c285d50fef616dbfdf73d3ceb6088fa9a) | feat(config): accept telegram.group in the config schema | 2026-12-27 01:20:53 EST |
 
 ## Neighbors
 

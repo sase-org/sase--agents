@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5719ac0939d9ef45eaa4e9a5a04a63b8"}
+{"commits":[{"committed_at":1798352453,"sha":"7b7a1b3c285d50fef616dbfdf73d3ceb6088fa9a","subject":"feat(config): accept telegram.group in the config schema"}],"schema_version":2,"source_run_id":"run-5719ac0939d9ef45eaa4e9a5a04a63b8"}
