@@ -25,7 +25,7 @@
 |---|---|---|
 | [sase-25a.1.2](../bbugyi200.apollo.sase-25a.1.2/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.3](../bbugyi200.apollo.sase-25a.1.3/README.md) | sase-25a.1 hood | completed |
-| [sase-25a.1.4](../bbugyi200.apollo.sase-25a.1.4/README.md) | sase-25a.1 hood | waiting |
+| [sase-25a.1.4](../bbugyi200.apollo.sase-25a.1.4/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.5](../bbugyi200.apollo.sase-25a.1.5/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.6](../bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | waiting |
 | [sase-25a.1.7](../bbugyi200.apollo.sase-25a.1.7/README.md) | sase-25a.1 hood | waiting |

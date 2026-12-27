@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-25a
 
-**Global hood:** `bbugyi200.apollo.sase-25a` · **Runs:** 19 · **Sessions:** 1 · **States:** completed 14, waiting 5
+**Global hood:** `bbugyi200.apollo.sase-25a` · **Runs:** 19 · **Sessions:** 1 · **States:** completed 15, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -19,7 +19,7 @@
 | [sase-25a.1.1--3](../../../../../../sessions/bbugyi200.apollo.sase-25a.1.1.md#member-3) | completed | opus / claude | 2026-12-27T14:07:00.148135+00:00 → 2026-12-27T14:11:46.115898+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--3/chat.md) |
 | [sase-25a.1.1--gate-0](../../../../../../sessions/bbugyi200.apollo.sase-25a.1.1.md#member-gate-0) | completed | opus / claude | 2026-12-27T03:07:06.216046+00:00 → 2026-12-27T03:22:36.715010+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--gate-0/chat.md) |
 | [sase-25a.1.land](../../../../../../agents/bbugyi200.apollo.sase-25a.1.land/README.md) | waiting | opus / claude | 20261226205519 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.land/prompt.md) |
-| [sase-25a.1.4](../../../../../../agents/bbugyi200.apollo.sase-25a.1.4/README.md) | waiting | opus / claude | 20261226205514 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.4/prompt.md) |
+| [sase-25a.1.4](../../../../../../agents/bbugyi200.apollo.sase-25a.1.4/README.md) | completed | opus / claude | 2026-12-27T14:57:03.053208+00:00 → 2026-12-27T16:20:53.488993+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-25a.1.4/chat.md) |
 | [sase-25a.1.1--gate-3](../../../../../../sessions/bbugyi200.apollo.sase-25a.1.1.md#member-gate-3) | completed | opus / claude | 2026-12-27T14:49:48.247717+00:00 → 2026-12-27T14:52:46.663242+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--gate-3/chat.md) |
 | [sase-25a.1.1--4](../../../../../../sessions/bbugyi200.apollo.sase-25a.1.1.md#member-4) | completed | opus / claude | 2026-12-27T14:16:55.806644+00:00 → 2026-12-27T14:26:19.907557+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-25a.1.1--4/chat.md) |
 | [sase-25a.1.8](../../../../../../agents/bbugyi200.apollo.sase-25a.1.8/README.md) | waiting | opus / claude | 20261226205518 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-25a.1.8/prompt.md) |
