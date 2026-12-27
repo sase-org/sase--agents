@@ -21,10 +21,10 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6fddea8`](https://github.com/sase-org/sase/commit/6fddea8e5158ebf9366d20b8e1ffe4ded0462baf) | fix(bead): persist a project-derived prefix before a store's first mint | 2026-12-14 22:57:17 EST |
+| — | `6fddea8` | fix(bead): persist a project-derived prefix before a store's first mint | 2026-12-14 22:57:17 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [1ms.f0](../bbugyi200.athena.1ms.f0/README.md) | descendant | active |
+| [1ms.f0](../bbugyi200.athena.1ms.f0/README.md) | descendant | dismissed |
