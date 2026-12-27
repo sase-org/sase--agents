@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.5.1.7
 
-**Global name:** `bbugyi200.athena.sase-252.1.5.1.7` · **State:** waiting · **Source run:** `run-57a9d316bd2719cf699818da6c5ffab6`
+**Global name:** `bbugyi200.athena.sase-252.1.5.1.7` · **State:** completed · **Source run:** `run-57a9d316bd2719cf699818da6c5ffab6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.5.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.5.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226170621
-- Commits: 0
+- Timing: 2026-12-27T09:47:40.403575+00:00 → 2026-12-27T11:28:13.525814+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`aca22bc`](https://github.com/sase-org/sase/commit/aca22bcc4aecf3e008f504b06deca8613d229386) | feat(reboot): bring waiting agents back after a restart | 2026-12-27 06:26:32 EST |
 
 ## Neighbors
 
