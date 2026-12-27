@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798390178,"sha":"78c111a1bf2a8e10d62e76a63f3c58cc8c64dd89","subject":"fix(service): wait for launchd to stop the host before restarting it"}],"schema_version":2,"source_run_id":"run-08d75bdeaac851d1077f229c02915b3e"}
