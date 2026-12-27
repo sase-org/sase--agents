@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.sase-25a](../../users/bbugyi200/machines/apollo/hoods/research.sase-25a/README.md) / research.sase-25a.cld
 
-**Global name:** `bbugyi200.apollo.research.sase-25a.cld` · **State:** active · **Source run:** `run-f75071071c43aa8f139ded3ab17a022c`
+**Global name:** `bbugyi200.apollo.research.sase-25a.cld` · **State:** completed · **Source run:** `run-f75071071c43aa8f139ded3ab17a022c`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research.sase-25a
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T00:02:34.014440+00:00
+- Timing: 2026-12-27T00:02:34.014440+00:00 → 2026-12-27T00:22:51.390160+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 

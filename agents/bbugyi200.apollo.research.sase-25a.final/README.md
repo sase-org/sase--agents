@@ -22,7 +22,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.sase-25a.cdx](../bbugyi200.apollo.research.sase-25a.cdx/README.md) | research.sase-25a hood | completed |
-| [research.sase-25a.cld](../bbugyi200.apollo.research.sase-25a.cld/README.md) | research.sase-25a hood | active |
+| [research.sase-25a.cld](../bbugyi200.apollo.research.sase-25a.cld/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.gem](../bbugyi200.apollo.research.sase-25a.gem/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.grk](../bbugyi200.apollo.research.sase-25a.grk/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.image](../bbugyi200.apollo.research.sase-25a.image/README.md) | research.sase-25a hood | waiting |
