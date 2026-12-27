@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.5.1.1
 
-**Global name:** `bbugyi200.athena.sase-252.1.5.1.1` · **State:** active · **Source run:** `run-4265fab47d25a9b3e3dca2460771780a`
+**Global name:** `bbugyi200.athena.sase-252.1.5.1.1` · **State:** completed · **Source run:** `run-4265fab47d25a9b3e3dca2460771780a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.5.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.5.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-26T22:08:37.045611+00:00
-- Commits: 0
+- Timing: 2026-12-26T22:08:37.045611+00:00 → 2026-12-27T02:48:13.404448+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`f599d1b`](https://github.com/sase-org/sase/commit/f599d1b7f5212fe5b3a4dff53420ba0a2301bd5d) | feat(agent): save what it takes to start a runner again | 2026-12-26 21:39:10 EST |
 
 ## Neighbors
 
