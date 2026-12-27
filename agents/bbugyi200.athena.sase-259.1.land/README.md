@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-259](../../users/bbugyi200/machines/athena/hoods/sase-259/README.md) / sase-259.1.land
 
-**Global name:** `bbugyi200.athena.sase-259.1.land` · **State:** waiting · **Source run:** `run-d46cbf46aca526b6bbd77d3a4f7e6c40`
+**Global name:** `bbugyi200.athena.sase-259.1.land` · **State:** completed · **Source run:** `run-d46cbf46aca526b6bbd77d3a4f7e6c40`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-259
 
@@ -11,12 +11,18 @@
 - Bead: [sase-259.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-259/sase-259.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226181350
-- Commits: 0
+- Timing: 2026-12-27T07:49:57.736452+00:00 → 2026-12-27T09:18:02.577029+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ec524b3`](https://github.com/sase-org/sase/commit/ec524b3c75cb2c476c2a70068b433a054b1d5579) | fix(tui): keep the program visible in copy panel previews of long commands | 2026-12-27 04:16:34 EST |
 
 ## Neighbors
 

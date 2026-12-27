@@ -27,5 +27,5 @@
 | [sase-259.1.2](../bbugyi200.athena.sase-259.1.2/README.md) | sase-259.1 hood | completed |
 | [sase-259.1.3](../bbugyi200.athena.sase-259.1.3/README.md) | sase-259.1 hood | completed |
 | [sase-259.1.4](../bbugyi200.athena.sase-259.1.4/README.md) | sase-259.1 hood | completed |
-| [sase-259.1.land](../bbugyi200.athena.sase-259.1.land/README.md) | sase-259.1 hood | waiting |
+| [sase-259.1.land](../bbugyi200.athena.sase-259.1.land/README.md) | sase-259.1 hood | completed |
 | [sase-259.](../../users/bbugyi200/machines/athena/hoods/sase-259/README.md) | ancestor hood | — |
