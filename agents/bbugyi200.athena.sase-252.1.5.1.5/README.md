@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.5.1.5
 
-**Global name:** `bbugyi200.athena.sase-252.1.5.1.5` · **State:** waiting · **Source run:** `run-d1c40298a31b4f25cfabdf826292146f`
+**Global name:** `bbugyi200.athena.sase-252.1.5.1.5` · **State:** completed · **Source run:** `run-d1c40298a31b4f25cfabdf826292146f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.5.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.5.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226170619
-- Commits: 0
+- Timing: 2026-12-27T06:10:45.668268+00:00 → 2026-12-27T08:34:29.951705+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8d62b77`](https://github.com/sase-org/sase/commit/8d62b77739d2c3a698307c89a6784b60b4886c5d) | feat(reboot): keep what a returning agent holds away from every cleanup | 2026-12-27 03:24:21 EST |
 
 ## Neighbors
 
