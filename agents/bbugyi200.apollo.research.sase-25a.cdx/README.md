@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.sase-25a](../../users/bbugyi200/machines/apollo/hoods/research.sase-25a/README.md) / research.sase-25a.cdx
 
-**Global name:** `bbugyi200.apollo.research.sase-25a.cdx` · **State:** active · **Source run:** `run-46871644f2997cccfbb3198aa4c17733`
+**Global name:** `bbugyi200.apollo.research.sase-25a.cdx` · **State:** completed · **Source run:** `run-46871644f2997cccfbb3198aa4c17733`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** research.sase-25a
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-27T00:02:46.437936+00:00
+- Timing: 2026-12-27T00:02:46.437936+00:00 → 2026-12-27T00:18:24.527008+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.sase-25a.cld](../bbugyi200.apollo.research.sase-25a.cld/README.md) | research.sase-25a hood | active |
 | [research.sase-25a.final](../bbugyi200.apollo.research.sase-25a.final/README.md) | research.sase-25a hood | waiting |
-| [research.sase-25a.gem](../bbugyi200.apollo.research.sase-25a.gem/README.md) | research.sase-25a hood | active |
+| [research.sase-25a.gem](../bbugyi200.apollo.research.sase-25a.gem/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.grk](../bbugyi200.apollo.research.sase-25a.grk/README.md) | research.sase-25a hood | completed |
 | [research.sase-25a.image](../bbugyi200.apollo.research.sase-25a.image/README.md) | research.sase-25a hood | waiting |
 | [research.sase-25a.linker](../bbugyi200.apollo.research.sase-25a.linker/README.md) | research.sase-25a hood | waiting |
