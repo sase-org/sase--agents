@@ -2085,7 +2085,7 @@
 | [sase-25m](hoods/sase-25m/README.md) | 4 | 1 | completed 4 |
 | [sase-25o](hoods/sase-25o/README.md) | 10 | 2 | completed 10 |
 | [sase-25q](hoods/sase-25q/README.md) | 4 | 1 | completed 4 |
-| [sase-25r](hoods/sase-25r/README.md) | 10 | 0 | completed 5, waiting 5 |
+| [sase-25r](hoods/sase-25r/README.md) | 10 | 0 | completed 6, waiting 4 |
 | [sase-25z](hoods/sase-25z/README.md) | 4 | 1 | completed 4 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
