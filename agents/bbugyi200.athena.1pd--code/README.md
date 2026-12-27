@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`faf20ae`](https://github.com/sase-org/sase/commit/faf20ae2fa6a971078bfa9a5d8dbcfeab3e5374d) | fix(scheduler): scope task triage scans and defer launches after 45 seconds | 2026-12-20 18:36:10 EST |
+| — | `faf20ae` | fix(scheduler): scope task triage scans and defer launches after 45 seconds | 2026-12-20 18:36:10 EST |
