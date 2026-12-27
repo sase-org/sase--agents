@@ -2,13 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-252
 
-**Global hood:** `bbugyi200.athena.sase-252` · **Runs:** 23 · **Sessions:** 1 · **States:** active 1, completed 9, waiting 13
+**Global hood:** `bbugyi200.athena.sase-252` · **Runs:** 23 · **Sessions:** 1 · **States:** active 1, completed 10, waiting 12
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-252.1.5--plan](../../../../../../sessions/bbugyi200.athena.sase-252.1.5.md#member-plan) | active | gpt-6.3-astra / codex | 2026-12-26T21:53:30.003606+00:00 → 2026-12-26T22:03:45.047931+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.5--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-252.1.5--plan/chat.md) |
 | [sase-252.1.11](../../../../../../agents/bbugyi200.athena.sase-252.1.11/README.md) | waiting | opus / claude | 20261226113957 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.11/prompt.md) |
-| [sase-252.1.5.1.4](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | waiting | opus / claude | 20261226170618 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.4/prompt.md) |
+| [sase-252.1.5.1.4](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | completed | opus / claude | 2026-12-27T02:49:09.151707+00:00 → 2026-12-27T06:10:15.396449+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.4/chat.md) |
 | [sase-252.1.2](../../../../../../agents/bbugyi200.athena.sase-252.1.2/README.md) | completed | opus / claude | 2026-12-26T16:40:50.479871+00:00 → 2026-12-26T18:24:27.971095+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-252.1.2/chat.md) |
 | [sase-252.1.4](../../../../../../agents/bbugyi200.athena.sase-252.1.4/README.md) | completed | opus / claude | 2026-12-26T19:12:42.144066+00:00 → 2026-12-26T21:50:52.773245+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-252.1.4/chat.md) |
 | [sase-252.1.5.1.8](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | waiting | opus / claude | 20261226170622 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-252.1.5.1.8/prompt.md) |
