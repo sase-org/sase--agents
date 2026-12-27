@@ -24,7 +24,7 @@
 |---|---|---|
 | [sase-264.cdx](../bbugyi200.athena.sase-264.cdx/README.md) | sase-264 hood | completed |
 | [sase-264.cld](../bbugyi200.athena.sase-264.cld/README.md) | sase-264 hood | completed |
-| [sase-264.final](../bbugyi200.athena.sase-264.final/README.md) | sase-264 hood | waiting |
+| [sase-264.final](../bbugyi200.athena.sase-264.final/README.md) | sase-264 hood | completed |
 | [sase-264.gem](../bbugyi200.athena.sase-264.gem/README.md) | sase-264 hood | completed |
 | [sase-264.grk](../bbugyi200.athena.sase-264.grk/README.md) | sase-264 hood | completed |
 | [sase-264.image](../bbugyi200.athena.sase-264.image/README.md) | sase-264 hood | waiting |
