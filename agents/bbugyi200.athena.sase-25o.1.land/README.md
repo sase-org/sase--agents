@@ -25,5 +25,5 @@
 | [sase-25o](../../sessions/bbugyi200.athena.sase-25o.md) (session · 4) | ancestor | completed 4 |
 | [sase-25o.1.1](../bbugyi200.athena.sase-25o.1.1/README.md) | sase-25o.1 hood | completed |
 | [sase-25o.1.2](../bbugyi200.athena.sase-25o.1.2/README.md) | sase-25o.1 hood | completed |
-| [sase-25o.1.3](../bbugyi200.athena.sase-25o.1.3/README.md) | sase-25o.1 hood | waiting |
+| [sase-25o.1.3](../bbugyi200.athena.sase-25o.1.3/README.md) | sase-25o.1 hood | completed |
 | [sase-25o.](../../users/bbugyi200/machines/athena/hoods/sase-25o/README.md) | ancestor hood | — |
