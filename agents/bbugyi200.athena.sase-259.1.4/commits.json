@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-781a491f531a5c4fa7ee6456ec953a77"}
+{"commits":[{"committed_at":1798355607,"sha":"43196d396a700bf65974ea6919de801edf4d886d","subject":"feat(gate): let custom gates declare text to copy"}],"schema_version":2,"source_run_id":"run-781a491f531a5c4fa7ee6456ec953a77"}
