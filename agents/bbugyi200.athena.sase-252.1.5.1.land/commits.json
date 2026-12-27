@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e4b84dfbd6411e37561e23181ee2600f"}
+{"commits":[{"committed_at":1798401809,"sha":"9656c6a48e16b62a1c429d4b40632d8549885f78","subject":"test(bead): keep a returning agent's bead from starting in another shape"}],"schema_version":2,"source_run_id":"run-e4b84dfbd6411e37561e23181ee2600f"}

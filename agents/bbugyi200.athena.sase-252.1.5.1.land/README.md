@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.5.1.land
 
-**Global name:** `bbugyi200.athena.sase-252.1.5.1.land` · **State:** waiting · **Source run:** `run-e4b84dfbd6411e37561e23181ee2600f`
+**Global name:** `bbugyi200.athena.sase-252.1.5.1.land` · **State:** completed · **Source run:** `run-e4b84dfbd6411e37561e23181ee2600f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -11,12 +11,18 @@
 - Bead: [sase-252.1.5.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.5.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226170623
-- Commits: 0
+- Timing: 2026-12-27T17:05:53.023186+00:00 → 2026-12-27T20:05:52.179216+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9656c6a`](https://github.com/sase-org/sase/commit/9656c6a48e16b62a1c429d4b40632d8549885f78) | test(bead): keep a returning agent's bead from starting in another shape | 2026-12-27 15:03:29 EST |
 
 ## Neighbors
 
