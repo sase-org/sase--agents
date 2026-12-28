@@ -1,0 +1,49 @@
+# Agent: sase-26h.cld
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.cld
+
+**Global name:** `bbugyi200.athena.sase-26h.cld` · **State:** completed · **Source run:** `run-d1fdf102c0cad0c0cadfe47ae8caaf4d`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T03:53:16.824004+00:00 → 2026-12-28T04:11:10.494562+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/standing\_tasks\_for\_scheduled\_agents\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261227225054/standing\_tasks\_for\_scheduled\_agents\_\_cl… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/standing_tasks_for_scheduled_agents__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261227225054/standing_tasks_for_scheduled_agents__cld-0b6617a8ff20.md
+  ref: file:explicit:0d4395df5e9d479642ab8ca6
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_25/sase/repos/research/202612/standing_tasks_for_scheduled_agents__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-26h.cdx](../bbugyi200.athena.sase-26h.cdx/README.md) | sase-26h hood | completed |
+| [sase-26h.final](../bbugyi200.athena.sase-26h.final/README.md) | sase-26h hood | waiting |
+| [sase-26h.gem](../bbugyi200.athena.sase-26h.gem/README.md) | sase-26h hood | active |
+| [sase-26h.grk](../bbugyi200.athena.sase-26h.grk/README.md) | sase-26h hood | completed |
+| [sase-26h.image](../bbugyi200.athena.sase-26h.image/README.md) | sase-26h hood | waiting |
+| [sase-26h.linker](../bbugyi200.athena.sase-26h.linker/README.md) | sase-26h hood | waiting |
+| [sase-26h.plan](../bbugyi200.athena.sase-26h.plan/README.md) | sase-26h hood | waiting |
