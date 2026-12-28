@@ -13,7 +13,7 @@
 - Model: gpt-6.3-astra
 - Provider: codex
 - Timing: 2026-12-28T13:01:25.426313+00:00 → 2026-12-28T18:01:45.003108+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,6 +24,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | sase | [`3bf7d21`](https://github.com/sase-org/sase/commit/3bf7d2135be99fee8db8ed33f0c2ad34ce8f9462) | feat(reboot): checkpoint failed saves and expose planned restart decisions | 2026-12-28 11:18:19 EST |
+| sase | [`42c5c5b`](https://github.com/sase-org/sase/commit/42c5c5b8694750a41eb3722d168a8c28542ce6f9) | feat(reboot): authenticate once and require an explicit reboot order | 2026-12-28 12:56:41 EST |
 
 ## Neighbors
 
