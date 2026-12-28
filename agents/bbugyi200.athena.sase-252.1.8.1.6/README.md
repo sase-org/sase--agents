@@ -10,8 +10,8 @@
 
 - Bead: [sase-252.1.8.1.6](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.8.1.6.md)
 - Epic: [sase-252.1.8.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.8.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: gemini-4-neon-xhigh
+- Provider: agy
 - Timing: 20261228080016
 - Commits: 0
 
@@ -28,7 +28,7 @@
 | [sase-252.1.8.1.2](../bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1.8.1 hood | completed |
 | [sase-252.1.8.1.3](../bbugyi200.athena.sase-252.1.8.1.3/README.md) | sase-252.1.8.1 hood | completed |
 | [sase-252.1.8.1.4](../bbugyi200.athena.sase-252.1.8.1.4/README.md) | sase-252.1.8.1 hood | completed |
-| [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1.8.1 hood | failed |
+| [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1.8.1 hood | completed |
 | [sase-252.1.8.1.7](../bbugyi200.athena.sase-252.1.8.1.7/README.md) | sase-252.1.8.1 hood | waiting |
 | [sase-252.1.8.1.land](../bbugyi200.athena.sase-252.1.8.1.land/README.md) | sase-252.1.8.1 hood | waiting |
 | [sase-252.1.8.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) (roster for sase-252) | ancestor hood | — |
