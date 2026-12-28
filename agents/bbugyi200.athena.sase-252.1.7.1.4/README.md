@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.7.1.4
 
-**Global name:** `bbugyi200.athena.sase-252.1.7.1.4` · **State:** waiting · **Source run:** `run-03b34e9e2796d43d56dc807c8154f7b9`
+**Global name:** `bbugyi200.athena.sase-252.1.7.1.4` · **State:** completed · **Source run:** `run-03b34e9e2796d43d56dc807c8154f7b9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -10,14 +10,20 @@
 
 - Bead: [sase-252.1.7.1.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.4.md)
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261227151048
-- Commits: 0
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T02:20:41.378525+00:00 → 2026-12-28T05:23:27.692629+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8dd3b15`](https://github.com/sase-org/sase/commit/8dd3b15ebebf4ffbf6ee629d0aaf740f6c2e943d) | feat(reboot): show paused agents in ACE, CLI and mobile views | 2026-12-28 00:21:48 EST |
 
 ## Neighbors
 

@@ -10,8 +10,8 @@
 
 - Bead: [sase-252.1.7.1.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.5.md)
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261227151049
 - Commits: 0
 
@@ -28,7 +28,7 @@
 | [sase-252.1.7.1.10](../bbugyi200.athena.sase-252.1.7.1.10/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.2](../bbugyi200.athena.sase-252.1.7.1.2/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.3](../bbugyi200.athena.sase-252.1.7.1.3/README.md) | sase-252.1.7.1 hood | completed |
-| [sase-252.1.7.1.4](../bbugyi200.athena.sase-252.1.7.1.4/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.4](../bbugyi200.athena.sase-252.1.7.1.4/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.6](../bbugyi200.athena.sase-252.1.7.1.6/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.8](../bbugyi200.athena.sase-252.1.7.1.8/README.md) | sase-252.1.7.1 hood | waiting |
