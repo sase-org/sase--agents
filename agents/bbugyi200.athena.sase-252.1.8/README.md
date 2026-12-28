@@ -1,57 +1,6 @@
-# Agent: sase-252.1.8
+# Moved to sessions/bbugyi200.athena.sase-252.1.8.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.8
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.sase-252.1.8` · **State:** waiting · **Source run:** `run-3b307c35971ac3191a5ec0813f0f74d3`
-
-**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
-
-## Summary
-
-- Bead: [sase-252.1.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.8.md)
-- Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261226113954
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [sase-252.1.1](../bbugyi200.athena.sase-252.1.1/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.10](../bbugyi200.athena.sase-252.1.10/README.md) | sase-252.1 hood | waiting |
-| [sase-252.1.11](../bbugyi200.athena.sase-252.1.11/README.md) | sase-252.1 hood | waiting |
-| [sase-252.1.2](../bbugyi200.athena.sase-252.1.2/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.3](../bbugyi200.athena.sase-252.1.3/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.4](../bbugyi200.athena.sase-252.1.4/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5](../../sessions/bbugyi200.athena.sase-252.1.5.md) (session · 3) | sase-252.1 hood | active 1, completed 2 |
-| [sase-252.1.5.1.1](../bbugyi200.athena.sase-252.1.5.1.1/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.2](../bbugyi200.athena.sase-252.1.5.1.2/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.3](../bbugyi200.athena.sase-252.1.5.1.3/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.4](../bbugyi200.athena.sase-252.1.5.1.4/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.5](../bbugyi200.athena.sase-252.1.5.1.5/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.6](../bbugyi200.athena.sase-252.1.5.1.6/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.7](../bbugyi200.athena.sase-252.1.5.1.7/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.8](../bbugyi200.athena.sase-252.1.5.1.8/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.5.1.land](../bbugyi200.athena.sase-252.1.5.1.land/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.6](../bbugyi200.athena.sase-252.1.6/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7](../../sessions/bbugyi200.athena.sase-252.1.7.md) (session · 3) | sase-252.1 hood | active 1, completed 2 |
-| [sase-252.1.7.1.1](../bbugyi200.athena.sase-252.1.7.1.1/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.10](../bbugyi200.athena.sase-252.1.7.1.10/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.2](../bbugyi200.athena.sase-252.1.7.1.2/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.3](../bbugyi200.athena.sase-252.1.7.1.3/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.4](../bbugyi200.athena.sase-252.1.7.1.4/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.5](../bbugyi200.athena.sase-252.1.7.1.5/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.6](../../sessions/bbugyi200.athena.sase-252.1.7.1.6.md) (session · 3) | sase-252.1 hood | completed 2, failed 1 |
-| [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.8](../bbugyi200.athena.sase-252.1.7.1.8/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.9](../bbugyi200.athena.sase-252.1.7.1.9/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.7.1.land](../bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.9](../bbugyi200.athena.sase-252.1.9/README.md) | sase-252.1 hood | waiting |
-| [sase-252.1.land](../bbugyi200.athena.sase-252.1.land/README.md) | sase-252.1 hood | waiting |
-| [sase-252.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.sase-252.1.8.md`](../../sessions/bbugyi200.athena.sase-252.1.8.md).
+First turn: [`agents/bbugyi200.athena.sase-252.1.8--plan/README.md`](../bbugyi200.athena.sase-252.1.8--plan/README.md).
