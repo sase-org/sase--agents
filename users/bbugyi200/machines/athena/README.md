@@ -2089,7 +2089,7 @@
 | [sase-25z](hoods/sase-25z/README.md) | 4 | 1 | completed 4 |
 | [sase-262](hoods/sase-262/README.md) | 10 | 0 | completed 3, waiting 7 |
 | [sase-264](hoods/sase-264/README.md) | 16 | 1 | active 1, completed 11, waiting 4 |
-| [sase-26h](hoods/sase-26h/README.md) | 8 | 0 | completed 5, waiting 3 |
+| [sase-26h](hoods/sase-26h/README.md) | 8 | 0 | completed 6, waiting 2 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |

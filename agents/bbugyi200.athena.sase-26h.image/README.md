@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.image
 
-**Global name:** `bbugyi200.athena.sase-26h.image` · **State:** waiting · **Source run:** `run-51ad69db39d1ce2102545bad770dbae2`
+**Global name:** `bbugyi200.athena.sase-26h.image` · **State:** completed · **Source run:** `run-51ad69db39d1ce2102545bad770dbae2`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
@@ -10,12 +10,42 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227225058
+- Timing: 2026-12-28T04:25:01.918475+00:00 → 2026-12-28T04:32:56.267925+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/standing\_tasks\_for\_scheduled\_work/standing\_tasks\_for\_scheduled\_work.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261227225058/sta… |
+| `diagrams` | {considered: 15, count: 3, manifest: 202612/standing\_tasks\_for\_scheduled\_work/standing\_tasks\_for\_scheduled\_work.diagrams.md, source\_ref: file:explicit:e3e166ac7977c18d4dd0c681, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/standing_tasks_for_scheduled_work/standing_tasks_for_scheduled_work.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261227225058/standing_tasks_for_scheduled_work.diagrams-e88e55335e47.md
+  ref: file:explicit:17737ecb5de606e2b2a29d33
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_23/sase/repos/research/202612/standing_tasks_for_scheduled_work/standing_tasks_for_scheduled_work.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 15
+count: 3
+manifest: 202612/standing_tasks_for_scheduled_work/standing_tasks_for_scheduled_work.diagrams.md
+source_ref: file:explicit:e3e166ac7977c18d4dd0c681
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
