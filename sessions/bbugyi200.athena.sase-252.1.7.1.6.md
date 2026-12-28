@@ -35,7 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-252.1.7](bbugyi200.athena.sase-252.1.7.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-252.1.7.1.1](../agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | sase-252.1.7.1 hood | completed |
-| [sase-252.1.7.1.10](../agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.10](../agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.2](../agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.3](../agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.4](../agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | sase-252.1.7.1 hood | completed |

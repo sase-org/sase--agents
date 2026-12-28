@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.7.1.10
 
-**Global name:** `bbugyi200.athena.sase-252.1.7.1.10` · **State:** waiting · **Source run:** `run-7391ed081d37d5327507e293ecdc72f7`
+**Global name:** `bbugyi200.athena.sase-252.1.7.1.10` · **State:** completed · **Source run:** `run-7391ed081d37d5327507e293ecdc72f7`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227151054
-- Commits: 0
+- Timing: 2026-12-28T11:00:23.116925+00:00 → 2026-12-28T11:53:51.419157+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9579dbb`](https://github.com/sase-org/sase/commit/9579dbb5910dd31b8b9ab7defffe143f2cbc3555) | fix(reboot): preserve the paused turn's goal and transcript on recovery | 2026-12-28 06:52:29 EST |
 
 ## Neighbors
 
