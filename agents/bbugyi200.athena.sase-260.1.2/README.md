@@ -31,7 +31,7 @@
 |---|---|---|
 | [sase-260](../../sessions/bbugyi200.athena.sase-260.md) (session · 4) | ancestor | completed 4 |
 | [sase-260.1.1](../bbugyi200.athena.sase-260.1.1/README.md) | sase-260.1 hood | completed |
-| [sase-260.1.3](../bbugyi200.athena.sase-260.1.3/README.md) | sase-260.1 hood | waiting |
+| [sase-260.1.3](../bbugyi200.athena.sase-260.1.3/README.md) | sase-260.1 hood | completed |
 | [sase-260.1.4](../bbugyi200.athena.sase-260.1.4/README.md) | sase-260.1 hood | waiting |
 | [sase-260.1.5](../bbugyi200.athena.sase-260.1.5/README.md) | sase-260.1 hood | waiting |
 | [sase-260.1.6](../bbugyi200.athena.sase-260.1.6/README.md) | sase-260.1 hood | waiting |
