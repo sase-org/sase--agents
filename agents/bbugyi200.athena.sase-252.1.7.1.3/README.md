@@ -10,8 +10,8 @@
 
 - Bead: [sase-252.1.7.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.3.md)
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261227151047
 - Commits: 0
 
