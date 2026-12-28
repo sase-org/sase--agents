@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-25r.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_25r_1_land__plan-261227_123028.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_25r_1_land__code-261227_123028.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/show_who_closed_the_bead.md
 
 
