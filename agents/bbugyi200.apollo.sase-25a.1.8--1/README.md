@@ -30,5 +30,5 @@
 | [sase-25a.1.5](../bbugyi200.apollo.sase-25a.1.5/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.6](../bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.7](../../sessions/bbugyi200.apollo.sase-25a.1.7.md) (session · 19) | sase-25a.1 hood | completed 19 |
-| [sase-25a.1.land](../bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | waiting |
+| [sase-25a.1.land](../bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.](../../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) | ancestor hood | — |

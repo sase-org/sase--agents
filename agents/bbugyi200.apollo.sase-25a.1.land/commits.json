@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b23737e8dd05552b8c8c7bea1dcdd7f4"}
+{"commits":[{"committed_at":1798423636,"sha":"7979b4c34846ea7b2348046fd78ad7eae3bb52c5","subject":"fix(doctor): accept telegram.group in place of the Telegram chat variables"}],"schema_version":2,"source_run_id":"run-b23737e8dd05552b8c8c7bea1dcdd7f4"}

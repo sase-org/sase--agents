@@ -81,6 +81,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-25a.1.4](../agents/bbugyi200.apollo.sase-25a.1.4/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.5](../agents/bbugyi200.apollo.sase-25a.1.5/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.1.6](../agents/bbugyi200.apollo.sase-25a.1.6/README.md) | sase-25a.1 hood | completed |
-| [sase-25a.1.8](bbugyi200.apollo.sase-25a.1.8.md) (session · 4) | sase-25a.1 hood | active 1, completed 3 |
-| [sase-25a.1.land](../agents/bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | waiting |
+| [sase-25a.1.8](bbugyi200.apollo.sase-25a.1.8.md) (session · 9) | sase-25a.1 hood | completed 9 |
+| [sase-25a.1.land](../agents/bbugyi200.apollo.sase-25a.1.land/README.md) | sase-25a.1 hood | completed |
 | [sase-25a.](../users/bbugyi200/machines/apollo/hoods/sase-25a/README.md) | ancestor hood | — |
