@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-262
 
-**Global hood:** `bbugyi200.athena.sase-262` · **Runs:** 10 · **Sessions:** 0 · **States:** completed 3, waiting 7
+**Global hood:** `bbugyi200.athena.sase-262` · **Runs:** 10 · **Sessions:** 0 · **States:** completed 4, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,6 +13,6 @@
 | [sase-262.1.1](../../../../../../agents/bbugyi200.athena.sase-262.1.1/README.md) | completed | gpt-6.3-astra / codex | 2026-12-27T22:31:35.395294+00:00 → 2026-12-27T23:48:38.861158+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-262.1.1/chat.md) |
 | [sase-262.1.6](../../../../../../agents/bbugyi200.athena.sase-262.1.6/README.md) | waiting | gpt-6.3-astra / codex | 20261227173041 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.6/prompt.md) |
 | [sase-262.1.4](../../../../../../agents/bbugyi200.athena.sase-262.1.4/README.md) | waiting | gpt-6.3-astra / codex | 20261227173038 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.4/prompt.md) |
-| [sase-262.1.7](../../../../../../agents/bbugyi200.athena.sase-262.1.7/README.md) | waiting | gpt-6.3-astra / codex | 20261227173040 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.7/prompt.md) |
+| [sase-262.1.7](../../../../../../agents/bbugyi200.athena.sase-262.1.7/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T03:25:34.578953+00:00 → 2026-12-28T04:37:43.843659+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-262.1.7/chat.md) |
 | [sase-262.1.8](../../../../../../agents/bbugyi200.athena.sase-262.1.8/README.md) | waiting | gpt-6.3-astra / codex | 20261227173042 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.8/prompt.md) |
 | [sase-262.1.5](../../../../../../agents/bbugyi200.athena.sase-262.1.5/README.md) | waiting | gpt-6.3-astra / codex | 20261227173039 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-262.1.5/prompt.md) |

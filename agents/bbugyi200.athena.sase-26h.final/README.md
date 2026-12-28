@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-26h.gem](../bbugyi200.athena.sase-26h.gem/README.md) | sase-26h hood | completed |
 | [sase-26h.grk](../bbugyi200.athena.sase-26h.grk/README.md) | sase-26h hood | completed |
 | [sase-26h.image](../bbugyi200.athena.sase-26h.image/README.md) | sase-26h hood | completed |
-| [sase-26h.linker](../bbugyi200.athena.sase-26h.linker/README.md) | sase-26h hood | waiting |
+| [sase-26h.linker](../bbugyi200.athena.sase-26h.linker/README.md) | sase-26h hood | completed |
 | [sase-26h.plan](../bbugyi200.athena.sase-26h.plan/README.md) | sase-26h hood | waiting |
