@@ -13,18 +13,24 @@
 - Model: gpt-6.3-astra
 - Provider: codex
 - Timing: 2026-12-28T13:01:25.426313+00:00
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`3bf7d21`](https://github.com/sase-org/sase/commit/3bf7d2135be99fee8db8ed33f0c2ad34ce8f9462) | feat(reboot): checkpoint failed saves and expose planned restart decisions | 2026-12-28 11:18:19 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [sase-252.1.8](../../sessions/bbugyi200.athena.sase-252.1.8.md) (session · 3) | ancestor | active 1, completed 2 |
-| [sase-252.1.8.1.1](../bbugyi200.athena.sase-252.1.8.1.1/README.md) | sase-252.1.8.1 hood | active |
+| [sase-252.1.8.1.1](../bbugyi200.athena.sase-252.1.8.1.1/README.md) | sase-252.1.8.1 hood | completed |
 | [sase-252.1.8.1.2](../bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1.8.1 hood | active |
 | [sase-252.1.8.1.4](../bbugyi200.athena.sase-252.1.8.1.4/README.md) | sase-252.1.8.1 hood | waiting |
 | [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1.8.1 hood | waiting |
