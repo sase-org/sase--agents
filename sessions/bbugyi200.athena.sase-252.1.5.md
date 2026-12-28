@@ -57,9 +57,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-252.1.7.1.land](../agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8](bbugyi200.athena.sase-252.1.8.md) (session · 3) | sase-252.1 hood | active 1, completed 2 |
 | [sase-252.1.8.1.1](../agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.8.1.2](../agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1 hood | active |
+| [sase-252.1.8.1.2](../agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8.1.3](../agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | sase-252.1 hood | active |
-| [sase-252.1.8.1.4](../agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | sase-252.1 hood | waiting |
+| [sase-252.1.8.1.4](../agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | sase-252.1 hood | active |
 | [sase-252.1.8.1.5](../agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.8.1.6](../agents/bbugyi200.athena.sase-252.1.8.1.6/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.8.1.7](../agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | sase-252.1 hood | waiting |

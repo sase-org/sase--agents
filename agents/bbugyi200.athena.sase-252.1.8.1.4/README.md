@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.8.1.4
 
-**Global name:** `bbugyi200.athena.sase-252.1.8.1.4` · **State:** waiting · **Source run:** `run-b6f258e93eeecad302c6f6b97aafd81d`
+**Global name:** `bbugyi200.athena.sase-252.1.8.1.4` · **State:** active · **Source run:** `run-1b3459a32914c8f179f4d3137306c13a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
 ## Summary
 
 - Bead: [sase-252.1.8.1.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.8.1.4.md)
-- Epic: [sase-252.1.8.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.8.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261228080014
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T16:27:14.478648+00:00
 - Commits: 0
 
 ## Files
@@ -25,7 +24,7 @@
 |---|---|---|
 | [sase-252.1.8](../../sessions/bbugyi200.athena.sase-252.1.8.md) (session · 3) | ancestor | active 1, completed 2 |
 | [sase-252.1.8.1.1](../bbugyi200.athena.sase-252.1.8.1.1/README.md) | sase-252.1.8.1 hood | completed |
-| [sase-252.1.8.1.2](../bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1.8.1 hood | active |
+| [sase-252.1.8.1.2](../bbugyi200.athena.sase-252.1.8.1.2/README.md) | sase-252.1.8.1 hood | completed |
 | [sase-252.1.8.1.3](../bbugyi200.athena.sase-252.1.8.1.3/README.md) | sase-252.1.8.1 hood | active |
 | [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1.8.1 hood | waiting |
 | [sase-252.1.8.1.6](../bbugyi200.athena.sase-252.1.8.1.6/README.md) | sase-252.1.8.1 hood | waiting |
