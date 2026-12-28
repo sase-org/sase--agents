@@ -23,7 +23,7 @@
 |---|---|---|
 | [sase-26h.cdx](../bbugyi200.athena.sase-26h.cdx/README.md) | sase-26h hood | completed |
 | [sase-26h.cld](../bbugyi200.athena.sase-26h.cld/README.md) | sase-26h hood | completed |
-| [sase-26h.final](../bbugyi200.athena.sase-26h.final/README.md) | sase-26h hood | waiting |
+| [sase-26h.final](../bbugyi200.athena.sase-26h.final/README.md) | sase-26h hood | completed |
 | [sase-26h.gem](../bbugyi200.athena.sase-26h.gem/README.md) | sase-26h hood | completed |
 | [sase-26h.grk](../bbugyi200.athena.sase-26h.grk/README.md) | sase-26h hood | completed |
 | [sase-26h.image](../bbugyi200.athena.sase-26h.image/README.md) | sase-26h hood | waiting |
