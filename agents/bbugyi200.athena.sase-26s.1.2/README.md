@@ -1,0 +1,33 @@
+# Agent: sase-26s.1.2
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26s](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) / sase-26s.1.2
+
+**Global name:** `bbugyi200.athena.sase-26s.1.2` · **State:** active · **Source run:** `run-16dc7c62fd25d7cc92f8d971bcff4c6a`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26s
+
+## Summary
+
+- Bead: [sase-26s.1.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26s/sase-26s.1.2.md)
+- Epic: [sase-26s.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26s/sase-26s.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T20:56:38.934247+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-26s.1.1](../bbugyi200.athena.sase-26s.1.1/README.md) | sase-26s.1 hood | active |
+| [sase-26s.1.3](../bbugyi200.athena.sase-26s.1.3/README.md) | sase-26s.1 hood | active |
+| [sase-26s.1.4](../bbugyi200.athena.sase-26s.1.4/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.1.5](../bbugyi200.athena.sase-26s.1.5/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.1.6](../bbugyi200.athena.sase-26s.1.6/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.1.7](../bbugyi200.athena.sase-26s.1.7/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.1.land](../bbugyi200.athena.sase-26s.1.land/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) | ancestor hood | — |

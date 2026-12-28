@@ -11,7 +11,7 @@ flowchart TD
   n0["sase-26s.plan--gate [completed]"]
   n1["sase-26s.plan--plan [completed]"]
   n0 --> n1
-  n2["sase-26s.plan--mon [active]"]
+  n2["sase-26s.plan--mon [completed]"]
   n0 --> n2
 ```
 
@@ -21,16 +21,24 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-26s.plan--gate | completed | opus / claude | 2026-12-28T20:52:27.473266+00:00 → 2026-12-28T20:53:19.534913+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-26s.plan--gate/chat.md) |
 | <a id="member-plan"></a>plan | sase-26s.plan--plan | completed | opus / claude | 2026-12-28T20:37:19.727212+00:00 → 2026-12-28T20:50:57.261283+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26s.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26s.plan--plan/chat.md) |
-| <a id="member-mon"></a>mon | sase-26s.plan--mon | active | opus / claude | 2026-12-28T20:53:03.341236+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-26s.plan--mon | completed | opus / claude | 2026-12-28T20:53:03.341236+00:00 → 2026-12-28T20:57:55.576322+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-26s.plan--mon/chat.md) |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-26s.1.1](../agents/bbugyi200.athena.sase-26s.1.1/README.md) | sase-26s hood | active |
+| [sase-26s.1.2](../agents/bbugyi200.athena.sase-26s.1.2/README.md) | sase-26s hood | active |
+| [sase-26s.1.3](../agents/bbugyi200.athena.sase-26s.1.3/README.md) | sase-26s hood | active |
+| [sase-26s.1.4](../agents/bbugyi200.athena.sase-26s.1.4/README.md) | sase-26s hood | waiting |
+| [sase-26s.1.5](../agents/bbugyi200.athena.sase-26s.1.5/README.md) | sase-26s hood | waiting |
+| [sase-26s.1.6](../agents/bbugyi200.athena.sase-26s.1.6/README.md) | sase-26s hood | waiting |
+| [sase-26s.1.7](../agents/bbugyi200.athena.sase-26s.1.7/README.md) | sase-26s hood | waiting |
+| [sase-26s.1.land](../agents/bbugyi200.athena.sase-26s.1.land/README.md) | sase-26s hood | waiting |
 | [sase-26s.cdx](../agents/bbugyi200.athena.sase-26s.cdx/README.md) | sase-26s hood | completed |
 | [sase-26s.cld](../agents/bbugyi200.athena.sase-26s.cld/README.md) | sase-26s hood | completed |
 | [sase-26s.final](../agents/bbugyi200.athena.sase-26s.final/README.md) | sase-26s hood | completed |
 | [sase-26s.gem](../agents/bbugyi200.athena.sase-26s.gem/README.md) | sase-26s hood | completed |
 | [sase-26s.grk](../agents/bbugyi200.athena.sase-26s.grk/README.md) | sase-26s hood | completed |
 | [sase-26s.image](../agents/bbugyi200.athena.sase-26s.image/README.md) | sase-26s hood | completed |
-| [sase-26s.linker](../agents/bbugyi200.athena.sase-26s.linker/README.md) | sase-26s hood | waiting |
+| [sase-26s.linker](../agents/bbugyi200.athena.sase-26s.linker/README.md) | sase-26s hood | completed |
