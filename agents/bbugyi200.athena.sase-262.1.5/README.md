@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-262](../../users/bbugyi200/machines/athena/hoods/sase-262/README.md) / sase-262.1.5
 
-**Global name:** `bbugyi200.athena.sase-262.1.5` · **State:** waiting · **Source run:** `run-de018f8f0a48b84f8a0fa91793d20be6`
+**Global name:** `bbugyi200.athena.sase-262.1.5` · **State:** completed · **Source run:** `run-de018f8f0a48b84f8a0fa91793d20be6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-262
 
@@ -12,12 +12,18 @@
 - Epic: [sase-262.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-262/sase-262.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227173039
-- Commits: 0
+- Timing: 2026-12-28T03:44:57.351198+00:00 → 2026-12-28T06:35:28.626571+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`763fc92`](https://github.com/sase-org/sase/commit/763fc926e3c36c8256fd38f1519a26729add415a) | feat(ace): show usage pacing and confirm handover in Launch Control | 2026-12-28 01:32:35 EST |
 
 ## Neighbors
 
