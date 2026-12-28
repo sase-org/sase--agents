@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.7.1.5
 
-**Global name:** `bbugyi200.athena.sase-252.1.7.1.5` · **State:** waiting · **Source run:** `run-354a120b725aaca356ec33f35790e8dc`
+**Global name:** `bbugyi200.athena.sase-252.1.7.1.5` · **State:** completed · **Source run:** `run-354a120b725aaca356ec33f35790e8dc`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227151049
-- Commits: 0
+- Timing: 2026-12-28T02:20:44.157020+00:00 → 2026-12-28T06:03:36.871333+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`32c964c`](https://github.com/sase-org/sase/commit/32c964c542cb0134f2d95ab80aace5708a4e1140) | feat(reboot): pause exact agent turns and verify workspace custody | 2026-12-28 01:01:34 EST |
 
 ## Neighbors
 
