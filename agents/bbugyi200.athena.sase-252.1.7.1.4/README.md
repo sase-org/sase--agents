@@ -36,7 +36,7 @@
 | [sase-252.1.7.1.3](../bbugyi200.athena.sase-252.1.7.1.3/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.5](../bbugyi200.athena.sase-252.1.7.1.5/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.6](../../sessions/bbugyi200.athena.sase-252.1.7.1.6.md) (session · 3) | sase-252.1.7.1 hood | completed 2, failed 1 |
-| [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.8](../bbugyi200.athena.sase-252.1.7.1.8/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.9](../bbugyi200.athena.sase-252.1.7.1.9/README.md) | sase-252.1.7.1 hood | waiting |
 | [sase-252.1.7.1.land](../bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1.7.1 hood | waiting |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.7.1.7
 
-**Global name:** `bbugyi200.athena.sase-252.1.7.1.7` · **State:** waiting · **Source run:** `run-2ae3d37b6314f0b5750f5ff54936dd3f`
+**Global name:** `bbugyi200.athena.sase-252.1.7.1.7` · **State:** completed · **Source run:** `run-2ae3d37b6314f0b5750f5ff54936dd3f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1.7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.7.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227151051
-- Commits: 0
+- Timing: 2026-12-28T06:05:15.762326+00:00 → 2026-12-28T08:10:55.003669+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`15a1e04`](https://github.com/sase-org/sase/commit/15a1e04f5067158bdd2fad709a19f82591896c61) | feat(reboot): continue paused turns once through hijack admission | 2026-12-28 03:09:19 EST |
 
 ## Neighbors
 
