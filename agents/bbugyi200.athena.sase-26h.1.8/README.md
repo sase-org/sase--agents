@@ -2,22 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.1.8
 
-**Global name:** `bbugyi200.athena.sase-26h.1.8` · **State:** failed · **Source run:** `run-d885404fddf8538887fb0c5d67d623a6`
+**Global name:** `bbugyi200.athena.sase-26h.1.8` · **State:** completed · **Source run:** `run-1bc432c731a4528fa49c8de33b331fe1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
 ## Summary
 
 - Bead: [sase-26h.1.8](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.8.md)
-- Epic: [sase-26h.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 2026-12-28T17:34:15.136034+00:00 → 2026-12-28T17:34:17.675619+00:00
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T17:55:48.158499+00:00 → 2026-12-28T19:25:50.606297+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9bbfdd4`](https://github.com/sase-org/sase/commit/9bbfdd4b736140571ad6fc3ea85dab3821cb5a04) | feat(tui): show standing tasks and their runs in the Beads pane | 2026-12-28 14:24:21 EST |
 
 ## Neighbors
 
@@ -31,7 +36,7 @@
 | [sase-26h.1.2](../bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.3](../bbugyi200.athena.sase-26h.1.3/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.4](../bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | completed |
-| [sase-26h.1.5](../bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | failed |
+| [sase-26h.1.5](../bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | active |
 | [sase-26h.1.6](../bbugyi200.athena.sase-26h.1.6/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.7](../bbugyi200.athena.sase-26h.1.7/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.9](../bbugyi200.athena.sase-26h.1.9/README.md) | sase-26h.1 hood | waiting |

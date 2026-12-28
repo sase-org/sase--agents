@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d885404fddf8538887fb0c5d67d623a6"}
+{"commits":[{"committed_at":1798485861,"sha":"9bbfdd4b736140571ad6fc3ea85dab3821cb5a04","subject":"feat(tui): show standing tasks and their runs in the Beads pane"}],"schema_version":2,"source_run_id":"run-1bc432c731a4528fa49c8de33b331fe1"}

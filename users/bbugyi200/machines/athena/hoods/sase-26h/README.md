@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-26h
 
-**Global hood:** `bbugyi200.athena.sase-26h` · **Runs:** 28 · **Sessions:** 2 · **States:** completed 17, failed 3, waiting 8
+**Global hood:** `bbugyi200.athena.sase-26h` · **Runs:** 28 · **Sessions:** 2 · **States:** active 1, completed 18, failed 1, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-26h.1.1--1](../../../../../../sessions/bbugyi200.athena.sase-26h.1.1.md#member-1) | completed | gpt-6.3-astra / codex | 2026-12-28T05:18:53.859135+00:00 → 2026-12-28T05:21:20.340471+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.1.1--1/chat.md) |
-| [sase-26h.1.5](../../../../../../agents/bbugyi200.athena.sase-26h.1.5/README.md) | failed | gpt-6.3-astra / codex | 2026-12-28T17:34:10.322241+00:00 → 2026-12-28T17:34:12.903525+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.5/prompt.md) |
+| [sase-26h.1.8](../../../../../../agents/bbugyi200.athena.sase-26h.1.8/README.md) | completed | opus / claude | 2026-12-28T17:55:48.158499+00:00 → 2026-12-28T19:25:50.606297+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.1.8/chat.md) |
 | [sase-26h.1.2](../../../../../../agents/bbugyi200.athena.sase-26h.1.2/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T04:45:48.151013+00:00 → 2026-12-28T06:34:16.312368+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.1.2/chat.md) |
 | [sase-26h.plan--gate](../../../../../../sessions/bbugyi200.athena.sase-26h.plan.md#member-gate) | completed | opus / claude | 2026-12-28T04:41:19.259933+00:00 → 2026-12-28T04:42:06.500935+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-26h.plan--gate/chat.md) |
 | [sase-26h.linker](../../../../../../agents/bbugyi200.athena.sase-26h.linker/README.md) | completed | opus / claude | 2026-12-28T04:33:32.165840+00:00 → 2026-12-28T04:37:55.774981+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.linker/chat.md) |
@@ -30,7 +30,7 @@
 | [sase-26h.1.9](../../../../../../agents/bbugyi200.athena.sase-26h.1.9/README.md) | waiting | gpt-6.3-astra / codex | 20261227234445 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.9/prompt.md) |
 | [sase-26h.cdx](../../../../../../agents/bbugyi200.athena.sase-26h.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-28T03:53:10.032991+00:00 → 2026-12-28T04:10:42.958471+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.cdx/chat.md) |
 | [sase-26h.cld](../../../../../../agents/bbugyi200.athena.sase-26h.cld/README.md) | completed | opus / claude | 2026-12-28T03:53:16.824004+00:00 → 2026-12-28T04:11:10.494562+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.cld/chat.md) |
-| [sase-26h.1.8](../../../../../../agents/bbugyi200.athena.sase-26h.1.8/README.md) | failed | gpt-6.3-astra / codex | 2026-12-28T17:34:15.136034+00:00 → 2026-12-28T17:34:17.675619+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.8/prompt.md) |
 | [sase-26h.1.10](../../../../../../agents/bbugyi200.athena.sase-26h.1.10/README.md) | waiting | gpt-6.3-astra / codex | 20261227234446 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.10/prompt.md) |
+| [sase-26h.1.5](../../../../../../agents/bbugyi200.athena.sase-26h.1.5/README.md) | active | opus / claude | 2026-12-28T17:56:44.980506+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.5/prompt.md) |
 | [sase-26h.1.4](../../../../../../agents/bbugyi200.athena.sase-26h.1.4/README.md) | completed | opus / claude | 2026-12-28T14:57:52.743416+00:00 → 2026-12-28T17:33:45.017209+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26h.1.4/chat.md) |
 | [sase-26h.1.6](../../../../../../agents/bbugyi200.athena.sase-26h.1.6/README.md) | waiting | gpt-6.3-astra / codex | 20261227234443 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26h.1.6/prompt.md) |

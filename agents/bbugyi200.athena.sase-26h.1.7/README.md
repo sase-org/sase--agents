@@ -31,9 +31,9 @@
 | [sase-26h.1.2](../bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.3](../bbugyi200.athena.sase-26h.1.3/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.4](../bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | completed |
-| [sase-26h.1.5](../bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | failed |
+| [sase-26h.1.5](../bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | active |
 | [sase-26h.1.6](../bbugyi200.athena.sase-26h.1.6/README.md) | sase-26h.1 hood | waiting |
-| [sase-26h.1.8](../bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | failed |
+| [sase-26h.1.8](../bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.9](../bbugyi200.athena.sase-26h.1.9/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.land](../bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) | ancestor hood | — |

@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.1.5
 
-**Global name:** `bbugyi200.athena.sase-26h.1.5` · **State:** failed · **Source run:** `run-1ac6406763bf234fbeeff7b72056c2df`
+**Global name:** `bbugyi200.athena.sase-26h.1.5` · **State:** active · **Source run:** `run-f2badd9a15477629495153064c3b186d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
 ## Summary
 
 - Bead: [sase-26h.1.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.5.md)
-- Epic: [sase-26h.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 2026-12-28T17:34:10.322241+00:00 → 2026-12-28T17:34:12.903525+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T17:56:44.980506+00:00
 - Commits: 0
 
 ## Files
@@ -33,7 +32,7 @@
 | [sase-26h.1.4](../bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.6](../bbugyi200.athena.sase-26h.1.6/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.7](../bbugyi200.athena.sase-26h.1.7/README.md) | sase-26h.1 hood | waiting |
-| [sase-26h.1.8](../bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | failed |
+| [sase-26h.1.8](../bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.9](../bbugyi200.athena.sase-26h.1.9/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.land](../bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) | ancestor hood | — |
