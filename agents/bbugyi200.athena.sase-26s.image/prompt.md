@@ -1,5 +1,6 @@
+%id(image, clan=sase-26s)
 #gh:gh_sase-org__sase
-%id(image, clan=sase-26s) %m:codex/gpt-6.3-astra
+%m:codex/gpt-6.3-astra
 %wait:sase-26s.final %q(1.5x, w=0.25) #fork:sase-26s.final #research/image
 
 The lead researcher's registered report:
