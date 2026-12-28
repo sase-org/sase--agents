@@ -1,5 +1,6 @@
+%id(final, clan=sase-26s)
 #gh:gh_sase-org__sase
-%id(final, clan=sase-26s) %m:@xxlarge
+%m:@xxlarge
 %wait:sase-26s.cdx %wait:sase-26s.cld %wait:sase-26s.grk %wait:sase-26s.gem %q(1.5x, w=0.25)
 
 You are the lead researcher: 4 independent researchers have reported on the request
@@ -111,7 +112,7 @@ Steps:
    the linker agent `sase-26s.linker` and planning
    agent `sase-26s.plan` can find it:
 
-   sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"
+   `sase artifact create -p "<absolute-report-path>" -l "research:<repo-relative-report-path>"`
 
    Use the consolidated report's actual absolute path and its path relative to the
    research repo root, for example `research:202609/<name>/<name>__final.md`. Register

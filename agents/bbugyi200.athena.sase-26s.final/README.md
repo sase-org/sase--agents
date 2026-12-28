@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26s](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) / sase-26s.final
 
-**Global name:** `bbugyi200.athena.sase-26s.final` · **State:** failed · **Source run:** `run-5e75809d2c3f16c0d98f8e33c03e3c12`
+**Global name:** `bbugyi200.athena.sase-26s.final` · **State:** completed · **Source run:** `run-a2de40e043fa1dbede742703c759bf43`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26s
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T20:02:02.078966+00:00 → 2026-12-28T20:02:05.319316+00:00
+- Timing: 2026-12-28T20:19:32.724499+00:00 → 2026-12-28T20:36:32.593719+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/macbook\_sase\_cpu\_diet/macbook\_sase\_cpu\_diet\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261228151804/macbook\_sase\_cpu\_diet\_\_final-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/macbook_sase_cpu_diet/macbook_sase_cpu_diet__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261228151804/macbook_sase_cpu_diet__final-adb59462ef0e.md
+  ref: file:explicit:b00f77c12bce3ee4f7851aad
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/macbook_sase_cpu_diet/macbook_sase_cpu_diet__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
