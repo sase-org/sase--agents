@@ -39,7 +39,7 @@
 | [sase-252.1.7.1.6](../../sessions/bbugyi200.athena.sase-252.1.7.1.6.md) (session · 3) | sase-252.1.7.1 hood | completed 2, failed 1 |
 | [sase-252.1.7.1.7](../bbugyi200.athena.sase-252.1.7.1.7/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.1.9](../bbugyi200.athena.sase-252.1.7.1.9/README.md) | sase-252.1.7.1 hood | completed |
-| [sase-252.1.7.1.land](../bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1.7.1 hood | waiting |
+| [sase-252.1.7.1.land](../bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1.7.1 hood | completed |
 | [sase-252.1.7.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) (roster for sase-252) | ancestor hood | — |
 | [sase-252.1.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) (roster for sase-252) | ancestor hood | — |
 | [sase-252.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) | ancestor hood | — |
