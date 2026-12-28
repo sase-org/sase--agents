@@ -2,19 +2,21 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [sase-26h](../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.1.1
 
-Owner: `bbugyi200.athena` · Hood: `sase-26h` · Members: 4 · Bead: [sase-26h.1.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.1.md)
+Owner: `bbugyi200.athena` · Hood: `sase-26h` · Members: 5 · Bead: [sase-26h.1.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["sase-26h.1.1--1 [completed]"]
-  n1["sase-26h.1.1--mon [active]"]
+  n1["sase-26h.1.1--mon [failed]"]
   n0 --> n1
   n2["sase-26h.1.1--gate [completed]"]
   n0 --> n2
-  n3["sase-26h.1.1--plan [completed]"]
+  n3["sase-26h.1.1--2 [completed]"]
   n0 --> n3
+  n4["sase-26h.1.1--plan [completed]"]
+  n0 --> n4
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -22,8 +24,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | sase-26h.1.1--1 | completed | gpt-6.3-astra / codex | 2026-12-28T05:18:53.859135+00:00 → 2026-12-28T05:21:20.340471+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.1--1/chat.md) |
-| <a id="member-mon"></a>mon | sase-26h.1.1--mon | active | gpt-6.3-astra / codex | 2026-12-28T05:20:49.375747+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | sase-26h.1.1--mon | failed | gpt-6.3-astra / codex | 2026-12-28T05:20:49.375747+00:00 → 2026-12-28T07:16:23.286815+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-26h.1.1--mon/chat.md) |
 | <a id="member-gate"></a>gate | sase-26h.1.1--gate | completed | gpt-6.3-astra / codex | 2026-12-28T05:04:39.992262+00:00 → 2026-12-28T05:17:49.922644+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-26h.1.1--gate/chat.md) |
+| <a id="member-2"></a>2 | sase-26h.1.1--2 | completed | gpt-6.3-astra / codex | 2026-12-28T07:17:00.711341+00:00 → 2026-12-28T07:18:47.786636+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.1--2/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.1--2/chat.md) |
 | <a id="member-plan"></a>plan | sase-26h.1.1--plan | completed | gpt-6.3-astra / codex | 2026-12-28T04:45:58.859166+00:00 → 2026-12-28T05:01:13.528279+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.1--plan/chat.md) |
 
 ## Neighbors
@@ -36,11 +39,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-26h.1.13](../agents/bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.2](../agents/bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.3](../agents/bbugyi200.athena.sase-26h.1.3/README.md) | sase-26h.1 hood | completed |
-| [sase-26h.1.4](../agents/bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | waiting |
-| [sase-26h.1.5](../agents/bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.4](../agents/bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | completed |
+| [sase-26h.1.5](../agents/bbugyi200.athena.sase-26h.1.5/README.md) | sase-26h.1 hood | failed |
 | [sase-26h.1.6](../agents/bbugyi200.athena.sase-26h.1.6/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.7](../agents/bbugyi200.athena.sase-26h.1.7/README.md) | sase-26h.1 hood | waiting |
-| [sase-26h.1.8](../agents/bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.8](../agents/bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | failed |
 | [sase-26h.1.9](../agents/bbugyi200.athena.sase-26h.1.9/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.land](../agents/bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.](../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) | ancestor hood | — |
