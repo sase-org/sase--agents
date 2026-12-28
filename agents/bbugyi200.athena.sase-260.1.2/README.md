@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-260](../../users/bbugyi200/machines/athena/hoods/sase-260/README.md) / sase-260.1.2
 
-**Global name:** `bbugyi200.athena.sase-260.1.2` · **State:** waiting · **Source run:** `run-b0236e90d2fc65da7eade1d120ffe780`
+**Global name:** `bbugyi200.athena.sase-260.1.2` · **State:** completed · **Source run:** `run-b0236e90d2fc65da7eade1d120ffe780`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-260
 
@@ -12,12 +12,18 @@
 - Epic: [sase-260.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-260/sase-260.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227155053
-- Commits: 0
+- Timing: 2026-12-28T09:03:42.284506+00:00 → 2026-12-28T12:33:30.962501+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`eeb8468`](https://github.com/sase-org/sase/commit/eeb8468b9c431e952046802dd083460722441fb5) | feat(reboot): recover interrupted working turns after boot | 2026-12-28 05:57:58 EST |
 
 ## Neighbors
 
