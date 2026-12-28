@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-262](../../users/bbugyi200/machines/athena/hoods/sase-262/README.md) / sase-262.1.6
 
-**Global name:** `bbugyi200.athena.sase-262.1.6` · **State:** waiting · **Source run:** `run-928a83eaab59e266d51a4a4dea288f42`
+**Global name:** `bbugyi200.athena.sase-262.1.6` · **State:** completed · **Source run:** `run-928a83eaab59e266d51a4a4dea288f42`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-262
 
@@ -12,12 +12,18 @@
 - Epic: [sase-262.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-262/sase-262.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227173041
-- Commits: 0
+- Timing: 2026-12-28T04:56:44.941060+00:00 → 2026-12-28T07:21:23.260585+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`8f5ff02`](https://github.com/sase-org/sase/commit/8f5ff0232a1f21ed69314af3b6f37761f08d4b7b) | feat(ace): show usage-paced model choices and saved launch reasons | 2026-12-28 02:20:15 EST |
 
 ## Neighbors
 
