@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.1.3
 
-**Global name:** `bbugyi200.athena.sase-26h.1.3` · **State:** active · **Source run:** `run-a36ed6eaea619cb46b130753ecc5e957`
+**Global name:** `bbugyi200.athena.sase-26h.1.3` · **State:** completed · **Source run:** `run-a36ed6eaea619cb46b130753ecc5e957`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
@@ -12,18 +12,18 @@
 - Epic: [sase-26h.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-28T04:46:12.791425+00:00
+- Timing: 2026-12-28T04:46:12.791425+00:00 → 2026-12-28T06:26:22.484997+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-26h.1.1](../../sessions/bbugyi200.athena.sase-26h.1.1.md) (session · 2) | sase-26h.1 hood | active 1, completed 1 |
+| [sase-26h.1.1](../../sessions/bbugyi200.athena.sase-26h.1.1.md) (session · 4) | sase-26h.1 hood | active 1, completed 3 |
 | [sase-26h.1.10](../bbugyi200.athena.sase-26h.1.10/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.11](../bbugyi200.athena.sase-26h.1.11/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.12](../bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h.1 hood | waiting |
