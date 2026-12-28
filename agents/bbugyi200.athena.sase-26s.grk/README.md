@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-26s.cdx](../bbugyi200.athena.sase-26s.cdx/README.md) | sase-26s hood | active |
+| [sase-26s.cdx](../bbugyi200.athena.sase-26s.cdx/README.md) | sase-26s hood | completed |
 | [sase-26s.cld](../bbugyi200.athena.sase-26s.cld/README.md) | sase-26s hood | completed |
 | [sase-26s.final](../bbugyi200.athena.sase-26s.final/README.md) | sase-26s hood | waiting |
 | [sase-26s.gem](../bbugyi200.athena.sase-26s.gem/README.md) | sase-26s hood | active |
