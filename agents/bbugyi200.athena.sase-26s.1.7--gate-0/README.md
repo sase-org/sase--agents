@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26s](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) / [sase-26s.1.7](../../sessions/bbugyi200.athena.sase-26s.1.7.md) / sase-26s.1.7--gate-0
 
-**Global name:** `bbugyi200.athena.sase-26s.1.7--gate-0` · **State:** active · **Source run:** `run-b46e622b4ebc48760081168882178bc5`
+**Global name:** `bbugyi200.athena.sase-26s.1.7--gate-0` · **State:** completed · **Source run:** `run-b46e622b4ebc48760081168882178bc5`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26s
 
@@ -12,8 +12,12 @@
 - Epic: [sase-26s.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26s/sase-26s.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T07:41:28.316440+00:00
+- Timing: 2026-12-29T11:23:58.903053+00:00 → 2026-12-29T11:32:21.851828+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -25,5 +29,5 @@
 | [sase-26s.1.4](../../sessions/bbugyi200.athena.sase-26s.1.4.md) (session · 12) | sase-26s.1 hood | completed 8, failed 4 |
 | [sase-26s.1.5](../bbugyi200.athena.sase-26s.1.5/README.md) | sase-26s.1 hood | completed |
 | [sase-26s.1.6](../../sessions/bbugyi200.athena.sase-26s.1.6.md) (session · 3) | sase-26s.1 hood | completed 3 |
-| [sase-26s.1.land](../bbugyi200.athena.sase-26s.1.land/README.md) | sase-26s.1 hood | waiting |
+| [sase-26s.1.land](../bbugyi200.athena.sase-26s.1.land/README.md) | sase-26s.1 hood | completed |
 | [sase-26s.](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) | ancestor hood | — |
