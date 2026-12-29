@@ -30,7 +30,7 @@
 | [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | descendant | completed |
 | [sase-252.1.8.1.6](../../sessions/bbugyi200.athena.sase-252.1.8.1.6.md) (session · 3) | descendant | completed 3 |
 | [sase-252.1.8.1.7](../bbugyi200.athena.sase-252.1.8.1.7/README.md) | descendant | completed |
-| [sase-252.1.8.1.land](../bbugyi200.athena.sase-252.1.8.1.land/README.md) | descendant | waiting |
+| [sase-252.1.8.1.land](../../sessions/bbugyi200.athena.sase-252.1.8.1.land.md) (session · 3) | descendant | active 2, completed 1 |
 | [sase-252.1.1](../bbugyi200.athena.sase-252.1.1/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.10](../bbugyi200.athena.sase-252.1.10/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.11](../bbugyi200.athena.sase-252.1.11/README.md) | sase-252.1 hood | waiting |
