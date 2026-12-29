@@ -60,6 +60,10 @@
 | [sase-252.1.8.1.6](../../sessions/bbugyi200.athena.sase-252.1.8.1.6.md) (session · 3) | sase-252.1 hood | completed 3 |
 | [sase-252.1.8.1.7](../bbugyi200.athena.sase-252.1.8.1.7/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8.1.land](../../sessions/bbugyi200.athena.sase-252.1.8.1.land.md) (session · 3) | sase-252.1 hood | completed 3 |
-| [sase-252.1.9](../../sessions/bbugyi200.athena.sase-252.1.9.md) (session · 3) | sase-252.1 hood | active 2, completed 1 |
+| [sase-252.1.9](../../sessions/bbugyi200.athena.sase-252.1.9.md) (session · 3) | sase-252.1 hood | active 1, completed 2 |
+| [sase-252.1.9.1.1](../bbugyi200.athena.sase-252.1.9.1.1/README.md) | sase-252.1 hood | active |
+| [sase-252.1.9.1.2](../bbugyi200.athena.sase-252.1.9.1.2/README.md) | sase-252.1 hood | completed |
+| [sase-252.1.9.1.3](../bbugyi200.athena.sase-252.1.9.1.3/README.md) | sase-252.1 hood | waiting |
+| [sase-252.1.9.1.land](../bbugyi200.athena.sase-252.1.9.1.land/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.land](../bbugyi200.athena.sase-252.1.land/README.md) | sase-252.1 hood | waiting |
 | [sase-252.](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) | ancestor hood | — |
