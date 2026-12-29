@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.10
 
-**Global name:** `bbugyi200.athena.sase-252.1.10` · **State:** waiting · **Source run:** `run-6df3f007946161f2f121de0d9c1c04e9`
+**Global name:** `bbugyi200.athena.sase-252.1.10` · **State:** completed · **Source run:** `run-6df3f007946161f2f121de0d9c1c04e9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -12,12 +12,18 @@
 - Epic: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226113956
-- Commits: 0
+- Timing: 2026-12-29T04:44:07.448692+00:00 → 2026-12-29T08:39:40.268768+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ad8f0cb`](https://github.com/sase-org/sase/commit/ad8f0cb65700f3349a64de2d257b6279c44c1b59) | fix(reboot): prove recovery with real restarts and fix what they found | 2026-12-29 03:38:07 EST |
 
 ## Neighbors
 
