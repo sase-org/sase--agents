@@ -1,7 +1,7 @@
 - **AGENTS:**
   - [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md)
 
-%queue(weight=1) #fork:sase-26h.1.5--3 %model:opus@high
+%queue(weight=1) #fork:sase-26h.1.5--5 %model:opus@high
 
 %macros_enabled:false
 
@@ -22,11 +22,11 @@ just check
 |              |                                                                                                                                                                                                                                                                                              |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Outcome**  | FAILED — exit 1                                                                                                                                                                                                                                                                              |
-| **Started**  | 2026-12-29T01:36:00.374445+00:00                                                                                                                                                                                                                                                             |
-| **Finished** | 2026-12-29T03:08:07.560497Z                                                                                                                                                                                                                                                                  |
-| **Elapsed**  | 1h 31m 19s of a 3h 0m 0s budget                                                                                                                                                                                                                                                              |
-| **Output**   | 201 KiB · evidence refs: `file:monitor-diagnostic-manifest:zhtmkgrm0jzm`, `file:monitor-retained-log:zhtmkgrm0jzm`, `file:monitor-stage:test-scoped-326401-1798513684932170429-8949acab` · raw output omitted: `failed_diagnostics` · full log: `sase monitor show zhtmkgrm0jzm --all-lines` |
-| **Tool run** | sase tool show 2f3880d9608acb4c8b42a3882b2bff77                                                                                                                                                                                                                                              |
+| **Started**  | 2026-12-29T05:52:42.448182+00:00                                                                                                                                                                                                                                                             |
+| **Finished** | 2026-12-29T07:06:06.962005Z                                                                                                                                                                                                                                                                  |
+| **Elapsed**  | 1h 11m 57s of a 3h 0m 0s budget                                                                                                                                                                                                                                                              |
+| **Output**   | 149 KiB · evidence refs: `file:monitor-diagnostic-manifest:pcjmxk0xm4rp`, `file:monitor-retained-log:pcjmxk0xm4rp`, `file:monitor-stage:test-scoped-759988-1798527964127787639-8949acab` · raw output omitted: `failed_diagnostics` · full log: `sase monitor show pcjmxk0xm4rp --all-lines` |
+| **Tool run** | sase tool show 13e31fee2f471df4ce88049feddd5e54                                                                                                                                                                                                                                              |
 
 **Why this was monitored:** Verify before host completion
 
@@ -35,10 +35,10 @@ just check
 verdict: new_failures — 1 NEW; exit 1
 
 NEW test (scoped): FAILED
-tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget
-— recorded evidence; possible owner sase-1ai KNOWN 0; FLAKY 0
+tests/ace/tui/modals/test_bead_preview_modal.py::test_close_discards_delayed_load —
+recorded evidence; possible owner sase-1t6 KNOWN 0; FLAKY 0
 
-sase tool show 2f3880d9608acb4c8b42a3882b2bff77 -j
+sase tool show 13e31fee2f471df4ce88049feddd5e54 -j
 
 ## Selected diagnostics
 
@@ -48,9 +48,7 @@ sase tool show 2f3880d9608acb4c8b42a3882b2bff77 -j
 
 ```text
 == test (scoped) (failed exit 1) ==
-[counts: output_bytes=146247, output_lines=1607, retained_bytes=146247]
-[validate_sase_core_rs_version] sase-core checkout is ahead of sase's compatibility window: source version 0.47.4 from /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/linked/sase-core/Cargo.toml does not satisfy `sase`'s `sase-core-rs==0.44.2` dependency in pyproject.toml. No action is needed: editable installs build from the checkout regardless, and `tools/ratchet_core_pin` moves the published pin on the release branch at release time.
-[setup] Note: the sase-core checkout is ahead of the published sase-core-rs pin in pyproject.toml; dev installs build from /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11/sase/repos/linked/sase-core regardless. This is normal — the release-branch reconciler ratchets the published pin at release time, so no action is needed here.
+[counts: output_bytes=144137, output_lines=1586, retained_bytes=144137]
 .venv/bin/python tools/setup_required_plugins
 [setup] Installing required plugin sase-github>=0.2.5.
 [setup] Installing required plugin sase-research-artifacts>=0.2.0.
@@ -60,7 +58,7 @@ sase tool show 2f3880d9608acb4c8b42a3882b2bff77 -j
 └───────────────────────────────────────────────────────┘
 
 ---------- Running diff-scoped pytest selection... ----------
-test selection escalated to the full suite (rules: core-identity-changed, src-data-asset); 6605 test files in scope
+test selection escalated to the full suite (rules: core-identity-changed, src-data-asset); 6607 test files in scope
 coverage contexts: not consulted — the run escalates to the full suite, so ground truth had nothing to add
 escalating to the governed full test lane (rules: core-identity-changed, src-data-asset)
 ============================= test session starts ==============================
@@ -70,19 +68,19 @@ configfile: pyproject.toml
 testpaths: tests
 plugins: platformdirs-4.14.9, cov-7.1.0, hypothesis-6.167.1, asyncio-1.4.0, inline-snapshot-0.35.4, xdist-3.8.0, mock-3.15.1
 asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-created: 12/12 workers
-12 workers [73030 items]
+created: 10/10 workers
+10 workers [73091 items]
 
 ........................................................................ [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
+.....................................................sssss.............. [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
 ........................................................................ [  0%]
-........................................................................ [  0%]
 ........................................................................ [  1%]
 ........................................................................ [  1%]
 ........................................................................ [  1%]
@@ -102,7 +100,7 @@ created: 12/12 workers
 ........................................................................ [  2%]
 ........................................................................ [  2%]
 ........................................................................ [  2%]
-........................................................................ [  2%]
+..............s......................................................... [  2%]
 ........................................................................ [  3%]
 ........................................................................ [  3%]
 ........................................................................ [  3%]
@@ -145,7 +143,17 @@ created: 12/12 workers
 ........................................................................ [  6%]
 ........................................................................ [  6%]
 ........................................................................ [  7%]
-......
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+.....................
 
 ```
 
