@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-27k
 
-**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 4
+**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,5 +12,5 @@
 | [sase-27k.plan](../../../../../../agents/bbugyi200.athena.sase-27k.plan/README.md) | waiting | opus / claude | 20261229122926 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.plan/prompt.md) |
 | [sase-27k.cdx](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-29T17:30:52.193341+00:00 → 2026-12-29T17:43:09.082588+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/chat.md) |
 | [sase-27k.final](../../../../../../agents/bbugyi200.athena.sase-27k.final/README.md) | waiting | opus / claude | 20261229122923 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.final/prompt.md) |
-| [sase-27k.gem](../../../../../../agents/bbugyi200.athena.sase-27k.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-29T17:31:23.600525+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.gem/prompt.md) |
+| [sase-27k.gem](../../../../../../agents/bbugyi200.athena.sase-27k.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T17:31:23.600525+00:00 → 2026-12-29T17:46:32.766939+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.gem/chat.md) |
 | [sase-27k.linker](../../../../../../agents/bbugyi200.athena.sase-27k.linker/README.md) | waiting | opus / claude | 20261229122925 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.linker/prompt.md) |

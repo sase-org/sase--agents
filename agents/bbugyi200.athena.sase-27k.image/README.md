@@ -24,7 +24,7 @@
 | [sase-27k.cdx](../bbugyi200.athena.sase-27k.cdx/README.md) | sase-27k hood | completed |
 | [sase-27k.cld](../bbugyi200.athena.sase-27k.cld/README.md) | sase-27k hood | completed |
 | [sase-27k.final](../bbugyi200.athena.sase-27k.final/README.md) | sase-27k hood | waiting |
-| [sase-27k.gem](../bbugyi200.athena.sase-27k.gem/README.md) | sase-27k hood | active |
+| [sase-27k.gem](../bbugyi200.athena.sase-27k.gem/README.md) | sase-27k hood | completed |
 | [sase-27k.grk](../bbugyi200.athena.sase-27k.grk/README.md) | sase-27k hood | completed |
 | [sase-27k.linker](../bbugyi200.athena.sase-27k.linker/README.md) | sase-27k hood | waiting |
 | [sase-27k.plan](../bbugyi200.athena.sase-27k.plan/README.md) | sase-27k hood | waiting |

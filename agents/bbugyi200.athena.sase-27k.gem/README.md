@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-27k](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) / sase-27k.gem
 
-**Global name:** `bbugyi200.athena.sase-27k.gem` · **State:** active · **Source run:** `run-c1bb21f991419d7e7077d55d75182f88`
+**Global name:** `bbugyi200.athena.sase-27k.gem` · **State:** completed · **Source run:** `run-c1bb21f991419d7e7077d55d75182f88`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-27k
 
@@ -10,12 +10,31 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-29T17:31:23.600525+00:00
+- Timing: 2026-12-29T17:31:23.600525+00:00 → 2026-12-29T17:46:32.766939+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/cross\_project\_audited\_memory\_reads\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229122922/cross\_project\_audited\_memory\_reads\_\_gem-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/cross_project_audited_memory_reads__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261229122922/cross_project_audited_memory_reads__gem-2cec2c75ff7b.md
+  ref: file:explicit:06a2d2ca6c21d12201dbaf5d
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_23/sase/repos/research/202612/cross_project_audited_memory_reads__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
