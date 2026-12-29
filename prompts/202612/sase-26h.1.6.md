@@ -1,7 +1,7 @@
 - **AGENTS:**
   - [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md)
 
-%queue(weight=1) #fork:sase-26h.1.6--2 %model:opus@high
+%queue(weight=1) #fork:sase-26h.1.6--4 %model:opus@high
 
 %macros_enabled:false
 
@@ -22,14 +22,14 @@ just check
 |              |                                                                                                                                                                                                                                                                                               |
 | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Outcome**  | FAILED — exit 1                                                                                                                                                                                                                                                                               |
-| **Started**  | 2026-12-29T13:57:45.535172+00:00                                                                                                                                                                                                                                                              |
-| **Finished** | 2026-12-29T15:46:50.095940Z                                                                                                                                                                                                                                                                   |
-| **Elapsed**  | 1h 48m 11s of a 3h 0m 0s budget                                                                                                                                                                                                                                                               |
-| **Output**   | 150 KiB · evidence refs: `file:monitor-diagnostic-manifest:9ztbx43hf1k8`, `file:monitor-retained-log:9ztbx43hf1k8`, `file:monitor-stage:test-scoped-4004558-1798559205983998826-8949acab` · raw output omitted: `failed_diagnostics` · full log: `sase monitor show 9ztbx43hf1k8 --all-lines` |
-| **Tool run** | sase tool show 11a75159f291f5167649a9aafaec5027                                                                                                                                                                                                                                               |
+| **Started**  | 2026-12-29T18:18:47.115908+00:00                                                                                                                                                                                                                                                              |
+| **Finished** | 2026-12-29T18:54:43.069636Z                                                                                                                                                                                                                                                                   |
+| **Elapsed**  | 35m 6s of a 3h 0m 0s budget                                                                                                                                                                                                                                                                   |
+| **Output**   | 148 KiB · evidence refs: `file:monitor-diagnostic-manifest:j7vh099wgxbm`, `file:monitor-retained-log:j7vh099wgxbm`, `file:monitor-stage:test-scoped-3705111-1798570480023900983-8949acab` · raw output omitted: `failed_diagnostics` · full log: `sase monitor show j7vh099wgxbm --all-lines` |
+| **Tool run** | sase tool show f71033c44b49192d0097058c3c7039a2                                                                                                                                                                                                                                               |
 
-**Why this was monitored:** Verify before host completion; the last attempt spent its
-whole hour queued for a check slot
+**Why this was monitored:** Verify before host completion; the last run passed but the
+commit hit a rebase conflict, now resolved
 
 ## Failure triage
 
@@ -38,7 +38,7 @@ verdict: undetermined — 1 UNKNOWN; exit 1
 UNKNOWN test (scoped): error: recipe `test-scoped` failed on line 779 with exit code 1 —
 extractor_generic; no owner KNOWN 0; FLAKY 0
 
-sase tool show 11a75159f291f5167649a9aafaec5027 -j
+sase tool show f71033c44b49192d0097058c3c7039a2 -j
 
 ## Selected diagnostics
 
@@ -48,7 +48,7 @@ sase tool show 11a75159f291f5167649a9aafaec5027 -j
 
 ```text
 == test (scoped) (failed exit 1) ==
-[counts: output_bytes=144603, output_lines=1592, retained_bytes=144603]
+[counts: output_bytes=142966, output_lines=1562, retained_bytes=142966]
 .venv/bin/python tools/setup_required_plugins
 [setup] Installing required plugin sase-github>=0.2.5.
 [setup] Installing required plugin sase-research-artifacts>=0.2.0.
@@ -58,9 +58,9 @@ sase tool show 11a75159f291f5167649a9aafaec5027 -j
 └───────────────────────────────────────────────────────┘
 
 ---------- Running diff-scoped pytest selection... ----------
-test selection escalated to the full suite (rules: justfile); 6615 test files in scope
+test selection escalated to the full suite (rules: core-identity-changed, justfile); 6628 test files in scope
 coverage contexts: not consulted — the run escalates to the full suite, so ground truth had nothing to add
-escalating to the governed full test lane (rules: justfile)
+escalating to the governed full test lane (rules: core-identity-changed, justfile)
 ============================= test session starts ==============================
 platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.6.0
 rootdir: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_11
@@ -68,8 +68,8 @@ configfile: pyproject.toml
 testpaths: tests
 plugins: platformdirs-4.14.9, cov-7.1.0, hypothesis-6.167.1, asyncio-1.4.0, inline-snapshot-0.35.4, xdist-3.8.0, mock-3.15.1
 asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-created: 8/8 workers
-8 workers [73244 items]
+created: 12/12 workers
+12 workers [73530 items]
 
 ........................................................................ [  0%]
 ........................................................................ [  0%]
@@ -121,7 +121,7 @@ created: 8/8 workers
 ........................................................................ [  4%]
 ........................................................................ [  4%]
 ........................................................................ [  4%]
-........................................................................ [  5%]
+........................................................................ [  4%]
 ........................................................................ [  5%]
 ........................................................................ [  5%]
 ........................................................................ [  5%]
@@ -153,8 +153,7 @@ created: 8/8 workers
 ........................................................................ [  7%]
 ........................................................................ [  7%]
 ........................................................................ [  8%]
-........................................................................ [  8%]
-..
+.................................
 
 ```
 
