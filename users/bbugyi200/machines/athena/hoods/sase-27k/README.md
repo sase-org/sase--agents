@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-27k
 
-**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 19 · **Sessions:** 1 · **States:** active 1, completed 11, waiting 7
+**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 19 · **Sessions:** 1 · **States:** completed 12, waiting 7
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -24,4 +24,4 @@
 | [sase-27k.linker](../../../../../../agents/bbugyi200.athena.sase-27k.linker/README.md) | completed | opus / claude | 2026-12-29T18:09:01.029238+00:00 → 2026-12-29T18:14:15.277607+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.linker/chat.md) |
 | [sase-27k.plan--mon](../../../../../../sessions/bbugyi200.athena.sase-27k.plan.md#member-mon) | completed | opus / claude | 2026-12-29T18:13:32.036089+00:00 → 2026-12-29T18:18:29.674773+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-27k.plan--mon/chat.md) |
 | [sase-27k.1.1](../../../../../../agents/bbugyi200.athena.sase-27k.1.1/README.md) | completed | opus / claude | 2026-12-29T18:17:07.520438+00:00 → 2026-12-29T19:07:58.124020+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.1.1/chat.md) |
-| [sase-27k.1.2](../../../../../../agents/bbugyi200.athena.sase-27k.1.2/README.md) | active | opus / claude | 2026-12-29T18:16:58.381275+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.1.2/prompt.md) |
+| [sase-27k.1.2](../../../../../../agents/bbugyi200.athena.sase-27k.1.2/README.md) | completed | opus / claude | 2026-12-29T18:16:58.381275+00:00 → 2026-12-29T19:37:02.788371+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.1.2/chat.md) |
