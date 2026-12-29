@@ -2102,7 +2102,7 @@
 | [sase-26z](hoods/sase-26z/README.md) | 4 | 1 | completed 4 |
 | [sase-27f](hoods/sase-27f/README.md) | 1 | 0 | completed 1 |
 | [sase-27h](hoods/sase-27h/README.md) | 8 | 1 | completed 7, failed 1 |
-| [sase-27k](hoods/sase-27k/README.md) | 19 | 1 | completed 12, waiting 7 |
+| [sase-27k](hoods/sase-27k/README.md) | 19 | 1 | completed 13, waiting 6 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |
