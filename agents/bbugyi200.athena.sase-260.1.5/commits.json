@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-645859e0a936fe9d52f28cabd9d4e3ba"}
+{"commits":[{"committed_at":1798545680,"sha":"6196901933631f6afe125c1df64a412a1a9d5f5d","subject":"feat(project): offer configured projects in the + menu and completions"}],"schema_version":2,"source_run_id":"run-645859e0a936fe9d52f28cabd9d4e3ba"}

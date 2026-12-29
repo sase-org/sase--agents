@@ -50,7 +50,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-260.1.2](../bbugyi200.athena.sase-260.1.2/README.md) | descendant | completed |
 | [sase-260.1.3](../bbugyi200.athena.sase-260.1.3/README.md) | descendant | completed |
 | [sase-260.1.4](../bbugyi200.athena.sase-260.1.4/README.md) | descendant | completed |
-| [sase-260.1.5](../bbugyi200.athena.sase-260.1.5/README.md) | descendant | waiting |
+| [sase-260.1.5](../bbugyi200.athena.sase-260.1.5/README.md) | descendant | completed |
 | [sase-260.1.6](../bbugyi200.athena.sase-260.1.6/README.md) | descendant | completed |
 | [sase-260.1.7](../bbugyi200.athena.sase-260.1.7/README.md) | descendant | waiting |
 | [sase-260.1.land](../bbugyi200.athena.sase-260.1.land/README.md) | descendant | waiting |
