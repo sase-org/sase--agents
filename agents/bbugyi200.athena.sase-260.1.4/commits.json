@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-a652f8bde60760c3e39e20fe861e2596"}
+{"commits":[{"committed_at":1798538531,"sha":"dbf9868f53c57c735428b8ca4ceaed65abb32519","subject":"feat(project): set configured projects up when a launch names them"}],"schema_version":2,"source_run_id":"run-adab3d64893f1cdca9024005dc4b84ea"}

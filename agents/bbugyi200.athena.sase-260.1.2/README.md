@@ -13,7 +13,7 @@
 - Model: gpt-6.3-astra
 - Provider: codex
 - Timing: 2026-12-28T09:03:42.284506+00:00 → 2026-12-28T12:33:30.962501+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,6 +24,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | sase | [`eeb8468`](https://github.com/sase-org/sase/commit/eeb8468b9c431e952046802dd083460722441fb5) | feat(reboot): recover interrupted working turns after boot | 2026-12-28 05:57:58 EST |
+| sase | [`296a8cf`](https://github.com/sase-org/sase/commit/296a8cf101139f0e4d5817acff557d613394b219) | feat(project): support configured projects across machines | 2026-12-28 07:30:44 EST |
 
 ## Neighbors
 
@@ -32,7 +33,7 @@
 | [sase-260](../../sessions/bbugyi200.athena.sase-260.md) (session · 4) | ancestor | completed 4 |
 | [sase-260.1.1](../bbugyi200.athena.sase-260.1.1/README.md) | sase-260.1 hood | completed |
 | [sase-260.1.3](../bbugyi200.athena.sase-260.1.3/README.md) | sase-260.1 hood | completed |
-| [sase-260.1.4](../bbugyi200.athena.sase-260.1.4/README.md) | sase-260.1 hood | waiting |
+| [sase-260.1.4](../bbugyi200.athena.sase-260.1.4/README.md) | sase-260.1 hood | completed |
 | [sase-260.1.5](../bbugyi200.athena.sase-260.1.5/README.md) | sase-260.1 hood | waiting |
 | [sase-260.1.6](../bbugyi200.athena.sase-260.1.6/README.md) | sase-260.1 hood | waiting |
 | [sase-260.1.7](../bbugyi200.athena.sase-260.1.7/README.md) | sase-260.1 hood | waiting |

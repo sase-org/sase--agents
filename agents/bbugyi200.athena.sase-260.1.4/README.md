@@ -2,22 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-260](../../users/bbugyi200/machines/athena/hoods/sase-260/README.md) / sase-260.1.4
 
-**Global name:** `bbugyi200.athena.sase-260.1.4` · **State:** waiting · **Source run:** `run-a652f8bde60760c3e39e20fe861e2596`
+**Global name:** `bbugyi200.athena.sase-260.1.4` · **State:** completed · **Source run:** `run-adab3d64893f1cdca9024005dc4b84ea`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-260
 
 ## Summary
 
 - Bead: [sase-260.1.4](https://github.com/sase-org/sase--beads/blob/main/pages/sase-260/sase-260.1.4.md)
-- Epic: [sase-260.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-260/sase-260.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261227155055
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T07:02:14.679966+00:00 → 2026-12-29T10:03:18.502040+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`dbf9868`](https://github.com/sase-org/sase/commit/dbf9868f53c57c735428b8ca4ceaed65abb32519) | feat(project): set configured projects up when a launch names them | 2026-12-29 05:02:11 EST |
 
 ## Neighbors
 
