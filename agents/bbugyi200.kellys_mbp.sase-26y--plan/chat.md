@@ -4,6 +4,12 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-26y
 
+## Linked Chats
+
+- **1. ** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_26y-261228_203801.md`
+- 2. --cdx — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_26y__cdx-261228_203801.md`
+- 3. --final — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_26y__final-261228_203801.md`
+
 ## Pipe Hand-off
 
 # Pipe hand-off
