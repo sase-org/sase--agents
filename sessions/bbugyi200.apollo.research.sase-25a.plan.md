@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `research.sase-25a` · Members: 2 · Bead: [s
 
 ```mermaid
 flowchart TD
-  n0["research.sase-25a.plan--gate [active]"]
+  n0["research.sase-25a.plan--gate [dismissed]"]
   n1["research.sase-25a.plan--plan [completed]"]
   n0 --> n1
 ```
@@ -17,7 +17,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-gate"></a>gate | research.sase-25a.plan--gate | active | opus / claude | 2026-12-27T01:00:06.521111+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.sase-25a.plan--gate | dismissed | opus / claude | 2026-12-26T20:50:51.369648 → 2026-12-26T20:50:59 | 0 | — | — |
 | <a id="member-plan"></a>plan | research.sase-25a.plan--plan | completed | opus / claude | 2026-12-27T00:42:25.168690+00:00 → 2026-12-27T01:00:16.256825+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.sase-25a.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.sase-25a.plan--plan/chat.md) |
 
 ## Neighbors
