@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-264.1.2](../../sessions/bbugyi200.athena.sase-264.1.2.md) (session · 25) | sase-264 hood | completed 21, failed 4 |
 | [sase-264.1.3](../../sessions/bbugyi200.athena.sase-264.1.3.md) (session · 7) | sase-264 hood | completed 7 |
 | [sase-264.1.4](../../sessions/bbugyi200.athena.sase-264.1.4.md) (session · 4) | sase-264 hood | completed 3, failed 1 |
-| [sase-264.1.5](../bbugyi200.athena.sase-264.1.5/README.md) | sase-264 hood | waiting |
+| [sase-264.1.5](../../sessions/bbugyi200.athena.sase-264.1.5.md) (session · 5) | sase-264 hood | completed 3, failed 2 |
 | [sase-264.1.land](../bbugyi200.athena.sase-264.1.land/README.md) | sase-264 hood | waiting |
 | [sase-264.cld](../bbugyi200.athena.sase-264.cld/README.md) | sase-264 hood | completed |
 | [sase-264.final](../bbugyi200.athena.sase-264.final/README.md) | sase-264 hood | completed |
