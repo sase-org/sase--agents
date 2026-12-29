@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-27k
 
-**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.athena.sase-27k` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-27k.cld](../../../../../../agents/bbugyi200.athena.sase-27k.cld/README.md) | completed | opus / claude | 2026-12-29T17:31:00.683711+00:00 → 2026-12-29T17:42:56.525939+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.cld/chat.md) |
-| [sase-27k.image](../../../../../../agents/bbugyi200.athena.sase-27k.image/README.md) | waiting | gpt-6.3-astra / codex | 20261229122924 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.image/prompt.md) |
+| [sase-27k.image](../../../../../../agents/bbugyi200.athena.sase-27k.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-29T17:59:55.402747+00:00 → 2026-12-29T18:08:24.408052+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.image/chat.md) |
 | [sase-27k.grk](../../../../../../agents/bbugyi200.athena.sase-27k.grk/README.md) | completed | grok-4.7 / grok | 2026-12-29T17:31:11.164037+00:00 → 2026-12-29T17:44:32.437963+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.grk/chat.md) |
 | [sase-27k.plan](../../../../../../agents/bbugyi200.athena.sase-27k.plan/README.md) | waiting | opus / claude | 20261229122926 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.plan/prompt.md) |
 | [sase-27k.cdx](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-29T17:30:52.193341+00:00 → 2026-12-29T17:43:09.082588+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-27k.cdx/chat.md) |

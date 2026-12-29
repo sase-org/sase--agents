@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-27k](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) / sase-27k.image
 
-**Global name:** `bbugyi200.athena.sase-27k.image` · **State:** waiting · **Source run:** `run-0b2d8fa7f374edaf3c4d7325e1d69b36`
+**Global name:** `bbugyi200.athena.sase-27k.image` · **State:** completed · **Source run:** `run-0b2d8fa7f374edaf3c4d7325e1d69b36`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-27k
 
@@ -10,12 +10,42 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261229122924
+- Timing: 2026-12-29T17:59:55.402747+00:00 → 2026-12-29T18:08:24.408052+00:00
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: diagrams:202612/cross\_project\_memory\_reads/cross\_project\_memory\_reads.diagrams.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229122924/cross\_project\_mem… |
+| `diagrams` | {considered: 12, count: 3, manifest: 202612/cross\_project\_memory\_reads/cross\_project\_memory\_reads.diagrams.md, source\_ref: file:explicit:f11b952735b649b78356e645, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: diagrams:202612/cross_project_memory_reads/cross_project_memory_reads.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261229122924/cross_project_memory_reads.diagrams-fe8ee239a145.md
+  ref: file:explicit:3e73f29e028a6f855049e9e6
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15/sase/repos/research/202612/cross_project_memory_reads/cross_project_memory_reads.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 12
+count: 3
+manifest: 202612/cross_project_memory_reads/cross_project_memory_reads.diagrams.md
+source_ref: file:explicit:f11b952735b649b78356e645
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

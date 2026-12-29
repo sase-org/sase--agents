@@ -26,5 +26,5 @@
 | [sase-27k.final](../bbugyi200.athena.sase-27k.final/README.md) | sase-27k hood | completed |
 | [sase-27k.gem](../bbugyi200.athena.sase-27k.gem/README.md) | sase-27k hood | completed |
 | [sase-27k.grk](../bbugyi200.athena.sase-27k.grk/README.md) | sase-27k hood | completed |
-| [sase-27k.image](../bbugyi200.athena.sase-27k.image/README.md) | sase-27k hood | waiting |
+| [sase-27k.image](../bbugyi200.athena.sase-27k.image/README.md) | sase-27k hood | completed |
 | [sase-27k.plan](../bbugyi200.athena.sase-27k.plan/README.md) | sase-27k hood | waiting |
