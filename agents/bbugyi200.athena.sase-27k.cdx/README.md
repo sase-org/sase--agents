@@ -40,10 +40,19 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-27k.1.1](../bbugyi200.athena.sase-27k.1.1/README.md) | sase-27k hood | active |
+| [sase-27k.1.2](../bbugyi200.athena.sase-27k.1.2/README.md) | sase-27k hood | active |
+| [sase-27k.1.3](../bbugyi200.athena.sase-27k.1.3/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.4](../bbugyi200.athena.sase-27k.1.4/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.6](../bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.8](../bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.land](../bbugyi200.athena.sase-27k.1.land/README.md) | sase-27k hood | waiting |
 | [sase-27k.cld](../bbugyi200.athena.sase-27k.cld/README.md) | sase-27k hood | completed |
 | [sase-27k.final](../bbugyi200.athena.sase-27k.final/README.md) | sase-27k hood | completed |
 | [sase-27k.gem](../bbugyi200.athena.sase-27k.gem/README.md) | sase-27k hood | completed |
 | [sase-27k.grk](../bbugyi200.athena.sase-27k.grk/README.md) | sase-27k hood | completed |
 | [sase-27k.image](../bbugyi200.athena.sase-27k.image/README.md) | sase-27k hood | completed |
-| [sase-27k.linker](../bbugyi200.athena.sase-27k.linker/README.md) | sase-27k hood | waiting |
-| [sase-27k.plan](../bbugyi200.athena.sase-27k.plan/README.md) | sase-27k hood | waiting |
+| [sase-27k.linker](../bbugyi200.athena.sase-27k.linker/README.md) | sase-27k hood | completed |
+| [sase-27k.plan](../../sessions/bbugyi200.athena.sase-27k.plan.md) (session · 3) | sase-27k hood | completed 3 |
