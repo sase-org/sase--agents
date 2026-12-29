@@ -28,9 +28,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-264.1.1](../agents/bbugyi200.athena.sase-264.1.1/README.md) | sase-264 hood | completed |
-| [sase-264.1.2](bbugyi200.athena.sase-264.1.2.md) (session · 12) | sase-264 hood | active 1, completed 10, failed 1 |
-| [sase-264.1.3](../agents/bbugyi200.athena.sase-264.1.3/README.md) | sase-264 hood | waiting |
-| [sase-264.1.4](../agents/bbugyi200.athena.sase-264.1.4/README.md) | sase-264 hood | waiting |
+| [sase-264.1.2](bbugyi200.athena.sase-264.1.2.md) (session · 25) | sase-264 hood | completed 21, failed 4 |
+| [sase-264.1.3](bbugyi200.athena.sase-264.1.3.md) (session · 7) | sase-264 hood | completed 7 |
+| [sase-264.1.4](bbugyi200.athena.sase-264.1.4.md) (session · 4) | sase-264 hood | completed 3, failed 1 |
 | [sase-264.1.5](../agents/bbugyi200.athena.sase-264.1.5/README.md) | sase-264 hood | waiting |
 | [sase-264.1.land](../agents/bbugyi200.athena.sase-264.1.land/README.md) | sase-264 hood | waiting |
 | [sase-264.cdx](../agents/bbugyi200.athena.sase-264.cdx/README.md) | sase-264 hood | completed |

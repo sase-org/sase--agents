@@ -41,9 +41,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [sase-264.1.1](../bbugyi200.athena.sase-264.1.1/README.md) | sase-264 hood | completed |
-| [sase-264.1.2](../../sessions/bbugyi200.athena.sase-264.1.2.md) (session · 12) | sase-264 hood | active 1, completed 10, failed 1 |
-| [sase-264.1.3](../bbugyi200.athena.sase-264.1.3/README.md) | sase-264 hood | waiting |
-| [sase-264.1.4](../bbugyi200.athena.sase-264.1.4/README.md) | sase-264 hood | waiting |
+| [sase-264.1.2](../../sessions/bbugyi200.athena.sase-264.1.2.md) (session · 25) | sase-264 hood | completed 21, failed 4 |
+| [sase-264.1.3](../../sessions/bbugyi200.athena.sase-264.1.3.md) (session · 7) | sase-264 hood | completed 7 |
+| [sase-264.1.4](../../sessions/bbugyi200.athena.sase-264.1.4.md) (session · 4) | sase-264 hood | completed 3, failed 1 |
 | [sase-264.1.5](../bbugyi200.athena.sase-264.1.5/README.md) | sase-264 hood | waiting |
 | [sase-264.1.land](../bbugyi200.athena.sase-264.1.land/README.md) | sase-264 hood | waiting |
 | [sase-264.cdx](../bbugyi200.athena.sase-264.cdx/README.md) | sase-264 hood | completed |
