@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26s](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) / sase-26s.1.2
 
-**Global name:** `bbugyi200.athena.sase-26s.1.2` · **State:** active · **Source run:** `run-16dc7c62fd25d7cc92f8d971bcff4c6a`
+**Global name:** `bbugyi200.athena.sase-26s.1.2` · **State:** completed · **Source run:** `run-16dc7c62fd25d7cc92f8d971bcff4c6a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26s
 
@@ -12,12 +12,18 @@
 - Epic: [sase-26s.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26s/sase-26s.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T20:56:38.934247+00:00
-- Commits: 0
+- Timing: 2026-12-28T20:56:38.934247+00:00 → 2026-12-29T00:06:51.581678+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`14c5437`](https://github.com/sase-org/sase/commit/14c543784c983e6ab5607f9af4e8a2f531331fff) | perf(process): check macOS processes without starting ps | 2026-12-28 19:05:54 EST |
 
 ## Neighbors
 

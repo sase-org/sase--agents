@@ -2,14 +2,14 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-26s
 
-**Global hood:** `bbugyi200.athena.sase-26s` · **Runs:** 26 · **Sessions:** 3 · **States:** active 2, completed 18, failed 2, waiting 4
+**Global hood:** `bbugyi200.athena.sase-26s` · **Runs:** 26 · **Sessions:** 3 · **States:** active 1, completed 19, failed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-26s.plan--gate](../../../../../../sessions/bbugyi200.athena.sase-26s.plan.md#member-gate) | completed | opus / claude | 2026-12-28T20:52:27.473266+00:00 → 2026-12-28T20:53:19.534913+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-26s.plan--gate/chat.md) |
 | [sase-26s.1.4--plan](../../../../../../sessions/bbugyi200.athena.sase-26s.1.4.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T21:21:24.563936+00:00 → 2026-12-28T21:36:21.348711+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26s.1.4--plan/chat.md) |
 | [sase-26s.1.4--mon](../../../../../../sessions/bbugyi200.athena.sase-26s.1.4.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T21:35:17.883320+00:00 → 2026-12-28T22:10:03.040576+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.sase-26s.1.4--mon/chat.md) |
-| [sase-26s.1.2](../../../../../../agents/bbugyi200.athena.sase-26s.1.2/README.md) | active | opus / claude | 2026-12-28T20:56:38.934247+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.2/prompt.md) |
+| [sase-26s.1.2](../../../../../../agents/bbugyi200.athena.sase-26s.1.2/README.md) | completed | opus / claude | 2026-12-28T20:56:38.934247+00:00 → 2026-12-29T00:06:51.581678+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26s.1.2/chat.md) |
 | [sase-26s.1.1](../../../../../../agents/bbugyi200.athena.sase-26s.1.1/README.md) | completed | opus / claude | 2026-12-28T20:56:49.458339+00:00 → 2026-12-29T00:01:06.366674+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26s.1.1/chat.md) |
 | [sase-26s.1.6](../../../../../../agents/bbugyi200.athena.sase-26s.1.6/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261228155515 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.6/prompt.md) |
 | [sase-26s.1.3--plan](../../../../../../sessions/bbugyi200.athena.sase-26s.1.3.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T20:56:56.657638+00:00 → 2026-12-28T21:16:44.907863+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-26s.1.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-26s.1.3--plan/chat.md) |
