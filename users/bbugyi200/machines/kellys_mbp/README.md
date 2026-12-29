@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / kellys\_mbp
 
-**Project:** sase · **Hoods:** 23 · **Runs:** 324
+**Project:** sase · **Hoods:** 24 · **Runs:** 325
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -25,6 +25,7 @@
 | [sase-10r](hoods/sase-10r/README.md) | 4 | 0 | completed 1, dismissed 3 |
 | [sase-26y](hoods/sase-26y/README.md) | 3 | 1 | active 1, completed 2 |
 | [sase-27n](hoods/sase-27n/README.md) | 3 | 1 | active 1, completed 2 |
+| [sase-27w](hoods/sase-27w/README.md) | 1 | 0 | completed 1 |
 | [sase-w8](hoods/sase-w8/README.md) | 4 | 0 | active 1, dismissed 3 |
 | [sase-ws](hoods/sase-ws/README.md) | 12 | 2 | active 1, completed 1, dismissed 9, failed 1 |
 | [v](hoods/v/README.md) | 13 | 1 | completed 7, failed 6 |
