@@ -8,8 +8,8 @@ Owner: `bbugyi200.kellys_mbp` · Hood: `sase-27n` · Members: 3 · Bead: [sase-2
 
 ```mermaid
 flowchart TD
-  n0["sase-27n--plan [active]"]
-  n1["sase-27n--gem [active]"]
+  n0["sase-27n--plan [completed]"]
+  n1["sase-27n--gem [completed]"]
   n0 --> n1
   n2["sase-27n--cdx [active]"]
   n0 --> n2
@@ -19,8 +19,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | sase-27n--plan | active | opus / claude | 2026-12-29T18:01:23.058661+00:00 | 0 | [Prompt](../agents/bbugyi200.kellys_mbp.sase-27n--plan/prompt.md) | [Chat](../agents/bbugyi200.kellys_mbp.sase-27n--plan/chat.md) |
-| <a id="member-gem"></a>gem | sase-27n--gem | active | gemini-4-neon-xhigh / agy | 2026-12-29T18:43:38.490771+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | sase-27n--plan | completed | opus / claude | 2026-12-29T18:01:23.058661+00:00 → 2026-12-29T18:55:10.911944+00:00 | 0 | [Prompt](../agents/bbugyi200.kellys_mbp.sase-27n--plan/prompt.md) | [Chat](../agents/bbugyi200.kellys_mbp.sase-27n--plan/chat.md) |
+| <a id="member-gem"></a>gem | sase-27n--gem | completed | gemini-4-neon-xhigh / agy | 2026-12-29T18:43:38.490771+00:00 → 2026-12-29T18:55:10.911944+00:00 | 0 | — | [Chat](../agents/bbugyi200.kellys_mbp.sase-27n--gem/chat.md) |
 | <a id="member-cdx"></a>cdx | sase-27n--cdx | active | gpt-6.3-astra / codex | 2026-12-29T18:13:03.726954+00:00 | 0 | — | [Chat](../agents/bbugyi200.kellys_mbp.sase-27n--cdx/chat.md) |
 
 ## Variables
