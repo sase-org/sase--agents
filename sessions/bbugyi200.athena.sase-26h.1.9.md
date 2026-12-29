@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-26h` · Members: 3 · Bead: [sase-26h.1
 ```mermaid
 flowchart TD
   n0["sase-26h.1.9--mon [completed]"]
-  n1["sase-26h.1.9--1 [active]"]
+  n1["sase-26h.1.9--1 [completed]"]
   n0 --> n1
   n2["sase-26h.1.9--plan [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | sase-26h.1.9--mon | completed | opus / claude | 2026-12-29T21:31:17.626016+00:00 → 2026-12-29T22:24:06.439384+00:00 | [1](../agents/bbugyi200.athena.sase-26h.1.9--mon/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-26h.1.9--mon/chat.md) |
-| <a id="member-1"></a>1 | sase-26h.1.9--1 | active | opus / claude | 2026-12-29T22:25:37.985794+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.9--1/prompt.md) | — |
+| <a id="member-1"></a>1 | sase-26h.1.9--1 | completed | opus / claude | 2026-12-29T22:25:37.985794+00:00 → 2026-12-29T22:29:21.167727+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.9--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.9--1/chat.md) |
 | <a id="member-plan"></a>plan | sase-26h.1.9--plan | completed | opus / claude | 2026-12-29T19:33:31.684207+00:00 → 2026-12-29T21:32:21.959955+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.9--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.9--plan/chat.md) |
 
 ## Commits

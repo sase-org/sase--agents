@@ -39,7 +39,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-26h.1.6](bbugyi200.athena.sase-26h.1.6.md) (session · 11) | sase-26h hood | completed 7, failed 4 |
 | [sase-26h.1.7](bbugyi200.athena.sase-26h.1.7.md) (session · 3) | sase-26h hood | active 1, completed 1, failed 1 |
 | [sase-26h.1.8](../agents/bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h hood | completed |
-| [sase-26h.1.9](bbugyi200.athena.sase-26h.1.9.md) (session · 3) | sase-26h hood | active 1, completed 2 |
+| [sase-26h.1.9](bbugyi200.athena.sase-26h.1.9.md) (session · 3) | sase-26h hood | completed 3 |
 | [sase-26h.1.land](../agents/bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h hood | waiting |
 | [sase-26h.cdx](../agents/bbugyi200.athena.sase-26h.cdx/README.md) | sase-26h hood | completed |
 | [sase-26h.cld](../agents/bbugyi200.athena.sase-26h.cld/README.md) | sase-26h hood | completed |
