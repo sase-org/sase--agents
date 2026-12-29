@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-252.1.9.1.1](../agents/bbugyi200.athena.sase-252.1.9.1.1/README.md) | descendant | active |
+| [sase-252.1.9.1.1](../agents/bbugyi200.athena.sase-252.1.9.1.1/README.md) | descendant | completed |
 | [sase-252.1.9.1.2](../agents/bbugyi200.athena.sase-252.1.9.1.2/README.md) | descendant | completed |
 | [sase-252.1.9.1.3](../agents/bbugyi200.athena.sase-252.1.9.1.3/README.md) | descendant | waiting |
 | [sase-252.1.9.1.land](../agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | descendant | waiting |
