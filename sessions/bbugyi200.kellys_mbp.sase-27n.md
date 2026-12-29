@@ -28,6 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Variable | Value |
 |---|---|---|
 | cdx | `artifacts` | \[{kind: markdown, label: research:202612/release\_branch\_merge\_back/release\_branch\_merge\_back\_\_cdx.md, path: /Users/bbugyi/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229131303/release\_branch\_merge\_… |
+| gem | `artifacts` | \[{kind: markdown, label: research:202612/release\_branch\_merge\_back/release\_branch\_merge\_back.md, path: /Users/bbugyi/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229134338/release\_branch\_merge\_back-… |
 | plan | `artifacts` | \[{kind: markdown, label: research:202612/release\_branch\_merge\_back/release\_branch\_merge\_back\_\_cld.md, path: /Users/bbugyi/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229130056/release\_branch\_merge\_… |
 
 #### artifacts
@@ -40,6 +41,18 @@ The diagram is an optional enhancement; the ordered table below contains the sam
   path: /Users/bbugyi/.sase/artifacts/agents/gh_sase-org__sase/20261229131303/release_branch_merge_back__cdx-9fd113a2e3f9.md
   ref: file:explicit:b13e7bcc1bd1a72d94ebf097
   source_path: /Users/bbugyi/Library/Application Support/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/release_branch_merge_back/release_branch_merge_back__cdx.md
+```
+
+#### artifacts
+
+**Role:** `gem`
+
+```yaml
+- kind: markdown
+  label: research:202612/release_branch_merge_back/release_branch_merge_back.md
+  path: /Users/bbugyi/.sase/artifacts/agents/gh_sase-org__sase/20261229134338/release_branch_merge_back-43f04366d3f5.md
+  ref: file:explicit:0e2538e9f90adb543bd89111
+  source_path: /Users/bbugyi/Library/Application Support/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/release_branch_merge_back/release_branch_merge_back.md
 ```
 
 #### artifacts

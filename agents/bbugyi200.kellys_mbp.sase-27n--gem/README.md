@@ -13,3 +13,22 @@
 - Provider: agy
 - Timing: 2026-12-29T18:43:38.490771+00:00
 - Commits: 0
+- Variables: [1](#variables)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/release\_branch\_merge\_back/release\_branch\_merge\_back.md, path: /Users/bbugyi/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229134338/release\_branch\_merge\_back-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/release_branch_merge_back/release_branch_merge_back.md
+  path: /Users/bbugyi/.sase/artifacts/agents/gh_sase-org__sase/20261229134338/release_branch_merge_back-43f04366d3f5.md
+  ref: file:explicit:0e2538e9f90adb543bd89111
+  source_path: /Users/bbugyi/Library/Application Support/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202612/release_branch_merge_back/release_branch_merge_back.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.

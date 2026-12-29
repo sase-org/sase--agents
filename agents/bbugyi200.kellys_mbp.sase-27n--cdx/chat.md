@@ -4,6 +4,12 @@
 - **MODEL:** codex/gpt-6.3-astra
 - **AGENT:** sase-27n--cdx
 
+## Linked Chats
+
+- 1.  — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_27n-261229_130056.md`
+- **2. --cdx** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_27n__cdx-261229_130056.md`
+- 3. --gem — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_27n__gem-261229_130056.md`
+
 ## Pipe Hand-off
 
 # Pipe hand-off
