@@ -2087,7 +2087,7 @@
 | [sase-25q](hoods/sase-25q/README.md) | 4 | 1 | completed 4 |
 | [sase-25r](hoods/sase-25r/README.md) | 12 | 1 | completed 12 |
 | [sase-25z](hoods/sase-25z/README.md) | 4 | 1 | completed 4 |
-| [sase-260](hoods/sase-260/README.md) | 12 | 1 | completed 8, waiting 4 |
+| [sase-260](hoods/sase-260/README.md) | 12 | 1 | completed 9, waiting 3 |
 | [sase-262](hoods/sase-262/README.md) | 14 | 2 | completed 14 |
 | [sase-264](hoods/sase-264/README.md) | 53 | 5 | completed 46, failed 7 |
 | [sase-26a](hoods/sase-26a/README.md) | 4 | 1 | completed 4 |

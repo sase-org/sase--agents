@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-4459e1bd9df75761f93ae3072f3bed33"}
+{"commits":[{"committed_at":1798542975,"sha":"b47cc1db1efa7b9d687b3d5a22a8e54df9f1b632","subject":"feat(tui): list configured projects that are not set up in the Projects tab"}],"schema_version":2,"source_run_id":"run-4459e1bd9df75761f93ae3072f3bed33"}

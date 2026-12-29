@@ -59,6 +59,6 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-260.1.3](../agents/bbugyi200.athena.sase-260.1.3/README.md) | descendant | completed |
 | [sase-260.1.4](../agents/bbugyi200.athena.sase-260.1.4/README.md) | descendant | completed |
 | [sase-260.1.5](../agents/bbugyi200.athena.sase-260.1.5/README.md) | descendant | waiting |
-| [sase-260.1.6](../agents/bbugyi200.athena.sase-260.1.6/README.md) | descendant | waiting |
+| [sase-260.1.6](../agents/bbugyi200.athena.sase-260.1.6/README.md) | descendant | completed |
 | [sase-260.1.7](../agents/bbugyi200.athena.sase-260.1.7/README.md) | descendant | waiting |
 | [sase-260.1.land](../agents/bbugyi200.athena.sase-260.1.land/README.md) | descendant | waiting |
