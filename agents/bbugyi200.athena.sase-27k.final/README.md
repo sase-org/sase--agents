@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-27k](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) / sase-27k.final
 
-**Global name:** `bbugyi200.athena.sase-27k.final` · **State:** waiting · **Source run:** `run-9de829d0e6ebeeccd1780f55e3abb339`
+**Global name:** `bbugyi200.athena.sase-27k.final` · **State:** completed · **Source run:** `run-9de829d0e6ebeeccd1780f55e3abb339`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-27k
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261229122923
+- Timing: 2026-12-29T17:47:26.957599+00:00 → 2026-12-29T17:59:19.865500+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/cross\_project\_memory\_reads/cross\_project\_memory\_reads\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261229122923/cross\_project\_memor… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/cross_project_memory_reads/cross_project_memory_reads__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261229122923/cross_project_memory_reads__final-f94be8e21be0.md
+  ref: file:explicit:f11b952735b649b78356e645
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15/sase/repos/research/202612/cross_project_memory_reads/cross_project_memory_reads__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
