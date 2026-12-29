@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `sase-252` · Members: 3 · Bead: [sase-252.1
 
 ```mermaid
 flowchart TD
-  n0["sase-252.1.8.1.land--code [active]"]
-  n1["sase-252.1.8.1.land--plan [active]"]
+  n0["sase-252.1.8.1.land--code [completed]"]
+  n1["sase-252.1.8.1.land--plan [completed]"]
   n0 --> n1
   n2["sase-252.1.8.1.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-252.1.8.1.land--code | active | gemini-4-neon-xhigh / agy | 2026-12-29T02:57:01.320732+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | sase-252.1.8.1.land--plan | active | opus / claude | 2026-12-29T02:26:44.949886+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-252.1.8.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-252.1.8.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | sase-252.1.8.1.land--code | completed | gemini-4-neon-xhigh / agy | 2026-12-29T02:57:01.320732+00:00 → 2026-12-29T04:50:11.435538+00:00 | [1](../agents/bbugyi200.athena.sase-252.1.8.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-252.1.8.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | sase-252.1.8.1.land--plan | completed | opus / claude | 2026-12-29T02:26:44.949886+00:00 → 2026-12-29T04:50:11.435538+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-252.1.8.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-252.1.8.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-252.1.8.1.land--gate | completed | opus / claude | 2026-12-29T02:54:59.454389+00:00 → 2026-12-29T02:55:13.982422+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-252.1.8.1.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`81c9918`](https://github.com/sase-org/sase/commit/81c991868a17f2efcddc31a783ed20230a834e25) | fix(reboot): wait for settling monitors and exiting runners before ordering | 2026-12-28 23:46:15 EST |
 
 ## Neighbors
 

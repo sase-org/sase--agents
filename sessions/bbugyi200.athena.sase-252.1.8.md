@@ -34,7 +34,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-252.1.8.1.5](../agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | descendant | completed |
 | [sase-252.1.8.1.6](bbugyi200.athena.sase-252.1.8.1.6.md) (session · 3) | descendant | completed 3 |
 | [sase-252.1.8.1.7](../agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | descendant | completed |
-| [sase-252.1.8.1.land](bbugyi200.athena.sase-252.1.8.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [sase-252.1.8.1.land](bbugyi200.athena.sase-252.1.8.1.land.md) (session · 3) | descendant | completed 3 |
 | [sase-252.1.1](../agents/bbugyi200.athena.sase-252.1.1/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.10](../agents/bbugyi200.athena.sase-252.1.10/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.11](../agents/bbugyi200.athena.sase-252.1.11/README.md) | sase-252.1 hood | waiting |
@@ -64,6 +64,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-252.1.7.1.8](../agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.7.1.9](../agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.7.1.land](../agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.9](../agents/bbugyi200.athena.sase-252.1.9/README.md) | sase-252.1 hood | waiting |
+| [sase-252.1.9](bbugyi200.athena.sase-252.1.9.md) (session · 2) | sase-252.1 hood | active 2 |
 | [sase-252.1.land](../agents/bbugyi200.athena.sase-252.1.land/README.md) | sase-252.1 hood | waiting |
 | [sase-252.](../users/bbugyi200/machines/athena/hoods/sase-252/README.md) | ancestor hood | — |

@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-252.1.8.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_252_1_8_1_land__plan-261228_080018.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_252_1_8_1_land__code-261228_080018.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/reboot_waits_for_host_work.md
 
 
