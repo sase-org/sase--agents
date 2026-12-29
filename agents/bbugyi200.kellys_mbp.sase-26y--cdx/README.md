@@ -15,6 +15,10 @@
 - Commits: 0
 - Variables: [1](#variables)
 
+## Files
+
+[Chat](chat.md)
+
 ## Variables
 
 | Variable | Value |
