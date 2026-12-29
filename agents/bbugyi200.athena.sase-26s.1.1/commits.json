@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-193b837589bc56154e084d21e644ddd5"}
+{"commits":[{"committed_at":1798502393,"sha":"4689e119399586558010ad2e9c29025570f47a4c","subject":"fix(bead): rebuild bead caches left on an older schema"}],"schema_version":2,"source_run_id":"run-193b837589bc56154e084d21e644ddd5"}

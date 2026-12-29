@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26s](../../users/bbugyi200/machines/athena/hoods/sase-26s/README.md) / [sase-26s.1.4](../../sessions/bbugyi200.athena.sase-26s.1.4.md) / sase-26s.1.4--mon-0
 
-**Global name:** `bbugyi200.athena.sase-26s.1.4--mon-0` · **State:** active · **Source run:** `run-62af3393a6f8ae6e934c76dc7c536728`
+**Global name:** `bbugyi200.athena.sase-26s.1.4--mon-0` · **State:** failed · **Source run:** `run-62af3393a6f8ae6e934c76dc7c536728`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26s
 
@@ -12,14 +12,18 @@
 - Epic: [sase-26s.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26s/sase-26s.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-28T22:24:05.420158+00:00
+- Timing: 2026-12-28T22:24:05.420158+00:00 → 2026-12-28T22:53:08.952143+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-26s.1.1](../bbugyi200.athena.sase-26s.1.1/README.md) | sase-26s.1 hood | active |
+| [sase-26s.1.1](../bbugyi200.athena.sase-26s.1.1/README.md) | sase-26s.1 hood | completed |
 | [sase-26s.1.2](../bbugyi200.athena.sase-26s.1.2/README.md) | sase-26s.1 hood | active |
 | [sase-26s.1.3](../../sessions/bbugyi200.athena.sase-26s.1.3.md) (session · 4) | sase-26s.1 hood | completed 3, failed 1 |
 | [sase-26s.1.5](../bbugyi200.athena.sase-26s.1.5/README.md) | sase-26s.1 hood | waiting |
