@@ -103,5 +103,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-264.1.3](bbugyi200.athena.sase-264.1.3.md) (session · 7) | sase-264.1 hood | completed 7 |
 | [sase-264.1.4](bbugyi200.athena.sase-264.1.4.md) (session · 4) | sase-264.1 hood | completed 3, failed 1 |
 | [sase-264.1.5](bbugyi200.athena.sase-264.1.5.md) (session · 5) | sase-264.1 hood | completed 3, failed 2 |
-| [sase-264.1.land](../agents/bbugyi200.athena.sase-264.1.land/README.md) | sase-264.1 hood | waiting |
+| [sase-264.1.land](../agents/bbugyi200.athena.sase-264.1.land/README.md) | sase-264.1 hood | completed |
 | [sase-264.](../users/bbugyi200/machines/athena/hoods/sase-264/README.md) | ancestor hood | — |

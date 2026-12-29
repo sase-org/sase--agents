@@ -27,5 +27,5 @@
 | [sase-264.1.2](../../sessions/bbugyi200.athena.sase-264.1.2.md) (session · 25) | sase-264.1 hood | completed 21, failed 4 |
 | [sase-264.1.4](../../sessions/bbugyi200.athena.sase-264.1.4.md) (session · 4) | sase-264.1 hood | completed 3, failed 1 |
 | [sase-264.1.5](../../sessions/bbugyi200.athena.sase-264.1.5.md) (session · 5) | sase-264.1 hood | completed 3, failed 2 |
-| [sase-264.1.land](../bbugyi200.athena.sase-264.1.land/README.md) | sase-264.1 hood | waiting |
+| [sase-264.1.land](../bbugyi200.athena.sase-264.1.land/README.md) | sase-264.1 hood | completed |
 | [sase-264.](../../users/bbugyi200/machines/athena/hoods/sase-264/README.md) | ancestor hood | — |
