@@ -64,7 +64,7 @@
 | [sase-252.1.8.1.4](../bbugyi200.athena.sase-252.1.8.1.4/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8.1.5](../bbugyi200.athena.sase-252.1.8.1.5/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8.1.6](../../sessions/bbugyi200.athena.sase-252.1.8.1.6.md) (session · 3) | sase-252.1 hood | completed 3 |
-| [sase-252.1.8.1.7](../bbugyi200.athena.sase-252.1.8.1.7/README.md) | sase-252.1 hood | waiting |
+| [sase-252.1.8.1.7](../bbugyi200.athena.sase-252.1.8.1.7/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.8.1.land](../bbugyi200.athena.sase-252.1.8.1.land/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.9](../bbugyi200.athena.sase-252.1.9/README.md) | sase-252.1 hood | waiting |
 | [sase-252.1.land](../bbugyi200.athena.sase-252.1.land/README.md) | sase-252.1 hood | waiting |

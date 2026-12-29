@@ -1,7 +1,7 @@
+%auto
 #gh:gh_sase-org__sase
 %id(land, clan=sase-252.1.8.1, bead=sase-252.1.8.1)
 %model:@xlarge
-%auto
 %w(sase-252.1.8.1.1,sase-252.1.8.1.2,sase-252.1.8.1.3,sase-252.1.8.1.4,sase-252.1.8.1.5,sase-252.1.8.1.6,sase-252.1.8.1.7, for_epic=false)
 %w(bead=sase-252.1.8.1.1)
 %w(bead=sase-252.1.8.1.2)
