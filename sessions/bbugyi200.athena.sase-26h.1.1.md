@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-26h.1.10](../agents/bbugyi200.athena.sase-26h.1.10/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.10](bbugyi200.athena.sase-26h.1.10.md) (session · 2) | sase-26h.1 hood | active 1, completed 1 |
 | [sase-26h.1.11](../agents/bbugyi200.athena.sase-26h.1.11/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.12](../agents/bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.13](../agents/bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h.1 hood | waiting |
@@ -42,7 +42,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-26h.1.4](../agents/bbugyi200.athena.sase-26h.1.4/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.5](bbugyi200.athena.sase-26h.1.5.md) (session · 15) | sase-26h.1 hood | completed 9, failed 5, stopped 1 |
 | [sase-26h.1.6](bbugyi200.athena.sase-26h.1.6.md) (session · 11) | sase-26h.1 hood | completed 7, failed 4 |
-| [sase-26h.1.7](../agents/bbugyi200.athena.sase-26h.1.7/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.7](bbugyi200.athena.sase-26h.1.7.md) (session · 2) | sase-26h.1 hood | active 1, completed 1 |
 | [sase-26h.1.8](../agents/bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.9](../agents/bbugyi200.athena.sase-26h.1.9/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.land](../agents/bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h.1 hood | waiting |
