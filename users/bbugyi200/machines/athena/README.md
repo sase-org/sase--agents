@@ -1276,7 +1276,7 @@
 | [ce](hoods/ce/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [cf](hoods/cf/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [cg](hoods/cg/README.md) | 2 | 1 | completed 1, dismissed 1 |
-| [chop](hoods/chop/README.md) | 264 | 6 | active 9, completed 35, dismissed 209, failed 6, waiting 5 |
+| [chop](hoods/chop/README.md) | 264 | 6 | active 9, completed 36, dismissed 209, failed 6, waiting 4 |
 | [ci\_fix](hoods/ci_fix/README.md) | 35 | 0 | dismissed 35 |
 | [cj](hoods/cj/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [cl](hoods/cl/README.md) | 2 | 1 | completed 1, dismissed 1 |
