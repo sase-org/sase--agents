@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798645351,"sha":"6496bc11dea6053aac6cbb036870eb7bec1ec61d","subject":"refactor(tui): split agent info panel into focused modules"}],"schema_version":2,"source_run_id":"run-b1547b5d4808e916ac0c74b660a677b8"}
