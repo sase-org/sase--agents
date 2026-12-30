@@ -56,5 +56,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-286.1.3](../bbugyi200.athena.sase-286.1.3/README.md) | descendant | completed |
 | [sase-286.1.4](../../sessions/bbugyi200.athena.sase-286.1.4.md) (session · 2) | descendant | active 1, completed 1 |
 | [sase-286.1.4](../bbugyi200.athena.sase-286.1.4/README.md) | descendant | completed |
-| [sase-286.1.land](../../sessions/bbugyi200.athena.sase-286.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [sase-286.1.land](../../sessions/bbugyi200.athena.sase-286.1.land.md) (session · 3) | descendant | completed 3 |
 | [sase-286.1.land](../bbugyi200.athena.sase-286.1.land/README.md) | descendant | waiting |

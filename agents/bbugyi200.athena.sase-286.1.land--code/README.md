@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-286](../../users/bbugyi200/machines/athena/hoods/sase-286/README.md) / [sase-286.1.land](../../sessions/bbugyi200.athena.sase-286.1.land.md) / sase-286.1.land--code
 
-**Global name:** `bbugyi200.athena.sase-286.1.land--code` · **State:** active · **Source run:** `run-6df80ca84ea25e5179a31661acf96107`
+**Global name:** `bbugyi200.athena.sase-286.1.land--code` · **State:** completed · **Source run:** `run-6df80ca84ea25e5179a31661acf96107`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-286
 
@@ -11,8 +11,18 @@
 - Bead: [sase-286.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-286/sase-286.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-30T14:39:39.155913+00:00
-- Commits: 0
+- Timing: 2026-12-30T14:39:39.155913+00:00 → 2026-12-30T21:21:30.355761+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`76796ea`](https://github.com/sase-org/sase/commit/76796ea71f2851cec235dde10c9a9b2551702f0b) | feat(queue): weigh large epic phases as planners and keep roles on relaunch | 2026-12-30 16:14:24 EST |
 
 ## Neighbors
 
