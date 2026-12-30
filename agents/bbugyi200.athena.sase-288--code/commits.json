@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798598440,"sha":"002aed6d24dc50271bd49d3391e233dc94c537dc","subject":"fix(handoff): reopen held plan and question gates safely after an update"}],"schema_version":2,"source_run_id":"run-933445a9fd3f01c1fac0e2d0a4bfe688"}
