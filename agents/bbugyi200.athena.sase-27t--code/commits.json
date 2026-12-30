@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798637911,"sha":"79aee8b36fb917c0b482a412757d97a0ab8b22ee","subject":"fix(bead): pick the worker's model from macro bodies and record refused launches"}],"schema_version":2,"source_run_id":"run-1614831f2d85584ea5905e09d73986a2"}
