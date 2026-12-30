@@ -24,7 +24,7 @@
 |---|---|---|
 | [sase-26h.1.1](../../sessions/bbugyi200.athena.sase-26h.1.1.md) (session · 5) | sase-26h hood | completed 4, failed 1 |
 | [sase-26h.1.10](../../sessions/bbugyi200.athena.sase-26h.1.10.md) (session · 3) | sase-26h hood | completed 3 |
-| [sase-26h.1.11](../bbugyi200.athena.sase-26h.1.11/README.md) | sase-26h hood | waiting |
+| [sase-26h.1.11](../../sessions/bbugyi200.athena.sase-26h.1.11.md) (session · 8) | sase-26h hood | active 1, completed 6, failed 1 |
 | [sase-26h.1.12](../bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h hood | waiting |
 | [sase-26h.1.13](../bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h hood | waiting |
 | [sase-26h.1.2](../bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h hood | completed |

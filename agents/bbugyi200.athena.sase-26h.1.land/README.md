@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / sase-26h.1.land
 
-**Global name:** `bbugyi200.athena.sase-26h.1.land` · **State:** waiting · **Source run:** `run-b2d2a4f5cbf2c67c4cd1fad5fac74896`
+**Global name:** `bbugyi200.athena.sase-26h.1.land` · **State:** waiting · **Source run:** `run-e3dd694d5ce95748bef37dfd884862ea`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
@@ -11,7 +11,7 @@
 - Bead: [sase-26h.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261227234450
+- Timing: 20261230081209
 - Commits: 0
 
 ## Files
@@ -24,7 +24,7 @@
 |---|---|---|
 | [sase-26h.1.1](../../sessions/bbugyi200.athena.sase-26h.1.1.md) (session · 5) | sase-26h.1 hood | completed 4, failed 1 |
 | [sase-26h.1.10](../../sessions/bbugyi200.athena.sase-26h.1.10.md) (session · 3) | sase-26h.1 hood | completed 3 |
-| [sase-26h.1.11](../bbugyi200.athena.sase-26h.1.11/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.11](../../sessions/bbugyi200.athena.sase-26h.1.11.md) (session · 8) | sase-26h.1 hood | active 1, completed 6, failed 1 |
 | [sase-26h.1.12](../bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.13](../bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.2](../bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
