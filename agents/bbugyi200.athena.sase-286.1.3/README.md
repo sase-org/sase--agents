@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-286](../../users/bbugyi200/machines/athena/hoods/sase-286/README.md) / sase-286.1.3
 
-**Global name:** `bbugyi200.athena.sase-286.1.3` · **State:** waiting · **Source run:** `run-7793e01e4f9b0c6b346a57bc2e7d1311`
+**Global name:** `bbugyi200.athena.sase-286.1.3` · **State:** completed · **Source run:** `run-7793e01e4f9b0c6b346a57bc2e7d1311`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-286
 
@@ -12,12 +12,18 @@
 - Epic: [sase-286.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-286/sase-286.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261229183245
-- Commits: 0
+- Timing: 2026-12-30T07:26:49.580933+00:00 → 2026-12-30T08:49:18.908399+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`ad48547`](https://github.com/sase-org/sase/commit/ad485476b94d3d610508009dd5810849f993bccc) | feat(queue): let reviewers override coder and epic launch weights | 2026-12-30 03:48:05 EST |
 
 ## Neighbors
 
