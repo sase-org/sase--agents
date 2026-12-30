@@ -40,7 +40,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-252.1.7.1.land](../agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | descendant | completed |
 | [sase-252.1.1](../agents/bbugyi200.athena.sase-252.1.1/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.10](../agents/bbugyi200.athena.sase-252.1.10/README.md) | sase-252.1 hood | completed |
-| [sase-252.1.11](../agents/bbugyi200.athena.sase-252.1.11/README.md) | sase-252.1 hood | waiting |
+| [sase-252.1.11](bbugyi200.athena.sase-252.1.11.md) (session · 4) | sase-252.1 hood | completed 3, failed 1 |
 | [sase-252.1.2](../agents/bbugyi200.athena.sase-252.1.2/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.3](../agents/bbugyi200.athena.sase-252.1.3/README.md) | sase-252.1 hood | completed |
 | [sase-252.1.4](../agents/bbugyi200.athena.sase-252.1.4/README.md) | sase-252.1 hood | completed |
