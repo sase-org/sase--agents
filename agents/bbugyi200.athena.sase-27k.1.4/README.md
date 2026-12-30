@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-27k](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) / sase-27k.1.4
 
-**Global name:** `bbugyi200.athena.sase-27k.1.4` · **State:** waiting · **Source run:** `run-17539ccb368849ac6b1a168675a1211a`
+**Global name:** `bbugyi200.athena.sase-27k.1.4` · **State:** completed · **Source run:** `run-17539ccb368849ac6b1a168675a1211a`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-27k
 
@@ -12,12 +12,18 @@
 - Epic: [sase-27k.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-27k/sase-27k.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261229131601
-- Commits: 0
+- Timing: 2026-12-29T19:11:23.193202+00:00 → 2026-12-30T02:14:44.294601+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`94034e7`](https://github.com/sase-org/sase/commit/94034e791057beaea9df66e7535157e2d29af4c5) | feat(launch): tie a typed #coder to the bead of its plan | 2026-12-29 20:26:40 EST |
 
 ## Neighbors
 
