@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-27k.1.4](../agents/bbugyi200.athena.sase-27k.1.4/README.md) | sase-27k hood | completed |
 | [sase-27k.1.5](../agents/bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k hood | completed |
 | [sase-27k.1.6](../agents/bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k hood | completed |
-| [sase-27k.1.7](../agents/bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k hood | waiting |
+| [sase-27k.1.7](../agents/bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k hood | completed |
 | [sase-27k.1.8](../agents/bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k hood | waiting |
 | [sase-27k.1.land](../agents/bbugyi200.athena.sase-27k.1.land/README.md) | sase-27k hood | waiting |
 | [sase-27k.cdx](../agents/bbugyi200.athena.sase-27k.cdx/README.md) | sase-27k hood | completed |

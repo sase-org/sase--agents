@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6c1923a61b8b23223489afa49ac9b607"}
+{"commits":[{"committed_at":1798613255,"sha":"9c11c0fed03ec7bd80efdaaed02401638d409f40","subject":"feat(memory): print another project's rules through a trimmed AGENTS.md view"}],"schema_version":2,"source_run_id":"run-6c1923a61b8b23223489afa49ac9b607"}

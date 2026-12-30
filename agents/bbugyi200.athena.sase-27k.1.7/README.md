@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-27k](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) / sase-27k.1.7
 
-**Global name:** `bbugyi200.athena.sase-27k.1.7` · **State:** waiting · **Source run:** `run-6c1923a61b8b23223489afa49ac9b607`
+**Global name:** `bbugyi200.athena.sase-27k.1.7` · **State:** completed · **Source run:** `run-6c1923a61b8b23223489afa49ac9b607`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-27k
 
@@ -12,12 +12,18 @@
 - Epic: [sase-27k.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-27k/sase-27k.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261229131604
-- Commits: 0
+- Timing: 2026-12-30T05:37:56.126234+00:00 → 2026-12-30T06:48:31.532489+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9c11c0f`](https://github.com/sase-org/sase/commit/9c11c0fed03ec7bd80efdaaed02401638d409f40) | feat(memory): print another project's rules through a trimmed AGENTS.md view | 2026-12-30 01:47:35 EST |
 
 ## Neighbors
 
