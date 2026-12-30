@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-26h` · Members: 3 · Bead: [sase-26h.1
 ```mermaid
 flowchart TD
   n0["sase-26h.1.7--plan [completed]"]
-  n1["sase-26h.1.7--1 [active]"]
+  n1["sase-26h.1.7--1 [completed]"]
   n0 --> n1
   n2["sase-26h.1.7--mon [failed]"]
   n0 --> n2
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | sase-26h.1.7--plan | completed | opus / claude | 2026-12-29T19:15:47.356834+00:00 → 2026-12-29T19:41:29.180073+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.7--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.7--plan/chat.md) |
-| <a id="member-1"></a>1 | sase-26h.1.7--1 | active | opus / claude | 2026-12-29T20:44:37.235425+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-26h.1.7--1/prompt.md) | — |
+| <a id="member-1"></a>1 | sase-26h.1.7--1 | completed | opus / claude | 2026-12-29T20:44:37.235425+00:00 → 2026-12-30T01:16:29.728458+00:00 | [1](../agents/bbugyi200.athena.sase-26h.1.7--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-26h.1.7--1/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-26h.1.7--1/chat.md) |
 | <a id="member-mon"></a>mon | sase-26h.1.7--mon | failed | opus / claude | 2026-12-29T19:39:45.871247+00:00 → 2026-12-29T20:43:24.494403+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-26h.1.7--mon/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | sase | [`dce76e1`](https://github.com/sase-org/sase/commit/dce76e1bf6aa2d271b66ccd1e6b9dc30d63e2aa3) | feat(axe): check or start a standing task on request | 2026-12-29 20:15:03 EST |
 
 ## Neighbors
 
