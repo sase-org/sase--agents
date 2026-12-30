@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-260](../../users/bbugyi200/machines/athena/hoods/sase-260/README.md) / sase-260.1.land
 
-**Global name:** `bbugyi200.athena.sase-260.1.land` · **State:** waiting · **Source run:** `run-af85b815395fe5ee8293d669ef6c0f8c`
+**Global name:** `bbugyi200.athena.sase-260.1.land` · **State:** completed · **Source run:** `run-87067cd9de35924b253115cbfe29f24d`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-260
 
@@ -11,12 +11,18 @@
 - Bead: [sase-260.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-260/sase-260.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261227155059
-- Commits: 0
+- Timing: 2026-12-30T13:37:24.257227+00:00 → 2026-12-30T21:33:20.413883+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`c2c000c`](https://github.com/sase-org/sase/commit/c2c000cc61f2a6a8969fa3795cb80a9d7da6f1a2) | fix(project): require a sase-github that parses refs and name projects not set up | 2026-12-30 16:31:24 EST |
 
 ## Neighbors
 

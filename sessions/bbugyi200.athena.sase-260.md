@@ -61,4 +61,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-260.1.5](../agents/bbugyi200.athena.sase-260.1.5/README.md) | descendant | completed |
 | [sase-260.1.6](../agents/bbugyi200.athena.sase-260.1.6/README.md) | descendant | completed |
 | [sase-260.1.7](bbugyi200.athena.sase-260.1.7.md) (session · 3) | descendant | completed 3 |
-| [sase-260.1.land](../agents/bbugyi200.athena.sase-260.1.land/README.md) | descendant | waiting |
+| [sase-260.1.land](../agents/bbugyi200.athena.sase-260.1.land/README.md) | descendant | completed |
