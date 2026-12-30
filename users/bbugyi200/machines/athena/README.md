@@ -2106,7 +2106,7 @@
 | [sase-27k](hoods/sase-27k/README.md) | 19 | 1 | completed 17, waiting 2 |
 | [sase-27q](hoods/sase-27q/README.md) | 5 | 1 | active 1, completed 4 |
 | [sase-27x](hoods/sase-27x/README.md) | 4 | 1 | completed 4 |
-| [sase-286](hoods/sase-286/README.md) | 15 | 2 | active 1, completed 8, failed 3, waiting 3 |
+| [sase-286](hoods/sase-286/README.md) | 15 | 2 | completed 9, failed 3, waiting 3 |
 | [sase-288](hoods/sase-288/README.md) | 4 | 1 | completed 4 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
