@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / [sase-252.1.land](../../sessions/bbugyi200.athena.sase-252.1.land.md) / sase-252.1.land--code
 
-**Global name:** `bbugyi200.athena.sase-252.1.land--code` · **State:** active · **Source run:** `run-300f3278e651c778e0992f2812e612a6`
+**Global name:** `bbugyi200.athena.sase-252.1.land--code` · **State:** completed · **Source run:** `run-300f3278e651c778e0992f2812e612a6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -11,8 +11,18 @@
 - Bead: [sase-252.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-30T08:27:23.694824+00:00
-- Commits: 0
+- Timing: 2026-12-30T08:27:23.694824+00:00 → 2026-12-30T09:45:21.320983+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`2432ea3`](https://github.com/sase-org/sase/commit/2432ea3cb2c1d895ddc6417cd8be90f8b9b8aafe) | fix(reboot): report delivered hand-overs and wait for starting agents | 2026-12-30 04:41:38 EST |
 
 ## Neighbors
 

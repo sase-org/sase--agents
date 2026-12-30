@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `sase-252` · Members: 3 · Bead: [sase-252.1
 
 ```mermaid
 flowchart TD
-  n0["sase-252.1.land--code [active]"]
+  n0["sase-252.1.land--code [completed]"]
   n1["sase-252.1.land--gate [completed]"]
   n0 --> n1
-  n2["sase-252.1.land--plan [active]"]
+  n2["sase-252.1.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -19,15 +19,16 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-252.1.land--code | active | opus / claude | 2026-12-30T08:27:23.694824+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | sase-252.1.land--code | completed | opus / claude | 2026-12-30T08:27:23.694824+00:00 → 2026-12-30T09:45:21.320983+00:00 | [1](../agents/bbugyi200.athena.sase-252.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.sase-252.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | sase-252.1.land--gate | completed | opus / claude | 2026-12-30T08:26:09.856722+00:00 → 2026-12-30T08:26:24.540472+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-252.1.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | sase-252.1.land--plan | active | opus / claude | 2026-12-30T03:44:09.326895+00:00 | [1](../agents/bbugyi200.athena.sase-252.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-252.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-252.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | sase-252.1.land--plan | completed | opus / claude | 2026-12-30T03:44:09.326895+00:00 → 2026-12-30T09:45:21.320983+00:00 | [1](../agents/bbugyi200.athena.sase-252.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-252.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-252.1.land--plan/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
 | plan | sase | [`548d7cf`](https://github.com/sase-org/sase/commit/548d7cfc245300ea55552169348e840a2c16a0c2) | docs(memory): record that a stop needs a request | 2026-12-30 03:23:58 EST |
+| code | sase | [`2432ea3`](https://github.com/sase-org/sase/commit/2432ea3cb2c1d895ddc6417cd8be90f8b9b8aafe) | fix(reboot): report delivered hand-overs and wait for starting agents | 2026-12-30 04:41:38 EST |
 
 ## Neighbors
 
