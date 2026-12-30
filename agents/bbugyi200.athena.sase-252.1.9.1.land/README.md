@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-252](../../users/bbugyi200/machines/athena/hoods/sase-252/README.md) / sase-252.1.9.1.land
 
-**Global name:** `bbugyi200.athena.sase-252.1.9.1.land` · **State:** waiting · **Source run:** `run-a838d955928238b78820ee37e25a7b4c`
+**Global name:** `bbugyi200.athena.sase-252.1.9.1.land` · **State:** completed · **Source run:** `run-a838d955928238b78820ee37e25a7b4c`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-252
 
@@ -11,12 +11,18 @@
 - Bead: [sase-252.1.9.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-252/sase-252.1.9.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261228235824
-- Commits: 0
+- Timing: 2026-12-29T20:34:39.107141+00:00 → 2026-12-30T05:00:39.569397+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`0b69c87`](https://github.com/sase-org/sase/commit/0b69c870062d195855520074371f9b78ac17a64d) | fix(reboot): prove canceling from the TUI and steady the restart line | 2026-12-29 23:57:10 EST |
 
 ## Neighbors
 
