@@ -13,7 +13,7 @@
 - Model: gemini-4-neon-xhigh
 - Provider: agy
 - Timing: 2026-12-30T06:49:27.698544+00:00 → 2026-12-30T10:27:16.519018+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,6 +24,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | sase | [`ad48547`](https://github.com/sase-org/sase/commit/ad485476b94d3d610508009dd5810849f993bccc) | feat(queue): let reviewers override coder and epic launch weights | 2026-12-30 03:48:05 EST |
+| sase | [`f943d8a`](https://github.com/sase-org/sase/commit/f943d8a0486a09ae06fb0e12ebbb994ec1e155c3) | feat(memory): prompt audited AGENTS.md reads on repo open and show misses | 2026-12-30 05:25:27 EST |
 
 ## Neighbors
 
@@ -36,5 +37,5 @@
 | [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.6](../bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k.1 hood | completed |
-| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k.1 hood | active 2, completed 1 |
+| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k.1 hood | completed 3 |
 | [sase-27k.](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) | ancestor hood | — |

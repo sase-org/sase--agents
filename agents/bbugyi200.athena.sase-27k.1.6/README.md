@@ -36,5 +36,5 @@
 | [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.8](../bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k.1 hood | completed |
-| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k.1 hood | active 2, completed 1 |
+| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k.1 hood | completed 3 |
 | [sase-27k.](../../users/bbugyi200/machines/athena/hoods/sase-27k/README.md) | ancestor hood | — |

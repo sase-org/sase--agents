@@ -2103,7 +2103,7 @@
 | [sase-27e](hoods/sase-27e/README.md) | 4 | 1 | completed 4 |
 | [sase-27f](hoods/sase-27f/README.md) | 1 | 0 | completed 1 |
 | [sase-27h](hoods/sase-27h/README.md) | 8 | 1 | completed 7, failed 1 |
-| [sase-27k](hoods/sase-27k/README.md) | 21 | 2 | active 2, completed 19 |
+| [sase-27k](hoods/sase-27k/README.md) | 21 | 2 | completed 21 |
 | [sase-27q](hoods/sase-27q/README.md) | 5 | 1 | active 1, completed 4 |
 | [sase-27r](hoods/sase-27r/README.md) | 4 | 1 | completed 4 |
 | [sase-27s](hoods/sase-27s/README.md) | 4 | 1 | completed 4 |

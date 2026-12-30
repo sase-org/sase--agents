@@ -48,7 +48,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-27k.1.6](../bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k hood | completed |
 | [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k hood | completed |
 | [sase-27k.1.8](../bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k hood | completed |
-| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k hood | active 2, completed 1 |
+| [sase-27k.1.land](../../sessions/bbugyi200.athena.sase-27k.1.land.md) (session · 3) | sase-27k hood | completed 3 |
 | [sase-27k.cld](../bbugyi200.athena.sase-27k.cld/README.md) | sase-27k hood | completed |
 | [sase-27k.final](../bbugyi200.athena.sase-27k.final/README.md) | sase-27k hood | completed |
 | [sase-27k.gem](../bbugyi200.athena.sase-27k.gem/README.md) | sase-27k hood | completed |
