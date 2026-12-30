@@ -32,7 +32,7 @@
 | [sase-27k.1.1](../bbugyi200.athena.sase-27k.1.1/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.2](../bbugyi200.athena.sase-27k.1.2/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.4](../bbugyi200.athena.sase-27k.1.4/README.md) | sase-27k.1 hood | completed |
-| [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | waiting |
+| [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.6](../bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k.1 hood | waiting |
 | [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k.1 hood | waiting |
 | [sase-27k.1.8](../bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k.1 hood | waiting |

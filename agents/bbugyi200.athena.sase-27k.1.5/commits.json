@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-9656b679e9c361cf9aba38271df830c3"}
+{"commits":[{"committed_at":1798605944,"sha":"3b7726b0919695c40f4a00df80969b5118d83f8a","subject":"feat(tui): show project ownership on audited memory reads"}],"schema_version":2,"source_run_id":"run-9656b679e9c361cf9aba38271df830c3"}

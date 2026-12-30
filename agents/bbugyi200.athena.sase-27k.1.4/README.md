@@ -13,7 +13,7 @@
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-29T19:11:23.193202+00:00 → 2026-12-30T02:14:44.294601+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,6 +24,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | sase | [`94034e7`](https://github.com/sase-org/sase/commit/94034e791057beaea9df66e7535157e2d29af4c5) | feat(launch): tie a typed #coder to the bead of its plan | 2026-12-29 20:26:40 EST |
+| sase | [`7febfd4`](https://github.com/sase-org/sase/commit/7febfd49f332e3f157e2318e06aee559d17ca092) | feat(memory): read rows that name another project's memory | 2026-12-29 21:10:44 EST |
 
 ## Neighbors
 
@@ -32,7 +33,7 @@
 | [sase-27k.1.1](../bbugyi200.athena.sase-27k.1.1/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.2](../bbugyi200.athena.sase-27k.1.2/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.3](../bbugyi200.athena.sase-27k.1.3/README.md) | sase-27k.1 hood | completed |
-| [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | waiting |
+| [sase-27k.1.5](../bbugyi200.athena.sase-27k.1.5/README.md) | sase-27k.1 hood | completed |
 | [sase-27k.1.6](../bbugyi200.athena.sase-27k.1.6/README.md) | sase-27k.1 hood | waiting |
 | [sase-27k.1.7](../bbugyi200.athena.sase-27k.1.7/README.md) | sase-27k.1 hood | waiting |
 | [sase-27k.1.8](../bbugyi200.athena.sase-27k.1.8/README.md) | sase-27k.1 hood | waiting |
