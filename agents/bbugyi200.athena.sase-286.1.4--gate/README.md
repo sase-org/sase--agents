@@ -23,5 +23,6 @@
 | [sase-286.1.1](../../sessions/bbugyi200.athena.sase-286.1.1.md) (session · 7) | sase-286.1 hood | completed 4, failed 3 |
 | [sase-286.1.2](../bbugyi200.athena.sase-286.1.2/README.md) | sase-286.1 hood | completed |
 | [sase-286.1.3](../bbugyi200.athena.sase-286.1.3/README.md) | sase-286.1 hood | completed |
+| [sase-286.1.land](../../sessions/bbugyi200.athena.sase-286.1.land.md) (session · 3) | sase-286.1 hood | active 2, completed 1 |
 | [sase-286.1.land](../bbugyi200.athena.sase-286.1.land/README.md) | sase-286.1 hood | waiting |
 | [sase-286.](../../users/bbugyi200/machines/athena/hoods/sase-286/README.md) | ancestor hood | — |
