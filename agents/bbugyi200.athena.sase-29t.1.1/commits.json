@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-f37c01ddf1e5ac48836a4a8d126fa86f"}
+{"commits":[{"committed_at":1798714939,"sha":"4ccfd8195f1e631d6ff28a779c072b854f91ce96","subject":"feat(roles): resolve project roles and apply live capacity limits to workers"}],"schema_version":2,"source_run_id":"run-f37c01ddf1e5ac48836a4a8d126fa86f"}

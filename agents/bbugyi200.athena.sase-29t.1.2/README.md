@@ -10,8 +10,8 @@
 
 - Bead: [sase-29t.1.2](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/sase-29t.1.2.md)
 - Epic: [sase-29t.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/sase-29t.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: opus
+- Provider: claude
 - Timing: 20261230231153
 - Commits: 0
 
@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-29t.1.1](../bbugyi200.athena.sase-29t.1.1/README.md) | sase-29t.1 hood | active |
+| [sase-29t.1.1](../bbugyi200.athena.sase-29t.1.1/README.md) | sase-29t.1 hood | completed |
 | [sase-29t.1.3](../bbugyi200.athena.sase-29t.1.3/README.md) | sase-29t.1 hood | waiting |
 | [sase-29t.1.4](../bbugyi200.athena.sase-29t.1.4/README.md) | sase-29t.1 hood | waiting |
 | [sase-29t.1.5](../bbugyi200.athena.sase-29t.1.5/README.md) | sase-29t.1 hood | waiting |
