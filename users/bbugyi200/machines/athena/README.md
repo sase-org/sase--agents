@@ -2130,7 +2130,7 @@
 | [sase-29m](hoods/sase-29m/README.md) | 9 | 1 | completed 8, failed 1 |
 | [sase-29n](hoods/sase-29n/README.md) | 1 | 0 | completed 1 |
 | [sase-29t](hoods/sase-29t/README.md) | 16 | 1 | completed 11, waiting 5 |
-| [sase-2a0](hoods/sase-2a0/README.md) | 8 | 0 | active 2, completed 2, waiting 4 |
+| [sase-2a0](hoods/sase-2a0/README.md) | 8 | 0 | active 1, completed 3, waiting 4 |
 | [sase-44](hoods/sase-44/README.md) | 7 | 0 | completed 7 |
 | [sase-45](hoods/sase-45/README.md) | 9 | 0 | completed 9 |
 | [sase-46](hoods/sase-46/README.md) | 6 | 0 | completed 6 |
