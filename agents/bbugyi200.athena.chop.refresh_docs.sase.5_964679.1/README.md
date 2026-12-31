@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`69d2678`](https://github.com/sase-org/sase/commit/69d2678c5ae1cb4eb4e566d5a0fa8a35cc4994f3) | docs: refresh user reference for current behavior | 2026-09-16 20:02:11 EDT |
+| — | `69d2678` | docs: refresh user reference for current behavior | 2026-09-16 20:02:11 EDT |
 
 ## Neighbors
 

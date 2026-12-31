@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`9526d3b`](https://github.com/sase-org/sase/commit/9526d3bae3f90abb8f3fffd384aff8e8f1f53ced) | docs: refresh repository setup and configuration references | 2026-10-17 22:15:54 EDT |
+| — | `9526d3b` | docs: refresh repository setup and configuration references | 2026-10-17 22:15:54 EDT |
 
 ## Neighbors
 

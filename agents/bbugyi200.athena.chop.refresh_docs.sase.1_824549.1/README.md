@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`d4d608c`](https://github.com/sase-org/sase/commit/d4d608c7fc29350ced89207cabf2e0627dc62ba5) | docs: refresh user-facing reference for current behavior | 2026-09-06 09:17:42 EDT |
+| — | `d4d608c` | docs: refresh user-facing reference for current behavior | 2026-09-06 09:17:42 EDT |
 
 ## Neighbors
 

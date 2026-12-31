@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b4daedd`](https://github.com/sase-org/sase/commit/b4daeddfec4c48f393bffac4cbd8f12f009efa72) | docs: refresh guides for agent decks, jump reveals, project tags, and agent-CLI installs | 2026-09-23 22:23:44 EDT |
+| — | `b4daedd` | docs: refresh guides for agent decks, jump reveals, project tags, and agent-CLI installs | 2026-09-23 22:23:44 EDT |
 
 ## Neighbors
 

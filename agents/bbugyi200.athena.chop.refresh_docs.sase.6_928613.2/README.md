@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`3602067`](https://github.com/sase-org/sase/commit/3602067333e916c852882323049d4dc5f53174fb) | docs: correct when a replaced agent's unfinished work is saved | 2026-12-30 18:43:01 EST |
+| — | `3602067` | docs: correct when a replaced agent's unfinished work is saved | 2026-12-30 18:43:01 EST |
 
 ## Neighbors
 

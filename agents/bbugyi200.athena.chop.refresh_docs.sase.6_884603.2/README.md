@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`86542e8`](https://github.com/sase-org/sase/commit/86542e84aeb2720cb38be81cf87215b2b27468ac) | docs: correct plugin command and proc workflow descriptions | 2026-10-10 03:09:31 EDT |
+| — | `86542e8` | docs: correct plugin command and proc workflow descriptions | 2026-10-10 03:09:31 EDT |
 
 ## Neighbors
 

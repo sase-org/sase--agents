@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8dce35a`](https://github.com/sase-org/sase/commit/8dce35a8f04c1d6717836d201e11224205b08101) | docs: clarify verified recovery and retention behavior | 2026-11-06 21:39:28 EST |
+| — | `8dce35a` | docs: clarify verified recovery and retention behavior | 2026-11-06 21:39:28 EST |
 
 ## Neighbors
 

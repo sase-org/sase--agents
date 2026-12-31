@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e1574b3`](https://github.com/sase-org/sase/commit/e1574b3e2892da6d535b58778d28b52bd91c747d) | docs: distinguish reboot recovery, handoff retries and archive revival | 2026-12-28 06:15:12 EST |
+| — | `e1574b3` | docs: distinguish reboot recovery, handoff retries and archive revival | 2026-12-28 06:15:12 EST |
 
 ## Neighbors
 

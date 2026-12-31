@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`df21b43`](https://github.com/sase-org/sase/commit/df21b4350a22d0d13c693b3e869ee7652697a4e7) | docs: clarify bead launch order, cancellation scope and artifact lookup | 2026-12-24 20:10:10 EST |
+| — | `df21b43` | docs: clarify bead launch order, cancellation scope and artifact lookup | 2026-12-24 20:10:10 EST |
 
 ## Neighbors
 

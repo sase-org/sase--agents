@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`613d4b2`](https://github.com/sase-org/sase/commit/613d4b2acb39179fa3c20e5800699bff589dbb32) | docs: refresh instruction delivery and operational guides | 2026-10-14 09:48:18 EDT |
+| — | `613d4b2` | docs: refresh instruction delivery and operational guides | 2026-10-14 09:48:18 EDT |
 
 ## Neighbors
 

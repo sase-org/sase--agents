@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`c223047`](https://github.com/sase-org/sase/commit/c223047cf45adfc0e08508882cd0fb57d938624f) | docs: match refreshed guides to current validate, shadow, and commit behavior | 2026-10-08 03:51:57 EDT |
+| — | `c223047` | docs: match refreshed guides to current validate, shadow, and commit behavior | 2026-10-08 03:51:57 EDT |
 
 ## Neighbors
 

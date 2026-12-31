@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`2a75018`](https://github.com/sase-org/sase/commit/2a75018b01905c8e035e70de3b8c716e579bc78b) | docs: refresh staged handoff and wait references | 2026-10-31 08:02:58 EDT |
+| — | `2a75018` | docs: refresh staged handoff and wait references | 2026-10-31 08:02:58 EDT |
 
 ## Neighbors
 

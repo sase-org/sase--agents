@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`f83a648`](https://github.com/sase-org/sase/commit/f83a648ebb8e60daf3f48aaab07104cef3bc1ee7) | docs: refresh guides for filing reasons and current TUI behavior | 2026-09-26 23:14:48 EDT |
+| — | `f83a648` | docs: refresh guides for filing reasons and current TUI behavior | 2026-09-26 23:14:48 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`0b6569e`](https://github.com/sase-org/sase/commit/0b6569e9989a68696412aafcfc45b871e9ac7c0b) | docs: correct project enablement, artifact lookup and role weights | 2026-12-30 10:42:23 EST |
+| — | `0b6569e` | docs: correct project enablement, artifact lookup and role weights | 2026-12-30 10:42:23 EST |
 
 ## Neighbors
 

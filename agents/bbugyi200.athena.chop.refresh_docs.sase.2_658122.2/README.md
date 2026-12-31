@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6adfed2`](https://github.com/sase-org/sase/commit/6adfed2156bb34348398cc726c8ef7b6a6f86eb2) | docs: verify refreshed copy and scheduler references | 2026-11-28 12:04:57 EST |
+| — | `6adfed2` | docs: verify refreshed copy and scheduler references | 2026-11-28 12:04:57 EST |
 
 ## Neighbors
 

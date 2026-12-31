@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`d936f5d`](https://github.com/sase-org/sase/commit/d936f5d13375e2acc0f97c3a50dabe3c3df30f22) | docs: document plugin commands, proc jumps, and staged SDD commits | 2026-10-10 02:12:19 EDT |
+| — | `d936f5d` | docs: document plugin commands, proc jumps, and staged SDD commits | 2026-10-10 02:12:19 EDT |
 
 ## Neighbors
 

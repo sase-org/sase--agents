@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`63a1806`](https://github.com/sase-org/sase/commit/63a18068fbdd7b4a4a265fb7a5da3f19fe5f6235) | docs: clarify bead work, batch cancellation and artifact lookup | 2026-12-24 19:22:29 EST |
+| — | `63a1806` | docs: clarify bead work, batch cancellation and artifact lookup | 2026-12-24 19:22:29 EST |
 
 ## Neighbors
 

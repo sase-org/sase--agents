@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8362980`](https://github.com/sase-org/sase/commit/836298035cb8aa9aab482c1c9f8586dc790d3165) | docs: refresh workspace recovery and operational references | 2026-12-07 03:38:53 EST |
+| — | `8362980` | docs: refresh workspace recovery and operational references | 2026-12-07 03:38:53 EST |
 
 ## Neighbors
 

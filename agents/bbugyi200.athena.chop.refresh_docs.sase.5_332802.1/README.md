@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8b877f9`](https://github.com/sase-org/sase/commit/8b877f99f99ac39d383c5a563ae7bb15bc7d4a83) | docs: clarify prompt recall and Trash limit behavior | 2026-09-27 04:33:29 EDT |
+| — | `8b877f9` | docs: clarify prompt recall and Trash limit behavior | 2026-09-27 04:33:29 EDT |
 
 ## Neighbors
 

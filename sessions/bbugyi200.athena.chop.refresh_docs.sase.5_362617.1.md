@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | sase | [`00d5c40`](https://github.com/sase-org/sase/commit/00d5c40a8195988b4be64d1f8d7e0deb125ec0ab) | docs: refresh continuation and delivery guides | 2026-09-12 05:25:36 EDT |
+| 1 | — | `00d5c40` | docs: refresh continuation and delivery guides | 2026-09-12 05:25:36 EDT |
 
 ## Neighbors
 

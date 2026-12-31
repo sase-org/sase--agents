@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`58f16fe`](https://github.com/sase-org/sase/commit/58f16fe6878c273d85d99ea6c521829838a5a827) | docs: align reference guides with actual behavior | 2026-09-06 10:29:06 EDT |
+| — | `58f16fe` | docs: align reference guides with actual behavior | 2026-09-06 10:29:06 EDT |
 
 ## Neighbors
 

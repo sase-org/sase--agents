@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1536c40`](https://github.com/sase-org/sase/commit/1536c40a0b80a48d25d380b2be4bc224e36d9c18) | docs: refresh publication, scheduler, and notification references | 2026-11-21 01:28:10 EST |
+| — | `1536c40` | docs: refresh publication, scheduler, and notification references | 2026-11-21 01:28:10 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`727b64a`](https://github.com/sase-org/sase/commit/727b64af7b4090f1277b0bb35307de7e91bb4332) | docs: correct reply, manifest, and macro guides | 2026-10-04 03:43:52 EDT |
+| — | `727b64a` | docs: correct reply, manifest, and macro guides | 2026-10-04 03:43:52 EDT |
 
 ## Neighbors
 

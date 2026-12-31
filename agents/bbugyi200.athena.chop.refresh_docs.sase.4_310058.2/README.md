@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`a1ff4b6`](https://github.com/sase-org/sase/commit/a1ff4b69c335e065fe003ec8239667a46c3c0fe9) | docs: align reference with current behavior | 2026-08-30 14:55:32 EDT |
+| — | `a1ff4b6` | docs: align reference with current behavior | 2026-08-30 14:55:32 EDT |
 
 ## Neighbors
 

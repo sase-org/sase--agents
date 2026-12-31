@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1e3892e`](https://github.com/sase-org/sase/commit/1e3892eab82606f113f021f1bd5aa518fd0e1368) | docs: align draft recovery with current stash behavior | 2026-09-28 20:51:36 EDT |
+| — | `1e3892e` | docs: align draft recovery with current stash behavior | 2026-09-28 20:51:36 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`c1be3da`](https://github.com/sase-org/sase/commit/c1be3daa58cb5ff62d0db79da7b7bc266c445a44) | docs: clarify agent recovery after reboots and live updates | 2026-12-28 04:49:44 EST |
+| — | `c1be3da` | docs: clarify agent recovery after reboots and live updates | 2026-12-28 04:49:44 EST |
 
 ## Neighbors
 

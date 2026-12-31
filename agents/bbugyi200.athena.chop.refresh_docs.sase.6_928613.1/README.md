@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`bb05da2`](https://github.com/sase-org/sase/commit/bb05da26ba9773cb85928014127ee963ecf358e8) | docs: explain saved work on forced name reuse and projects not set up | 2026-12-30 17:44:22 EST |
+| — | `bb05da2` | docs: explain saved work on forced name reuse and projects not set up | 2026-12-30 17:44:22 EST |
 
 ## Neighbors
 

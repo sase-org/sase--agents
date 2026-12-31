@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`b5d3021`](https://github.com/sase-org/sase/commit/b5d3021f5df310d36df2f30eb821254bfc467ca1) | docs: refresh guides for flags, attachment store, and completion | 2026-09-29 23:55:38 EDT |
+| — | `b5d3021` | docs: refresh guides for flags, attachment store, and completion | 2026-09-29 23:55:38 EDT |
 
 ## Neighbors
 

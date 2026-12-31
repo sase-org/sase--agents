@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1ec4569`](https://github.com/sase-org/sase/commit/1ec4569d8768649de5d740de24a4071be18969d8) | docs: correct prompt recall and Trash limit descriptions | 2026-09-27 05:16:58 EDT |
+| — | `1ec4569` | docs: correct prompt recall and Trash limit descriptions | 2026-09-27 05:16:58 EDT |
 
 ## Neighbors
 

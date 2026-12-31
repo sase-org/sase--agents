@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`fd30496`](https://github.com/sase-org/sase/commit/fd30496f76baacdf73776879c4c1d9017869c31c) | docs(agents): tighten fleet capacity and shell-retry wait wording | 2026-09-14 04:26:31 EDT |
+| — | `fd30496` | docs(agents): tighten fleet capacity and shell-retry wait wording | 2026-09-14 04:26:31 EDT |
 
 ## Neighbors
 

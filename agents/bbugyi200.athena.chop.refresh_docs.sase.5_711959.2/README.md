@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`5811e00`](https://github.com/sase-org/sase/commit/5811e00b46362c6ce6e331fc25f88dda807d417d) | docs: correct recovery and workspace retention descriptions | 2026-11-01 23:17:57 EST |
+| — | `5811e00` | docs: correct recovery and workspace retention descriptions | 2026-11-01 23:17:57 EST |
 
 ## Neighbors
 

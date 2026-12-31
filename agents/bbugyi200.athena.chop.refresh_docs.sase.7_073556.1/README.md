@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6b600f5`](https://github.com/sase-org/sase/commit/6b600f54e2d56ce52a2166a8488ab3fde757b738) | docs: refresh guides for next-word ghosts, memory tracking, and unread ack | 2026-10-01 04:35:10 EDT |
+| — | `6b600f5` | docs: refresh guides for next-word ghosts, memory tracking, and unread ack | 2026-10-01 04:35:10 EDT |
 
 ## Neighbors
 

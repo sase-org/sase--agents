@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`065eda3`](https://github.com/sase-org/sase/commit/065eda332b7b5875c4a6b121289593f66878d28b) | docs: verify recovery, session, and video reference behavior | 2026-11-18 23:12:12 EST |
+| — | `065eda3` | docs: verify recovery, session, and video reference behavior | 2026-11-18 23:12:12 EST |
 
 ## Neighbors
 

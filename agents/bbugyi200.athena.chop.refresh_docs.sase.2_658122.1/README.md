@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6b58ad0`](https://github.com/sase-org/sase/commit/6b58ad0fe2c05ab1b6cd4fddf3e91ac2224ef85e) | docs: refresh question copying, lookup recovery, and scheduler references | 2026-11-27 03:03:36 EST |
+| — | `6b58ad0` | docs: refresh question copying, lookup recovery, and scheduler references | 2026-11-27 03:03:36 EST |
 
 ## Neighbors
 

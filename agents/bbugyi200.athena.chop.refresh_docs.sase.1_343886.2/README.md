@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`0eee8fb`](https://github.com/sase-org/sase/commit/0eee8fb87b027c2da13df43c24700b0fde7525e5) | docs: clarify task launches, gate decisions, and recovery | 2026-12-17 00:15:45 EST |
+| — | `0eee8fb` | docs: clarify task launches, gate decisions, and recovery | 2026-12-17 00:15:45 EST |
 
 ## Neighbors
 

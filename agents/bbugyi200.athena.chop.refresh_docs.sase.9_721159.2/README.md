@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`990a108`](https://github.com/sase-org/sase/commit/990a108f8e687ebf66e7bd3f1fe2047e9f87ea57) | docs: align refreshed reference with runtime behavior | 2026-09-08 23:06:37 EDT |
+| — | `990a108` | docs: align refreshed reference with runtime behavior | 2026-09-08 23:06:37 EDT |
 
 ## Neighbors
 

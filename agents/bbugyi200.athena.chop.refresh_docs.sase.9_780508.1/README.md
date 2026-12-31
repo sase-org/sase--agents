@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e770955`](https://github.com/sase-org/sase/commit/e770955a464d5be637a6a0a32a60e5eb77e35c8e) | docs: refresh autonomy, plan approval, and recovery guides | 2026-10-10 01:38:11 EDT |
+| — | `e770955` | docs: refresh autonomy, plan approval, and recovery guides | 2026-10-10 01:38:11 EDT |
 
 ## Neighbors
 

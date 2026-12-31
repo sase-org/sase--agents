@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`cd7c9f8`](https://github.com/sase-org/sase/commit/cd7c9f85c4a65e9ac653f7066ed78f1b6c47ebb7) | docs: correct publication and scheduler reference behavior | 2026-11-21 01:41:45 EST |
+| — | `cd7c9f8` | docs: correct publication and scheduler reference behavior | 2026-11-21 01:41:45 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`525fa27`](https://github.com/sase-org/sase/commit/525fa2747430d5e6b328a582dbe3988e844b7f17) | docs: clarify plan approval, task dispatch and launch outcomes | 2026-12-20 05:00:39 EST |
+| — | `525fa27` | docs: clarify plan approval, task dispatch and launch outcomes | 2026-12-20 05:00:39 EST |
 
 ## Neighbors
 

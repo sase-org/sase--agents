@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`dee9354`](https://github.com/sase-org/sase/commit/dee93546648c3498ff5e4cf42095b8a8639ad7be) | docs: refresh handoff recovery and workspace retention references | 2026-11-01 21:48:55 EST |
+| — | `dee9354` | docs: refresh handoff recovery and workspace retention references | 2026-11-01 21:48:55 EST |
 
 ## Neighbors
 

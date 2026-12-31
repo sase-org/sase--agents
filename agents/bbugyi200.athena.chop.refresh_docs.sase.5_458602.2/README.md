@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`8ad526f`](https://github.com/sase-org/sase/commit/8ad526f8d0e2355e078b28b6785ac47f82704ebf) | docs: correct project and Archive workflow descriptions | 2026-10-13 02:08:08 EDT |
+| — | `8ad526f` | docs: correct project and Archive workflow descriptions | 2026-10-13 02:08:08 EDT |
 
 ## Neighbors
 

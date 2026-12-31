@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`6345c97`](https://github.com/sase-org/sase/commit/6345c97b8ef717b90d66415a85bf0fbf9ce1a23c) | docs: clarify trust and recovery reference behavior | 2026-11-14 08:37:58 EST |
+| — | `6345c97` | docs: clarify trust and recovery reference behavior | 2026-11-14 08:37:58 EST |
 
 ## Neighbors
 

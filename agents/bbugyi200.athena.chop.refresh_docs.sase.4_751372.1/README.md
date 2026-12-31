@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`4e1a593`](https://github.com/sase-org/sase/commit/4e1a593888542e44ae7250eb20e132ef2aa88ded) | docs: refresh recovery, session, and video references | 2026-11-18 22:27:27 EST |
+| — | `4e1a593` | docs: refresh recovery, session, and video references | 2026-11-18 22:27:27 EST |
 
 ## Neighbors
 

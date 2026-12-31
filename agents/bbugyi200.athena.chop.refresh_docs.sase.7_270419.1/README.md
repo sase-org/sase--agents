@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`c13a42e`](https://github.com/sase-org/sase/commit/c13a42ebdc980457c66a6a5d1f727b33096491c8) | docs: refresh legend tier, task\_dispatch, and provider references | 2026-12-20 02:33:45 EST |
+| — | `c13a42e` | docs: refresh legend tier, task\_dispatch, and provider references | 2026-12-20 02:33:45 EST |
 
 ## Neighbors
 

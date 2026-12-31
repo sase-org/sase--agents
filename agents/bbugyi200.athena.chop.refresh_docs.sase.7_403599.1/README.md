@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`594766b`](https://github.com/sase-org/sase/commit/594766b750f0c3b0d48be9b26e9ea52afc5d1980) | docs: refresh guides for replies, manifests, and repos | 2026-10-04 02:19:56 EDT |
+| — | `594766b` | docs: refresh guides for replies, manifests, and repos | 2026-10-04 02:19:56 EDT |
 
 ## Neighbors
 

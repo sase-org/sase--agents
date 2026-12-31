@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`00d5c40`](https://github.com/sase-org/sase/commit/00d5c40a8195988b4be64d1f8d7e0deb125ec0ab) | docs: refresh continuation and delivery guides | 2026-09-12 05:25:36 EDT |
+| — | `00d5c40` | docs: refresh continuation and delivery guides | 2026-09-12 05:25:36 EDT |
 
 ## Neighbors
 

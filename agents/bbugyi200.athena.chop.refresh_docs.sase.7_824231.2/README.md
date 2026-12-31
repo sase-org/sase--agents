@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7b9436b`](https://github.com/sase-org/sase/commit/7b9436bedeed0ba7a716a3a6a91ff55d776e09d6) | docs: clarify project setup and repository reference behavior | 2026-10-18 08:42:30 EDT |
+| — | `7b9436b` | docs: clarify project setup and repository reference behavior | 2026-10-18 08:42:30 EDT |
 
 ## Neighbors
 

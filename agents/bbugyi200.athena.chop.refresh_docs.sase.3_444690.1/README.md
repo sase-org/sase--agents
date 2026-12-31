@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`281647d`](https://github.com/sase-org/sase/commit/281647d4b6708920026fc0090e19d23858311376) | docs: refresh goals, tools, and draft recovery guides | 2026-09-28 20:01:02 EDT |
+| — | `281647d` | docs: refresh goals, tools, and draft recovery guides | 2026-09-28 20:01:02 EDT |
 
 ## Neighbors
 

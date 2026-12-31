@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`85f6e43`](https://github.com/sase-org/sase/commit/85f6e43b3c9b2c97e413a245143c14b5e8e5461b) | docs: refresh provider, statistics, and release references | 2026-10-22 07:22:06 EDT |
+| — | `85f6e43` | docs: refresh provider, statistics, and release references | 2026-10-22 07:22:06 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`95ba80d`](https://github.com/sase-org/sase/commit/95ba80d7018a43770e4db281b7af662c8aa3a80b) | docs: correct refreshed guide claims against current behavior | 2026-09-23 22:43:52 EDT |
+| — | `95ba80d` | docs: correct refreshed guide claims against current behavior | 2026-09-23 22:43:52 EDT |
 
 ## Neighbors
 

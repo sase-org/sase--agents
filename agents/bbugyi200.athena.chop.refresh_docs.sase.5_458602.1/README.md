@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`bb17f91`](https://github.com/sase-org/sase/commit/bb17f913af0971865f2dccf3db8f2367754aaf7a) | docs: refresh guides for projects, archive, and record | 2026-10-13 01:42:25 EDT |
+| — | `bb17f91` | docs: refresh guides for projects, archive, and record | 2026-10-13 01:42:25 EDT |
 
 ## Neighbors
 

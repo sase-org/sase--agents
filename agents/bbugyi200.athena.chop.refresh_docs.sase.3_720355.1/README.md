@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`a3130df`](https://github.com/sase-org/sase/commit/a3130df52c0bff060db58bb4468d4a0ef82925f2) | docs: clarify artifact reference handoffs | 2026-07-29 23:47:32 EDT |
+| — | `a3130df` | docs: clarify artifact reference handoffs | 2026-07-29 23:47:32 EDT |
 
 ## Neighbors
 

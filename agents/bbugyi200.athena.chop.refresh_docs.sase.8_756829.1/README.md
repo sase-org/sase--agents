@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`07d867e`](https://github.com/sase-org/sase/commit/07d867e611f12219680f3391b7cee34c6cb6b0d0) | docs: refresh guides for project tags, service, workspace, and tooling changes | 2026-09-22 23:16:57 EDT |
+| — | `07d867e` | docs: refresh guides for project tags, service, workspace, and tooling changes | 2026-09-22 23:16:57 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`28efa6f`](https://github.com/sase-org/sase/commit/28efa6f84c0a21a61291bc4b2928626d8edd70cd) | docs: correct attachment setup and legacy option guidance | 2026-09-30 03:22:32 EDT |
+| — | `28efa6f` | docs: correct attachment setup and legacy option guidance | 2026-09-30 03:22:32 EDT |
 
 ## Neighbors
 

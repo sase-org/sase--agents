@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`90d6138`](https://github.com/sase-org/sase/commit/90d61385040731ba72accb1842d2975779877bb6) | docs: refresh guides for prompts overlay, remote ops, holds, and onboarding | 2026-09-27 03:44:28 EDT |
+| — | `90d6138` | docs: refresh guides for prompts overlay, remote ops, holds, and onboarding | 2026-09-27 03:44:28 EDT |
 
 ## Neighbors
 

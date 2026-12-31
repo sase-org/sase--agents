@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`7d2c8e0`](https://github.com/sase-org/sase/commit/7d2c8e0caab8a066ba274568140f2e3e4744caeb) | docs: verify refreshed guides against current behavior | 2026-10-01 05:14:44 EDT |
+| — | `7d2c8e0` | docs: verify refreshed guides against current behavior | 2026-10-01 05:14:44 EDT |
 
 ## Neighbors
 

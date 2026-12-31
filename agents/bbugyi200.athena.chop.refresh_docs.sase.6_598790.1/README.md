@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`d636317`](https://github.com/sase-org/sase/commit/d6363171950d371b30c3dfc09c021a177c970b6f) | docs: refresh current behavior reference | 2026-08-27 22:06:56 EDT |
+| — | `d636317` | docs: refresh current behavior reference | 2026-08-27 22:06:56 EDT |
 
 ## Neighbors
 

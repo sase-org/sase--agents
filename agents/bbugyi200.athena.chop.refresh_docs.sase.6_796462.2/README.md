@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`e69d693`](https://github.com/sase-org/sase/commit/e69d693693ef0f91663bd94d8a785bf89b9f5ea7) | docs: verify recovery and operational reference behavior | 2026-12-07 03:54:12 EST |
+| — | `e69d693` | docs: verify recovery and operational reference behavior | 2026-12-07 03:54:12 EST |
 
 ## Neighbors
 

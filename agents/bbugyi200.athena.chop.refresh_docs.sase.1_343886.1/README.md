@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`dc799c3`](https://github.com/sase-org/sase/commit/dc799c3910b11cb206616481a1bba30931dac119) | docs: refresh task admission, escalation, and recovery references | 2026-12-16 23:26:32 EST |
+| — | `dc799c3` | docs: refresh task admission, escalation, and recovery references | 2026-12-16 23:26:32 EST |
 
 ## Neighbors
 

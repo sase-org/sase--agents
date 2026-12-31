@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | sase | [`9c89ad7`](https://github.com/sase-org/sase/commit/9c89ad770b4297f479fb3fa9c5dad9514a82ed26) | docs: align user guides with current behavior | 2026-09-11 01:46:02 EDT |
+| 1 | — | `9c89ad7` | docs: align user guides with current behavior | 2026-09-11 01:46:02 EDT |
 
 ## Neighbors
 

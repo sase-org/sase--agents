@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1e4bcb5`](https://github.com/sase-org/sase/commit/1e4bcb5f38e160fd851aedc6a94ac213094aaae7) | docs: refresh workflow, trust, and workspace references | 2026-11-12 04:40:06 EST |
+| — | `1e4bcb5` | docs: refresh workflow, trust, and workspace references | 2026-11-12 04:40:06 EST |
 
 ## Neighbors
 

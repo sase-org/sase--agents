@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`5d1841c`](https://github.com/sase-org/sase/commit/5d1841c6f301385f9e8f734f373d7caf4a9d4af5) | docs: correct current behavior reference | 2026-08-27 22:37:32 EDT |
+| — | `5d1841c` | docs: correct current behavior reference | 2026-08-27 22:37:32 EDT |
 
 ## Neighbors
 

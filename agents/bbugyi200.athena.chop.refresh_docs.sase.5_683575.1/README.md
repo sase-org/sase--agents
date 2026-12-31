@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`79f62a0`](https://github.com/sase-org/sase/commit/79f62a043b2f8b4e2e8e8f51cab477d48506c2c9) | docs: refresh trust, recovery, and attachment references | 2026-11-14 08:11:20 EST |
+| — | `79f62a0` | docs: refresh trust, recovery, and attachment references | 2026-11-14 08:11:20 EST |
 
 ## Neighbors
 

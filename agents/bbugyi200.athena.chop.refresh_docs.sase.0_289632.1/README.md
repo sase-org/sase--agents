@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`aecb02d`](https://github.com/sase-org/sase/commit/aecb02db26d979e6d64bed8acfa552fc2f84900c) | docs(agents): clarify fleet capacity and recovered waits | 2026-09-14 04:14:52 EDT |
+| — | `aecb02d` | docs(agents): clarify fleet capacity and recovered waits | 2026-09-14 04:14:52 EDT |
 
 ## Neighbors
 

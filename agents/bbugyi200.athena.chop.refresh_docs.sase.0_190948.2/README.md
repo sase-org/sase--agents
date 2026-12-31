@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`bf1570a`](https://github.com/sase-org/sase/commit/bf1570adbe72af0eb451f61e0068157e98f19965) | docs: align behavior reference with current implementation | 2026-07-24 17:32:54 EDT |
+| — | `bf1570a` | docs: align behavior reference with current implementation | 2026-07-24 17:32:54 EDT |
 
 ## Neighbors
 
