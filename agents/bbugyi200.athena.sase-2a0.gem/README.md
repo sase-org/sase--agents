@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2a0](../../users/bbugyi200/machines/athena/hoods/sase-2a0/README.md) / sase-2a0.gem
 
-**Global name:** `bbugyi200.athena.sase-2a0.gem` · **State:** active · **Source run:** `run-6133222f1a85f4d7e3177f7ab93eb146`
+**Global name:** `bbugyi200.athena.sase-2a0.gem` · **State:** completed · **Source run:** `run-6133222f1a85f4d7e3177f7ab93eb146`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2a0
 
@@ -10,12 +10,31 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-31T15:16:25.880684+00:00
+- Timing: 2026-12-31T15:16:25.880684+00:00 → 2026-12-31T15:33:51.814795+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/queue\_role\_kwarg\_design\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261231100438/queue\_role\_kwarg\_design\_\_gem-9372ce7f802d.md, ref:… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/queue_role_kwarg_design__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261231100438/queue_role_kwarg_design__gem-9372ce7f802d.md
+  ref: file:explicit:a57c0c4187707cc87221df7c
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_28/sase/repos/research/202612/queue_role_kwarg_design__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

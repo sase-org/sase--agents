@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-2a0
 
-**Global hood:** `bbugyi200.athena.sase-2a0` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 4
+**Global hood:** `bbugyi200.athena.sase-2a0` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-2a0.image](../../../../../../agents/bbugyi200.athena.sase-2a0.image/README.md) | waiting | gpt-6.3-astra / codex | 20261231100440 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.image/prompt.md) |
-| [sase-2a0.gem](../../../../../../agents/bbugyi200.athena.sase-2a0.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-31T15:16:25.880684+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.gem/prompt.md) |
+| [sase-2a0.gem](../../../../../../agents/bbugyi200.athena.sase-2a0.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-31T15:16:25.880684+00:00 → 2026-12-31T15:33:51.814795+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-2a0.gem/chat.md) |
 | [sase-2a0.linker](../../../../../../agents/bbugyi200.athena.sase-2a0.linker/README.md) | waiting | opus / claude | 20261231100441 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.linker/prompt.md) |
 | [sase-2a0.plan](../../../../../../agents/bbugyi200.athena.sase-2a0.plan/README.md) | waiting | opus / claude | 20261231100442 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.plan/prompt.md) |
 | [sase-2a0.grk](../../../../../../agents/bbugyi200.athena.sase-2a0.grk/README.md) | completed | grok-4.7 / grok | 2026-12-31T15:11:38.721964+00:00 → 2026-12-31T15:24:52.359422+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-2a0.grk/chat.md) |
