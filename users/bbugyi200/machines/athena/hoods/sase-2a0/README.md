@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-2a0
 
-**Global hood:** `bbugyi200.athena.sase-2a0` · **Runs:** 8 · **Sessions:** 0 · **States:** active 3, completed 1, waiting 4
+**Global hood:** `bbugyi200.athena.sase-2a0` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,5 +12,5 @@
 | [sase-2a0.plan](../../../../../../agents/bbugyi200.athena.sase-2a0.plan/README.md) | waiting | opus / claude | 20261231100442 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.plan/prompt.md) |
 | [sase-2a0.grk](../../../../../../agents/bbugyi200.athena.sase-2a0.grk/README.md) | active | grok-4.7 / grok | 2026-12-31T15:11:38.721964+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.grk/prompt.md) |
 | [sase-2a0.final](../../../../../../agents/bbugyi200.athena.sase-2a0.final/README.md) | waiting | opus / claude | 20261231100439 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.final/prompt.md) |
-| [sase-2a0.cdx](../../../../../../agents/bbugyi200.athena.sase-2a0.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-31T15:05:02.693538+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.cdx/prompt.md) |
+| [sase-2a0.cdx](../../../../../../agents/bbugyi200.athena.sase-2a0.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-31T15:05:02.693538+00:00 → 2026-12-31T15:17:29.757380+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-2a0.cdx/chat.md) |
 | [sase-2a0.cld](../../../../../../agents/bbugyi200.athena.sase-2a0.cld/README.md) | completed | opus / claude | 2026-12-31T15:05:10.999254+00:00 → 2026-12-31T15:17:11.277657+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-2a0.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-2a0.cld/chat.md) |
