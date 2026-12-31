@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b05bae3b88a7a41b8a52de43d7e5b280"}
+{"commits":[{"committed_at":1798738568,"sha":"a0d270c2b59cbce7a62cb11cf59b2ec6797019d6","subject":"feat(roles): add %role, `sase role list`, and per-project role defaults everywhere"}],"schema_version":2,"source_run_id":"run-b05bae3b88a7a41b8a52de43d7e5b280"}
