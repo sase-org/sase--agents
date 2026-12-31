@@ -28,8 +28,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [sase-26h.1.1](bbugyi200.athena.sase-26h.1.1.md) (session · 5) | sase-26h.1 hood | completed 4, failed 1 |
-| [sase-26h.1.11](bbugyi200.athena.sase-26h.1.11.md) (session · 11) | sase-26h.1 hood | active 1, completed 9, failed 1 |
-| [sase-26h.1.12](../agents/bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.11](bbugyi200.athena.sase-26h.1.11.md) (session · 15) | sase-26h.1 hood | completed 14, failed 1 |
+| [sase-26h.1.12](bbugyi200.athena.sase-26h.1.12.md) (session · 2) | sase-26h.1 hood | completed 2 |
 | [sase-26h.1.13](../agents/bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.2](../agents/bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.3](../agents/bbugyi200.athena.sase-26h.1.3/README.md) | sase-26h.1 hood | completed |

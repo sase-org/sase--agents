@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-26h](../../users/bbugyi200/machines/athena/hoods/sase-26h/README.md) / [sase-26h.1.11](../../sessions/bbugyi200.athena.sase-26h.1.11.md) / sase-26h.1.11--5
 
-**Global name:** `bbugyi200.athena.sase-26h.1.11--5` · **State:** active · **Source run:** `run-0c0a650f76637ff8b3b5695d03313b15`
+**Global name:** `bbugyi200.athena.sase-26h.1.11--5` · **State:** completed · **Source run:** `run-0c0a650f76637ff8b3b5695d03313b15`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-26h
 
@@ -12,12 +12,12 @@
 - Epic: [sase-26h.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/sase-26h.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-30T23:27:59.609449+00:00
+- Timing: 2026-12-30T23:27:59.609449+00:00 → 2026-12-30T23:35:32.232856+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -25,7 +25,7 @@
 |---|---|---|
 | [sase-26h.1.1](../../sessions/bbugyi200.athena.sase-26h.1.1.md) (session · 5) | sase-26h.1 hood | completed 4, failed 1 |
 | [sase-26h.1.10](../../sessions/bbugyi200.athena.sase-26h.1.10.md) (session · 3) | sase-26h.1 hood | completed 3 |
-| [sase-26h.1.12](../bbugyi200.athena.sase-26h.1.12/README.md) | sase-26h.1 hood | waiting |
+| [sase-26h.1.12](../../sessions/bbugyi200.athena.sase-26h.1.12.md) (session · 2) | sase-26h.1 hood | completed 2 |
 | [sase-26h.1.13](../bbugyi200.athena.sase-26h.1.13/README.md) | sase-26h.1 hood | waiting |
 | [sase-26h.1.2](../bbugyi200.athena.sase-26h.1.2/README.md) | sase-26h.1 hood | completed |
 | [sase-26h.1.3](../bbugyi200.athena.sase-26h.1.3/README.md) | sase-26h.1 hood | completed |
