@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-96903442680b0e6b340bfd7f87d6f30e"}
+{"commits":[{"committed_at":1798757302,"sha":"ca6fea19b41d73f6e698106d33db52ebf0c8cd53","subject":"feat(roles): add `sase role request` so a running agent can ask for a heavier role"}],"schema_version":2,"source_run_id":"run-96903442680b0e6b340bfd7f87d6f30e"}
