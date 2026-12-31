@@ -1,0 +1,16 @@
+# Hood: sase-29t
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / sase-29t
+
+**Global hood:** `bbugyi200.athena.sase-29t` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [sase-29t.cld](../../../../../../agents/bbugyi200.athena.sase-29t.cld/README.md) | completed | opus / claude | 2026-12-31T03:09:34.967452+00:00 → 2026-12-31T03:21:06.439033+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-29t.cld/chat.md) |
+| [sase-29t.linker](../../../../../../agents/bbugyi200.athena.sase-29t.linker/README.md) | waiting | opus / claude | 20261230220858 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.linker/prompt.md) |
+| [sase-29t.gem](../../../../../../agents/bbugyi200.athena.sase-29t.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-31T03:09:58.313160+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.gem/prompt.md) |
+| [sase-29t.grk](../../../../../../agents/bbugyi200.athena.sase-29t.grk/README.md) | active | grok-4.7 / grok | 2026-12-31T03:09:48.294055+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.grk/prompt.md) |
+| [sase-29t.image](../../../../../../agents/bbugyi200.athena.sase-29t.image/README.md) | waiting | gpt-6.3-astra / codex | 20261230220857 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.image/prompt.md) |
+| [sase-29t.plan](../../../../../../agents/bbugyi200.athena.sase-29t.plan/README.md) | waiting | opus / claude | 20261230220859 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.plan/prompt.md) |
+| [sase-29t.cdx](../../../../../../agents/bbugyi200.athena.sase-29t.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-31T03:09:28.129947+00:00 → 2026-12-31T03:22:16.499833+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.sase-29t.cdx/chat.md) |
+| [sase-29t.final](../../../../../../agents/bbugyi200.athena.sase-29t.final/README.md) | waiting | opus / claude | 20261230220856 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.sase-29t.final/prompt.md) |
