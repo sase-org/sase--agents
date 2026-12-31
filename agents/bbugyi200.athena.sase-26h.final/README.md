@@ -53,7 +53,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-26h.1.7](../../sessions/bbugyi200.athena.sase-26h.1.7.md) (session · 3) | sase-26h hood | completed 2, failed 1 |
 | [sase-26h.1.8](../bbugyi200.athena.sase-26h.1.8/README.md) | sase-26h hood | completed |
 | [sase-26h.1.9](../../sessions/bbugyi200.athena.sase-26h.1.9.md) (session · 3) | sase-26h hood | completed 3 |
-| [sase-26h.1.land](../bbugyi200.athena.sase-26h.1.land/README.md) | sase-26h hood | waiting |
+| [sase-26h.1.land](../../sessions/bbugyi200.athena.sase-26h.1.land.md) (session · 3) | sase-26h hood | active 2, completed 1 |
 | [sase-26h.cdx](../bbugyi200.athena.sase-26h.cdx/README.md) | sase-26h hood | completed |
 | [sase-26h.cld](../bbugyi200.athena.sase-26h.cld/README.md) | sase-26h hood | completed |
 | [sase-26h.gem](../bbugyi200.athena.sase-26h.gem/README.md) | sase-26h hood | completed |
