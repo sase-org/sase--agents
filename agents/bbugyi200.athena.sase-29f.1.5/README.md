@@ -10,8 +10,8 @@
 
 - Bead: [sase-29f.1.5](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/sase-29f.1.5.md)
 - Epic: [sase-29f.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/sase-29f.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: opus
+- Provider: claude
 - Timing: 20261230231120
 - Commits: 0
 
@@ -26,7 +26,7 @@
 | [sase-29f](../../sessions/bbugyi200.athena.sase-29f.md) (session · 4) | ancestor | completed 4 |
 | [sase-29f.1.1](../bbugyi200.athena.sase-29f.1.1/README.md) | sase-29f.1 hood | completed |
 | [sase-29f.1.2](../bbugyi200.athena.sase-29f.1.2/README.md) | sase-29f.1 hood | completed |
-| [sase-29f.1.3](../bbugyi200.athena.sase-29f.1.3/README.md) | sase-29f.1 hood | waiting |
+| [sase-29f.1.3](../bbugyi200.athena.sase-29f.1.3/README.md) | sase-29f.1 hood | completed |
 | [sase-29f.1.4](../bbugyi200.athena.sase-29f.1.4/README.md) | sase-29f.1 hood | waiting |
 | [sase-29f.1.6](../bbugyi200.athena.sase-29f.1.6/README.md) | sase-29f.1 hood | waiting |
 | [sase-29f.1.land](../bbugyi200.athena.sase-29f.1.land/README.md) | sase-29f.1 hood | waiting |

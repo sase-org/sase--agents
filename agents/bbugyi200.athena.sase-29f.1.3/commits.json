@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-bbdb3164046f83bdd3628315bbbeb8e6"}
+{"commits":[{"committed_at":1798712313,"sha":"f6d73807d8634c0765c46fd0e2bd790d8cd92a4c","subject":"feat(agent-index): add small dismissal updates and guard full syncs"}],"schema_version":2,"source_run_id":"run-bbdb3164046f83bdd3628315bbbeb8e6"}

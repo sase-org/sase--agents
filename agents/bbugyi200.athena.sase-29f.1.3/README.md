@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29f](../../users/bbugyi200/machines/athena/hoods/sase-29f/README.md) / sase-29f.1.3
 
-**Global name:** `bbugyi200.athena.sase-29f.1.3` · **State:** waiting · **Source run:** `run-bbdb3164046f83bdd3628315bbbeb8e6`
+**Global name:** `bbugyi200.athena.sase-29f.1.3` · **State:** completed · **Source run:** `run-bbdb3164046f83bdd3628315bbbeb8e6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29f
 
@@ -10,14 +10,20 @@
 
 - Bead: [sase-29f.1.3](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/sase-29f.1.3.md)
 - Epic: [sase-29f.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/sase-29f.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261230231118
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-31T07:45:58.452206+00:00 → 2026-12-31T10:19:27.273898+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`f6d7380`](https://github.com/sase-org/sase/commit/f6d73807d8634c0765c46fd0e2bd790d8cd92a4c) | feat(agent-index): add small dismissal updates and guard full syncs | 2026-12-31 05:18:33 EST |
 
 ## Neighbors
 
