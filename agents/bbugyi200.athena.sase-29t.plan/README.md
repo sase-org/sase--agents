@@ -28,4 +28,4 @@
 | [sase-29t.gem](../bbugyi200.athena.sase-29t.gem/README.md) | sase-29t hood | completed |
 | [sase-29t.grk](../bbugyi200.athena.sase-29t.grk/README.md) | sase-29t hood | completed |
 | [sase-29t.image](../bbugyi200.athena.sase-29t.image/README.md) | sase-29t hood | completed |
-| [sase-29t.linker](../bbugyi200.athena.sase-29t.linker/README.md) | sase-29t hood | waiting |
+| [sase-29t.linker](../bbugyi200.athena.sase-29t.linker/README.md) | sase-29t hood | completed |

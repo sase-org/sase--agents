@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29t](../../users/bbugyi200/machines/athena/hoods/sase-29t/README.md) / sase-29t.linker
 
-**Global name:** `bbugyi200.athena.sase-29t.linker` · **State:** waiting · **Source run:** `run-1646e114442f9ca2db7aaca9b1018e6e`
+**Global name:** `bbugyi200.athena.sase-29t.linker` · **State:** completed · **Source run:** `run-1646e114442f9ca2db7aaca9b1018e6e`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29t
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261230220858
+- Timing: 2026-12-31T03:52:16.908299+00:00 → 2026-12-31T03:56:53.885286+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
