@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29f](../../users/bbugyi200/machines/athena/hoods/sase-29f/README.md) / sase-29f.1.4
 
-**Global name:** `bbugyi200.athena.sase-29f.1.4` · **State:** waiting · **Source run:** `run-901d0e9f9b5c5414ad3206c43d1b1955`
+**Global name:** `bbugyi200.athena.sase-29f.1.4` · **State:** completed · **Source run:** `run-901d0e9f9b5c5414ad3206c43d1b1955`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29f
 
@@ -12,12 +12,18 @@
 - Epic: [sase-29f.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/sase-29f.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261230231119
-- Commits: 0
+- Timing: 2026-12-31T10:20:02.781099+00:00 → 2026-12-31T12:26:27.003324+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`9da5c0c`](https://github.com/sase-org/sase/commit/9da5c0c0bb0ca20bac8accc800469b85b57de615) | perf(agents): stop kills and dismisses from checking the whole archive | 2026-12-31 07:25:23 EST |
 
 ## Neighbors
 
