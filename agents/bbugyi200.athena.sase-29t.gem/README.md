@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29t](../../users/bbugyi200/machines/athena/hoods/sase-29t/README.md) / sase-29t.gem
 
-**Global name:** `bbugyi200.athena.sase-29t.gem` · **State:** active · **Source run:** `run-3e0b0c7defd31a469b28109242432c7f`
+**Global name:** `bbugyi200.athena.sase-29t.gem` · **State:** completed · **Source run:** `run-3e0b0c7defd31a469b28109242432c7f`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29t
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-31T03:09:58.313160+00:00
+- Timing: 2026-12-31T03:09:58.313160+00:00 → 2026-12-31T03:23:33.261626+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-29t.cdx](../bbugyi200.athena.sase-29t.cdx/README.md) | sase-29t hood | completed |
 | [sase-29t.cld](../bbugyi200.athena.sase-29t.cld/README.md) | sase-29t hood | completed |
 | [sase-29t.final](../bbugyi200.athena.sase-29t.final/README.md) | sase-29t hood | waiting |
-| [sase-29t.grk](../bbugyi200.athena.sase-29t.grk/README.md) | sase-29t hood | active |
+| [sase-29t.grk](../bbugyi200.athena.sase-29t.grk/README.md) | sase-29t hood | completed |
 | [sase-29t.image](../bbugyi200.athena.sase-29t.image/README.md) | sase-29t hood | waiting |
 | [sase-29t.linker](../bbugyi200.athena.sase-29t.linker/README.md) | sase-29t hood | waiting |
 | [sase-29t.plan](../bbugyi200.athena.sase-29t.plan/README.md) | sase-29t hood | waiting |
