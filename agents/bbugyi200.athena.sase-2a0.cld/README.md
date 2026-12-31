@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2a0.cdx](../bbugyi200.athena.sase-2a0.cdx/README.md) | sase-2a0 hood | completed |
-| [sase-2a0.final](../bbugyi200.athena.sase-2a0.final/README.md) | sase-2a0 hood | waiting |
+| [sase-2a0.final](../bbugyi200.athena.sase-2a0.final/README.md) | sase-2a0 hood | completed |
 | [sase-2a0.gem](../bbugyi200.athena.sase-2a0.gem/README.md) | sase-2a0 hood | completed |
 | [sase-2a0.grk](../bbugyi200.athena.sase-2a0.grk/README.md) | sase-2a0 hood | completed |
 | [sase-2a0.image](../bbugyi200.athena.sase-2a0.image/README.md) | sase-2a0 hood | waiting |
