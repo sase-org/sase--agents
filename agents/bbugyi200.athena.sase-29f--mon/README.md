@@ -1,0 +1,31 @@
+# Agent: sase-29f--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29f](../../users/bbugyi200/machines/athena/hoods/sase-29f/README.md) / [sase-29f](../../sessions/bbugyi200.athena.sase-29f.md) / sase-29f--mon
+
+**Global name:** `bbugyi200.athena.sase-29f--mon` · **State:** completed · **Source run:** `run-a929bb51792b7cb232639c201016cb65`
+
+**Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29f
+
+## Summary
+
+- Bead: [sase-29f](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29f/README.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-31T01:22:31.402187+00:00 → 2026-12-31T01:37:05.210691+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-29f.1.1](../bbugyi200.athena.sase-29f.1.1/README.md) | descendant | active |
+| [sase-29f.1.2](../bbugyi200.athena.sase-29f.1.2/README.md) | descendant | completed |
+| [sase-29f.1.3](../bbugyi200.athena.sase-29f.1.3/README.md) | descendant | waiting |
+| [sase-29f.1.4](../bbugyi200.athena.sase-29f.1.4/README.md) | descendant | waiting |
+| [sase-29f.1.5](../bbugyi200.athena.sase-29f.1.5/README.md) | descendant | waiting |
+| [sase-29f.1.6](../bbugyi200.athena.sase-29f.1.6/README.md) | descendant | waiting |
+| [sase-29f.1.land](../bbugyi200.athena.sase-29f.1.land/README.md) | descendant | waiting |
