@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-b96c59f718d40921dda7acaeba007731"}
+{"commits":[{"committed_at":1798724903,"sha":"dcfe340eaf5d9657529cb7ce2f49181ecbe19164","subject":"perf(agent-names): rebuild the registry and wipe catalog from the cached scan"}],"schema_version":2,"source_run_id":"run-b96c59f718d40921dda7acaeba007731"}

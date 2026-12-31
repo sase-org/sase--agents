@@ -13,11 +13,17 @@
 - Model: opus
 - Provider: claude
 - Timing: 20261230231120
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`dcfe340`](https://github.com/sase-org/sase/commit/dcfe340eaf5d9657529cb7ce2f49181ecbe19164) | perf(agent-names): rebuild the registry and wipe catalog from the cached scan | 2026-12-31 08:48:23 EST |
 
 ## Neighbors
 
