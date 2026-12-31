@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 20261230220858
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/worker\_role\_requests/worker\_role\_requests.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261230220858/worker\_role\_requests-85a713b54ac9.md,… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/worker_role_requests/worker_role_requests.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261230220858/worker_role_requests-85a713b54ac9.md
+  ref: file:explicit:b2a487766fbd6b4b3213504f
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_17/sase/repos/research/202612/worker_role_requests/worker_role_requests.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -26,5 +45,5 @@
 | [sase-29t.final](../bbugyi200.athena.sase-29t.final/README.md) | sase-29t hood | completed |
 | [sase-29t.gem](../bbugyi200.athena.sase-29t.gem/README.md) | sase-29t hood | completed |
 | [sase-29t.grk](../bbugyi200.athena.sase-29t.grk/README.md) | sase-29t hood | completed |
-| [sase-29t.image](../bbugyi200.athena.sase-29t.image/README.md) | sase-29t hood | waiting |
+| [sase-29t.image](../bbugyi200.athena.sase-29t.image/README.md) | sase-29t hood | completed |
 | [sase-29t.plan](../bbugyi200.athena.sase-29t.plan/README.md) | sase-29t hood | waiting |
