@@ -23,7 +23,7 @@
 |---|---|---|
 | [sase-29t.cdx](../bbugyi200.athena.sase-29t.cdx/README.md) | sase-29t hood | completed |
 | [sase-29t.cld](../bbugyi200.athena.sase-29t.cld/README.md) | sase-29t hood | completed |
-| [sase-29t.final](../bbugyi200.athena.sase-29t.final/README.md) | sase-29t hood | waiting |
+| [sase-29t.final](../bbugyi200.athena.sase-29t.final/README.md) | sase-29t hood | completed |
 | [sase-29t.gem](../bbugyi200.athena.sase-29t.gem/README.md) | sase-29t hood | completed |
 | [sase-29t.grk](../bbugyi200.athena.sase-29t.grk/README.md) | sase-29t hood | completed |
 | [sase-29t.image](../bbugyi200.athena.sase-29t.image/README.md) | sase-29t hood | waiting |

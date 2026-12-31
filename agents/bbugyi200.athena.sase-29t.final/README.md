@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29t](../../users/bbugyi200/machines/athena/hoods/sase-29t/README.md) / sase-29t.final
 
-**Global name:** `bbugyi200.athena.sase-29t.final` · **State:** waiting · **Source run:** `run-d83821903963781925a8349c2e8f90d9`
+**Global name:** `bbugyi200.athena.sase-29t.final` · **State:** completed · **Source run:** `run-d83821903963781925a8349c2e8f90d9`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29t
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261230220856
+- Timing: 2026-12-31T03:26:06.237463+00:00 → 2026-12-31T03:46:48.218192+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/worker\_role\_requests/worker\_role\_requests\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20261230220856/worker\_role\_requests\_\_final-8a1… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/worker_role_requests/worker_role_requests__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20261230220856/worker_role_requests__final-8a1aaf6442e3.md
+  ref: file:explicit:298f0a16f3fb8788776bf9ec
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_17/sase/repos/research/202612/worker_role_requests/worker_role_requests__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
