@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [chop](../../users/bbugyi200/machines/athena/hoods/chop/README.md) / chop.refresh\_docs.sase.7\_696033.2
 
-**Global name:** `bbugyi200.athena.chop.refresh_docs.sase.7_696033.2` · **State:** active · **Source run:** `run-b4d0f1a85999599d3d8e16351ddbaf10`
+**Global name:** `bbugyi200.athena.chop.refresh_docs.sase.7_696033.2` · **State:** dismissed · **Source run:** `run-b4d0f1a85999599d3d8e16351ddbaf10`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** chop
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261222080907
+- Timing: 2026-12-22T08:09:07
 - Commits: 0
 
 ## Files

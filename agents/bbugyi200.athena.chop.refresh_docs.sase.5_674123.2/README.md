@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [chop](../../users/bbugyi200/machines/athena/hoods/chop/README.md) / chop.refresh\_docs.sase.5\_674123.2
 
-**Global name:** `bbugyi200.athena.chop.refresh_docs.sase.5_674123.2` · **State:** waiting · **Source run:** `run-6d10ac00967c2d0fd4be175d4911c315`
+**Global name:** `bbugyi200.athena.chop.refresh_docs.sase.5_674123.2` · **State:** dismissed · **Source run:** `run-6d10ac00967c2d0fd4be175d4911c315`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** chop
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261230092237
+- Timing: 2026-12-30T09:22:37
 - Commits: 0
 
 ## Files
