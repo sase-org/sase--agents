@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `sase-29q` · Members: 9 · Bead: [sase-29q](
 ```mermaid
 flowchart TD
   n0["sase-29q--gate [completed]"]
-  n1["sase-29q--mon-1 [active]"]
+  n1["sase-29q--mon-1 [completed]"]
   n0 --> n1
   n2["sase-29q--mon-0 [completed]"]
   n0 --> n2
@@ -32,7 +32,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | sase-29q--gate | completed | gpt-6.3-astra / codex | 2026-12-31T01:28:45.579254+00:00 → 2026-12-31T01:31:17.335280+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.sase-29q--gate/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | sase-29q--mon-1 | active | opus / claude | 2026-12-31T03:56:12.796076+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | sase-29q--mon-1 | completed | opus / claude | 2026-12-31T03:56:12.796076+00:00 → 2026-12-31T04:45:12.108899+00:00 | 0 | — | — |
 | <a id="member-mon-0"></a>mon-0 | sase-29q--mon-0 | completed | opus / claude | 2026-12-31T02:35:51.366997+00:00 → 2026-12-31T03:45:18.360702+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.sase-29q--mon-0/chat.md) |
 | <a id="member-plan"></a>plan | sase-29q--plan | completed | opus / claude | 2026-12-31T01:07:46.598623+00:00 → 2026-12-31T01:27:58.467463+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.sase-29q--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.sase-29q--plan/chat.md) |
 | <a id="member-review"></a>review | sase-29q--review | completed | gpt-6.3-astra / codex | 2026-12-31T01:20:08.054489+00:00 → 2026-12-31T01:27:58.467463+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.sase-29q--review/chat.md) |
