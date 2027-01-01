@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-0ceacf9d3c49928235fc54b837e00c5a"}
+{"commits":[{"committed_at":1798837543,"sha":"2d92de7087f51a1766102bb17284ac0fcb53b159","subject":"feat(tui): show a role's capacity limit on running agents and explain it"}],"schema_version":2,"source_run_id":"run-0ceacf9d3c49928235fc54b837e00c5a"}

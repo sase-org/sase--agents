@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `sase-2at` · Members: 4 · Bead: [sase-2at](
 
 ```mermaid
 flowchart TD
-  n0["sase-2at--code [active]"]
+  n0["sase-2at--code [completed]"]
   n1["sase-2at--plan [completed]"]
   n0 --> n1
   n2["sase-2at--review [completed]"]
@@ -21,10 +21,16 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-2at--code | active | opus / claude | 2027-01-01T14:16:43.215714+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-2at--code/prompt.md) | — |
+| <a id="member-code"></a>code | sase-2at--code | completed | opus / claude | 2027-01-01T14:16:43.215714+00:00 → 2027-01-01T21:08:05.070466+00:00 | [1](../agents/bbugyi200.athena.sase-2at--code/README.md#commits) | [Prompt](../agents/bbugyi200.athena.sase-2at--code/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-2at--code/chat.md) |
 | <a id="member-plan"></a>plan | sase-2at--plan | completed | opus / claude | 2027-01-01T13:56:51.579741+00:00 → 2027-01-01T14:13:55.902829+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.sase-2at--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.sase-2at--plan/chat.md) |
 | <a id="member-review"></a>review | sase-2at--review | completed | gpt-6.3-astra / codex | 2027-01-01T14:05:17.867780+00:00 → 2027-01-01T14:13:55.902829+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-2at--review/chat.md) |
 | <a id="member-gate"></a>gate | sase-2at--gate | completed | gpt-6.3-astra / codex | 2027-01-01T14:15:35.500602+00:00 → 2027-01-01T14:16:33.677509+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.sase-2at--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`2d92de7`](https://github.com/sase-org/sase/commit/2d92de7087f51a1766102bb17284ac0fcb53b159) | feat(tui): show a role's capacity limit on running agents and explain it | 2027-01-01 16:05:43 EST |
 
 ## Variables
 
