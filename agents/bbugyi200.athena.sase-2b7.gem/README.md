@@ -44,6 +44,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-2b7.cld](../bbugyi200.athena.sase-2b7.cld/README.md) | sase-2b7 hood | completed |
 | [sase-2b7.final](../bbugyi200.athena.sase-2b7.final/README.md) | sase-2b7 hood | completed |
 | [sase-2b7.grk](../bbugyi200.athena.sase-2b7.grk/README.md) | sase-2b7 hood | completed |
-| [sase-2b7.image](../bbugyi200.athena.sase-2b7.image/README.md) | sase-2b7 hood | waiting |
+| [sase-2b7.image](../bbugyi200.athena.sase-2b7.image/README.md) | sase-2b7 hood | completed |
 | [sase-2b7.linker](../bbugyi200.athena.sase-2b7.linker/README.md) | sase-2b7 hood | waiting |
 | [sase-2b7.plan](../bbugyi200.athena.sase-2b7.plan/README.md) | sase-2b7 hood | waiting |
