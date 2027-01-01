@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [sase-2ax.1.1](../agents/bbugyi200.athena.sase-2ax.1.1/README.md) | sase-2ax hood | completed |
 | [sase-2ax.1.2](../agents/bbugyi200.athena.sase-2ax.1.2/README.md) | sase-2ax hood | active |
 | [sase-2ax.1.3](../agents/bbugyi200.athena.sase-2ax.1.3/README.md) | sase-2ax hood | waiting |
-| [sase-2ax.1.4](../agents/bbugyi200.athena.sase-2ax.1.4/README.md) | sase-2ax hood | active |
+| [sase-2ax.1.4](../agents/bbugyi200.athena.sase-2ax.1.4/README.md) | sase-2ax hood | completed |
 | [sase-2ax.1.5](../agents/bbugyi200.athena.sase-2ax.1.5/README.md) | sase-2ax hood | waiting |
 | [sase-2ax.1.6](../agents/bbugyi200.athena.sase-2ax.1.6/README.md) | sase-2ax hood | waiting |
 | [sase-2ax.1.7](../agents/bbugyi200.athena.sase-2ax.1.7/README.md) | sase-2ax hood | waiting |
