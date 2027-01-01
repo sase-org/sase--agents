@@ -28,4 +28,4 @@
 | [sase-29f.1.4](../bbugyi200.athena.sase-29f.1.4/README.md) | descendant | completed |
 | [sase-29f.1.5](../bbugyi200.athena.sase-29f.1.5/README.md) | descendant | completed |
 | [sase-29f.1.6](../bbugyi200.athena.sase-29f.1.6/README.md) | descendant | completed |
-| [sase-29f.1.land](../../sessions/bbugyi200.athena.sase-29f.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [sase-29f.1.land](../../sessions/bbugyi200.athena.sase-29f.1.land.md) (session · 3) | descendant | completed 3 |

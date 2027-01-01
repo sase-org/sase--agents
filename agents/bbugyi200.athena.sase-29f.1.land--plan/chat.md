@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** sase-29f.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_29f_1_land__plan-261230_231122.md`
+- 2. --code — `~/.sase/chats/202612/gh_sase_org__sase-ace_run-sase_29f_1_land__code-261230_231122.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/fast_relaunch_landing.md
 
 

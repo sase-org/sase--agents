@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-34c70fc87df1df1c3cb7113aa26a3582"}
+{"commits":[{"committed_at":1798774139,"sha":"8d18d79d2050f22bca69f74e20647964c8c567e5","subject":"perf(agents): stop cleanups from indexing a whole project per deleted agent"}],"schema_version":2,"source_run_id":"run-34c70fc87df1df1c3cb7113aa26a3582"}
