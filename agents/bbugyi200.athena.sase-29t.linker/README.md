@@ -44,8 +44,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-29t.1.2](../bbugyi200.athena.sase-29t.1.2/README.md) | sase-29t hood | completed |
 | [sase-29t.1.3](../bbugyi200.athena.sase-29t.1.3/README.md) | sase-29t hood | completed |
 | [sase-29t.1.4](../bbugyi200.athena.sase-29t.1.4/README.md) | sase-29t hood | completed |
-| [sase-29t.1.5](../../sessions/bbugyi200.athena.sase-29t.1.5.md) (session · 2) | sase-29t hood | active 1, completed 1 |
-| [sase-29t.1.land](../bbugyi200.athena.sase-29t.1.land/README.md) | sase-29t hood | waiting |
+| [sase-29t.1.5](../../sessions/bbugyi200.athena.sase-29t.1.5.md) (session · 5) | sase-29t hood | completed 5 |
+| [sase-29t.1.land](../bbugyi200.athena.sase-29t.1.land/README.md) | sase-29t hood | completed |
 | [sase-29t.cdx](../bbugyi200.athena.sase-29t.cdx/README.md) | sase-29t hood | completed |
 | [sase-29t.cld](../bbugyi200.athena.sase-29t.cld/README.md) | sase-29t hood | completed |
 | [sase-29t.final](../bbugyi200.athena.sase-29t.final/README.md) | sase-29t hood | completed |
