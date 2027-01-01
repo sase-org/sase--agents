@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-2a0.1.1](../agents/bbugyi200.athena.sase-2a0.1.1/README.md) | sase-2a0 hood | completed |
 | [sase-2a0.1.2](../agents/bbugyi200.athena.sase-2a0.1.2/README.md) | sase-2a0 hood | completed |
-| [sase-2a0.1.3](../agents/bbugyi200.athena.sase-2a0.1.3/README.md) | sase-2a0 hood | active |
+| [sase-2a0.1.3](../agents/bbugyi200.athena.sase-2a0.1.3/README.md) | sase-2a0 hood | completed |
 | [sase-2a0.1.4](bbugyi200.athena.sase-2a0.1.4.md) (session · 2) | sase-2a0 hood | completed 2 |
 | [sase-2a0.1.land](../agents/bbugyi200.athena.sase-2a0.1.land/README.md) | sase-2a0 hood | waiting |
 | [sase-2a0.cdx](../agents/bbugyi200.athena.sase-2a0.cdx/README.md) | sase-2a0 hood | completed |
