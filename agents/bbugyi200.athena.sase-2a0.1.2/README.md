@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2a0](../../users/bbugyi200/machines/athena/hoods/sase-2a0/README.md) / sase-2a0.1.2
 
-**Global name:** `bbugyi200.athena.sase-2a0.1.2` · **State:** active · **Source run:** `run-f5048371472229ba99f83ee6b123a403`
+**Global name:** `bbugyi200.athena.sase-2a0.1.2` · **State:** completed · **Source run:** `run-f5048371472229ba99f83ee6b123a403`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2a0
 
@@ -12,12 +12,18 @@
 - Epic: [sase-2a0.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-2a0/sase-2a0.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2027-01-01T14:33:31.378187+00:00
-- Commits: 0
+- Timing: 2027-01-01T14:33:31.378187+00:00 → 2027-01-01T16:54:30.909768+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | 2027-01-01 11:53:27 EST |
 
 ## Neighbors
 
