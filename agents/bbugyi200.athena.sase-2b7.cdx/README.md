@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2b7](../../users/bbugyi200/machines/athena/hoods/sase-2b7/README.md) / sase-2b7.cdx
 
-**Global name:** `bbugyi200.athena.sase-2b7.cdx` · **State:** active · **Source run:** `run-a5472cb74cca0320e2006eb9789659b1`
+**Global name:** `bbugyi200.athena.sase-2b7.cdx` · **State:** completed · **Source run:** `run-a5472cb74cca0320e2006eb9789659b1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2b7
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2027-01-01T21:21:00.693480+00:00
+- Timing: 2027-01-01T21:21:00.693480+00:00 → 2027-01-01T21:34:54.766503+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-2b7.cld](../bbugyi200.athena.sase-2b7.cld/README.md) | sase-2b7 hood | completed |
 | [sase-2b7.final](../bbugyi200.athena.sase-2b7.final/README.md) | sase-2b7 hood | waiting |
 | [sase-2b7.gem](../bbugyi200.athena.sase-2b7.gem/README.md) | sase-2b7 hood | completed |
-| [sase-2b7.grk](../bbugyi200.athena.sase-2b7.grk/README.md) | sase-2b7 hood | active |
+| [sase-2b7.grk](../bbugyi200.athena.sase-2b7.grk/README.md) | sase-2b7 hood | completed |
 | [sase-2b7.image](../bbugyi200.athena.sase-2b7.image/README.md) | sase-2b7 hood | waiting |
 | [sase-2b7.linker](../bbugyi200.athena.sase-2b7.linker/README.md) | sase-2b7 hood | waiting |
 | [sase-2b7.plan](../bbugyi200.athena.sase-2b7.plan/README.md) | sase-2b7 hood | waiting |
