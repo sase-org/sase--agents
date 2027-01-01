@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-29t](../../users/bbugyi200/machines/athena/hoods/sase-29t/README.md) / sase-29t.1.4
 
-**Global name:** `bbugyi200.athena.sase-29t.1.4` · **State:** waiting · **Source run:** `run-ccc35754d946783df10c3e7676eca7f6`
+**Global name:** `bbugyi200.athena.sase-29t.1.4` · **State:** completed · **Source run:** `run-ccc35754d946783df10c3e7676eca7f6`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-29t
 
@@ -12,12 +12,18 @@
 - Epic: [sase-29t.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/sase-29t.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261230231155
-- Commits: 0
+- Timing: 2026-12-31T22:49:59.156941+00:00 → 2027-01-01T04:11:37.468534+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`7cb1bc9`](https://github.com/sase-org/sase/commit/7cb1bc9c2877b8c15047e2d32f27e4528b67ffee) | feat(tui): show role requests and grants on the Agents tab | 2026-12-31 23:09:07 EST |
 
 ## Neighbors
 

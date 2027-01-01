@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ccc35754d946783df10c3e7676eca7f6"}
+{"commits":[{"committed_at":1798776547,"sha":"7cb1bc9c2877b8c15047e2d32f27e4528b67ffee","subject":"feat(tui): show role requests and grants on the Agents tab"}],"schema_version":2,"source_run_id":"run-ccc35754d946783df10c3e7676eca7f6"}
