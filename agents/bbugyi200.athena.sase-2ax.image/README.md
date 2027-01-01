@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2ax](../../users/bbugyi200/machines/athena/hoods/sase-2ax/README.md) / sase-2ax.image
 
-**Global name:** `bbugyi200.athena.sase-2ax.image` · **State:** waiting · **Source run:** `run-279c2bbf2acfbea70d93eee091e63bf1`
+**Global name:** `bbugyi200.athena.sase-2ax.image` · **State:** completed · **Source run:** `run-279c2bbf2acfbea70d93eee091e63bf1`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2ax
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20270101140444
+- Timing: 2027-01-01T19:46:19.237533+00:00 → 2027-01-01T19:50:08.633922+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: Standing task run log infographic, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20270101140444/standing\_task\_run\_log\_infographic-b1ab1c33ef97.png, ref: file:explic… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: Standing task run log infographic
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20270101140444/standing_task_run_log_infographic-b1ab1c33ef97.png
+  ref: file:explicit:3da3f0cdb08d2b7cc1c48919
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_17/sase/repos/research/202701/standing_task_run_log/standing_task_run_log_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
