@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2ax](../../users/bbugyi200/machines/athena/hoods/sase-2ax/README.md) / sase-2ax.final
 
-**Global name:** `bbugyi200.athena.sase-2ax.final` · **State:** waiting · **Source run:** `run-696fb49d88e5cf2356e85da3db63d115`
+**Global name:** `bbugyi200.athena.sase-2ax.final` · **State:** completed · **Source run:** `run-696fb49d88e5cf2356e85da3db63d115`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2ax
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20270101140443
+- Timing: 2027-01-01T19:27:47.971099+00:00 → 2027-01-01T19:45:49.702951+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/standing\_task\_run\_log/standing\_task\_run\_log\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20270101140443/standing\_task\_run\_log\_\_final-… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/standing_task_run_log/standing_task_run_log__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20270101140443/standing_task_run_log__final-9ad32ac474f3.md
+  ref: file:explicit:d450786d58b69fb20d0bdbaf
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202701/standing_task_run_log/standing_task_run_log__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
