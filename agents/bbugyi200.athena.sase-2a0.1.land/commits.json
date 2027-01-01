@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ac9a3cb5fa636da33ba1723546d6a16d"}
+{"commits":[{"committed_at":1798843131,"sha":"2bde492fe3ede5ff05666b2d4067f11f1137b76c","subject":"fix(tui): mark a running coder's role line limit and load the prompt editor on use"}],"schema_version":2,"source_run_id":"run-ac9a3cb5fa636da33ba1723546d6a16d"}
