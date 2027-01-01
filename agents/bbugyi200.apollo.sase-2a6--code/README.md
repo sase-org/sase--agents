@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| sase | [`1ab73f4`](https://github.com/sase-org/sase/commit/1ab73f4d58e4974644a8472745ca6f86dc587a5b) | feat(axe): let a routine queue budget be a share of the machine limit | 2026-12-31 16:09:57 EST |
+| — | `1ab73f4` | feat(axe): let a routine queue budget be a share of the machine limit | 2026-12-31 16:09:57 EST |
