@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1b3f6c21b3de03047473f547282747c7"}
+{"commits":[{"committed_at":1798898663,"sha":"eea6e85dd84c9cb46f77093edd56ec453123c734","subject":"feat(ace): list standing tasks first in the Beads pane"}],"schema_version":2,"source_run_id":"run-1b3f6c21b3de03047473f547282747c7"}

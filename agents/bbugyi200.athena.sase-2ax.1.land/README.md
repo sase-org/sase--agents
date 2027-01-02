@@ -27,7 +27,7 @@
 | [sase-2ax.1.3](../bbugyi200.athena.sase-2ax.1.3/README.md) | sase-2ax.1 hood | completed |
 | [sase-2ax.1.4](../bbugyi200.athena.sase-2ax.1.4/README.md) | sase-2ax.1 hood | completed |
 | [sase-2ax.1.5](../bbugyi200.athena.sase-2ax.1.5/README.md) | sase-2ax.1 hood | completed |
-| [sase-2ax.1.6](../bbugyi200.athena.sase-2ax.1.6/README.md) | sase-2ax.1 hood | waiting |
+| [sase-2ax.1.6](../bbugyi200.athena.sase-2ax.1.6/README.md) | sase-2ax.1 hood | completed |
 | [sase-2ax.1.7](../bbugyi200.athena.sase-2ax.1.7/README.md) | sase-2ax.1 hood | waiting |
 | [sase-2ax.1.8](../bbugyi200.athena.sase-2ax.1.8/README.md) | sase-2ax.1 hood | waiting |
 | [sase-2ax.](../../users/bbugyi200/machines/athena/hoods/sase-2ax/README.md) | ancestor hood | — |
