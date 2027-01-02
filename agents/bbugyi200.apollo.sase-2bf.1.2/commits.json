@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c87e5adc575a59eb476ed47c6685d2b4"}
+{"commits":[{"committed_at":1798912740,"sha":"96f65a9bf94c535daa9130d987a08cd248234726","subject":"feat(tool): show why, what and how long on live runs, and redact better"}],"schema_version":2,"source_run_id":"run-c87e5adc575a59eb476ed47c6685d2b4"}

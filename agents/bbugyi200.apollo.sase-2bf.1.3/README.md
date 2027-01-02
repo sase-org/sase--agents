@@ -30,7 +30,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2bf.1.1](../bbugyi200.apollo.sase-2bf.1.1/README.md) | sase-2bf.1 hood | waiting |
-| [sase-2bf.1.2](../bbugyi200.apollo.sase-2bf.1.2/README.md) | sase-2bf.1 hood | active |
+| [sase-2bf.1.2](../bbugyi200.apollo.sase-2bf.1.2/README.md) | sase-2bf.1 hood | completed |
 | [sase-2bf.1.4](../bbugyi200.apollo.sase-2bf.1.4/README.md) | sase-2bf.1 hood | waiting |
 | [sase-2bf.1.5](../bbugyi200.apollo.sase-2bf.1.5/README.md) | sase-2bf.1 hood | waiting |
 | [sase-2bf.1.6](../bbugyi200.apollo.sase-2bf.1.6/README.md) | sase-2bf.1 hood | waiting |
