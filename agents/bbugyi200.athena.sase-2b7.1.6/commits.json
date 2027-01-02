@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d8c055b808de95d2de2fa25010b6fc3e"}
+{"commits":[{"committed_at":1798897025,"sha":"73064be3822c17b29f29f0a861e7bd0400452acb","subject":"feat(config): read inherited settings as their own layer"}],"schema_version":2,"source_run_id":"run-d8c055b808de95d2de2fa25010b6fc3e"}
