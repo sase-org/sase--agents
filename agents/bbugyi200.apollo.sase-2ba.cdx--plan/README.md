@@ -44,6 +44,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-2ba.final](../../sessions/bbugyi200.apollo.sase-2ba.final.md) (session · 3) | sase-2ba hood | completed 3 |
 | [sase-2ba.gem](../bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | completed |
 | [sase-2ba.grk](../bbugyi200.apollo.sase-2ba.grk/README.md) | sase-2ba hood | completed |
-| [sase-2ba.image](../bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | waiting |
+| [sase-2ba.image](../bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | completed |
 | [sase-2ba.linker](../bbugyi200.apollo.sase-2ba.linker/README.md) | sase-2ba hood | waiting |
 | [sase-2ba.plan](../bbugyi200.apollo.sase-2ba.plan/README.md) | sase-2ba hood | waiting |
