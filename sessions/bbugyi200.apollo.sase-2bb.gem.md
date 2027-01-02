@@ -57,5 +57,5 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-2bb.cld](bbugyi200.apollo.sase-2bb.cld.md) (session · 3) | sase-2bb hood | completed 3 |
 | [sase-2bb.final](../agents/bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | completed |
 | [sase-2bb.grk](../agents/bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | completed |
-| [sase-2bb.image](../agents/bbugyi200.apollo.sase-2bb.image/README.md) | sase-2bb hood | waiting |
+| [sase-2bb.image](bbugyi200.apollo.sase-2bb.image.md) (session · 3) | sase-2bb hood | completed 2, failed 1 |
 | [sase-2bb.linker](../agents/bbugyi200.apollo.sase-2bb.linker/README.md) | sase-2bb hood | waiting |
