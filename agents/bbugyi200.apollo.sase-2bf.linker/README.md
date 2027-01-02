@@ -40,10 +40,18 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [sase-2bf.1.1](../bbugyi200.apollo.sase-2bf.1.1/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.1.2](../bbugyi200.apollo.sase-2bf.1.2/README.md) | sase-2bf hood | active |
+| [sase-2bf.1.3](../bbugyi200.apollo.sase-2bf.1.3/README.md) | sase-2bf hood | completed |
+| [sase-2bf.1.4](../bbugyi200.apollo.sase-2bf.1.4/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.1.5](../bbugyi200.apollo.sase-2bf.1.5/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.1.6](../bbugyi200.apollo.sase-2bf.1.6/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.1.7](../bbugyi200.apollo.sase-2bf.1.7/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.1.land](../bbugyi200.apollo.sase-2bf.1.land/README.md) | sase-2bf hood | waiting |
 | [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | completed |
 | [sase-2bf.cld](../bbugyi200.apollo.sase-2bf.cld/README.md) | sase-2bf hood | completed |
 | [sase-2bf.final](../bbugyi200.apollo.sase-2bf.final/README.md) | sase-2bf hood | completed |
 | [sase-2bf.gem](../bbugyi200.apollo.sase-2bf.gem/README.md) | sase-2bf hood | completed |
 | [sase-2bf.grk](../bbugyi200.apollo.sase-2bf.grk/README.md) | sase-2bf hood | completed |
 | [sase-2bf.image](../bbugyi200.apollo.sase-2bf.image/README.md) | sase-2bf hood | completed |
-| [sase-2bf.plan](../bbugyi200.apollo.sase-2bf.plan/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.plan](../../sessions/bbugyi200.apollo.sase-2bf.plan.md) (session · 3) | sase-2bf hood | active 3 |
