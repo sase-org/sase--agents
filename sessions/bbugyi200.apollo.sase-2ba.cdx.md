@@ -50,4 +50,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-2ba.grk](../agents/bbugyi200.apollo.sase-2ba.grk/README.md) | sase-2ba hood | completed |
 | [sase-2ba.image](../agents/bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | completed |
 | [sase-2ba.linker](../agents/bbugyi200.apollo.sase-2ba.linker/README.md) | sase-2ba hood | completed |
-| [sase-2ba.plan](bbugyi200.apollo.sase-2ba.plan.md) (session · 3) | sase-2ba hood | completed 2, waiting 1 |
+| [sase-2ba.plan](bbugyi200.apollo.sase-2ba.plan.md) (session · 3) | sase-2ba hood | completed 3 |

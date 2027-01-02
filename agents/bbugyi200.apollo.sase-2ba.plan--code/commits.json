@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-2538c96ab0e791a7da68004d7dcea552"}
+{"commits":[{"committed_at":1798876256,"sha":"20ad6bbfd042f50e79a4f687eb4d5992d2b1f293","subject":"feat(ace): open the selected agent's bead with `,v` on the Agents tab"}],"schema_version":2,"source_run_id":"run-2538c96ab0e791a7da68004d7dcea552"}

@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `sase-2ba` · Members: 3 · Bead: [sase-2ba](
 
 ```mermaid
 flowchart TD
-  n0["sase-2ba.plan--code [waiting]"]
+  n0["sase-2ba.plan--code [completed]"]
   n1["sase-2ba.plan--plan [completed]"]
   n0 --> n1
   n2["sase-2ba.plan--gate [completed]"]
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | sase-2ba.plan--code | waiting | opus / claude | 20270101203839 | 0 | [Prompt](../agents/bbugyi200.apollo.sase-2ba.plan--code/prompt.md) | — |
+| <a id="member-code"></a>code | sase-2ba.plan--code | completed | opus / claude | 2027-01-02T02:11:07.217300+00:00 → 2027-01-02T07:54:27.906619+00:00 | [1](../agents/bbugyi200.apollo.sase-2ba.plan--code/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.sase-2ba.plan--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.sase-2ba.plan--code/chat.md) |
 | <a id="member-plan"></a>plan | sase-2ba.plan--plan | completed | opus / claude | 2027-01-02T01:24:14.913460+00:00 → 2027-01-02T01:34:43.444294+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.sase-2ba.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.sase-2ba.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | sase-2ba.plan--gate | completed | opus / claude | 2027-01-02T01:36:33.799721+00:00 → 2027-01-02T01:38:43.076364+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.sase-2ba.plan--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | sase | [`20ad6bb`](https://github.com/sase-org/sase/commit/20ad6bbfd042f50e79a4f687eb4d5992d2b1f293) | feat(ace): open the selected agent's bead with \`,v\` on the Agents tab | 2027-01-02 02:50:56 EST |
 
 ## Neighbors
 

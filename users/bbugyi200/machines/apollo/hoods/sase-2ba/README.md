@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-2ba
 
-**Global hood:** `bbugyi200.apollo.sase-2ba` · **Runs:** 15 · **Sessions:** 4 · **States:** completed 14, waiting 1
+**Global hood:** `bbugyi200.apollo.sase-2ba` · **Runs:** 15 · **Sessions:** 4 · **States:** completed 15
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [sase-2ba.cld--0](../../../../../../sessions/bbugyi200.apollo.sase-2ba.cld.md#member-0) | completed | opus / claude | 2027-01-01T23:43:41.404957+00:00 → 2027-01-02T00:03:59.140398+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld--0/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld--0/chat.md) |
-| [sase-2ba.plan--code](../../../../../../sessions/bbugyi200.apollo.sase-2ba.plan.md#member-code) | waiting | opus / claude | 20270101203839 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.plan--code/prompt.md) |
+| [sase-2ba.plan--code](../../../../../../sessions/bbugyi200.apollo.sase-2ba.plan.md#member-code) | completed | opus / claude | 2027-01-02T02:11:07.217300+00:00 → 2027-01-02T07:54:27.906619+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.plan--code/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.plan--code/chat.md) |
 | [sase-2ba.final--1](../../../../../../sessions/bbugyi200.apollo.sase-2ba.final.md#member-1) | completed | opus / claude | 2027-01-02T01:17:50.096439+00:00 → 2027-01-02T01:22:53.970113+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.final--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.final--1/chat.md) |
 | [sase-2ba.grk](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/README.md) | completed | grok-4.7 / grok | 2027-01-01T23:47:43.046150+00:00 → 2027-01-01T23:58:35.073834+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/chat.md) |
 | [sase-2ba.cld--mon](../../../../../../sessions/bbugyi200.apollo.sase-2ba.cld.md#member-mon) | completed | opus / claude | 2027-01-02T00:02:48.625780+00:00 → 2027-01-02T00:42:17.507516+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld--mon/chat.md) |
