@@ -2,12 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-2ba
 
-**Global hood:** `bbugyi200.apollo.sase-2ba` · **Runs:** 9 · **Sessions:** 1 · **States:** active 2, completed 3, waiting 4
+**Global hood:** `bbugyi200.apollo.sase-2ba` · **Runs:** 10 · **Sessions:** 2 · **States:** active 3, completed 3, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [sase-2ba.cld](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld/README.md) | active | opus / claude | 2027-01-01T23:43:41.404957+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld/prompt.md) |
+| [sase-2ba.cld--0](../../../../../../sessions/bbugyi200.apollo.sase-2ba.cld.md#member-0) | active | opus / claude | 2027-01-01T23:43:41.404957+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.cld--0/prompt.md) |
 | [sase-2ba.grk](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/README.md) | completed | grok-4.7 / grok | 2027-01-01T23:47:43.046150+00:00 → 2027-01-01T23:58:35.073834+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2ba.grk/chat.md) |
+| [sase-2ba.cld--mon](../../../../../../sessions/bbugyi200.apollo.sase-2ba.cld.md#member-mon) | active | opus / claude | 2027-01-02T00:02:48.625780+00:00 | 0 | — |
 | [sase-2ba.image](../../../../../../agents/bbugyi200.apollo.sase-2ba.image/README.md) | waiting | gpt-6.3-astra / codex | 20270101184305 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.image/prompt.md) |
 | [sase-2ba.final](../../../../../../agents/bbugyi200.apollo.sase-2ba.final/README.md) | waiting | opus / claude | 20270101184304 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.final/prompt.md) |
 | [sase-2ba.gem](../../../../../../agents/bbugyi200.apollo.sase-2ba.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2027-01-01T23:47:51.029570+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2ba.gem/prompt.md) |

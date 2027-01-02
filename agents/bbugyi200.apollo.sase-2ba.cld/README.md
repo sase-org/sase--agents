@@ -1,30 +1,6 @@
-# Agent: sase-2ba.cld
+# Moved to sessions/bbugyi200.apollo.sase-2ba.cld.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2ba](../../users/bbugyi200/machines/apollo/hoods/sase-2ba/README.md) / sase-2ba.cld
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.sase-2ba.cld` · **State:** active · **Source run:** `run-2388cf79cc3e99aa13132755567da6e6`
-
-**Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2ba
-
-## Summary
-
-- Model: opus
-- Provider: claude
-- Timing: 2027-01-01T23:43:41.404957+00:00
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [sase-2ba.cdx](../../sessions/bbugyi200.apollo.sase-2ba.cdx.md) (session · 2) | sase-2ba hood | completed 2 |
-| [sase-2ba.final](../bbugyi200.apollo.sase-2ba.final/README.md) | sase-2ba hood | waiting |
-| [sase-2ba.gem](../bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | active |
-| [sase-2ba.grk](../bbugyi200.apollo.sase-2ba.grk/README.md) | sase-2ba hood | completed |
-| [sase-2ba.image](../bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | waiting |
-| [sase-2ba.linker](../bbugyi200.apollo.sase-2ba.linker/README.md) | sase-2ba hood | waiting |
-| [sase-2ba.plan](../bbugyi200.apollo.sase-2ba.plan/README.md) | sase-2ba hood | waiting |
+Session page: [`sessions/bbugyi200.apollo.sase-2ba.cld.md`](../../sessions/bbugyi200.apollo.sase-2ba.cld.md).
+First turn: [`agents/bbugyi200.apollo.sase-2ba.cld--0/README.md`](../bbugyi200.apollo.sase-2ba.cld--0/README.md).

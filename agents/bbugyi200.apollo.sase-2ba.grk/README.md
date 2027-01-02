@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2ba.cdx](../../sessions/bbugyi200.apollo.sase-2ba.cdx.md) (session · 2) | sase-2ba hood | completed 2 |
-| [sase-2ba.cld](../bbugyi200.apollo.sase-2ba.cld/README.md) | sase-2ba hood | active |
+| [sase-2ba.cld](../../sessions/bbugyi200.apollo.sase-2ba.cld.md) (session · 2) | sase-2ba hood | active 2 |
 | [sase-2ba.final](../bbugyi200.apollo.sase-2ba.final/README.md) | sase-2ba hood | waiting |
 | [sase-2ba.gem](../bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | active |
 | [sase-2ba.image](../bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | waiting |
