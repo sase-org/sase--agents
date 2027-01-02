@@ -2142,7 +2142,7 @@
 | [sase-2av](hoods/sase-2av/README.md) | 4 | 1 | completed 4 |
 | [sase-2ax](hoods/sase-2ax/README.md) | 19 | 1 | completed 15, waiting 4 |
 | [sase-2ay](hoods/sase-2ay/README.md) | 1 | 0 | completed 1 |
-| [sase-2b7](hoods/sase-2b7/README.md) | 23 | 1 | completed 11, waiting 12 |
+| [sase-2b7](hoods/sase-2b7/README.md) | 23 | 1 | completed 12, waiting 11 |
 | [sase-2bc](hoods/sase-2bc/README.md) | 5 | 1 | completed 5 |
 | [sase-2bd](hoods/sase-2bd/README.md) | 1 | 0 | completed 1 |
 | [sase-2be](hoods/sase-2be/README.md) | 26 | 3 | completed 10, waiting 16 |

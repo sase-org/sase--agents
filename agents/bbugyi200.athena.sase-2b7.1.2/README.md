@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2b7](../../users/bbugyi200/machines/athena/hoods/sase-2b7/README.md) / sase-2b7.1.2
 
-**Global name:** `bbugyi200.athena.sase-2b7.1.2` · **State:** waiting · **Source run:** `run-60f3a2fcab3142fa46815863c41e6306`
+**Global name:** `bbugyi200.athena.sase-2b7.1.2` · **State:** completed · **Source run:** `run-60f3a2fcab3142fa46815863c41e6306`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2b7
 
@@ -12,12 +12,18 @@
 - Epic: [sase-2b7.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-2b7/sase-2b7.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20270101172041
-- Commits: 0
+- Timing: 2027-01-02T03:02:46.562908+00:00 → 2027-01-02T13:03:20.868357+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`e9c49d1`](https://github.com/sase-org/sase/commit/e9c49d12ad27ebb1d613bcb7afc73ba5f3425585) | feat(urgency): carry a level through everything a launch starts | 2027-01-02 06:52:47 EST |
 
 ## Neighbors
 
