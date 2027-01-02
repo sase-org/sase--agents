@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-078065592a8a6ae01167f8a5399ef58e"}
+{"commits":[{"committed_at":1798924928,"sha":"c117db6c93a1843d1ada1d50690cf955e5dfa341","subject":"feat(ace): show queued tool runs calmly and follow the highlighted run"}],"schema_version":2,"source_run_id":"run-078065592a8a6ae01167f8a5399ef58e"}

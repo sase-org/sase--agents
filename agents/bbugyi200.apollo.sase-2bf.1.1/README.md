@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bf](../../users/bbugyi200/machines/apollo/hoods/sase-2bf/README.md) / sase-2bf.1.1
 
-**Global name:** `bbugyi200.apollo.sase-2bf.1.1` · **State:** waiting · **Source run:** `run-078065592a8a6ae01167f8a5399ef58e`
+**Global name:** `bbugyi200.apollo.sase-2bf.1.1` · **State:** completed · **Source run:** `run-078065592a8a6ae01167f8a5399ef58e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bf
 
@@ -12,12 +12,18 @@
 - Epic: [sase-2bf.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-2bf/sase-2bf.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20270102070645
-- Commits: 0
+- Timing: 2027-01-02T18:00:15.235696+00:00 → 2027-01-02T21:24:37.685452+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`c117db6`](https://github.com/sase-org/sase/commit/c117db6c93a1843d1ada1d50690cf955e5dfa341) | feat(ace): show queued tool runs calmly and follow the highlighted run | 2027-01-02 16:22:08 EST |
 
 ## Neighbors
 

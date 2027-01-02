@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-2bf
 
-**Global hood:** `bbugyi200.apollo.sase-2bf` · **Runs:** 18 · **Sessions:** 1 · **States:** active 3, completed 10, waiting 5
+**Global hood:** `bbugyi200.apollo.sase-2bf` · **Runs:** 18 · **Sessions:** 1 · **States:** active 3, completed 11, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [sase-2bf.1.1](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.1/README.md) | waiting | opus / claude | 20270102070645 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.1/prompt.md) |
+| [sase-2bf.1.1](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.1/README.md) | completed | opus / claude | 2027-01-02T18:00:15.235696+00:00 → 2027-01-02T21:24:37.685452+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.1/chat.md) |
 | [sase-2bf.1.7](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.7/README.md) | waiting | gpt-6.3-astra / codex | 20270102130740 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.7/prompt.md) |
 | [sase-2bf.1.4](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.4/README.md) | completed | opus / claude | 2027-01-02T18:08:10.506542+00:00 → 2027-01-02T20:57:02.043392+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bf.1.4/chat.md) |
 | [sase-2bf.cld](../../../../../../agents/bbugyi200.apollo.sase-2bf.cld/README.md) | completed | opus / claude | 2027-01-02T02:09:29.864258+00:00 → 2027-01-02T02:31:38.673987+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bf.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bf.cld/chat.md) |
