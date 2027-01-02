@@ -1,0 +1,29 @@
+# Agent: sase-2bb.image
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bb](../../users/bbugyi200/machines/apollo/hoods/sase-2bb/README.md) / sase-2bb.image
+
+**Global name:** `bbugyi200.apollo.sase-2bb.image` · **State:** waiting · **Source run:** `run-7da132b9c849815967279cbaff97126a`
+
+**Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bb
+
+## Summary
+
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 20270101184313
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-2bb.cdx](../bbugyi200.apollo.sase-2bb.cdx/README.md) | sase-2bb hood | completed |
+| [sase-2bb.cld](../bbugyi200.apollo.sase-2bb.cld/README.md) | sase-2bb hood | active |
+| [sase-2bb.final](../bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | waiting |
+| [sase-2bb.gem](../bbugyi200.apollo.sase-2bb.gem/README.md) | sase-2bb hood | active |
+| [sase-2bb.grk](../bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | active |
+| [sase-2bb.linker](../bbugyi200.apollo.sase-2bb.linker/README.md) | sase-2bb hood | waiting |
