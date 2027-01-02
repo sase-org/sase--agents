@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2be](../../sessions/bbugyi200.athena.sase-2be.md) (session · 4) | ancestor | completed 4 |
-| [sase-2be.1.1](../bbugyi200.athena.sase-2be.1.1/README.md) | sase-2be.1 hood | waiting |
+| [sase-2be.1.1](../../sessions/bbugyi200.athena.sase-2be.1.1.md) (session · 3) | sase-2be.1 hood | completed 3 |
 | [sase-2be.1.10](../bbugyi200.athena.sase-2be.1.10/README.md) | sase-2be.1 hood | waiting |
 | [sase-2be.1.11](../bbugyi200.athena.sase-2be.1.11/README.md) | sase-2be.1 hood | waiting |
 | [sase-2be.1.12](../bbugyi200.athena.sase-2be.1.12/README.md) | sase-2be.1 hood | waiting |
