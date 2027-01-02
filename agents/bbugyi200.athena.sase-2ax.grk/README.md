@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2ax.1.1](../bbugyi200.athena.sase-2ax.1.1/README.md) | sase-2ax hood | completed |
-| [sase-2ax.1.2](../bbugyi200.athena.sase-2ax.1.2/README.md) | sase-2ax hood | active |
+| [sase-2ax.1.2](../bbugyi200.athena.sase-2ax.1.2/README.md) | sase-2ax hood | completed |
 | [sase-2ax.1.3](../bbugyi200.athena.sase-2ax.1.3/README.md) | sase-2ax hood | waiting |
 | [sase-2ax.1.4](../bbugyi200.athena.sase-2ax.1.4/README.md) | sase-2ax hood | completed |
 | [sase-2ax.1.5](../bbugyi200.athena.sase-2ax.1.5/README.md) | sase-2ax hood | waiting |

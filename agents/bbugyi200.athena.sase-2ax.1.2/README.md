@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2ax](../../users/bbugyi200/machines/athena/hoods/sase-2ax/README.md) / sase-2ax.1.2
 
-**Global name:** `bbugyi200.athena.sase-2ax.1.2` · **State:** active · **Source run:** `run-6153c9fe99b79045e45c1532b9e141ad`
+**Global name:** `bbugyi200.athena.sase-2ax.1.2` · **State:** completed · **Source run:** `run-6153c9fe99b79045e45c1532b9e141ad`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2ax
 
@@ -12,12 +12,18 @@
 - Epic: [sase-2ax.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-2ax/sase-2ax.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2027-01-01T21:20:17.680540+00:00
-- Commits: 0
+- Timing: 2027-01-01T21:20:17.680540+00:00 → 2027-01-02T00:15:56.980104+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`b941cbe`](https://github.com/sase-org/sase/commit/b941cbebc31944e84c723b38c4fea5968d6d1c87) | feat(axe): save how each agent of a standing run ended | 2027-01-01 19:14:11 EST |
 
 ## Neighbors
 
