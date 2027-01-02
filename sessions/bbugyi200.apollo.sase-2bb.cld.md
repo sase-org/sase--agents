@@ -48,7 +48,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | Agent | Relation | State |
 |---|---|---|
 | [sase-2bb.cdx](../agents/bbugyi200.apollo.sase-2bb.cdx/README.md) | sase-2bb hood | completed |
-| [sase-2bb.final](../agents/bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | waiting |
+| [sase-2bb.final](../agents/bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | completed |
 | [sase-2bb.gem](bbugyi200.apollo.sase-2bb.gem.md) (session · 5) | sase-2bb hood | completed 4, failed 1 |
 | [sase-2bb.grk](../agents/bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | completed |
 | [sase-2bb.image](../agents/bbugyi200.apollo.sase-2bb.image/README.md) | sase-2bb hood | waiting |
