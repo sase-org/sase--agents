@@ -28,4 +28,4 @@
 | [sase-2bf.gem](../bbugyi200.apollo.sase-2bf.gem/README.md) | sase-2bf hood | completed |
 | [sase-2bf.grk](../bbugyi200.apollo.sase-2bf.grk/README.md) | sase-2bf hood | completed |
 | [sase-2bf.image](../bbugyi200.apollo.sase-2bf.image/README.md) | sase-2bf hood | completed |
-| [sase-2bf.linker](../bbugyi200.apollo.sase-2bf.linker/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.linker](../bbugyi200.apollo.sase-2bf.linker/README.md) | sase-2bf hood | completed |
