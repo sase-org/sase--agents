@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-661fc774a25ad9ba012849e8842ffc7c"}
+{"commits":[{"committed_at":1798903642,"sha":"3ba062d5b26bb7eb6e92e2b492392e2aa89ec3d9","subject":"feat(bead-pages): keep the pages of standing tasks and their runs current"}],"schema_version":2,"source_run_id":"run-661fc774a25ad9ba012849e8842ffc7c"}
