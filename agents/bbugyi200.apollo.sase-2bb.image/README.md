@@ -24,6 +24,6 @@
 | [sase-2bb.cdx](../bbugyi200.apollo.sase-2bb.cdx/README.md) | sase-2bb hood | completed |
 | [sase-2bb.cld](../bbugyi200.apollo.sase-2bb.cld/README.md) | sase-2bb hood | active |
 | [sase-2bb.final](../bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | waiting |
-| [sase-2bb.gem](../bbugyi200.apollo.sase-2bb.gem/README.md) | sase-2bb hood | active |
-| [sase-2bb.grk](../bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | active |
+| [sase-2bb.gem](../../sessions/bbugyi200.apollo.sase-2bb.gem.md) (session · 2) | sase-2bb hood | active 1, completed 1 |
+| [sase-2bb.grk](../bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | completed |
 | [sase-2bb.linker](../bbugyi200.apollo.sase-2bb.linker/README.md) | sase-2bb hood | waiting |

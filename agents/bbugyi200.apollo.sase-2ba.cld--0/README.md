@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2ba](../../users/bbugyi200/machines/apollo/hoods/sase-2ba/README.md) / [sase-2ba.cld](../../sessions/bbugyi200.apollo.sase-2ba.cld.md) / sase-2ba.cld--0
 
-**Global name:** `bbugyi200.apollo.sase-2ba.cld--0` · **State:** active · **Source run:** `run-2388cf79cc3e99aa13132755567da6e6`
+**Global name:** `bbugyi200.apollo.sase-2ba.cld--0` · **State:** completed · **Source run:** `run-2388cf79cc3e99aa13132755567da6e6`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2ba
 
@@ -10,12 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2027-01-01T23:43:41.404957+00:00
+- Timing: 2027-01-01T23:43:41.404957+00:00 → 2027-01-02T00:03:59.140398+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

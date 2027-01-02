@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `sase-2ba` · Members: 2
 
 ```mermaid
 flowchart TD
-  n0["sase-2ba.cld--0 [active]"]
+  n0["sase-2ba.cld--0 [completed]"]
   n1["sase-2ba.cld--mon [active]"]
   n0 --> n1
 ```
@@ -17,7 +17,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-0"></a>0 | sase-2ba.cld--0 | active | opus / claude | 2027-01-01T23:43:41.404957+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.sase-2ba.cld--0/prompt.md) | — |
+| <a id="member-0"></a>0 | sase-2ba.cld--0 | completed | opus / claude | 2027-01-01T23:43:41.404957+00:00 → 2027-01-02T00:03:59.140398+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.sase-2ba.cld--0/prompt.md) | [Chat](../agents/bbugyi200.apollo.sase-2ba.cld--0/chat.md) |
 | <a id="member-mon"></a>mon | sase-2ba.cld--mon | active | opus / claude | 2027-01-02T00:02:48.625780+00:00 | 0 | — | — |
 
 ## Neighbors
