@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [sase-2be](../../users/bbugyi200/machines/athena/hoods/sase-2be/README.md) / sase-2be.1.2
 
-**Global name:** `bbugyi200.athena.sase-2be.1.2` · **State:** waiting · **Source run:** `run-3885d5787901dfd12a0058e8298340fb`
+**Global name:** `bbugyi200.athena.sase-2be.1.2` · **State:** completed · **Source run:** `run-3885d5787901dfd12a0058e8298340fb`
 
 **Owner:** `bbugyi200.athena` · **Project:** sase · **Hood:** sase-2be
 
@@ -12,12 +12,18 @@
 - Epic: [sase-2be.1](https://github.com/sase-org/sase--beads/blob/main/pages/sase-2be/sase-2be.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20270101210742
-- Commits: 0
+- Timing: 2027-01-02T13:47:06.081197+00:00 → 2027-01-02T16:29:44.710686+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| sase | [`b50ea22`](https://github.com/sase-org/sase/commit/b50ea22fb0a4c7dbd98bd6c4ab9199c7c10ad67c) | feat(macro)!: remove %repeat and the two eval macros | 2027-01-02 11:28:07 EST |
 
 ## Neighbors
 
