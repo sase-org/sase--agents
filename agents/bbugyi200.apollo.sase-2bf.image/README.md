@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bf](../../users/bbugyi200/machines/apollo/hoods/sase-2bf/README.md) / sase-2bf.image
 
-**Global name:** `bbugyi200.apollo.sase-2bf.image` · **State:** waiting · **Source run:** `run-daf70079f9464f870f4f801db0a28707`
+**Global name:** `bbugyi200.apollo.sase-2bf.image` · **State:** completed · **Source run:** `run-daf70079f9464f870f4f801db0a28707`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bf
 
@@ -10,12 +10,31 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20270101210847
+- Timing: 2027-01-02T04:01:09.284810+00:00 → 2027-01-02T04:06:55.177495+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: research:202701/tools\_live\_view/tools\_live\_view\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20270101210847/tools\_live\_view\_infographic-6f8be592ea… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: research:202701/tools_live_view/tools_live_view_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20270101210847/tools_live_view_infographic-6f8be592eac2.png
+  ref: file:explicit:ddc1dc9e4ed16b2e06b7dc08
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_10/sase/repos/research/202701/tools_live_view/tools_live_view_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
