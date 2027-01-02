@@ -73,7 +73,18 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [sase-2be.1.3](bbugyi200.athena.sase-2be.1.3.md) (session · 3) | descendant | completed 3 |
 | [sase-2be.1.4](../agents/bbugyi200.athena.sase-2be.1.4/README.md) | descendant | waiting |
 | [sase-2be.1.5](../agents/bbugyi200.athena.sase-2be.1.5/README.md) | descendant | waiting |
-| [sase-2be.1.6](../agents/bbugyi200.athena.sase-2be.1.6/README.md) | descendant | waiting |
+| [sase-2be.1.6](bbugyi200.athena.sase-2be.1.6.md) (session · 3) | descendant | active 1, completed 2 |
+| [sase-2be.1.6.1.1](../agents/bbugyi200.athena.sase-2be.1.6.1.1/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.10](../agents/bbugyi200.athena.sase-2be.1.6.1.10/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.2](../agents/bbugyi200.athena.sase-2be.1.6.1.2/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.3](../agents/bbugyi200.athena.sase-2be.1.6.1.3/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.4](../agents/bbugyi200.athena.sase-2be.1.6.1.4/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.5](../agents/bbugyi200.athena.sase-2be.1.6.1.5/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.6](../agents/bbugyi200.athena.sase-2be.1.6.1.6/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.7](../agents/bbugyi200.athena.sase-2be.1.6.1.7/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.8](../agents/bbugyi200.athena.sase-2be.1.6.1.8/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.9](../agents/bbugyi200.athena.sase-2be.1.6.1.9/README.md) | descendant | waiting |
+| [sase-2be.1.6.1.land](../agents/bbugyi200.athena.sase-2be.1.6.1.land/README.md) | descendant | waiting |
 | [sase-2be.1.7](../agents/bbugyi200.athena.sase-2be.1.7/README.md) | descendant | waiting |
 | [sase-2be.1.8](../agents/bbugyi200.athena.sase-2be.1.8/README.md) | descendant | waiting |
 | [sase-2be.1.9](../agents/bbugyi200.athena.sase-2be.1.9/README.md) | descendant | waiting |
