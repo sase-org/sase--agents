@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2ba](../../users/bbugyi200/machines/apollo/hoods/sase-2ba/README.md) / sase-2ba.gem
 
-**Global name:** `bbugyi200.apollo.sase-2ba.gem` · **State:** active · **Source run:** `run-8ccfac0d047030c6dffc7ed9e9fada4d`
+**Global name:** `bbugyi200.apollo.sase-2ba.gem` · **State:** completed · **Source run:** `run-8ccfac0d047030c6dffc7ed9e9fada4d`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2ba
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2027-01-01T23:47:51.029570+00:00
+- Timing: 2027-01-01T23:47:51.029570+00:00 → 2027-01-02T00:02:56.549915+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 

@@ -26,7 +26,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [sase-2ba.cdx](bbugyi200.apollo.sase-2ba.cdx.md) (session · 2) | sase-2ba hood | completed 2 |
 | [sase-2ba.final](../agents/bbugyi200.apollo.sase-2ba.final/README.md) | sase-2ba hood | waiting |
-| [sase-2ba.gem](../agents/bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | active |
+| [sase-2ba.gem](../agents/bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | completed |
 | [sase-2ba.grk](../agents/bbugyi200.apollo.sase-2ba.grk/README.md) | sase-2ba hood | completed |
 | [sase-2ba.image](../agents/bbugyi200.apollo.sase-2ba.image/README.md) | sase-2ba hood | waiting |
 | [sase-2ba.linker](../agents/bbugyi200.apollo.sase-2ba.linker/README.md) | sase-2ba hood | waiting |
