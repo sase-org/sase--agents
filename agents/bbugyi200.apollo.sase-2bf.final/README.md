@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bf](../../users/bbugyi200/machines/apollo/hoods/sase-2bf/README.md) / sase-2bf.final
 
-**Global name:** `bbugyi200.apollo.sase-2bf.final` · **State:** waiting · **Source run:** `run-6b02f9d83e13eaeab9a0a0a6948fc7d1`
+**Global name:** `bbugyi200.apollo.sase-2bf.final` · **State:** completed · **Source run:** `run-6b02f9d83e13eaeab9a0a0a6948fc7d1`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bf
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20270101210846
+- Timing: 2027-01-02T03:42:42.068773+00:00 → 2027-01-02T04:00:22.070349+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/tools\_live\_view/tools\_live\_view\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20270101210846/tools\_live\_view\_\_final-31a84340f64f.md, r… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/tools_live_view/tools_live_view__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20270101210846/tools_live_view__final-31a84340f64f.md
+  ref: file:explicit:ef02d5e51e93a47cb45c38c6
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15/sase/repos/research/202701/tools_live_view/tools_live_view__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
