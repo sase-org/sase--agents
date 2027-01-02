@@ -1,0 +1,49 @@
+# Agent: sase-2bf.grk
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bf](../../users/bbugyi200/machines/apollo/hoods/sase-2bf/README.md) / sase-2bf.grk
+
+**Global name:** `bbugyi200.apollo.sase-2bf.grk` · **State:** completed · **Source run:** `run-b474720bc7f981cebfcb91001218687c`
+
+**Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bf
+
+## Summary
+
+- Model: grok-4.7
+- Provider: grok
+- Timing: 2027-01-02T02:09:34.079427+00:00 → 2027-01-02T02:23:27.887548+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/tools-header-now-lens\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_sase-org\_\_sase/20270101210844/tools-header-now-lens\_\_grk-bd62c850d838.md, ref: file… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/tools-header-now-lens__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_sase-org__sase/20270101210844/tools-header-now-lens__grk-bd62c850d838.md
+  ref: file:explicit:26d91ced7ea811138c7db78b
+  source_path: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_13/sase/repos/research/202701/tools-header-now-lens__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.cld](../bbugyi200.apollo.sase-2bf.cld/README.md) | sase-2bf hood | active |
+| [sase-2bf.final](../bbugyi200.apollo.sase-2bf.final/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.gem](../bbugyi200.apollo.sase-2bf.gem/README.md) | sase-2bf hood | completed |
+| [sase-2bf.image](../bbugyi200.apollo.sase-2bf.image/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.linker](../bbugyi200.apollo.sase-2bf.linker/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.plan](../bbugyi200.apollo.sase-2bf.plan/README.md) | sase-2bf hood | waiting |
