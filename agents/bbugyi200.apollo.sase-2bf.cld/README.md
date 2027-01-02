@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [sase-2bf](../../users/bbugyi200/machines/apollo/hoods/sase-2bf/README.md) / sase-2bf.cld
 
-**Global name:** `bbugyi200.apollo.sase-2bf.cld` · **State:** active · **Source run:** `run-43585e7bf5a1989cd2a531f46fd2953e`
+**Global name:** `bbugyi200.apollo.sase-2bf.cld` · **State:** completed · **Source run:** `run-43585e7bf5a1989cd2a531f46fd2953e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** sase · **Hood:** sase-2bf
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2027-01-02T02:09:29.864258+00:00
+- Timing: 2027-01-02T02:09:29.864258+00:00 → 2027-01-02T02:31:38.673987+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | waiting |
+| [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | completed |
 | [sase-2bf.final](../bbugyi200.apollo.sase-2bf.final/README.md) | sase-2bf hood | waiting |
 | [sase-2bf.gem](../bbugyi200.apollo.sase-2bf.gem/README.md) | sase-2bf hood | completed |
 | [sase-2bf.grk](../bbugyi200.apollo.sase-2bf.grk/README.md) | sase-2bf hood | completed |

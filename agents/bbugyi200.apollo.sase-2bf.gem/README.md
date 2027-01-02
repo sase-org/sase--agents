@@ -40,8 +40,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | waiting |
-| [sase-2bf.cld](../bbugyi200.apollo.sase-2bf.cld/README.md) | sase-2bf hood | active |
+| [sase-2bf.cdx](../bbugyi200.apollo.sase-2bf.cdx/README.md) | sase-2bf hood | completed |
+| [sase-2bf.cld](../bbugyi200.apollo.sase-2bf.cld/README.md) | sase-2bf hood | completed |
 | [sase-2bf.final](../bbugyi200.apollo.sase-2bf.final/README.md) | sase-2bf hood | waiting |
 | [sase-2bf.grk](../bbugyi200.apollo.sase-2bf.grk/README.md) | sase-2bf hood | completed |
 | [sase-2bf.image](../bbugyi200.apollo.sase-2bf.image/README.md) | sase-2bf hood | waiting |
