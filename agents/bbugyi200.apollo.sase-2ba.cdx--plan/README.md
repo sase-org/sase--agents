@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [sase-2ba.cld](../../sessions/bbugyi200.apollo.sase-2ba.cld.md) (session · 2) | sase-2ba hood | active 1, completed 1 |
+| [sase-2ba.cld](../../sessions/bbugyi200.apollo.sase-2ba.cld.md) (session · 3) | sase-2ba hood | completed 3 |
 | [sase-2ba.final](../bbugyi200.apollo.sase-2ba.final/README.md) | sase-2ba hood | waiting |
 | [sase-2ba.gem](../bbugyi200.apollo.sase-2ba.gem/README.md) | sase-2ba hood | completed |
 | [sase-2ba.grk](../bbugyi200.apollo.sase-2ba.grk/README.md) | sase-2ba hood | completed |
