@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / sase-2bb
 
-**Global hood:** `bbugyi200.apollo.sase-2bb` · **Runs:** 15 · **Sessions:** 3 · **States:** completed 12, failed 2, waiting 1
+**Global hood:** `bbugyi200.apollo.sase-2bb` · **Runs:** 15 · **Sessions:** 3 · **States:** completed 13, failed 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -18,6 +18,6 @@
 | [sase-2bb.image--1](../../../../../../sessions/bbugyi200.apollo.sase-2bb.image.md#member-1) | completed | gpt-6.3-astra / codex | 2027-01-02T01:15:41.231296+00:00 → 2027-01-02T01:20:32.725632+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.image--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.image--1/chat.md) |
 | [sase-2bb.final](../../../../../../agents/bbugyi200.apollo.sase-2bb.final/README.md) | completed | opus / claude | 2027-01-02T00:48:59.006535+00:00 → 2027-01-02T01:09:02.928513+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.final/chat.md) |
 | [sase-2bb.gem--0](../../../../../../sessions/bbugyi200.apollo.sase-2bb.gem.md#member-0) | completed | gemini-4-neon-xhigh / agy | 2027-01-01T23:48:23.857346+00:00 → 2027-01-02T00:06:38.925407+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.gem--0/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.gem--0/chat.md) |
-| [sase-2bb.linker](../../../../../../agents/bbugyi200.apollo.sase-2bb.linker/README.md) | waiting | opus / claude | 20270101184314 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.linker/prompt.md) |
+| [sase-2bb.linker](../../../../../../agents/bbugyi200.apollo.sase-2bb.linker/README.md) | completed | opus / claude | 2027-01-02T01:20:59.813605+00:00 → 2027-01-02T01:26:22.961396+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.linker/chat.md) |
 | [sase-2bb.grk](../../../../../../agents/bbugyi200.apollo.sase-2bb.grk/README.md) | completed | grok-4.7 / grok | 2027-01-01T23:47:49.438701+00:00 → 2027-01-02T00:06:30.288824+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.grk/chat.md) |
 | [sase-2bb.cld--1](../../../../../../sessions/bbugyi200.apollo.sase-2bb.cld.md#member-1) | completed | opus / claude | 2027-01-02T00:41:29.585953+00:00 → 2027-01-02T00:46:15.579704+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.sase-2bb.cld--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.sase-2bb.cld--1/chat.md) |

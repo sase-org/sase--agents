@@ -45,4 +45,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [sase-2bb.final](../bbugyi200.apollo.sase-2bb.final/README.md) | sase-2bb hood | completed |
 | [sase-2bb.gem](../../sessions/bbugyi200.apollo.sase-2bb.gem.md) (session · 5) | sase-2bb hood | completed 4, failed 1 |
 | [sase-2bb.grk](../bbugyi200.apollo.sase-2bb.grk/README.md) | sase-2bb hood | completed |
-| [sase-2bb.linker](../bbugyi200.apollo.sase-2bb.linker/README.md) | sase-2bb hood | waiting |
+| [sase-2bb.linker](../bbugyi200.apollo.sase-2bb.linker/README.md) | sase-2bb hood | completed |
