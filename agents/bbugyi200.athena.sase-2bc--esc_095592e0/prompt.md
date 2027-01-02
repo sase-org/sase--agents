@@ -1,0 +1,1 @@
+%model:claude/opus@xhigh #gh:gh_sase-org__sase %id(esc_095592e0, session=sase-2bc, bead=sase-2bc) #fork(sase-2bc--code, target=turn) Continue stranded phase `sase-2bc`: `sase-2bc--code` ended with cause `kept`. Re-read `sase bead read sase-2bc` (notes included), finish the phase, and close it with `sase bead close`. If it must stay open, arm a monitor or gate before ending.
